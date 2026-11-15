@@ -1078,6 +1078,8 @@
       "appearance": {
         "applied": "Applied: {{name}}",
         "builtIn": "Built-in",
+        "changeTheme": "Change",
+        "darkThemes": "Dark",
         "effectColor": "Effect color",
         "effectColorDescription": "Color of the glow, shadow or outline. Defaults to your name color.",
         "effects": {
@@ -1089,6 +1091,7 @@
           "shadow": "Shadow",
           "shimmer": "Shimmer"
         },
+        "lightThemes": "Light",
         "nameColor": "Display name color",
         "nameColorDescription": "A solid color or gradient for your name on your profile.",
         "nameEffect": "Effect",
@@ -1096,8 +1099,10 @@
         "nameFontDescription": "Used only for your display name. Leave empty to use the page font.",
         "nameStyle": "Display name style",
         "noTheme": "No theme (use the viewer's theme)",
+        "noThemesFound": "No themes match your search.",
         "resetEffectColor": "Reset effect color",
         "resetNameColor": "Reset name color",
+        "searchThemes": "Search themes",
         "theme": "Profile theme",
         "themeHint": "Recolors buttons, cards and text on your profile for everyone who views it.",
         "title": "Appearance",
@@ -1205,6 +1210,7 @@
         "style": "Style"
       },
       "cannotRecrop": "This image cannot be re-cropped",
+      "change": "Change",
       "changeSticker": "Change sticker",
       "chooseGif": "Choose GIF",
       "chooseSticker": "Choose sticker",
@@ -1257,6 +1263,7 @@
         "widthHint": "Recommended {{recommended}}%. Allowed {{min}}–{{max}}% of the canvas width."
       },
       "font": "Font",
+      "fontDefault": "Default",
       "forward": "Forward",
       "gallery": {
         "addUrl": "Add image from URL",
@@ -1304,6 +1311,12 @@
       "openDrawingEditor": "Open Drawing Editor",
       "openingCropper": "Opening cropper...",
       "pageFontDescription": "Visitors see this font on your profile page and profile popout.",
+      "pageTabs": {
+        "background": "Background",
+        "music": "Music",
+        "profile": "Profile",
+        "style": "Style"
+      },
       "pasteImageUrl": "Paste image URL",
       "profileMusic": "Profile Music",
       "profileMusicHint": "Upload an MP3 or paste a YouTube / Apple Music link for full song playback.",
