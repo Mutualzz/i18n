@@ -242,7 +242,25 @@ export const resources = {
 
 export type AppLocale = keyof typeof resources;
 
-export const supportedLocales = Object.keys(resources) as AppLocale[];
+export const supportedLocales: AppLocale[] = [
+  "en",
+  "es",
+  "pt-BR",
+  "fr",
+  "de",
+  "ja",
+  "ko",
+  "it",
+  "nl",
+  "pl",
+  "ru",
+  "zh-CN",
+  "zh-TW",
+  "ar",
+  "tr",
+  "sv",
+  "uk",
+];
 
 /** Map bare language codes to our regional catalogs when we only ship one variant. */
 const languageFallbacks: Record<string, AppLocale> = {
@@ -278,9 +296,10 @@ export function resolveLocale(
   const language = lower.split("-")[0] ?? lower;
 
   // Exact language match, e.g. es, fr, ja
-  if (language in resources) {
-    return language as AppLocale;
-  }
+  const languageMatch = supportedLocales.find(
+    (locale) => locale === language,
+  );
+  if (languageMatch) return languageMatch;
 
   // Regional fallback, e.g. pt → pt-BR, zh → zh-CN
   const fallback = languageFallbacks[language];

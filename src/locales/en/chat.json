@@ -51,6 +51,10 @@
     "startHint": "Start call — Shift+click to join without ringing"
   },
   "cannotMessagePerson": "You cannot message this person",
+  "codeBlock": {
+    "copied": "Copied!",
+    "copy": "Copy code"
+  },
   "composer": {
     "addAttachment": "Add attachment",
     "attachFiles": "Attach files",
