@@ -138,9 +138,25 @@
     "bold": "粗体",
     "code": "代码",
     "color": "颜色",
+    "effect": "效果",
+    "effects": {
+      "glow": "发光",
+      "neon": "霓虹",
+      "outline": "描边",
+      "rainbow": "彩虹",
+      "shadow": "阴影",
+      "shimmer": "微光"
+    },
     "italic": "斜体",
     "spoiler": "剧透",
     "strikethrough": "删除线",
+    "tagSuggestions": {
+      "colorDescription": "为文字着色",
+      "colors": "颜色",
+      "effectDescription": "添加文字效果",
+      "effects": "效果",
+      "tags": "格式标签"
+    },
     "underline": "下划线"
   },
   "media": {

@@ -138,9 +138,25 @@
     "bold": "Fett",
     "code": "Code",
     "color": "Farbe",
+    "effect": "Effekt",
+    "effects": {
+      "glow": "Leuchten",
+      "neon": "Neon",
+      "outline": "Kontur",
+      "rainbow": "Regenbogen",
+      "shadow": "Schatten",
+      "shimmer": "Schimmer"
+    },
     "italic": "Kursiv",
     "spoiler": "Spoiler",
     "strikethrough": "Durchgestrichen",
+    "tagSuggestions": {
+      "colorDescription": "Text färben",
+      "colors": "Farben",
+      "effectDescription": "Texteffekt hinzufügen",
+      "effects": "Effekte",
+      "tags": "Formatierungs-Tags"
+    },
     "underline": "Unterstrichen"
   },
   "media": {

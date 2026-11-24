@@ -144,9 +144,25 @@
     "bold": "Pogrubienie",
     "code": "Kod",
     "color": "Kolor",
+    "effect": "Efekt",
+    "effects": {
+      "glow": "Poświata",
+      "neon": "Neon",
+      "outline": "Obrys",
+      "rainbow": "Tęcza",
+      "shadow": "Cień",
+      "shimmer": "Połysk"
+    },
     "italic": "Kursywa",
     "spoiler": "Spoiler",
     "strikethrough": "Przekreślenie",
+    "tagSuggestions": {
+      "colorDescription": "Pokoloruj tekst",
+      "colors": "Kolory",
+      "effectDescription": "Dodaj efekt tekstu",
+      "effects": "Efekty",
+      "tags": "Tagi formatowania"
+    },
     "underline": "Podkreślenie"
   },
   "media": {

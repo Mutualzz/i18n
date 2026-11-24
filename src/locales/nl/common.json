@@ -138,9 +138,25 @@
     "bold": "Vet",
     "code": "Code",
     "color": "Kleur",
+    "effect": "Effect",
+    "effects": {
+      "glow": "Gloed",
+      "neon": "Neon",
+      "outline": "Omlijning",
+      "rainbow": "Regenboog",
+      "shadow": "Schaduw",
+      "shimmer": "Glinstering"
+    },
     "italic": "Cursief",
     "spoiler": "Spoiler",
     "strikethrough": "Doorhalen",
+    "tagSuggestions": {
+      "colorDescription": "Tekst kleuren",
+      "colors": "Kleuren",
+      "effectDescription": "Teksteffect toevoegen",
+      "effects": "Effecten",
+      "tags": "Opmaaktags"
+    },
     "underline": "Onderstrepen"
   },
   "media": {

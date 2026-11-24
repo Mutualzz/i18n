@@ -171,8 +171,6 @@
     "unavailable": "稍後推出"
   },
   "desktop": {
-    "autoCheckUpdates": "自動檢查更新",
-    "autoCheckUpdatesDescription": "定期在背景檢查新的 Mutualzz 版本",
     "badgeColor": "未讀徽章顏色",
     "badgeColorDescription": "用於碼頭或工作列未讀通知徽章的顏色",
     "launchAtLogin": "登入時啟動",
@@ -611,8 +609,7 @@
     "registeredGames": "註冊遊戲",
     "sessions": "活躍會話",
     "textAndChat": "簡訊和聊天",
-    "voiceAndVideo": "語音與視訊",
-    "voiceAndVideoWip": "語音與視訊（開發中）"
+    "voiceAndVideo": "語音與視訊"
   },
   "privacy": {
     "blockedUsers": "被封鎖的用戶",
@@ -807,6 +804,17 @@
     "inspector": {
       "activityHint": "顯示使用者狀態的即時在線情況和目前動態。無需設定，自動更新。",
       "adjustCrop": "調整裁切",
+      "appearance": {
+        "effects": {
+          "glow": "發光",
+          "neon": "霓虹",
+          "none": "無",
+          "outline": "描邊",
+          "rainbow": "彩虹",
+          "shadow": "陰影",
+          "shimmer": "微光"
+        }
+      },
       "artists": "藝術家",
       "assetLabels": {
         "background": "背景",

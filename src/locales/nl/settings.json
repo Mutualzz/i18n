@@ -171,8 +171,6 @@
     "unavailable": "Komt later"
   },
   "desktop": {
-    "autoCheckUpdates": "Automatisch controleren op updates",
-    "autoCheckUpdatesDescription": "Periodiek op de achtergrond controleren op nieuwe Mutualzz-versies",
     "badgeColor": "Kleur voor ongelezen-badge",
     "badgeColorDescription": "Kleur voor het ongelezen-meldingsbadge in het dock of de taakbalk",
     "launchAtLogin": "Starten bij aanmelden",
@@ -613,8 +611,7 @@
     "registeredGames": "Geregistreerde spellen",
     "sessions": "Actieve sessies",
     "textAndChat": "Tekst & chat",
-    "voiceAndVideo": "Spraak en video",
-    "voiceAndVideoWip": "Spraak en video (nog steeds WIP)"
+    "voiceAndVideo": "Spraak en video"
   },
   "privacy": {
     "blockedUsers": "Geblokkeerde gebruikers",
@@ -809,6 +806,17 @@
     "inspector": {
       "activityHint": "Toont live aanwezigheid en huidige activiteit vanuit de status van de gebruiker. Geen configuratie nodig - wordt automatisch bijgewerkt.",
       "adjustCrop": "Bijsnijden aanpassen",
+      "appearance": {
+        "effects": {
+          "glow": "Gloed",
+          "neon": "Neon",
+          "none": "Geen",
+          "outline": "Omlijning",
+          "rainbow": "Regenboog",
+          "shadow": "Schaduw",
+          "shimmer": "Glinstering"
+        }
+      },
       "artists": "Artiest(en)",
       "assetLabels": {
         "background": "achtergrond",

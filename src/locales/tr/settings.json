@@ -171,8 +171,6 @@
     "unavailable": "Daha sonra gelecek"
   },
   "desktop": {
-    "autoCheckUpdates": "Güncellemeleri otomatik olarak kontrol et",
-    "autoCheckUpdatesDescription": "Arka planda yeni Mutualzz sürümlerini düzenli olarak kontrol edin",
     "badgeColor": "Okunmamış rozet rengi",
     "badgeColorDescription": "Dock veya görev çubuğu okunmamış bildirim rozeti için kullanılan renk",
     "launchAtLogin": "Giriş sırasında başlat",
@@ -613,8 +611,7 @@
     "registeredGames": "Kayıtlı Oyunlar",
     "sessions": "Aktif Oturumlar",
     "textAndChat": "Metin ve Sohbet",
-    "voiceAndVideo": "Ses ve Video",
-    "voiceAndVideoWip": "Ses ve Video (Hâlâ geliştiriliyor)"
+    "voiceAndVideo": "Ses ve Video"
   },
   "privacy": {
     "blockedUsers": "Engellenen kullanıcılar",
@@ -809,6 +806,17 @@
     "inspector": {
       "activityHint": "Kullanıcının durumundan canlı varlık ve mevcut etkinliği gösterir. Yapılandırma gerekmez — otomatik güncellenir.",
       "adjustCrop": "Kırpmayı ayarla",
+      "appearance": {
+        "effects": {
+          "glow": "Parıltı",
+          "neon": "Neon",
+          "none": "Yok",
+          "outline": "Dış çizgi",
+          "rainbow": "Gökkuşağı",
+          "shadow": "Gölge",
+          "shimmer": "Işıltı"
+        }
+      },
       "artists": "Sanatçı(lar)",
       "assetLabels": {
         "background": "arka plan",

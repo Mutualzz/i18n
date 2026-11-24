@@ -171,8 +171,6 @@
     "unavailable": "Venir plus tard"
   },
   "desktop": {
-    "autoCheckUpdates": "Rechercher automatiquement les mises à jour",
-    "autoCheckUpdatesDescription": "Vérifiez périodiquement les nouvelles versions de Mutualzz en arrière-plan",
     "badgeColor": "Couleur du badge non lu",
     "badgeColorDescription": "Couleur utilisée pour le badge de notification non lu du dock ou de la barre des tâches",
     "launchAtLogin": "Lancer à la connexion",
@@ -615,8 +613,7 @@
     "registeredGames": "Jeux enregistrés",
     "sessions": "Séances actives",
     "textAndChat": "Envoyer des SMS et discuter",
-    "voiceAndVideo": "Voix et vidéo",
-    "voiceAndVideoWip": "Voix et vidéo (encore en cours)"
+    "voiceAndVideo": "Voix et vidéo"
   },
   "privacy": {
     "blockedUsers": "Utilisateurs bloqués",
@@ -811,6 +808,17 @@
     "inspector": {
       "activityHint": "Affiche la présence en direct et l'activité actuelle du statut de l'utilisateur. Aucune configuration nécessaire — mise à jour automatique.",
       "adjustCrop": "Ajuster le recadrage",
+      "appearance": {
+        "effects": {
+          "glow": "Lueur",
+          "neon": "Néon",
+          "none": "Aucun",
+          "outline": "Contour",
+          "rainbow": "Arc-en-ciel",
+          "shadow": "Ombre",
+          "shimmer": "Scintillement"
+        }
+      },
       "artists": "Artiste(s)",
       "assetLabels": {
         "background": "arrière-plan",

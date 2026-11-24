@@ -171,8 +171,6 @@
     "unavailable": "Скоро"
   },
   "desktop": {
-    "autoCheckUpdates": "Автоматически проверять обновления",
-    "autoCheckUpdatesDescription": "Периодически проверять новые версии Mutualzz в фоне",
     "badgeColor": "Цвет значка непрочитанного",
     "badgeColorDescription": "Цвет значка непрочитанных уведомлений на доке или панели задач",
     "launchAtLogin": "Запускать при входе в систему",
@@ -623,8 +621,7 @@
     "registeredGames": "Зарегистрированные игры",
     "sessions": "Активные сеансы",
     "textAndChat": "Текст и чат",
-    "voiceAndVideo": "Голос и видео",
-    "voiceAndVideoWip": "Голос и видео (ещё в разработке)"
+    "voiceAndVideo": "Голос и видео"
   },
   "privacy": {
     "blockedUsers": "Заблокированные пользователи",
@@ -825,6 +822,17 @@
     "inspector": {
       "activityHint": "Показывает присутствие и текущую активность из статуса пользователя. Настройка не нужна — обновляется автоматически.",
       "adjustCrop": "Настроить обрезку",
+      "appearance": {
+        "effects": {
+          "glow": "Свечение",
+          "neon": "Неон",
+          "none": "Нет",
+          "outline": "Контур",
+          "rainbow": "Радуга",
+          "shadow": "Тень",
+          "shimmer": "Мерцание"
+        }
+      },
       "artists": "Исполнитель(и)",
       "assetLabels": {
         "background": "фон",

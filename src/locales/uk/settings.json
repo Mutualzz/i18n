@@ -171,8 +171,6 @@
     "unavailable": "Незабаром"
   },
   "desktop": {
-    "autoCheckUpdates": "Автоматично перевіряти оновлення",
-    "autoCheckUpdatesDescription": "Періодично перевіряти нові версії Mutualzz у фоні",
     "badgeColor": "Колір значка непрочитаного",
     "badgeColorDescription": "Колір значка непрочитаних сповіщень на dock або панелі завдань",
     "launchAtLogin": "Запускати під час входу в систему",
@@ -623,8 +621,7 @@
     "registeredGames": "Зареєстровані ігри",
     "sessions": "Активні сеанси",
     "textAndChat": "Текст і чат",
-    "voiceAndVideo": "Голос і відео",
-    "voiceAndVideoWip": "Голос і відео (ще в розробці)"
+    "voiceAndVideo": "Голос і відео"
   },
   "privacy": {
     "blockedUsers": "Заблоковані користувачі",
@@ -825,6 +822,17 @@
     "inspector": {
       "activityHint": "Показує живу присутність і поточну активність зі статусу користувача. Налаштування не потрібне — оновлюється автоматично.",
       "adjustCrop": "Налаштувати обрізання",
+      "appearance": {
+        "effects": {
+          "glow": "Сяйво",
+          "neon": "Неон",
+          "none": "Немає",
+          "outline": "Контур",
+          "rainbow": "Веселка",
+          "shadow": "Тінь",
+          "shimmer": "Мерехтіння"
+        }
+      },
       "artists": "Виконавець(ці)",
       "assetLabels": {
         "background": "тло",

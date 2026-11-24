@@ -144,9 +144,25 @@
     "bold": "Жирний",
     "code": "Код",
     "color": "Колір",
+    "effect": "Ефект",
+    "effects": {
+      "glow": "Сяйво",
+      "neon": "Неон",
+      "outline": "Контур",
+      "rainbow": "Веселка",
+      "shadow": "Тінь",
+      "shimmer": "Мерехтіння"
+    },
     "italic": "Курсив",
     "spoiler": "Спойлер",
     "strikethrough": "Закреслення",
+    "tagSuggestions": {
+      "colorDescription": "Змінити колір тексту",
+      "colors": "Кольори",
+      "effectDescription": "Додати ефект тексту",
+      "effects": "Ефекти",
+      "tags": "Теги форматування"
+    },
     "underline": "Підкреслення"
   },
   "media": {

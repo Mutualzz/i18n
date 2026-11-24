@@ -138,9 +138,25 @@
     "bold": "太字",
     "code": "コード",
     "color": "色",
+    "effect": "エフェクト",
+    "effects": {
+      "glow": "グロー",
+      "neon": "ネオン",
+      "outline": "アウトライン",
+      "rainbow": "レインボー",
+      "shadow": "シャドウ",
+      "shimmer": "シマー"
+    },
     "italic": "斜体",
     "spoiler": "スポイラー",
     "strikethrough": "取り消し線",
+    "tagSuggestions": {
+      "colorDescription": "テキストに色を付ける",
+      "colors": "カラー",
+      "effectDescription": "テキストエフェクトを追加",
+      "effects": "エフェクト",
+      "tags": "書式タグ"
+    },
     "underline": "下線"
   },
   "media": {

@@ -243,6 +243,8 @@
       "displayName": "Display Name",
       "email": "Email",
       "emailVerified": "Email Verified",
+      "lastSeen": "Last Seen",
+      "never": "Never",
       "no": "No",
       "noDisplayName": "No display name set",
       "restrictedUntil": "Restricted Until",

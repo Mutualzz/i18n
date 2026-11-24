@@ -408,7 +408,9 @@
     "role": "Role"
   },
   "message": {
+    "deleteFailed": "Failed to delete message: {{error}}",
     "edited": "(edited)",
+    "reactionFailed": "Failed to update reaction: {{error}}",
     "scrollToLatestA11y": "Scroll to latest messages"
   },
   "messageList": {

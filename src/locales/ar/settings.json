@@ -171,8 +171,6 @@
     "unavailable": "سأحضر في وقت لاحق"
   },
   "desktop": {
-    "autoCheckUpdates": "البحث عن التحديثات تلقائيا",
-    "autoCheckUpdatesDescription": "تحقق بشكل دوري من إصدارات Mutualzz الجديدة في الخلفية",
     "badgeColor": "لون شارة غير مقروء",
     "badgeColorDescription": "اللون المستخدم لقاعدة الإرساء أو شارة إشعار شريط المهام غير المقروءة",
     "launchAtLogin": "الإطلاق عند تسجيل الدخول",
@@ -633,8 +631,7 @@
     "registeredGames": "الألعاب المسجلة",
     "sessions": "الجلسات النشطة",
     "textAndChat": "الدردشة النصية",
-    "voiceAndVideo": "الصوت والفيديو",
-    "voiceAndVideoWip": "الصوت والفيديو (قيد التطوير)"
+    "voiceAndVideo": "الصوت والفيديو"
   },
   "privacy": {
     "blockedUsers": "مستخدمين محظورين",
@@ -841,6 +838,17 @@
     "inspector": {
       "activityHint": "يعرض الحضور المباشر والنشاط الحالي من حالة المستخدم. لا حاجة للإعداد — يُحدَّث تلقائيًا.",
       "adjustCrop": "ضبط القص",
+      "appearance": {
+        "effects": {
+          "glow": "توهج",
+          "neon": "نيون",
+          "none": "بلا",
+          "outline": "حدود",
+          "rainbow": "قوس قزح",
+          "shadow": "ظل",
+          "shimmer": "لمعان"
+        }
+      },
       "artists": "الفنان(ون)",
       "assetLabels": {
         "background": "الخلفية",

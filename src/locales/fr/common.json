@@ -138,9 +138,25 @@
     "bold": "Gras",
     "code": "Code",
     "color": "Couleur",
+    "effect": "Effet",
+    "effects": {
+      "glow": "Lueur",
+      "neon": "Néon",
+      "outline": "Contour",
+      "rainbow": "Arc-en-ciel",
+      "shadow": "Ombre",
+      "shimmer": "Scintillement"
+    },
     "italic": "Italique",
     "spoiler": "Spoiler",
     "strikethrough": "Barré",
+    "tagSuggestions": {
+      "colorDescription": "Colorer le texte",
+      "colors": "Couleurs",
+      "effectDescription": "Ajouter un effet de texte",
+      "effects": "Effets",
+      "tags": "Balises de mise en forme"
+    },
     "underline": "Souligné"
   },
   "media": {

@@ -74,6 +74,7 @@ export default interface Resources {
     "login": {
       "forgotPassword": "Forgot your password?",
       "inviteContext": "You are logging in to accept an invite to join a space:",
+      "missingCredentials": "Enter your username or email and your password.",
       "noAccount": "Don't have an account?",
       "password": "Password",
       "title": "Login to an account",
@@ -182,6 +183,10 @@ export default interface Resources {
       "startHint": "Start call — Shift+click to join without ringing"
     },
     "cannotMessagePerson": "You cannot message this person",
+    "codeBlock": {
+      "copied": "Copied!",
+      "copy": "Copy code"
+    },
     "composer": {
       "addAttachment": "Add attachment",
       "attachFiles": "Attach files",
@@ -527,7 +532,9 @@ export default interface Resources {
       "role": "Role"
     },
     "message": {
+      "deleteFailed": "Failed to delete message: {{error}}",
       "edited": "(edited)",
+      "reactionFailed": "Failed to update reaction: {{error}}",
       "scrollToLatestA11y": "Scroll to latest messages"
     },
     "messageList": {
@@ -868,6 +875,7 @@ export default interface Resources {
       "reorder": "Reorder",
       "sent": "Sent",
       "settings": "Settings",
+      "showPassword": "Show password",
       "tapToOpen": "Tap to open",
       "time": "Time"
     },
@@ -890,6 +898,19 @@ export default interface Resources {
     },
     "apply": "Apply",
     "back": "Back",
+    "badges": {
+      "Artist": "Artist",
+      "BugHunter": "Bug Hunter",
+      "CommunityHelper": "Community Helper",
+      "Creator": "Creator",
+      "Developer": "Developer",
+      "EarlySupporter": "Early Supporter",
+      "Employee": "Mutualzz Employee",
+      "Founder": "Founder",
+      "Staff": "Mutualzz Staff",
+      "Tester": "Tester",
+      "label": "Badges"
+    },
     "calendar": {
       "lastDay": "[Yesterday at] h:mm A",
       "lastWeek": "[Last] dddd [at] h:mm A",
@@ -956,6 +977,7 @@ export default interface Resources {
     "errors": {
       "requestFailed": "Request failed",
       "requestFailedWithStatus": "Request failed ({{status}})",
+      "sessionExpired": "Your session has expired. Log in again.",
       "unknown": "Unknown error"
     },
     "externalLink": {
@@ -982,9 +1004,25 @@ export default interface Resources {
       "bold": "Bold",
       "code": "Code",
       "color": "Color",
+      "effect": "Effect",
+      "effects": {
+        "glow": "Glow",
+        "neon": "Neon",
+        "outline": "Outline",
+        "rainbow": "Rainbow",
+        "shadow": "Shadow",
+        "shimmer": "Shimmer"
+      },
       "italic": "Italic",
       "spoiler": "Spoiler",
       "strikethrough": "Strikethrough",
+      "tagSuggestions": {
+        "colorDescription": "Color text",
+        "colors": "Colors",
+        "effectDescription": "Add a text effect",
+        "effects": "Effects",
+        "tags": "Formatting tags"
+      },
       "underline": "Underline"
     },
     "media": {
@@ -1029,7 +1067,9 @@ export default interface Resources {
       "friendRequests": "Friend requests",
       "groupDmChannel": "Group DM Channel",
       "inbox": "Inbox",
+      "loadBookmarksFailed": "Failed to load bookmarks",
       "loadMore": "Load more",
+      "loadRemindersFailed": "Failed to load reminders",
       "loading": "Loading…",
       "markAllAsRead": "Mark all as read",
       "markReminderDone": "Mark as done",
@@ -1058,6 +1098,7 @@ export default interface Resources {
       "send": "Send",
       "sentAttachment": "Sent an attachment",
       "today": "Today",
+      "unreadMentions": "{{count}} unread mention" | "{{count}} unread mentions",
       "unreads": "Unreads",
       "youWereMentioned": "You were mentioned"
     },
@@ -1186,6 +1227,9 @@ export default interface Resources {
       "ticketClosedHint": "This ticket is closed. Open a new ticket if you still need help.",
       "updatedAt": "updated {{date}}",
       "writeReply": "Write a reply"
+    },
+    "tray": {
+      "quit": "Quit"
     },
     "undo": "Undo",
     "updater": {
@@ -1407,13 +1451,13 @@ export default interface Resources {
       },
       "unavailable": "Coming later"
     },
+    "credits": "Credits",
     "desktop": {
-      "autoCheckUpdates": "Automatically check for updates",
-      "autoCheckUpdatesDescription": "Periodically check for new Mutualzz versions in the background",
       "badgeColor": "Unread badge color",
       "badgeColorDescription": "Color used for the dock or taskbar unread notification badge",
       "launchAtLogin": "Launch at login",
       "launchAtLoginDescription": "Start Mutualzz automatically when you sign in to your computer",
+      "musicAppsSelected": "{{selected}} of {{total}} players",
       "screenShareIncludeAudio": "Share system audio",
       "screenShareIncludeAudioDescription": "Include computer audio when sharing your screen",
       "screenShareQuality": "Screen share quality",
@@ -1423,6 +1467,10 @@ export default interface Resources {
       "screenShareQuality720p30": "720p · 30 fps",
       "screenShareQualityDescription": "Default resolution and frame rate for screen sharing",
       "screenShareQualitySource": "Match source",
+      "selectAll": "Select all",
+      "selectNone": "Select none",
+      "shareMusicActivity": "Share music activity",
+      "shareMusicActivityDescription": "Show what you're listening to on supported music players",
       "shareRpcPresence": "Share connected app activity",
       "shareRpcPresenceDescription": "Show detailed status from games and apps connected to Mutualzz on desktop",
       "title": "Desktop"
@@ -1740,7 +1788,6 @@ export default interface Resources {
       "inventoryDelete": "Delete saved inventory",
       "inventoryDeleteConfirm": "Click again to delete",
       "inventoryDeleteConfirmTap": "Tap again to delete",
-      "inventoryDisclaimer": "Item textures © Mojang. Not an official Minecraft product. Not approved by or associated with Mojang or Microsoft.",
       "inventoryEditAmount": "Set {{slot}} to {{amount}}",
       "inventoryEditGive": "Give {{amount}}× {{item}} in {{slot}}",
       "inventoryEditOffline": "Player is offline. Edits are applied the next time they join this server.",
@@ -1941,13 +1988,23 @@ export default interface Resources {
       "idleTimeoutDescription": "Automatically mark yourself as idle after this long without keyboard or mouse input",
       "mentions": "Mentions",
       "mentionsDescription": "Includes @user, @role, @everyone, and @here",
+      "musicAccess": "Allow music access",
+      "musicAccessAction": "Open settings",
+      "musicAccessDescription": "Turn on \"Mutualzz music status\" in notification access so Mutualzz can see what your music app is playing. Your notifications are never read.",
+      "musicAppsSelected": "{{selected}} of {{total}} players",
+      "musicDescription": "Show the song you're playing on this phone while Mutualzz is open",
+      "musicTitle": "Music",
       "presenceDescriptionMobile": "Idle detection on desktop automatically marks you as idle after inactivity. On mobile, use your status picker to set Online, Idle, Do Not Disturb, or Invisible - including timed durations.",
       "presenceTitle": "Presence",
       "pushDescriptionDesktop": "Push notifications are delivered to the mobile app when you are idle or offline. These settings sync across your devices.",
       "pushDescriptionMobile": "Sent to your phone when you are idle or offline. DMs support quick reply from the notification shade.",
       "pushTitle": "Push notifications",
+      "selectAll": "Select all",
+      "selectNone": "Select none",
       "shareActivity": "Share game activity",
       "shareActivityDescription": "Show what you're playing, including Minecraft servers, to friends and others who can see your status",
+      "shareMusicActivity": "Share music activity",
+      "shareMusicActivityDescription": "Show what you're listening to in supported music apps",
       "shareRecentActivity": "Show recent activity",
       "shareRecentActivityDescription": "Let others see games and listening sessions you finished in the last 24 hours",
       "sounds": {
@@ -1999,8 +2056,7 @@ export default interface Resources {
       "registeredGames": "Registered Games",
       "sessions": "Active Sessions",
       "textAndChat": "Text & Chat",
-      "voiceAndVideo": "Voice & Video",
-      "voiceAndVideoWip": "Voice & Video (Still WIP)"
+      "voiceAndVideo": "Voice & Video"
     },
     "privacy": {
       "blockedUsers": "Blocked users",
@@ -2073,18 +2129,28 @@ export default interface Resources {
         "activity": "Activity",
         "addLink": "Add link",
         "addLinksInInspector": "Add links in the inspector",
+        "align": "Align",
         "alignHorizontally": "Align horizontally",
         "alignVertically": "Align vertically",
         "connections": "Connections",
+        "countdown": "Countdown",
         "deleteBlock": "Delete block",
+        "deleteBlocks": "Delete {{count}} blocks",
+        "distribute": "Distribute",
         "divider": "Divider",
         "dividerDotted": "Dotted",
         "dividerLine": "Line",
         "dividerSpacer": "Spacer",
         "dragHint": "Drag {{label}} onto canvas",
         "draw": "Draw",
+        "duplicate": "Duplicate",
+        "duplicateBlocks": "Duplicate {{count}} blocks",
+        "embed": "Embed",
         "endedAgo": "Ended {{time}}",
         "friendsStatus": "Friends status",
+        "gallery": "Gallery",
+        "group": "Group",
+        "groupHint": "Grouped blocks select and move together. Ctrl+G groups, Ctrl+Shift+G ungroups.",
         "header": "Header",
         "hideCustomStatus": "Hide custom status",
         "image": "Image",
@@ -2092,9 +2158,6 @@ export default interface Resources {
         "listenedForEnded": "Listened for {{duration}} · Ended {{time}}",
         "moreCount": "+{{value}} more",
         "music": "Music",
-        "musicSourceAll": "Apple + Deezer",
-        "musicSourceApple": "Apple",
-        "musicSourceDeezer": "Deezer",
         "mutual": "Mutual",
         "mutualSpaces": "Mutual spaces",
         "newLink": "New link",
@@ -2105,6 +2168,7 @@ export default interface Resources {
         "noResults": "No results",
         "noRolesToShow": "No roles to show",
         "notFriendsYet": "Not friends yet",
+        "nowPlaying": "Now playing",
         "paletteTitle": "Blocks",
         "playedForEnded": "Played for {{duration}} · Ended {{time}}",
         "quote": "Quote",
@@ -2119,9 +2183,18 @@ export default interface Resources {
         "sticker": "Sticker",
         "stickerUnavailable": "Sticker unavailable",
         "text": "Text",
+        "ungroup": "Ungroup",
         "youAreFriends": "You are friends"
       },
       "close": "Close",
+      "countdown": {
+        "days": "days",
+        "happened": "Happened {{relative}}",
+        "hours": "hours",
+        "minutes": "min",
+        "pickDate": "Pick a date in the block settings",
+        "today": "Today!"
+      },
       "currentAvatar": "Current avatar",
       "currentAvatarDescription": "Preview your current avatar before switching to another upload or preset.",
       "customizeProfile": "Customize Profile",
@@ -2157,6 +2230,8 @@ export default interface Resources {
         "failedResetProfile": "Failed to reset profile",
         "failedSaveProfile": "Failed to save profile",
         "failedUploadBanner": "Failed to upload banner",
+        "foldLine": "Fold",
+        "foldLineHint": "Visitors on a typical 16:9 screen see down to this line before scrolling.",
         "keepEditing": "Keep editing",
         "leave": "Leave",
         "leaveConfirm": "Leave without saving",
@@ -2171,11 +2246,11 @@ export default interface Resources {
         "noWidgetsYet": "No widgets yet.",
         "pageFont": "Page font",
         "pageFontPlaceholder": "Inter, Rubik, etc.",
-        "panelsOverlapHint": "Panels may overlap blocks · click Preview to see the full canvas",
         "profileMusicUrl": "Profile music URL",
         "profileSaved": "Profile saved",
         "pronouns": "Pronouns",
         "pronounsPlaceholder": "e.g. they/them",
+        "redo": "Redo (Ctrl+Shift+Z)",
         "resetCrop": "Reset crop",
         "resetDescription": "This removes your bio, pronouns, banner, background, profile music, and all blocks. Your account avatar and username are not affected. This cannot be undone.",
         "resetSuccess": "Profile reset to empty",
@@ -2183,16 +2258,108 @@ export default interface Resources {
         "resetToEmpty": "Reset to empty",
         "saveProfile": "Save Profile",
         "searchForSong": "Search for a song",
+        "undo": "Undo (Ctrl+Z)",
         "urlPlaceholder": "https://...",
+        "viewModes": {
+          "edit": "Edit",
+          "page": "Page",
+          "popout": "Popout"
+        },
         "widgetCount": "{{count}} widget on your mobile profile." | "{{count}} widgets on your mobile profile."
+      },
+      "embed": {
+        "kinds": {
+          "appleMusic": "Apple Music",
+          "github": "GitHub",
+          "minecraft": "Minecraft server",
+          "soundcloud": "SoundCloud",
+          "spotify": "Spotify",
+          "steam": "Steam",
+          "twitch": "Twitch",
+          "youtube": "YouTube"
+        },
+        "placeholder": "Paste a {{kind}} link in the block settings"
       },
       "failedRemoveAvatar": "Failed to remove avatar",
       "failedRestoreAvatar": "Failed to restore avatar",
       "failedUpdateDisplayName": "Failed to update display name",
       "failedUploadAvatar": "Failed to upload avatar",
+      "gallery": {
+        "empty": "Add images in the block settings",
+        "goTo": "Show image {{number}}",
+        "next": "Next image",
+        "previous": "Previous image"
+      },
+      "history": {
+        "blockCount": "{{count}} block" | "{{count}} blocks",
+        "confirmDelete": "Delete",
+        "delete": "Delete version",
+        "deleteFailed": "Couldn't delete version",
+        "empty": "No earlier versions yet. Each time you save, the version it replaces is kept here.",
+        "failed": "Couldn't load version history",
+        "restore": "Restore",
+        "restored": "Version loaded into the editor. Save to keep it."
+      },
       "inspector": {
         "activityHint": "Shows live presence and current activity from the user's status. No configuration needed — updates automatically.",
+        "activityTypes": {
+          "listening": "Show what I'm listening to",
+          "playing": "Show what I'm playing"
+        },
         "adjustCrop": "Adjust crop",
+        "appearance": {
+          "applied": "Applied: {{name}}",
+          "badges": {
+            "alwaysShown": "Always shown",
+            "hide": "Hide badge",
+            "hint": "Drag to reorder. Hidden badges stay on your account but aren't shown on your profile.",
+            "reset": "Reset to default",
+            "show": "Show badge",
+            "title": "Badges"
+          },
+          "builtIn": "Built-in",
+          "changeTheme": "Change",
+          "darkThemes": "Dark",
+          "effectColor": "Effect color",
+          "effectColorDescription": "Color of the glow, shadow or outline. Defaults to your name color.",
+          "effects": {
+            "glow": "Glow",
+            "neon": "Neon",
+            "none": "None",
+            "outline": "Outline",
+            "rainbow": "Rainbow",
+            "shadow": "Shadow",
+            "shimmer": "Shimmer"
+          },
+          "lightThemes": "Light",
+          "nameColor": "Display name color",
+          "nameColorDescription": "A solid color or gradient for your name on your profile.",
+          "nameEffect": "Effect",
+          "nameFont": "Name font",
+          "nameFontDescription": "Used only for your display name. Leave empty to use the page font.",
+          "nameStyle": "Display name style",
+          "noTheme": "No theme (use the viewer's theme)",
+          "noThemesFound": "No themes match your search.",
+          "resetEffectColor": "Reset effect color",
+          "resetNameColor": "Reset name color",
+          "searchThemes": "Search themes",
+          "theme": "Profile theme",
+          "themeHint": "Recolors buttons, cards and text on your profile for everyone who views it.",
+          "title": "Appearance",
+          "yourThemes": "Your themes"
+        },
+        "arrange": {
+          "bottom": "Align bottom",
+          "center": "Align centers horizontally",
+          "distributeHint": "Select 3 or more blocks to distribute",
+          "horizontal": "Distribute horizontally",
+          "left": "Align left",
+          "middle": "Align centers vertically",
+          "right": "Align right",
+          "selectedCount": "{{count}} blocks selected",
+          "top": "Align top",
+          "vertical": "Distribute vertically"
+        },
         "artists": "Artist(s)",
         "assetLabels": {
           "background": "background",
@@ -2209,6 +2376,17 @@ export default interface Resources {
         "backgroundColor": "Background color",
         "backgroundColorDescription": "Use a solid color or gradient for your profile background.",
         "backgroundImage": "Background image",
+        "backgroundImageFit": {
+          "fill": "Fill",
+          "fillHint": "Covers the whole page. Wide images get their sides cropped.",
+          "fitWidth": "Fit width",
+          "fitWidthHint": "Shows the full width of the image, then fades into your background colour.",
+          "repeatDown": "Repeat down",
+          "repeatDownHint": "Fits the width and repeats downward. Best for seamless images.",
+          "tile": "Tile",
+          "tileHint": "Repeats the image at its real size in every direction. Best for small patterns.",
+          "title": "Image fit"
+        },
         "backgroundImageUrl": "Background image URL",
         "bannerCropPosition": "Banner crop position",
         "bannerHeight": "Banner height",
@@ -2216,7 +2394,62 @@ export default interface Resources {
         "bannerImage": "Banner image",
         "blockBackgroundColorDescription": "Optional color or gradient behind this block.",
         "blockMusicHint": "Upload an MP3 or paste a YouTube link for full song playback.",
+        "blockStyle": {
+          "border": "Border: {{value}}px",
+          "borderColor": "Border colour",
+          "borderStyles": {
+            "dashed": "Dashed",
+            "dotted": "Dotted",
+            "solid": "Solid"
+          },
+          "entrance": "Entrance animation",
+          "entranceHint": "Plays once when visitors scroll to the block. Preview it with Page view. Skipped for people who prefer reduced motion.",
+          "entrances": {
+            "blur": "Blur",
+            "fade": "Fade",
+            "flip": "Flip",
+            "none": "None",
+            "slide": "Slide up",
+            "slideDown": "Slide down",
+            "slideLeft": "From left",
+            "slideRight": "From right",
+            "zoom": "Zoom"
+          },
+          "font": "Font",
+          "fontDescription": "Overrides the page font for this block. Clear it to use the page font again.",
+          "glass": "Frosted glass: {{value}}px",
+          "glassHint": "Blurs whatever is behind the block. Works best with a see-through background colour.",
+          "multipleHint": "Changes apply to every selected block.",
+          "opacity": "Opacity: {{value}}%",
+          "padding": "Padding: {{value}}px",
+          "paddingDefault": "Padding: default",
+          "paddingReset": "Use default padding",
+          "reset": "Reset style",
+          "shadow": "Shadow",
+          "shadowColor": "Shadow colour",
+          "shadows": {
+            "glow": "Glow",
+            "none": "None",
+            "soft": "Soft",
+            "strong": "Strong"
+          },
+          "textAlign": "Text alignment",
+          "textAligns": {
+            "center": "Centre",
+            "left": "Left",
+            "right": "Right"
+          },
+          "textEffect": "Text effect",
+          "title": "Style"
+        },
+        "blockTabs": {
+          "content": "Content",
+          "layout": "Layout",
+          "motion": "Motion",
+          "style": "Style"
+        },
         "cannotRecrop": "This image cannot be re-cropped",
+        "change": "Change",
         "changeSticker": "Change sticker",
         "chooseGif": "Choose GIF",
         "chooseSticker": "Choose sticker",
@@ -2229,6 +2462,11 @@ export default interface Resources {
           "resetToDefault": "Reset to default",
           "title": "Corner radius ({{value}}px)"
         },
+        "countdown": {
+          "date": "Date and time",
+          "dateHint": "Everyone counts down to the same moment, shown in their own time zone.",
+          "title": "Title"
+        },
         "cover": "Cover",
         "coverImageUrlOptional": "Cover image URL (optional)",
         "cropHint": "Use Adjust crop to choose which part of the image shows in the widget. Full view always shows the original image.",
@@ -2239,16 +2477,65 @@ export default interface Resources {
         "dividerStyle": "Divider style",
         "editDrawing": "Edit Drawing",
         "editWidget": "Edit Widget",
+        "embed": {
+          "kind": "Type",
+          "mismatch": "That isn't a {{kind}} link this block can play.",
+          "url": "Link",
+          "urlHint": "Paste a link to a video, track, album or playlist. The type switches automatically when it recognises the link."
+        },
         "failedAdjustCrop": "Failed to adjust crop",
         "failedPickImage": "Failed to pick image",
         "failedUploadAsset": "Failed to upload {{label}}",
+        "fields": {
+          "border": "Border",
+          "cornerRadius": "Corner radius",
+          "default": "Default",
+          "glass": "Frosted glass",
+          "height": "Height",
+          "heightHint": "Recommended {{recommended}}%. Allowed {{min}}–{{max}}% of the canvas width.",
+          "opacity": "Opacity",
+          "padding": "Padding",
+          "reset": "Reset to default",
+          "rotation": "Rotation",
+          "useRecommended": "Use recommended size",
+          "width": "Width",
+          "widthHint": "Recommended {{recommended}}%. Allowed {{min}}–{{max}}% of the canvas width."
+        },
         "font": "Font",
+        "fontDefault": "Default",
         "forward": "Forward",
+        "gallery": {
+          "addUrl": "Add image from URL",
+          "full": "Gallery is full (8 images)",
+          "images": "Images",
+          "layout": "Layout",
+          "layouts": {
+            "carousel": "Carousel",
+            "featured": "Featured",
+            "filmstrip": "Filmstrip",
+            "grid": "Grid",
+            "masonry": "Masonry",
+            "slideshow": "Slideshow"
+          },
+          "remove": "Remove image",
+          "reorderHint": "Drag the thumbnails to change the order.",
+          "upload": "Upload",
+          "urlPlaceholder": "https://… image URL"
+        },
         "headerBackgroundColorDescription": "Color for the area below your banner.",
         "headerSizeHint": "Drag the block edges on the canvas to change overall header size. Use the controls to tune banner height, crop, and the background below the banner.",
         "headerWidgetHint": "Shows your avatar, name, banner, and bio on the larger size.",
         "imageUploaded": "Image uploaded",
         "imageUrl": "Image URL",
+        "layers": {
+          "empty": "No blocks yet. Open Add blocks to drag one in.",
+          "hide": "Hide",
+          "lock": "Lock",
+          "selectGroup": "Select the whole group",
+          "show": "Show",
+          "title": "Layers",
+          "unlock": "Unlock"
+        },
         "linkLabel": "Label",
         "maxItems": "Max items",
         "maxItemsShown": "Max items shown ({{value}})",
@@ -2258,14 +2545,42 @@ export default interface Resources {
         "mutualCardType": "Mutual card type",
         "noDrawingYet": "No drawing yet",
         "noSongSelected": "No song selected",
+        "nowPlayingHideWhenIdle": "Hide when idle",
+        "nowPlayingHint": "Shows what you're listening to, live. With Hide when idle on, visitors don't see the block while nothing is playing (it stays visible in the editor). People who can't see your activity see it as not playing.",
         "openDrawingEditor": "Open Drawing Editor",
         "openingCropper": "Opening cropper...",
         "pageFontDescription": "Visitors see this font on your profile page and profile popout.",
+        "pageTabs": {
+          "background": "Background",
+          "music": "Music",
+          "profile": "Profile",
+          "style": "Style"
+        },
         "pasteImageUrl": "Paste image URL",
         "profileMusic": "Profile Music",
         "profileMusicHint": "Upload an MP3 or paste a YouTube / Apple Music link for full song playback.",
+        "rail": {
+          "add": "Add blocks",
+          "addHint": "Drag a block onto the canvas, or double-click it to drop it in.",
+          "addShort": "Add",
+          "blockHint": "Changes apply to this block. Click empty canvas to deselect.",
+          "history": "Version history",
+          "historyHint": "Your last 10 saved versions. Restoring loads one into the editor: save to keep it, or press Ctrl+Z to undo.",
+          "historyShort": "History",
+          "layers": "Layers",
+          "layersHint": "Top layer first. Drag to reorder. Locked blocks can't be moved, and hidden blocks aren't shown to visitors.",
+          "layersShort": "Layers",
+          "multipleHint": "Line up or space out the selected blocks. Shift-click to add or remove blocks.",
+          "page": "Page settings",
+          "pageHint": "Applies to your whole profile: font, bio, banner, background, theme and music.",
+          "pageShort": "Page"
+        },
         "resetBackgroundColor": "Reset background color",
         "rolesHint": "Displays roles from a shared space. Viewers see roles from spaces they share with this user.",
+        "rotation": {
+          "reset": "Reset rotation",
+          "title": "Rotation: {{value}}°"
+        },
         "searchFailed": "Search failed",
         "selectedBlock": "Selected block",
         "size": {
@@ -2278,6 +2593,12 @@ export default interface Resources {
         "songOrArtist": "Song or artist name",
         "songTitle": "Song title",
         "style": "Style",
+        "styleGroups": {
+          "effects": "Effects",
+          "fill": "Fill",
+          "shape": "Shape",
+          "text": "Text"
+        },
         "subtitle": "Page settings and selected block",
         "title": "Customize",
         "trackInfo": "Track info",
@@ -2290,6 +2611,13 @@ export default interface Resources {
           "emptyLinks": "Add at least one link to {{count}} links block before saving" | "Add at least one link to {{count}} links blocks before saving",
           "emptyStickers": "Choose stickers for {{count}} sticker block before saving" | "Choose stickers for {{count}} sticker blocks before saving",
           "pronounsTooLong": "Pronouns must be at most 32 characters"
+        },
+        "visibility": {
+          "everyone": "Everyone",
+          "friends": "Friends",
+          "hint": "Who can see this block on your profile. The eye in Layers switches between Everyone and Only me.",
+          "nobody": "Only me",
+          "title": "Visible to"
         },
         "wavNotSupported": "WAV files are not supported. Please upload an MP3.",
         "writeSomething": "Write something…",
@@ -2319,15 +2647,16 @@ export default interface Resources {
       "music": {
         "couldNotLoad": "Could not load this track",
         "couldNotPlay": "Could not play this track",
+        "courtesyOfItunes": "Provided courtesy of iTunes",
         "fallbackTitle": "Profile music",
         "fullSong": "Full song",
+        "listenOnAppleMusic": "Listen on Apple Music",
         "noPreview": "No preview",
         "noTracksFound": "No tracks found",
         "playerA11y": "Profile music player",
         "preview30s": "30s preview",
         "searchSongs": "Search songs…",
         "searching": "Searching…",
-        "source": "Source",
         "typeAtLeast": "Type at least {{min}} characters to search",
         "uploadedTrack": "Uploaded track",
         "waitingToType": "Waiting for you to finish typing…",
@@ -2335,6 +2664,9 @@ export default interface Resources {
         "youtubePlayer": "YouTube music player"
       },
       "noPreviousAvatars": "No previous avatars yet.",
+      "nowPlaying": {
+        "idle": "Not listening to anything right now"
+      },
       "openAvatarStudio": "Open Avatar Studio",
       "preview": "Preview",
       "previewDescription": "How your avatar appears across Mutualzz.",
@@ -2464,6 +2796,7 @@ export default interface Resources {
         "colors": "Colors",
         "general": "General"
       },
+      "close": "Close Theme Creator",
       "colors": {
         "accentText": "Accent Text Color",
         "accentTextDescription": "Used for accentuating important texts",
@@ -2523,6 +2856,11 @@ export default interface Resources {
         "whiteDescription": "The color to use for text and icons on a dark background",
         "whiteShort": "White"
       },
+      "contrast": {
+        "background": "the background",
+        "low": "Hard to read on {{surface}}: {{ratio}}:1, aim for {{target}}:1",
+        "surface": "surfaces"
+      },
       "details": {
         "adaptiveTheme": "Adaptive theme",
         "adaptiveThemeDescription": "Auto-derive surface and text colors from a base palette",
@@ -2547,11 +2885,37 @@ export default interface Resources {
         "light": "Light",
         "normal": "Normal"
       },
+      "groups": {
+        "brand": "Brand",
+        "common": "Common",
+        "image": "Image",
+        "status": "Status",
+        "surfaceOpacity": "Surface opacity",
+        "surfaces": "Surfaces",
+        "text": "Text",
+        "textSizes": "Text sizes"
+      },
       "headers": {
         "adaptiveSuffix": " Adaptive ",
         "pageColors": "{{page}} {{category}}",
         "pageGeneral": "Theme {{page}}",
         "themeSummary": "{{type}} {{style}}{{adaptive}} Theme"
+      },
+      "library": {
+        "builtIn": "Built-in",
+        "collections": {
+          "arcane": "Arcane",
+          "classic": "Classic",
+          "ethereal": "Ethereal",
+          "gothic": "Gothic",
+          "industrial": "Industrial",
+          "nature": "Nature",
+          "ocean": "Ocean",
+          "romance": "Romance"
+        },
+        "drafts": "Drafts",
+        "spaceThemes": "Space themes",
+        "yourThemes": "Your themes"
       },
       "loadedTypes": {
         "custom": "Custom",
@@ -2566,13 +2930,56 @@ export default interface Resources {
         "pickTheme": "Pick a theme",
         "source": "Source"
       },
+      "mock": {
+        "categories": {
+          "text": "Text Channels",
+          "voice": "Voice Channels"
+        },
+        "channels": {
+          "announcements": "announcements",
+          "general": "general",
+          "lounge": "Lounge",
+          "memes": "memes",
+          "music": "music"
+        },
+        "embed": {
+          "description": "A sans-serif font family with slightly rounded corners.",
+          "siteName": "Bunny Fonts",
+          "title": "Rubik"
+        },
+        "messages": {
+          "announcement": "theme night",
+          "announcementFirst": "post yours in here",
+          "announcementSecond": "best one gets pinned",
+          "failed": "brb fixing the font",
+          "first": "finally done with my theme, thoughts?",
+          "fourth": "colors if anyone wants them, accent is {{accent}}",
+          "second": "@everyone go look at this. font's from here:",
+          "third": "ok this goes hard. {{spoiler}}",
+          "thirdSpoiler": "better than mine tbh"
+        },
+        "names": {
+          "alice": "Alice",
+          "bob": "Bob",
+          "charlie": "Charlie",
+          "dana": "Dana"
+        },
+        "spaceName": "My Space",
+        "style": {
+          "embossed": "Embossed",
+          "flat": "Flat"
+        },
+        "topic": "post your themes here"
+      },
       "pages": {
         "adaptive": "Adaptive",
         "base": "Base",
         "details": "Details",
         "feedback": "Feedback",
+        "library": "Themes",
         "manage": "Manage",
-        "typography": "Typography"
+        "typography": "Typography",
+        "wallpaper": "Wallpaper"
       },
       "preview": {
         "banner": "Currently previewing a theme",
@@ -2595,6 +3002,18 @@ export default interface Resources {
         "details": "Details",
         "manage": "Manage"
       },
+      "textSizes": {
+        "body": "Body",
+        "bodyDescription": "Messages, descriptions and most text in the app.",
+        "display": "Display",
+        "displayDescription": "Large showcase text, like big numbers and splash titles.",
+        "heading": "Headings",
+        "headingDescription": "Headings in messages and pages (H1–H6).",
+        "label": "Labels",
+        "labelDescription": "Small labels on buttons, inputs and badges.",
+        "title": "Titles",
+        "titleDescription": "Section and dialog titles."
+      },
       "themeStyles": {
         "gradient": "Gradient",
         "normal": "Normal"
@@ -2603,7 +3022,29 @@ export default interface Resources {
         "dark": "Dark",
         "light": "Light"
       },
-      "title": "Theme Creator"
+      "title": "Theme Creator",
+      "wallpaper": {
+        "blur": "Blur",
+        "blurDescription": "Softens the image so text on top stays readable.",
+        "brightness": "Brightness",
+        "brightnessDescription": "Darkens or lightens the image.",
+        "card": "Cards",
+        "cardDescription": "How solid cards, the active channel and composer buttons are over the image.",
+        "chrome": "Side panels",
+        "chromeDescription": "How solid the channel list and member list are over the image.",
+        "composer": "Message box",
+        "composerDescription": "How solid the message box is over the image.",
+        "content": "Chat area",
+        "contentDescription": "How solid the chat area is over the image.",
+        "empty": "Choose an image to adjust how it looks behind the app.",
+        "overlay": "Dim",
+        "overlayDescription": "Tints the whole image toward the theme's background.",
+        "popout": "Menus & popups",
+        "popoutDescription": "How solid menus, popovers and the message toolbar are over the image.",
+        "preparingPreview": "Getting your GIF ready…",
+        "saturation": "Saturation",
+        "saturationDescription": "How colorful the image is."
+      }
     },
     "title": "Settings",
     "voice": {
@@ -3217,6 +3658,35 @@ export default interface Resources {
       "switchToFeed": "Switch to Feed",
       "switchToSpaces": "Switch to Spaces"
     },
+    "spaceProfile": {
+      "avatar": "Avatar",
+      "avatarDescription": "Shown instead of your avatar in this space.",
+      "banner": "Banner",
+      "bannerDescription": "Shown on your profile card in this space instead of your main banner.",
+      "bio": "Bio",
+      "bioDescription": "Shown on your profile card in this space instead of your main bio.",
+      "changeNickname": "Change nickname",
+      "changeNicknameTitle": "Change {{name}}'s nickname",
+      "description": "How you appear in this space. Leave a field empty to use your main profile.",
+      "failed": "Couldn't save your space profile",
+      "menuEdit": "Edit space profile",
+      "nickname": "Nickname",
+      "nicknameChanged": "Changed {{name}}'s nickname",
+      "nicknameDescription": "Shown instead of your display name in this space.",
+      "nicknameNoPermission": "You don't have permission to change your nickname here.",
+      "noSpaces": "Join a space to set a space profile.",
+      "pickSpace": "Pick a space",
+      "pronouns": "Pronouns",
+      "pronounsDescription": "Shown next to your name in this space.",
+      "remove": "Remove",
+      "resetNickname": "Reset",
+      "save": "Save",
+      "saved": "Space profile saved",
+      "settingsTitle": "Space profiles",
+      "title": "Your profile in {{space}}",
+      "upload": "Upload",
+      "uploadFailed": "Couldn't upload that image"
+    },
     "theme": {
       "clear": "Revert to default",
       "createCustom": "Create space theme",
@@ -3334,12 +3804,14 @@ export default interface Resources {
       "activity": "Activity",
       "appeals": "Appeals",
       "changelogs": "Changelogs",
+      "playground": "UI Playground",
       "reports": "Reports",
       "support": "Support"
     },
     "pages": {
       "activity": "Staff Activity",
       "changelogs": "Changelogs",
+      "playground": "UI Playground",
       "reportDetails": "Report Details"
     },
     "report": {
@@ -3440,6 +3912,7 @@ export default interface Resources {
           "forceLogout": "Failed to force logout user",
           "liftRestriction": "Failed to lift restriction",
           "restrictUser": "Failed to restrict user",
+          "setPassword": "Failed to set password",
           "updateUser": "Failed to update user",
           "warnUser": "Failed to warn user"
         },
@@ -3448,6 +3921,7 @@ export default interface Resources {
         "hardDeleteAccount": "Hard Delete Account",
         "liftRestriction": "Lift Restriction",
         "restrictUser": "Restrict User",
+        "setPassword": "Set Password",
         "softDeleteAccount": "Soft Delete Account",
         "softDeletedBanner": "This account is soft deleted. The user cannot log in, but their data is retained.",
         "warnUser": "Warn User"
@@ -3467,6 +3941,8 @@ export default interface Resources {
         "displayName": "Display Name",
         "email": "Email",
         "emailVerified": "Email Verified",
+        "lastSeen": "Last Seen",
+        "never": "Never",
         "no": "No",
         "noDisplayName": "No display name set",
         "restrictedUntil": "Restricted Until",
@@ -3518,6 +3994,14 @@ export default interface Resources {
           "placeholder": "Explain what the restriction is for",
           "submit": "Restrict",
           "title": "Restrict User"
+        },
+        "setPassword": {
+          "body": "Set a new password for @{{username}}. They will be signed out everywhere and must log in with the new password.",
+          "confirmPassword": "Confirm new password",
+          "newPassword": "New password",
+          "submit": "Set Password",
+          "success": "Password updated for @{{username}}",
+          "title": "Set Password"
         },
         "warn": {
           "body": "This sends @{{username}} a warning email and logs it to their audit trail. It doesn't change their account state.",

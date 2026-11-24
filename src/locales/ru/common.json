@@ -144,9 +144,25 @@
     "bold": "Жирный",
     "code": "Код",
     "color": "Цвет",
+    "effect": "Эффект",
+    "effects": {
+      "glow": "Свечение",
+      "neon": "Неон",
+      "outline": "Контур",
+      "rainbow": "Радуга",
+      "shadow": "Тень",
+      "shimmer": "Мерцание"
+    },
     "italic": "Курсив",
     "spoiler": "Спойлер",
     "strikethrough": "Зачёркивание",
+    "tagSuggestions": {
+      "colorDescription": "Изменить цвет текста",
+      "colors": "Цвета",
+      "effectDescription": "Добавить эффект текста",
+      "effects": "Эффекты",
+      "tags": "Теги форматирования"
+    },
     "underline": "Подчёркивание"
   },
   "media": {

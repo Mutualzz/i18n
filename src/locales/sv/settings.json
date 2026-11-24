@@ -171,8 +171,6 @@
     "unavailable": "Kommer senare"
   },
   "desktop": {
-    "autoCheckUpdates": "Sök automatiskt efter uppdateringar",
-    "autoCheckUpdatesDescription": "Sök periodiskt efter nya Mutualzz-versioner i bakgrunden",
     "badgeColor": "Färg för olästa-märke",
     "badgeColorDescription": "Färg för det olästa aviseringsmärket i dockan eller aktivitetsfältet",
     "launchAtLogin": "Starta vid inloggning",
@@ -613,8 +611,7 @@
     "registeredGames": "Registrerade spel",
     "sessions": "Aktiva sessioner",
     "textAndChat": "Text & chatt",
-    "voiceAndVideo": "Röst och video",
-    "voiceAndVideoWip": "Röst och video (fortfarande under arbete)"
+    "voiceAndVideo": "Röst och video"
   },
   "privacy": {
     "blockedUsers": "Blockerade användare",
@@ -809,6 +806,17 @@
     "inspector": {
       "activityHint": "Visar live-närvaro och aktuell aktivitet från användarens status. Ingen konfiguration behövs — uppdateras automatiskt.",
       "adjustCrop": "Justera beskärning",
+      "appearance": {
+        "effects": {
+          "glow": "Glöd",
+          "neon": "Neon",
+          "none": "Ingen",
+          "outline": "Kontur",
+          "rainbow": "Regnbåge",
+          "shadow": "Skugga",
+          "shimmer": "Skimmer"
+        }
+      },
       "artists": "Artist(er)",
       "assetLabels": {
         "background": "bakgrund",

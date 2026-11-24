@@ -1,11 +1,4 @@
 {
-  "announce": {
-    "deafened": "Deafened",
-    "muted": "Muted",
-    "noUnread": "No unread channels",
-    "undeafened": "Undeafened",
-    "unmuted": "Unmuted"
-  },
   "a11y": {
     "allowPermission": "Allow {{label}}",
     "closeModal": "Close modal",
@@ -49,8 +42,28 @@
     "showLess": "Show less"
   },
   "add": "Add",
+  "announce": {
+    "deafened": "Deafened",
+    "muted": "Muted",
+    "noUnread": "No unread channels",
+    "undeafened": "Undeafened",
+    "unmuted": "Unmuted"
+  },
   "apply": "Apply",
   "back": "Back",
+  "badges": {
+    "Artist": "Artist",
+    "BugHunter": "Bug Hunter",
+    "CommunityHelper": "Community Helper",
+    "Creator": "Creator",
+    "Developer": "Developer",
+    "EarlySupporter": "Early Supporter",
+    "Employee": "Mutualzz Employee",
+    "Founder": "Founder",
+    "Staff": "Mutualzz Staff",
+    "Tester": "Tester",
+    "label": "Badges"
+  },
   "calendar": {
     "lastDay": "[Yesterday at] h:mm A",
     "lastWeek": "[Last] dddd [at] h:mm A",
@@ -120,6 +133,7 @@
   "errors": {
     "requestFailed": "Request failed",
     "requestFailedWithStatus": "Request failed ({{status}})",
+    "sessionExpired": "Your session has expired. Log in again.",
     "unknown": "Unknown error"
   },
   "externalLink": {
@@ -146,9 +160,25 @@
     "bold": "Bold",
     "code": "Code",
     "color": "Color",
+    "effect": "Effect",
+    "effects": {
+      "glow": "Glow",
+      "neon": "Neon",
+      "outline": "Outline",
+      "rainbow": "Rainbow",
+      "shadow": "Shadow",
+      "shimmer": "Shimmer"
+    },
     "italic": "Italic",
     "spoiler": "Spoiler",
     "strikethrough": "Strikethrough",
+    "tagSuggestions": {
+      "colorDescription": "Color text",
+      "colors": "Colors",
+      "effectDescription": "Add a text effect",
+      "effects": "Effects",
+      "tags": "Formatting tags"
+    },
     "underline": "Underline"
   },
   "media": {
@@ -193,7 +223,9 @@
     "friendRequests": "Friend requests",
     "groupDmChannel": "Group DM Channel",
     "inbox": "Inbox",
+    "loadBookmarksFailed": "Failed to load bookmarks",
     "loadMore": "Load more",
+    "loadRemindersFailed": "Failed to load reminders",
     "loading": "Loading…",
     "markAllAsRead": "Mark all as read",
     "markReminderDone": "Mark as done",
@@ -222,6 +254,8 @@
     "send": "Send",
     "sentAttachment": "Sent an attachment",
     "today": "Today",
+    "unreadMentions_one": "{{count}} unread mention",
+    "unreadMentions_other": "{{count}} unread mentions",
     "unreads": "Unreads",
     "youWereMentioned": "You were mentioned"
   },
@@ -350,6 +384,9 @@
     "ticketClosedHint": "This ticket is closed. Open a new ticket if you still need help.",
     "updatedAt": "updated {{date}}",
     "writeReply": "Write a reply"
+  },
+  "tray": {
+    "quit": "Quit"
   },
   "undo": "Undo",
   "updater": {

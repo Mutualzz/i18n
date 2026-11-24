@@ -138,9 +138,25 @@
     "bold": "Grassetto",
     "code": "Codice",
     "color": "Colore",
+    "effect": "Effetto",
+    "effects": {
+      "glow": "Bagliore",
+      "neon": "Neon",
+      "outline": "Contorno",
+      "rainbow": "Arcobaleno",
+      "shadow": "Ombra",
+      "shimmer": "Luccichio"
+    },
     "italic": "Corsivo",
     "spoiler": "Spoiler",
     "strikethrough": "Barrato",
+    "tagSuggestions": {
+      "colorDescription": "Colora il testo",
+      "colors": "Colori",
+      "effectDescription": "Aggiungi un effetto al testo",
+      "effects": "Effetti",
+      "tags": "Tag di formattazione"
+    },
     "underline": "Sottolineato"
   },
   "media": {

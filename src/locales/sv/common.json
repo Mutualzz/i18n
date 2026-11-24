@@ -138,9 +138,25 @@
     "bold": "Fet",
     "code": "Kod",
     "color": "Färg",
+    "effect": "Effekt",
+    "effects": {
+      "glow": "Glöd",
+      "neon": "Neon",
+      "outline": "Kontur",
+      "rainbow": "Regnbåge",
+      "shadow": "Skugga",
+      "shimmer": "Skimmer"
+    },
     "italic": "Kursiv",
     "spoiler": "Spoiler",
     "strikethrough": "Genomstruken",
+    "tagSuggestions": {
+      "colorDescription": "Färglägg text",
+      "colors": "Färger",
+      "effectDescription": "Lägg till en texteffekt",
+      "effects": "Effekter",
+      "tags": "Formateringstaggar"
+    },
     "underline": "Understruken"
   },
   "media": {

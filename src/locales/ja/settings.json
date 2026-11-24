@@ -171,8 +171,6 @@
     "unavailable": "後で来ます"
   },
   "desktop": {
-    "autoCheckUpdates": "アップデートを自動的にチェックする",
-    "autoCheckUpdatesDescription": "バックグラウンドで新しい Mutualzz バージョンを定期的に確認します",
     "badgeColor": "未読バッジの色",
     "badgeColorDescription": "ドックまたはタスクバーの未読通知バッジに使用される色",
     "launchAtLogin": "ログイン時に起動",
@@ -611,8 +609,7 @@
     "registeredGames": "登録されたゲーム",
     "sessions": "アクティブなセッション",
     "textAndChat": "テキストメッセージとチャット",
-    "voiceAndVideo": "音声とビデオ",
-    "voiceAndVideoWip": "音声とビデオ（開発中）"
+    "voiceAndVideo": "音声とビデオ"
   },
   "privacy": {
     "blockedUsers": "ブロックされたユーザー",
@@ -807,6 +804,17 @@
     "inspector": {
       "activityHint": "ユーザーのステータスからライブのプレゼンスと現在のアクティビティを表示します。設定は不要で、自動的に更新されます。",
       "adjustCrop": "切り抜きを調整",
+      "appearance": {
+        "effects": {
+          "glow": "グロー",
+          "neon": "ネオン",
+          "none": "なし",
+          "outline": "アウトライン",
+          "rainbow": "レインボー",
+          "shadow": "シャドウ",
+          "shimmer": "シマー"
+        }
+      },
       "artists": "アーティスト",
       "assetLabels": {
         "background": "背景",

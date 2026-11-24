@@ -150,9 +150,25 @@
     "bold": "عريض",
     "code": "رمز",
     "color": "اللون",
+    "effect": "تأثير",
+    "effects": {
+      "glow": "توهج",
+      "neon": "نيون",
+      "outline": "حدود",
+      "rainbow": "قوس قزح",
+      "shadow": "ظل",
+      "shimmer": "لمعان"
+    },
     "italic": "مائل",
     "spoiler": "حرق",
     "strikethrough": "يتوسطه خط",
+    "tagSuggestions": {
+      "colorDescription": "تلوين النص",
+      "colors": "الألوان",
+      "effectDescription": "إضافة تأثير للنص",
+      "effects": "التأثيرات",
+      "tags": "وسوم التنسيق"
+    },
     "underline": "تسطير"
   },
   "media": {

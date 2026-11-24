@@ -171,8 +171,6 @@
     "unavailable": "나중에 제공"
   },
   "desktop": {
-    "autoCheckUpdates": "자동으로 업데이트 확인",
-    "autoCheckUpdatesDescription": "백그라운드에서 새로운 Mutualzz 버전을 주기적으로 확인하세요.",
     "badgeColor": "읽지 않은 배지 색상",
     "badgeColorDescription": "도크 또는 작업 표시줄 읽지 않은 알림 배지에 사용되는 색상",
     "launchAtLogin": "로그인 시 실행",
@@ -611,8 +609,7 @@
     "registeredGames": "등록된 게임",
     "sessions": "활성 세션",
     "textAndChat": "문자 및 채팅",
-    "voiceAndVideo": "음성 및 영상",
-    "voiceAndVideoWip": "음성 및 영상 (개발 중)"
+    "voiceAndVideo": "음성 및 영상"
   },
   "privacy": {
     "blockedUsers": "차단된 사용자",
@@ -807,6 +804,17 @@
     "inspector": {
       "activityHint": "사용자의 상태에서 실시간 접속 상태와 현재 활동을 표시합니다. 설정이 필요 없으며 자동으로 업데이트됩니다.",
       "adjustCrop": "자르기 조정",
+      "appearance": {
+        "effects": {
+          "glow": "글로우",
+          "neon": "네온",
+          "none": "없음",
+          "outline": "외곽선",
+          "rainbow": "무지개",
+          "shadow": "그림자",
+          "shimmer": "반짝임"
+        }
+      },
       "artists": "아티스트",
       "assetLabels": {
         "background": "배경",

@@ -138,9 +138,25 @@
     "bold": "굵게",
     "code": "코드",
     "color": "색상",
+    "effect": "효과",
+    "effects": {
+      "glow": "글로우",
+      "neon": "네온",
+      "outline": "외곽선",
+      "rainbow": "무지개",
+      "shadow": "그림자",
+      "shimmer": "반짝임"
+    },
     "italic": "기울임꼴",
     "spoiler": "스포일러",
     "strikethrough": "취소선",
+    "tagSuggestions": {
+      "colorDescription": "텍스트 색상 지정",
+      "colors": "색상",
+      "effectDescription": "텍스트 효과 추가",
+      "effects": "효과",
+      "tags": "서식 태그"
+    },
     "underline": "밑줄"
   },
   "media": {

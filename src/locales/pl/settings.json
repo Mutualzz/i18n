@@ -171,8 +171,6 @@
     "unavailable": "Wkrótce"
   },
   "desktop": {
-    "autoCheckUpdates": "Automatycznie sprawdzaj aktualizacje",
-    "autoCheckUpdatesDescription": "Okresowo sprawdzaj nowe wersje Mutualzz w tle",
     "badgeColor": "Kolor odznaki nieprzeczytanych",
     "badgeColorDescription": "Kolor odznaki nieprzeczytanych powiadomień na docku lub pasku zadań",
     "launchAtLogin": "Uruchamiaj przy logowaniu",
@@ -623,8 +621,7 @@
     "registeredGames": "Zarejestrowane gry",
     "sessions": "Aktywne sesje",
     "textAndChat": "Tekst i czat",
-    "voiceAndVideo": "Głos i wideo",
-    "voiceAndVideoWip": "Głos i wideo (nadal WIP)"
+    "voiceAndVideo": "Głos i wideo"
   },
   "privacy": {
     "blockedUsers": "Zablokowani użytkownicy",
@@ -825,6 +822,17 @@
     "inspector": {
       "activityHint": "Pokazuje obecność na żywo i bieżącą aktywność na podstawie statusu użytkownika. Nie jest wymagana żadna konfiguracja — aktualizacje są automatyczne.",
       "adjustCrop": "Dostosuj przycięcie",
+      "appearance": {
+        "effects": {
+          "glow": "Poświata",
+          "neon": "Neon",
+          "none": "Brak",
+          "outline": "Obrys",
+          "rainbow": "Tęcza",
+          "shadow": "Cień",
+          "shimmer": "Połysk"
+        }
+      },
       "artists": "Artysta (y)",
       "assetLabels": {
         "background": "tło",

@@ -199,9 +199,8 @@
     },
     "unavailable": "Coming later"
   },
+  "credits": "Credits",
   "desktop": {
-    "autoCheckUpdates": "Automatically check for updates",
-    "autoCheckUpdatesDescription": "Periodically check for new Mutualzz versions in the background",
     "badgeColor": "Unread badge color",
     "badgeColorDescription": "Color used for the dock or taskbar unread notification badge",
     "launchAtLogin": "Launch at login",
@@ -542,7 +541,6 @@
     "inventoryDelete": "Delete saved inventory",
     "inventoryDeleteConfirm": "Click again to delete",
     "inventoryDeleteConfirmTap": "Tap again to delete",
-    "inventoryDisclaimer": "Item textures © Mojang. Not an official Minecraft product. Not approved by or associated with Mojang or Microsoft.",
     "inventoryEditAmount": "Set {{slot}} to {{amount}}",
     "inventoryEditGive": "Give {{amount}}× {{item}} in {{slot}}",
     "inventoryEditOffline": "Player is offline. Edits are applied the next time they join this server.",
@@ -816,8 +814,7 @@
     "registeredGames": "Registered Games",
     "sessions": "Active Sessions",
     "textAndChat": "Text & Chat",
-    "voiceAndVideo": "Voice & Video",
-    "voiceAndVideoWip": "Voice & Video (Still WIP)"
+    "voiceAndVideo": "Voice & Video"
   },
   "privacy": {
     "blockedUsers": "Blocked users",
@@ -921,9 +918,6 @@
       "listenedForEnded": "Listened for {{duration}} · Ended {{time}}",
       "moreCount": "+{{value}} more",
       "music": "Music",
-      "musicSourceAll": "Apple + Deezer",
-      "musicSourceApple": "Apple",
-      "musicSourceDeezer": "Deezer",
       "mutual": "Mutual",
       "mutualSpaces": "Mutual spaces",
       "newLink": "New link",
@@ -1077,6 +1071,14 @@
       "adjustCrop": "Adjust crop",
       "appearance": {
         "applied": "Applied: {{name}}",
+        "badges": {
+          "alwaysShown": "Always shown",
+          "hide": "Hide badge",
+          "hint": "Drag to reorder. Hidden badges stay on your account but aren't shown on your profile.",
+          "reset": "Reset to default",
+          "show": "Show badge",
+          "title": "Badges"
+        },
         "builtIn": "Built-in",
         "changeTheme": "Change",
         "darkThemes": "Dark",
@@ -1108,7 +1110,6 @@
         "title": "Appearance",
         "yourThemes": "Your themes"
       },
-
       "arrange": {
         "bottom": "Align bottom",
         "center": "Align centers horizontally",
@@ -1411,15 +1412,16 @@
     "music": {
       "couldNotLoad": "Could not load this track",
       "couldNotPlay": "Could not play this track",
+      "courtesyOfItunes": "Provided courtesy of iTunes",
       "fallbackTitle": "Profile music",
       "fullSong": "Full song",
+      "listenOnAppleMusic": "Listen on Apple Music",
       "noPreview": "No preview",
       "noTracksFound": "No tracks found",
       "playerA11y": "Profile music player",
       "preview30s": "30s preview",
-      "searchSongs": "Search songs…",
       "searching": "Searching…",
-      "source": "Source",
+      "searchSongs": "Search songs…",
       "typeAtLeast": "Type at least {{min}} characters to search",
       "uploadedTrack": "Uploaded track",
       "waitingToType": "Waiting for you to finish typing…",
@@ -1561,10 +1563,38 @@
       "updateDraft": "Update Draft",
       "updateDraftLower": "Update draft"
     },
+    "contrast": {
+      "background": "the background",
+      "low": "Hard to read on {{surface}}: {{ratio}}:1, aim for {{target}}:1",
+      "surface": "surfaces"
+    },
+    "groups": {
+      "brand": "Brand",
+      "common": "Common",
+      "image": "Image",
+      "status": "Status",
+      "surfaceOpacity": "Surface opacity",
+      "surfaces": "Surfaces",
+      "text": "Text",
+      "textSizes": "Text sizes"
+    },
+    "textSizes": {
+      "body": "Body",
+      "bodyDescription": "Messages, descriptions and most text in the app.",
+      "display": "Display",
+      "displayDescription": "Large showcase text, like big numbers and splash titles.",
+      "heading": "Headings",
+      "headingDescription": "Headings in messages and pages (H1–H6).",
+      "label": "Labels",
+      "labelDescription": "Small labels on buttons, inputs and badges.",
+      "title": "Titles",
+      "titleDescription": "Section and dialog titles."
+    },
     "categories": {
       "colors": "Colors",
       "general": "General"
     },
+    "close": "Close Theme Creator",
     "colors": {
       "accentText": "Accent Text Color",
       "accentTextDescription": "Used for accentuating important texts",
@@ -1654,6 +1684,22 @@
       "pageGeneral": "Theme {{page}}",
       "themeSummary": "{{type}} {{style}}{{adaptive}} Theme"
     },
+    "library": {
+      "builtIn": "Built-in",
+      "collections": {
+        "arcane": "Arcane",
+        "classic": "Classic",
+        "ethereal": "Ethereal",
+        "gothic": "Gothic",
+        "industrial": "Industrial",
+        "nature": "Nature",
+        "ocean": "Ocean",
+        "romance": "Romance"
+      },
+      "drafts": "Drafts",
+      "spaceThemes": "Space themes",
+      "yourThemes": "Your themes"
+    },
     "loadedTypes": {
       "custom": "Custom",
       "default": "Default",
@@ -1667,13 +1713,56 @@
       "pickTheme": "Pick a theme",
       "source": "Source"
     },
+    "mock": {
+      "categories": {
+        "text": "Text Channels",
+        "voice": "Voice Channels"
+      },
+      "channels": {
+        "announcements": "announcements",
+        "general": "general",
+        "lounge": "Lounge",
+        "memes": "memes",
+        "music": "music"
+      },
+      "embed": {
+        "description": "A sans-serif font family with slightly rounded corners.",
+        "siteName": "Bunny Fonts",
+        "title": "Rubik"
+      },
+      "messages": {
+        "announcement": "theme night",
+        "announcementFirst": "post yours in here",
+        "announcementSecond": "best one gets pinned",
+        "failed": "brb fixing the font",
+        "first": "finally done with my theme, thoughts?",
+        "fourth": "colors if anyone wants them, accent is {{accent}}",
+        "second": "@everyone go look at this. font's from here:",
+        "third": "ok this goes hard. {{spoiler}}",
+        "thirdSpoiler": "better than mine tbh"
+      },
+      "names": {
+        "alice": "Alice",
+        "bob": "Bob",
+        "charlie": "Charlie",
+        "dana": "Dana"
+      },
+      "spaceName": "My Space",
+      "style": {
+        "embossed": "Embossed",
+        "flat": "Flat"
+      },
+      "topic": "post your themes here"
+    },
     "pages": {
       "adaptive": "Adaptive",
       "base": "Base",
       "details": "Details",
       "feedback": "Feedback",
+      "library": "Themes",
       "manage": "Manage",
-      "typography": "Typography"
+      "typography": "Typography",
+      "wallpaper": "Wallpaper"
     },
     "preview": {
       "banner": "Currently previewing a theme",
@@ -1704,7 +1793,29 @@
       "dark": "Dark",
       "light": "Light"
     },
-    "title": "Theme Creator"
+    "title": "Theme Creator",
+    "wallpaper": {
+      "blur": "Blur",
+      "blurDescription": "Softens the image so text on top stays readable.",
+      "brightness": "Brightness",
+      "brightnessDescription": "Darkens or lightens the image.",
+      "card": "Cards",
+      "cardDescription": "How solid cards, the active channel and composer buttons are over the image.",
+      "chrome": "Side panels",
+      "chromeDescription": "How solid the channel list and member list are over the image.",
+      "composer": "Message box",
+      "composerDescription": "How solid the message box is over the image.",
+      "content": "Chat area",
+      "contentDescription": "How solid the chat area is over the image.",
+      "empty": "Choose an image to adjust how it looks behind the app.",
+      "overlay": "Dim",
+      "overlayDescription": "Tints the whole image toward the theme's background.",
+      "popout": "Menus & popups",
+      "popoutDescription": "How solid menus, popovers and the message toolbar are over the image.",
+      "preparingPreview": "Getting your GIF ready…",
+      "saturation": "Saturation",
+      "saturationDescription": "How colorful the image is."
+    }
   },
   "title": "Settings",
   "voice": {

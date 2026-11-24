@@ -138,9 +138,25 @@
     "bold": "Kalın",
     "code": "Kod",
     "color": "Renk",
+    "effect": "Efekt",
+    "effects": {
+      "glow": "Parıltı",
+      "neon": "Neon",
+      "outline": "Dış çizgi",
+      "rainbow": "Gökkuşağı",
+      "shadow": "Gölge",
+      "shimmer": "Işıltı"
+    },
     "italic": "İtalik",
     "spoiler": "Spoiler",
     "strikethrough": "Üstü çizili",
+    "tagSuggestions": {
+      "colorDescription": "Metni renklendir",
+      "colors": "Renkler",
+      "effectDescription": "Metin efekti ekle",
+      "effects": "Efektler",
+      "tags": "Biçimlendirme etiketleri"
+    },
     "underline": "Altı çizili"
   },
   "media": {

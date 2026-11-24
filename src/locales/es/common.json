@@ -138,9 +138,25 @@
     "bold": "Negrita",
     "code": "Código",
     "color": "Color",
+    "effect": "Efecto",
+    "effects": {
+      "glow": "Brillo",
+      "neon": "Neón",
+      "outline": "Contorno",
+      "rainbow": "Arcoíris",
+      "shadow": "Sombra",
+      "shimmer": "Destello"
+    },
     "italic": "Cursiva",
     "spoiler": "Spoiler",
     "strikethrough": "Tachado",
+    "tagSuggestions": {
+      "colorDescription": "Colorear texto",
+      "colors": "Colores",
+      "effectDescription": "Añadir un efecto de texto",
+      "effects": "Efectos",
+      "tags": "Etiquetas de formato"
+    },
     "underline": "Subrayado"
   },
   "media": {
