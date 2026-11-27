@@ -62,7 +62,9 @@
     "Founder": "Founder",
     "Staff": "Mutualzz Staff",
     "Tester": "Tester",
-    "label": "Badges"
+    "label": "Badges",
+    "more": "{{count}} more badges",
+    "showLess": "Show fewer badges"
   },
   "calendar": {
     "lastDay": "[Yesterday at] h:mm A",

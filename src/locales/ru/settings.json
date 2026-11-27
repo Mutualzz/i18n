@@ -687,6 +687,7 @@
         "clickOrDrag": "(Нажмите или перетащите)",
         "genericError": "Произошла ошибка",
         "reset": "Сбросить",
+        "rotate": "Повернуть",
         "skip": "Пропустить"
       }
     },
@@ -818,6 +819,7 @@
     "failedRemoveAvatar": "Не удалось удалить аватар",
     "failedRestoreAvatar": "Не удалось восстановить аватар",
     "failedUpdateDisplayName": "Не удалось обновить отображаемое имя",
+    "failedUpdateAvatar": "Не удалось обновить аватар",
     "failedUploadAvatar": "Не удалось загрузить аватар",
     "inspector": {
       "activityHint": "Показывает присутствие и текущую активность из статуса пользователя. Настройка не нужна — обновляется автоматически.",
@@ -957,10 +959,15 @@
     "methodAvatars": "Аватары",
     "methodAvatarsDescription": "Выберите стиль по умолчанию или восстановите предыдущий.",
     "methodAvatarsShort": "По умолчанию и история",
+    "methodDefaultsDescription": "Выберите аватар по умолчанию в цвете темы или в своём цвете.",
+    "methodDefaultsShort": "Стили по умолчанию",
     "methodDraw": "Рисовать",
     "methodDrawDescription": "Нарисуйте свой аватар на холсте.",
     "methodDrawShort": "Нарисовать свой",
     "methods": "Способы",
+    "methodPrevious": "Предыдущие",
+    "methodPreviousDescription": "Восстановите или удалите один из последних 9 аватаров.",
+    "methodPreviousShort": "Ваши недавние аватары",
     "methodUpload": "Загрузить",
     "methodUploadDescriptionDesktop": "Используйте фото или GIF с устройства.",
     "methodUploadDescriptionMobile": "Используйте фото или GIF из галереи.",

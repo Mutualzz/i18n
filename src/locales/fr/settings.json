@@ -675,6 +675,7 @@
         "clickOrDrag": "(Cliquez ou glissez-déposez)",
         "genericError": "Une erreur s'est produite",
         "reset": "Réinitialiser",
+        "rotate": "Pivoter",
         "skip": "Passer"
       }
     },
@@ -804,6 +805,7 @@
     "failedRemoveAvatar": "Échec de la suppression de l'avatar",
     "failedRestoreAvatar": "Échec de la restauration de l'avatar",
     "failedUpdateDisplayName": "Échec de la mise à jour du nom d'affichage",
+    "failedUpdateAvatar": "Impossible de mettre à jour l’avatar",
     "failedUploadAvatar": "Échec de l'importation de l'avatar",
     "inspector": {
       "activityHint": "Affiche la présence en direct et l'activité actuelle du statut de l'utilisateur. Aucune configuration nécessaire — mise à jour automatique.",
@@ -937,10 +939,15 @@
     "methodAvatars": "Avatars",
     "methodAvatarsDescription": "Choisissez un style par défaut ou restaurez-en un précédent.",
     "methodAvatarsShort": "Par défaut et historique",
+    "methodDefaultsDescription": "Choisissez un avatar par défaut sur la couleur de votre thème ou une couleur personnalisée.",
+    "methodDefaultsShort": "Styles par défaut",
     "methodDraw": "Dessiner",
     "methodDrawDescription": "Dessinez un avatar personnalisé sur le canevas.",
     "methodDrawShort": "Dessinez le vôtre",
     "methods": "Méthodes",
+    "methodPrevious": "Précédents",
+    "methodPreviousDescription": "Restaurez ou supprimez l’un de vos 9 derniers avatars.",
+    "methodPreviousShort": "Vos avatars récents",
     "methodUpload": "Importer",
     "methodUploadDescriptionDesktop": "Utilisez une photo ou un GIF depuis votre appareil.",
     "methodUploadDescriptionMobile": "Utilisez une photo ou un GIF depuis votre bibliothèque.",

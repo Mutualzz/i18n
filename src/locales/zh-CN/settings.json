@@ -671,6 +671,7 @@
         "clickOrDrag": "（点击或拖放）",
         "genericError": "发生错误",
         "reset": "重置",
+        "rotate": "旋转",
         "skip": "跳过"
       }
     },
@@ -800,6 +801,7 @@
     "failedRemoveAvatar": "移除头像失败",
     "failedRestoreAvatar": "恢复头像失败",
     "failedUpdateDisplayName": "更新显示名称失败",
+    "failedUpdateAvatar": "更新头像失败",
     "failedUploadAvatar": "上传头像失败",
     "inspector": {
       "activityHint": "显示用户状态中的实时动态和当前活动。无需配置，自动更新。",
@@ -933,10 +935,15 @@
     "methodAvatars": "头像",
     "methodAvatarsDescription": "选择默认样式或恢复之前使用过的头像。",
     "methodAvatarsShort": "默认与历史",
+    "methodDefaultsDescription": "选择使用主题颜色或自定义颜色的默认头像。",
+    "methodDefaultsShort": "默认样式",
     "methodDraw": "绘制",
     "methodDrawDescription": "在画布上手绘自定义头像。",
     "methodDrawShort": "手绘",
     "methods": "方式",
+    "methodPrevious": "以前的头像",
+    "methodPreviousDescription": "恢复或删除您最近 9 个头像中的一个。",
+    "methodPreviousShort": "您最近的头像",
     "methodUpload": "上传",
     "methodUploadDescriptionDesktop": "使用设备中的照片或 GIF。",
     "methodUploadDescriptionMobile": "使用相册中的照片或 GIF。",

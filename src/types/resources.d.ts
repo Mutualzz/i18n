@@ -909,7 +909,9 @@ export default interface Resources {
       "Founder": "Founder",
       "Staff": "Mutualzz Staff",
       "Tester": "Tester",
-      "label": "Badges"
+      "label": "Badges",
+      "more": "{{count}} more badges",
+      "showLess": "Show fewer badges"
     },
     "calendar": {
       "lastDay": "[Yesterday at] h:mm A",
@@ -2116,6 +2118,7 @@ export default interface Resources {
           "clickOrDrag": "(Click or Drag and drop)",
           "genericError": "An error occurred",
           "reset": "Reset",
+          "rotate": "Rotate",
           "skip": "Skip"
         }
       },
@@ -2282,6 +2285,7 @@ export default interface Resources {
       },
       "failedRemoveAvatar": "Failed to remove avatar",
       "failedRestoreAvatar": "Failed to restore avatar",
+      "failedUpdateAvatar": "Failed to update avatar",
       "failedUpdateDisplayName": "Failed to update display name",
       "failedUploadAvatar": "Failed to upload avatar",
       "gallery": {
@@ -2636,9 +2640,14 @@ export default interface Resources {
       "methodAvatars": "Avatars",
       "methodAvatarsDescription": "Pick a default style or restore a previous one.",
       "methodAvatarsShort": "Defaults & history",
+      "methodDefaultsDescription": "Pick a default avatar on your theme or a custom color.",
+      "methodDefaultsShort": "Default styles",
       "methodDraw": "Draw",
       "methodDrawDescription": "Sketch a custom avatar on the canvas.",
       "methodDrawShort": "Sketch your own",
+      "methodPrevious": "Previous",
+      "methodPreviousDescription": "Restore or delete one of your last 9 avatars.",
+      "methodPreviousShort": "Your recent avatars",
       "methodUpload": "Upload",
       "methodUploadDescriptionDesktop": "Use a photo or GIF from your device.",
       "methodUploadDescriptionMobile": "Use a photo or GIF from your library.",

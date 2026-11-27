@@ -675,6 +675,7 @@
         "clickOrDrag": "(Haz clic o arrastra y suelta)",
         "genericError": "Ocurrió un error",
         "reset": "Restablecer",
+        "rotate": "Girar",
         "skip": "Omitir"
       }
     },
@@ -804,6 +805,7 @@
     "failedRemoveAvatar": "Error al eliminar el avatar",
     "failedRestoreAvatar": "Error al restaurar el avatar",
     "failedUpdateDisplayName": "Error al actualizar el nombre para mostrar",
+    "failedUpdateAvatar": "No se pudo actualizar el avatar",
     "failedUploadAvatar": "Error al subir el avatar",
     "inspector": {
       "activityHint": "Muestra la presencia en vivo y la actividad actual del estado del usuario. No requiere configuración: se actualiza automáticamente.",
@@ -937,10 +939,15 @@
     "methodAvatars": "Avatares",
     "methodAvatarsDescription": "Elige un estilo predeterminado o restaura uno anterior.",
     "methodAvatarsShort": "Predeterminados e historial",
+    "methodDefaultsDescription": "Elige un avatar predeterminado con el color de tu tema o uno personalizado.",
+    "methodDefaultsShort": "Estilos predeterminados",
     "methodDraw": "Dibujar",
     "methodDrawDescription": "Dibuja un avatar personalizado en el lienzo.",
     "methodDrawShort": "Dibuja el tuyo",
     "methods": "Métodos",
+    "methodPrevious": "Anteriores",
+    "methodPreviousDescription": "Restaura o elimina uno de tus últimos 9 avatares.",
+    "methodPreviousShort": "Tus avatares recientes",
     "methodUpload": "Subir",
     "methodUploadDescriptionDesktop": "Usa una foto o GIF de tu dispositivo.",
     "methodUploadDescriptionMobile": "Usa una foto o GIF de tu biblioteca.",

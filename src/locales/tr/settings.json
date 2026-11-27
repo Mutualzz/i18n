@@ -673,6 +673,7 @@
         "clickOrDrag": "(Tıkla veya sürükle bırak)",
         "genericError": "Bir hata oluştu",
         "reset": "Sıfırla",
+        "rotate": "Döndür",
         "skip": "Atla"
       }
     },
@@ -802,6 +803,7 @@
     "failedRemoveAvatar": "Avatar kaldırılamadı",
     "failedRestoreAvatar": "Avatar geri yüklenemedi",
     "failedUpdateDisplayName": "Görünen ad güncellenemedi",
+    "failedUpdateAvatar": "Avatar güncellenemedi",
     "failedUploadAvatar": "Avatar yüklenemedi",
     "inspector": {
       "activityHint": "Kullanıcının durumundan canlı varlık ve mevcut etkinliği gösterir. Yapılandırma gerekmez — otomatik güncellenir.",
@@ -935,10 +937,15 @@
     "methodAvatars": "Avatarlar",
     "methodAvatarsDescription": "Varsayılan bir stil seç veya öncekini geri yükle.",
     "methodAvatarsShort": "Varsayılanlar ve geçmiş",
+    "methodDefaultsDescription": "Tema renginde veya özel bir renkte varsayılan bir avatar seç.",
+    "methodDefaultsShort": "Varsayılan stiller",
     "methodDraw": "Çiz",
     "methodDrawDescription": "Tuval üzerinde özel bir avatar çiz.",
     "methodDrawShort": "Kendin çiz",
     "methods": "Yöntemler",
+    "methodPrevious": "Önceki",
+    "methodPreviousDescription": "Son 9 avatarından birini geri yükle veya sil.",
+    "methodPreviousShort": "Son avatarların",
     "methodUpload": "Yükle",
     "methodUploadDescriptionDesktop": "Cihazından bir fotoğraf veya GIF kullan.",
     "methodUploadDescriptionMobile": "Kitaplığından bir fotoğraf veya GIF kullan.",

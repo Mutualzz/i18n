@@ -673,6 +673,7 @@
         "clickOrDrag": "(Klik of slepen en neerzetten)",
         "genericError": "Er is een fout opgetreden",
         "reset": "Resetten",
+        "rotate": "Draaien",
         "skip": "Overslaan"
       }
     },
@@ -802,6 +803,7 @@
     "failedRemoveAvatar": "Kan avatar niet verwijderen",
     "failedRestoreAvatar": "Kan avatar niet herstellen",
     "failedUpdateDisplayName": "Kan de weergavenaam niet updaten",
+    "failedUpdateAvatar": "Avatar bijwerken mislukt",
     "failedUploadAvatar": "Kan avatar niet uploaden",
     "inspector": {
       "activityHint": "Toont live aanwezigheid en huidige activiteit vanuit de status van de gebruiker. Geen configuratie nodig - wordt automatisch bijgewerkt.",
@@ -935,10 +937,15 @@
     "methodAvatars": "Avatars",
     "methodAvatarsDescription": "Kies een standaardstijl of herstel een vorige.",
     "methodAvatarsShort": "Standaardinstellingen en geschiedenis",
+    "methodDefaultsDescription": "Kies een standaardavatar in je themakleur of een eigen kleur.",
+    "methodDefaultsShort": "Standaardstijlen",
     "methodDraw": "Tekenen",
     "methodDrawDescription": "Schets een aangepaste avatar op het canvas.",
     "methodDrawShort": "Schets je eigen",
     "methods": "Methoden",
+    "methodPrevious": "Vorige",
+    "methodPreviousDescription": "Herstel of verwijder een van je laatste 9 avatars.",
+    "methodPreviousShort": "Je recente avatars",
     "methodUpload": "Uploaden",
     "methodUploadDescriptionDesktop": "Gebruik een foto of GIF van uw apparaat.",
     "methodUploadDescriptionMobile": "Gebruik een foto of GIF uit uw bibliotheek.",

@@ -671,6 +671,7 @@
         "clickOrDrag": "（クリックまたはドラッグ＆ドロップ）",
         "genericError": "エラーが発生しました",
         "reset": "リセット",
+        "rotate": "回転",
         "skip": "スキップ"
       }
     },
@@ -800,6 +801,7 @@
     "failedRemoveAvatar": "アバターの削除に失敗しました",
     "failedRestoreAvatar": "アバターの復元に失敗しました",
     "failedUpdateDisplayName": "表示名の更新に失敗しました",
+    "failedUpdateAvatar": "アバターを更新できませんでした",
     "failedUploadAvatar": "アバターのアップロードに失敗しました",
     "inspector": {
       "activityHint": "ユーザーのステータスからライブのプレゼンスと現在のアクティビティを表示します。設定は不要で、自動的に更新されます。",
@@ -933,10 +935,15 @@
     "methodAvatars": "アバター",
     "methodAvatarsDescription": "デフォルトスタイルを選ぶか、以前のものを復元します。",
     "methodAvatarsShort": "デフォルトと履歴",
+    "methodDefaultsDescription": "テーマカラーまたはカスタムカラーでデフォルトアバターを選びます。",
+    "methodDefaultsShort": "デフォルトスタイル",
     "methodDraw": "描く",
     "methodDrawDescription": "キャンバス上でオリジナルのアバターを描きます。",
     "methodDrawShort": "自分で描く",
     "methods": "方法",
+    "methodPrevious": "以前のアバター",
+    "methodPreviousDescription": "直近9件のアバターから復元または削除します。",
+    "methodPreviousShort": "最近のアバター",
     "methodUpload": "アップロード",
     "methodUploadDescriptionDesktop": "デバイスの写真またはGIFを使用します。",
     "methodUploadDescriptionMobile": "ライブラリの写真またはGIFを使用します。",

@@ -671,6 +671,7 @@
         "clickOrDrag": "(클릭 또는 드래그 앤 드롭)",
         "genericError": "오류가 발생했습니다",
         "reset": "재설정",
+        "rotate": "회전",
         "skip": "건너뛰기"
       }
     },
@@ -800,6 +801,7 @@
     "failedRemoveAvatar": "아바타 제거에 실패했습니다",
     "failedRestoreAvatar": "아바타 복원에 실패했습니다",
     "failedUpdateDisplayName": "표시 이름 업데이트에 실패했습니다",
+    "failedUpdateAvatar": "아바타를 업데이트하지 못했습니다",
     "failedUploadAvatar": "아바타 업로드에 실패했습니다",
     "inspector": {
       "activityHint": "사용자의 상태에서 실시간 접속 상태와 현재 활동을 표시합니다. 설정이 필요 없으며 자동으로 업데이트됩니다.",
@@ -933,10 +935,15 @@
     "methodAvatars": "아바타",
     "methodAvatarsDescription": "기본 스타일을 선택하거나 이전 것을 복원하세요.",
     "methodAvatarsShort": "기본값 및 기록",
+    "methodDefaultsDescription": "테마 색상이나 사용자 지정 색상으로 기본 아바타를 선택하세요.",
+    "methodDefaultsShort": "기본 스타일",
     "methodDraw": "그리기",
     "methodDrawDescription": "캔버스에서 맞춤 아바타를 그리세요.",
     "methodDrawShort": "직접 그리기",
     "methods": "방법",
+    "methodPrevious": "이전 아바타",
+    "methodPreviousDescription": "최근 9개의 아바타 중 하나를 복원하거나 삭제하세요.",
+    "methodPreviousShort": "최근 아바타",
     "methodUpload": "업로드",
     "methodUploadDescriptionDesktop": "기기의 사진 또는 GIF를 사용하세요.",
     "methodUploadDescriptionMobile": "라이브러리의 사진 또는 GIF를 사용하세요.",

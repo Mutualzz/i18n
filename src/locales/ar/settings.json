@@ -701,6 +701,7 @@
         "clickOrDrag": "(انقر أو اسحب وأفلت)",
         "genericError": "حدث خطأ",
         "reset": "إعادة تعيين",
+        "rotate": "تدوير",
         "skip": "تخطّي"
       }
     },
@@ -834,6 +835,7 @@
     "failedRemoveAvatar": "فشل إزالة الصورة الرمزية",
     "failedRestoreAvatar": "فشل استعادة الصورة الرمزية",
     "failedUpdateDisplayName": "فشل تحديث الاسم المعروض",
+    "failedUpdateAvatar": "تعذّر تحديث الصورة الرمزية",
     "failedUploadAvatar": "فشل رفع الصورة الرمزية",
     "inspector": {
       "activityHint": "يعرض الحضور المباشر والنشاط الحالي من حالة المستخدم. لا حاجة للإعداد — يُحدَّث تلقائيًا.",
@@ -979,10 +981,15 @@
     "methodAvatars": "الصور الرمزية",
     "methodAvatarsDescription": "اختر نمطًا افتراضيًا أو استعد صورة سابقة.",
     "methodAvatarsShort": "الافتراضيات والسجل",
+    "methodDefaultsDescription": "اختر صورة رمزية افتراضية بلون السمة أو بلون مخصص.",
+    "methodDefaultsShort": "أنماط افتراضية",
     "methodDraw": "رسم",
     "methodDrawDescription": "ارسم صورة رمزية مخصصة على اللوحة.",
     "methodDrawShort": "ارسم بنفسك",
     "methods": "الطرق",
+    "methodPrevious": "السابقة",
+    "methodPreviousDescription": "استعد إحدى آخر 9 صور رمزية لك أو احذفها.",
+    "methodPreviousShort": "صورك الرمزية الأخيرة",
     "methodUpload": "رفع",
     "methodUploadDescriptionDesktop": "استخدم صورة أو GIF من جهازك.",
     "methodUploadDescriptionMobile": "استخدم صورة أو GIF من مكتبتك.",

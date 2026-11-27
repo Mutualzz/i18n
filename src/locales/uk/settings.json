@@ -687,6 +687,7 @@
         "clickOrDrag": "(Клацніть або перетягніть)",
         "genericError": "Сталася помилка",
         "reset": "Скинути",
+        "rotate": "Повернути",
         "skip": "Пропустити"
       }
     },
@@ -818,6 +819,7 @@
     "failedRemoveAvatar": "Не вдалося прибрати аватар",
     "failedRestoreAvatar": "Не вдалося відновити аватар",
     "failedUpdateDisplayName": "Не вдалося оновити відображуване ім’я",
+    "failedUpdateAvatar": "Не вдалося оновити аватар",
     "failedUploadAvatar": "Не вдалося завантажити аватар",
     "inspector": {
       "activityHint": "Показує живу присутність і поточну активність зі статусу користувача. Налаштування не потрібне — оновлюється автоматично.",
@@ -957,10 +959,15 @@
     "methodAvatars": "Аватари",
     "methodAvatarsDescription": "Оберіть типовий стиль або відновіть попередній.",
     "methodAvatarsShort": "Типові та історія",
+    "methodDefaultsDescription": "Оберіть типовий аватар у кольорі теми або у власному кольорі.",
+    "methodDefaultsShort": "Типові стилі",
     "methodDraw": "Малювати",
     "methodDrawDescription": "Намалюйте власний аватар на полотні.",
     "methodDrawShort": "Намалюйте самі",
     "methods": "Способи",
+    "methodPrevious": "Попередні",
+    "methodPreviousDescription": "Відновіть або видаліть один з останніх 9 аватарів.",
+    "methodPreviousShort": "Ваші нещодавні аватари",
     "methodUpload": "Завантажити",
     "methodUploadDescriptionDesktop": "Використайте фото або GIF із вашого пристрою.",
     "methodUploadDescriptionMobile": "Використайте фото або GIF із вашої бібліотеки.",

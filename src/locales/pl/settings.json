@@ -687,6 +687,7 @@
         "clickOrDrag": "(Kliknij lub przeciągnij i upuść)",
         "genericError": "Wystąpił błąd",
         "reset": "Resetuj",
+        "rotate": "Obróć",
         "skip": "Pomiń"
       }
     },
@@ -818,6 +819,7 @@
     "failedRemoveAvatar": "Nie udało się usunąć awatara",
     "failedRestoreAvatar": "Nie udało się przywrócić awatara",
     "failedUpdateDisplayName": "Nie udało się zaktualizować nazwy wyświetlanej",
+    "failedUpdateAvatar": "Nie udało się zaktualizować awatara",
     "failedUploadAvatar": "Nie udało się przesłać awatara",
     "inspector": {
       "activityHint": "Pokazuje obecność na żywo i bieżącą aktywność na podstawie statusu użytkownika. Nie jest wymagana żadna konfiguracja — aktualizacje są automatyczne.",
@@ -957,10 +959,15 @@
     "methodAvatars": "Awatary",
     "methodAvatarsDescription": "Wybierz domyślny styl lub przywróć poprzedni.",
     "methodAvatarsShort": "Ustawienia domyślne i historia",
+    "methodDefaultsDescription": "Wybierz domyślny awatar w kolorze motywu lub własnym kolorze.",
+    "methodDefaultsShort": "Domyślne style",
     "methodDraw": "Rysować",
     "methodDrawDescription": "Naszkicuj niestandardowego awatara na płótnie.",
     "methodDrawShort": "Naszkicuj własny",
     "methods": "Metody",
+    "methodPrevious": "Poprzednie",
+    "methodPreviousDescription": "Przywróć lub usuń jeden z ostatnich 9 awatarów.",
+    "methodPreviousShort": "Twoje ostatnie awatary",
     "methodUpload": "Prześlij",
     "methodUploadDescriptionDesktop": "Użyj zdjęcia lub GIF ze swojego urządzenia.",
     "methodUploadDescriptionMobile": "Użyj zdjęcia lub GIF ze swojej biblioteki.",

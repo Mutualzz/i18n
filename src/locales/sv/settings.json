@@ -673,6 +673,7 @@
         "clickOrDrag": "(Klicka eller dra och släpp)",
         "genericError": "Ett fel uppstod",
         "reset": "Återställ",
+        "rotate": "Rotera",
         "skip": "Hoppa över"
       }
     },
@@ -802,6 +803,7 @@
     "failedRemoveAvatar": "Kunde inte ta bort avatar",
     "failedRestoreAvatar": "Kunde inte återställa avatar",
     "failedUpdateDisplayName": "Kunde inte uppdatera visningsnamn",
+    "failedUpdateAvatar": "Det gick inte att uppdatera avataren",
     "failedUploadAvatar": "Kunde inte ladda upp avatar",
     "inspector": {
       "activityHint": "Visar live-närvaro och aktuell aktivitet från användarens status. Ingen konfiguration behövs — uppdateras automatiskt.",
@@ -935,10 +937,15 @@
     "methodAvatars": "Avatarer",
     "methodAvatarsDescription": "Välj en standardstil eller återställ en tidigare.",
     "methodAvatarsShort": "Standarder och historik",
+    "methodDefaultsDescription": "Välj en standardavatar i din temafärg eller en egen färg.",
+    "methodDefaultsShort": "Standardstilar",
     "methodDraw": "Rita",
     "methodDrawDescription": "Skissa en egen avatar på duken.",
     "methodDrawShort": "Skissa själv",
     "methods": "Metoder",
+    "methodPrevious": "Tidigare",
+    "methodPreviousDescription": "Återställ eller ta bort en av dina senaste 9 avatarer.",
+    "methodPreviousShort": "Dina senaste avatarer",
     "methodUpload": "Ladda upp",
     "methodUploadDescriptionDesktop": "Använd ett foto eller en GIF från din enhet.",
     "methodUploadDescriptionMobile": "Använd ett foto eller en GIF från ditt bibliotek.",
