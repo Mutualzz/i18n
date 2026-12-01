@@ -431,6 +431,12 @@
     "quit": "Avsluta"
   },
   "undo": "Ångra",
+  "updateRequired": {
+    "body": "Den här versionen av Mutualzz är för gammal. Uppdatera för att fortsätta använda den.",
+    "bodyWeb": "Den här versionen av Mutualzz är för gammal. Ladda om för att få den senaste.",
+    "notFound": "Den här versionen av Mutualzz är för gammal, men ingen uppdatering hittades. Kontrollera anslutningen och försök igen.",
+    "title": "Uppdatering krävs"
+  },
   "updater": {
     "downloadedOnly": "{{downloaded}} MB",
     "downloadProgress": "{{pct}} % · {{downloaded}}/{{total}} MB{{eta}}",

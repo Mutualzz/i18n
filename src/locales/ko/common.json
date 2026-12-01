@@ -431,6 +431,12 @@
     "quit": "종료"
   },
   "undo": "실행 취소",
+  "updateRequired": {
+    "body": "이 Mutualzz 버전은 너무 오래되었습니다. 계속 사용하려면 업데이트하세요.",
+    "bodyWeb": "이 Mutualzz 버전은 너무 오래되었습니다. 새로고침하여 최신 버전을 받으세요.",
+    "notFound": "이 Mutualzz 버전은 너무 오래되었지만 업데이트를 찾지 못했습니다. 연결을 확인하고 다시 시도하세요.",
+    "title": "업데이트 필요"
+  },
   "updater": {
     "downloadedOnly": "{{downloaded}}MB",
     "downloadProgress": "{{pct}}% · {{downloaded}}/{{total}} MB{{eta}}",

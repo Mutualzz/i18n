@@ -455,6 +455,12 @@
     "quit": "إنهاء"
   },
   "undo": "تراجع",
+  "updateRequired": {
+    "body": "هذا الإصدار من Mutualzz قديم جدًا. حدّثه لمواصلة استخدامه.",
+    "bodyWeb": "هذا الإصدار من Mutualzz قديم جدًا. أعد التحميل للحصول على الأحدث.",
+    "notFound": "هذا الإصدار من Mutualzz قديم جدًا، لكن لم يُعثر على تحديث. تحقق من اتصالك وحاول مرة أخرى.",
+    "title": "التحديث مطلوب"
+  },
   "updater": {
     "downloadedOnly": "{{downloaded}} ميغابايت",
     "downloadProgress": "{{pct}}% · {{downloaded}}/{{total}} ميغابايت{{eta}}",

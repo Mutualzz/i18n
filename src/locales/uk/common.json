@@ -443,6 +443,12 @@
     "quit": "Вийти"
   },
   "undo": "Скасувати",
+  "updateRequired": {
+    "body": "Ця версія Mutualzz застаріла. Оновіть її, щоб продовжити.",
+    "bodyWeb": "Ця версія Mutualzz застаріла. Перезавантажте сторінку, щоб отримати найновішу.",
+    "notFound": "Ця версія Mutualzz застаріла, але оновлення не знайдено. Перевірте з'єднання та спробуйте ще раз.",
+    "title": "Потрібне оновлення"
+  },
   "updater": {
     "downloadedOnly": "{{downloaded}} MB",
     "downloadProgress": "{{pct}}% · {{downloaded}}/{{total}} MB{{eta}}",

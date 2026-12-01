@@ -431,6 +431,12 @@
     "quit": "Çık"
   },
   "undo": "Geri al",
+  "updateRequired": {
+    "body": "Mutualzz'ın bu sürümü çok eski. Kullanmaya devam etmek için güncelle.",
+    "bodyWeb": "Mutualzz'ın bu sürümü çok eski. En yenisini almak için yeniden yükle.",
+    "notFound": "Mutualzz'ın bu sürümü çok eski ancak güncelleme bulunamadı. Bağlantını kontrol edip tekrar dene.",
+    "title": "Güncelleme Gerekli"
+  },
   "updater": {
     "downloadedOnly": "{{downloaded}} MB",
     "downloadProgress": "{{pct}}% · {{downloaded}}/{{total}} MB{{eta}}",

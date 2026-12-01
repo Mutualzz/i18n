@@ -443,6 +443,12 @@
     "quit": "Выйти"
   },
   "undo": "Отменить",
+  "updateRequired": {
+    "body": "Эта версия Mutualzz устарела. Обновите её, чтобы продолжить.",
+    "bodyWeb": "Эта версия Mutualzz устарела. Перезагрузите страницу, чтобы получить последнюю.",
+    "notFound": "Эта версия Mutualzz устарела, но обновление не найдено. Проверьте подключение и попробуйте снова.",
+    "title": "Требуется обновление"
+  },
   "updater": {
     "downloadedOnly": "{{downloaded}} MB",
     "downloadProgress": "{{pct}}% · {{downloaded}}/{{total}} MB{{eta}}",

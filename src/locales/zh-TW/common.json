@@ -431,6 +431,12 @@
     "quit": "結束"
   },
   "undo": "復原",
+  "updateRequired": {
+    "body": "此版本的 Mutualzz 過舊。請更新後繼續使用。",
+    "bodyWeb": "此版本的 Mutualzz 過舊。請重新載入以取得最新版本。",
+    "notFound": "此版本的 Mutualzz 過舊，但找不到更新。請檢查網路連線後再試一次。",
+    "title": "需要更新"
+  },
   "updater": {
     "downloadedOnly": "{{downloaded}} MB",
     "downloadProgress": "{{pct}}% · {{downloaded}}/{{total}} MB{{eta}}",

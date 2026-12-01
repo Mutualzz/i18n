@@ -443,6 +443,12 @@
     "quit": "Zakończ"
   },
   "undo": "Cofnij",
+  "updateRequired": {
+    "body": "Ta wersja Mutualzz jest zbyt stara. Zaktualizuj ją, aby dalej z niej korzystać.",
+    "bodyWeb": "Ta wersja Mutualzz jest zbyt stara. Odśwież stronę, aby pobrać najnowszą.",
+    "notFound": "Ta wersja Mutualzz jest zbyt stara, ale nie znaleziono aktualizacji. Sprawdź połączenie i spróbuj ponownie.",
+    "title": "Wymagana aktualizacja"
+  },
   "updater": {
     "downloadedOnly": "{{downloaded}} MB",
     "downloadProgress": "{{pct}}% · {{downloaded}}/{{total}} MB{{eta}}",

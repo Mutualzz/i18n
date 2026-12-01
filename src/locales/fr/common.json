@@ -432,6 +432,12 @@
     "quit": "Quitter"
   },
   "undo": "Annuler",
+  "updateRequired": {
+    "body": "Cette version de Mutualzz est trop ancienne. Mets-la à jour pour continuer à l'utiliser.",
+    "bodyWeb": "Cette version de Mutualzz est trop ancienne. Recharge la page pour obtenir la dernière.",
+    "notFound": "Cette version de Mutualzz est trop ancienne, mais aucune mise à jour n'a été trouvée. Vérifie ta connexion et réessaie.",
+    "title": "Mise à jour requise"
+  },
   "updater": {
     "downloadedOnly": "{{downloaded}} Mo",
     "downloadProgress": "{{pct}}% · {{downloaded}}/{{total}} Mo{{eta}}",

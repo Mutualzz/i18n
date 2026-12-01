@@ -431,6 +431,12 @@
     "quit": "Afsluiten"
   },
   "undo": "Ongedaan maken",
+  "updateRequired": {
+    "body": "Deze versie van Mutualzz is te oud. Werk bij om Mutualzz te blijven gebruiken.",
+    "bodyWeb": "Deze versie van Mutualzz is te oud. Herlaad om de nieuwste te krijgen.",
+    "notFound": "Deze versie van Mutualzz is te oud, maar er is geen update gevonden. Controleer je verbinding en probeer het opnieuw.",
+    "title": "Update vereist"
+  },
   "updater": {
     "downloadedOnly": "{{downloaded}} MB",
     "downloadProgress": "{{pct}}% · {{downloaded}}/{{total}} MB{{eta}}",

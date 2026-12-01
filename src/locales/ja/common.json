@@ -431,6 +431,12 @@
     "quit": "終了"
   },
   "undo": "元に戻す",
+  "updateRequired": {
+    "body": "このバージョンの Mutualzz は古すぎます。引き続き使うにはアップデートしてください。",
+    "bodyWeb": "このバージョンの Mutualzz は古すぎます。再読み込みして最新版を取得してください。",
+    "notFound": "このバージョンの Mutualzz は古すぎますが、アップデートが見つかりませんでした。接続を確認してもう一度お試しください。",
+    "title": "アップデートが必要です"
+  },
   "updater": {
     "downloadedOnly": "{{downloaded}} MB",
     "downloadProgress": "{{pct}}% · {{downloaded}}/{{total}} MB{{eta}}",

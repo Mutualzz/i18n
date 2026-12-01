@@ -432,6 +432,12 @@
     "quit": "Sair"
   },
   "undo": "Desfazer",
+  "updateRequired": {
+    "body": "Esta versão do Mutualzz é muito antiga. Atualize para continuar usando.",
+    "bodyWeb": "Esta versão do Mutualzz é muito antiga. Recarregue para obter a mais recente.",
+    "notFound": "Esta versão do Mutualzz é muito antiga, mas nenhuma atualização foi encontrada. Verifique sua conexão e tente novamente.",
+    "title": "Atualização necessária"
+  },
   "updater": {
     "downloadedOnly": "{{downloaded}} MB",
     "downloadProgress": "{{pct}}% · {{downloaded}}/{{total}} MB{{eta}}",

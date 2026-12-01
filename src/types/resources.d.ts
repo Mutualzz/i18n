@@ -1328,6 +1328,12 @@ export default interface Resources {
       "quit": "Quit"
     },
     "undo": "Undo",
+    "updateRequired": {
+      "body": "This version of Mutualzz is too old. Update to keep using it.",
+      "bodyWeb": "This version of Mutualzz is too old. Reload to get the latest one.",
+      "notFound": "This version of Mutualzz is too old, but no update was found. Check your connection and try again.",
+      "title": "Update Required"
+    },
     "updater": {
       "downloadProgress": "{{pct}}% · {{downloaded}}/{{total}} MB{{eta}}",
       "downloadedOnly": "{{downloaded}} MB",
