@@ -1,5 +1,8 @@
 {
   "activity": {
+    "anyActor": "أي عضو في الفريق",
+    "anyCategory": "أي إجراء",
+    "contentCategory": "المحتوى",
     "empty": "لا إجراءات موظفين بعد",
     "removedUser": "مستخدم مُزال",
     "removedUserNamed": "@{{name}} (مُزال)"
@@ -22,25 +25,34 @@
     "viewAccount": "عرض الحساب",
     "viewUser": "عرض المستخدم"
   },
+  "applications": {
+    "empty": "لم يتم العثور على طلبات"
+  },
   "auditActions": {
     "addedNote": "أضاف ملاحظة موظفين",
+    "changedSpaceVanity": "غيّر الرابط المخصص لمساحة",
     "disabledAccount": "عطّل هذا الحساب",
     "enabledAccount": "فعّل هذا الحساب",
     "forcedLogout": "فرض تسجيل خروج لهذا الحساب",
     "global": {
       "addedNote": "{{actor}} أضاف ملاحظة موظفين على {{target}}",
+      "changedSpaceVanity": "غيّر {{actor}} الرابط المخصص لمساحة",
       "deletedChangelog": "{{actor}} حذف سجل التغيير",
       "disabled": "{{actor}} عطّل {{target}}",
       "enabled": "{{actor}} فعّل {{target}}",
       "forcedLogout": "{{actor}} فرض تسجيل خروج لـ {{target}}",
       "grantedFlag": "{{actor}} منح علامة {{flag}} لـ {{target}}",
+      "grantedSpaceFlag": "منح {{actor}} علامة {{flag}} لمساحة",
       "hardDeleted": "{{actor}} حذف {{target}} نهائيًا",
       "liftedRestriction": "{{actor}} رفع التقييد عن {{target}}",
+      "liftedSpaceLockdown": "رفع {{actor}} إغلاق مساحة",
       "lockedDownSpace": "{{actor}} أغلق مساحة مؤقتًا",
       "publishedChangelog": "{{actor}} نشر سجل التغيير",
+      "rejectedApplication": "رفض {{actor}} طلب شراكة",
       "restricted": "{{actor}} قيّد {{target}}",
       "revokedFlag": "{{actor}} سحب علامة {{flag}} من {{target}}",
       "revokedSession": "{{actor}} ألغى جلسة لـ {{target}}",
+      "revokedSpaceFlag": "سحب {{actor}} علامة {{flag}} من مساحة",
       "shutDownSpace": "{{actor}} أغلق مساحة مُبلَغًا عنها",
       "softDeleted": "{{actor}} حذف {{target}} حذفًا ناعمًا",
       "tookDownContent": "{{actor}} أزال {{type}} مُبلَغًا عنه",
@@ -48,12 +60,16 @@
       "warned": "{{actor}} حذّر {{target}}"
     },
     "grantedFlag": "منح علامة {{flag}}",
+    "grantedSpaceFlag": "منح علامة {{flag}} لمساحة",
     "hardDeletedAccount": "حذف هذا الحساب نهائيًا",
     "liftedRestriction": "رفع التقييد عن هذا المستخدم",
+    "liftedSpaceLockdown": "رفع إغلاق مساحة",
     "lockedDownSpace": "أغلق مساحة مؤقتًا",
+    "rejectedApplication": "رفض طلب شراكة",
     "restrictedUser": "قيّد هذا المستخدم",
     "revokedFlag": "سحب علامة {{flag}}",
     "revokedSession": "ألغى جلسة",
+    "revokedSpaceFlag": "سحب علامة {{flag}} من مساحة",
     "shutDownSpace": "أغلق مساحة مُبلَغًا عنها",
     "softDeletedAccount": "حذف هذا الحساب حذفًا ناعمًا",
     "tookDownContent": "أزال {{type}} مُبلَغًا عنه",
@@ -65,7 +81,7 @@
     "bodyPlaceholder": "وصف التغييرات…",
     "delete": "يمسح",
     "deleted": "تم حذف سجل التغيير",
-    "description": "انشر النوافذ المنبثقة الجديدة للمستخدمين الذين يقومون بالتحديث إلى إصدار التطبيق المستهدف.",
+    "description": "انشر النوافذ المنبثقة الجديدة للمستخدمين الذين يقومون بالتحديث إلى إصدار التطبيق المستهدف",
     "desktop": "سطح المكتب {{version}}",
     "desktopVersion": "نسخة سطح المكتب",
     "developerRequired": "يمكن للمطورين فقط إدارة سجلات التغيير",
@@ -93,24 +109,35 @@
     "anyFlag": "أي علامة",
     "exactIdLookup": "بحث بالمعرّف الدقيق",
     "findUser": "البحث عن مستخدم",
-    "findUserDescription": "ابحث باسم المستخدم أو صفِّ حسب العلامة لعرض حساب وإجراءات الموظفين المتاحة.",
+    "findUserDescription": "ابحث باسم المستخدم أو صفِّ حسب العلامة لعرض حساب وإجراءات الموظفين المتاحة",
     "goToUserId": "الانتقال إلى معرّف المستخدم {{id}}",
-    "loading": "جارٍ التحميل...",
+    "loading": "جارٍ التحميل…",
     "loadMore": "تحميل المزيد",
     "noUsers": "لم يُعثر على مستخدمين",
-    "searching": "جارٍ البحث...",
+    "searching": "جارٍ البحث…",
     "searchPlaceholder": "ابحث باسم المستخدم أو الصق معرّف مستخدم"
   },
   "nav": {
     "activity": "النشاط",
     "appeals": "الاستئنافات",
+    "applications": "الطلبات",
     "changelogs": "سجلات التغيير",
+    "groups": {
+      "logs": "السجلات",
+      "queues": "قوائم الانتظار",
+      "tools": "الأدوات"
+    },
+    "lookup": "بحث",
+    "playground": "ساحة تجارب الواجهة",
     "reports": "البلاغات",
-    "support": "الدعم"
+    "spaces": "المساحات",
+    "support": "الدعم",
+    "users": "المستخدمون"
   },
   "pages": {
     "activity": "نشاط الموظفين",
     "changelogs": "سجلات التغيير",
+    "playground": "ساحة تجارب الواجهة",
     "reportDetails": "تفاصيل البلاغ"
   },
   "report": {
@@ -125,7 +152,7 @@
     "backToReports": "العودة إلى البلاغات",
     "content": {
       "dmContext": "سياق الرسالة المباشرة",
-      "dmContextHint": "تُعرض رسائل محيطة محدودة للخصوصية.",
+      "dmContextHint": "تُعرض رسائل محيطة محدودة للخصوصية",
       "membersOwnedBy_zero": "عضو {{count}} · يملكها {{owner}}",
       "membersOwnedBy_one": "عضو {{count}} · يملكها {{owner}}",
       "membersOwnedBy_two": "عضو {{count}} · يملكها {{owner}}",
@@ -149,6 +176,7 @@
     "loadingReport": "جارٍ تحميل البلاغ…",
     "markActioned": "تعليم كاتُّخذ إجراء",
     "markReviewed": "تعليم كمراجَع",
+    "openSpacePanel": "فتح لوحة المساحة",
     "openUserPanel": "فتح لوحة مستخدم الموظفين",
     "reportedBy": "أبلغ عنه {{name}}",
     "reportedContent": "المحتوى المُبلَغ عنه",
@@ -184,6 +212,43 @@
     "notes": "ملاحظات الموظفين",
     "sessions": "الجلسات النشطة"
   },
+  "space": {
+    "actions": {
+      "changeVanity": "تغيير الرابط المخصص",
+      "liftLockdown": "رفع الإغلاق"
+    },
+    "info": {
+      "description": "الوصف",
+      "details": "تفاصيل المساحة",
+      "lockedDown": "مغلقة",
+      "members": "الأعضاء",
+      "none": "لا يوجد",
+      "owner": "المالك",
+      "spaceId": "معرّف المساحة",
+      "vanityInactive": "{{url}} (غير نشط)"
+    },
+    "modals": {
+      "confirmName": "اكتب {{name}} للتأكيد",
+      "deleteBody": "سيؤدي هذا إلى حذف {{name}} نهائيًا مع جميع قنواتها ورسائلها وأعضائها. لا يمكن التراجع عن ذلك.",
+      "liftBody": "سيؤدي هذا إلى رفع إغلاق {{name}} واستعادة الوصول.",
+      "lockdownBody": "سيؤدي هذا إلى إغلاق {{name}} حتى يُرفع الإغلاق. يتلقى المالك بريدًا إلكترونيًا بالسبب ورابطًا للاستئناف.",
+      "reasonPlaceholder": "اشرح سبب اتخاذ هذا الإجراء",
+      "vanityBody": "عيّن الرابط المخصص لـ {{name}} أو أزله. لا يعمل الرابط إلا ما دامت المساحة رسمية أو شريكة."
+    },
+    "notFound": "لم يتم العثور على المساحة",
+    "toasts": {
+      "deleted": "تم إغلاق المساحة نهائيًا",
+      "lockdownLifted": "تم رفع الإغلاق"
+    }
+  },
+  "spaces": {
+    "description": "ابحث عن مساحة وأدر علاماتها",
+    "empty": "لم يتم العثور على مساحات",
+    "loadError": "تعذّر تحميل المساحات",
+    "ownedBy": "المالك: {{name}}",
+    "searchPlaceholder": "ابحث بالاسم أو الرمز المخصص أو معرّف المساحة",
+    "updateError": "تعذّر تحديث المساحة"
+  },
   "support": {
     "anyStatus": "أي حالة",
     "close": "إغلاق",
@@ -216,6 +281,7 @@
         "forceLogout": "فشل فرض تسجيل خروج المستخدم",
         "liftRestriction": "فشل رفع التقييد",
         "restrictUser": "فشل تقييد المستخدم",
+        "setPassword": "فشل تعيين كلمة المرور",
         "updateUser": "فشل تحديث المستخدم",
         "warnUser": "فشل تحذير المستخدم"
       },
@@ -224,6 +290,7 @@
       "hardDeleteAccount": "حذف نهائي للحساب",
       "liftRestriction": "رفع التقييد",
       "restrictUser": "تقييد المستخدم",
+      "setPassword": "تعيين كلمة المرور",
       "softDeleteAccount": "حذف ناعم للحساب",
       "softDeletedBanner": "هذا الحساب محذوف حذفًا ناعمًا. لا يمكن للمستخدم تسجيل الدخول، لكن بياناته محفوظة.",
       "warnUser": "تحذير المستخدم"
@@ -243,6 +310,8 @@
       "displayName": "الاسم المعروض",
       "email": "البريد الإلكتروني",
       "emailVerified": "البريد مُوثَّق",
+      "lastSeen": "آخر ظهور",
+      "never": "أبدًا",
       "no": "لا",
       "noDisplayName": "لم يُعيَّن اسم معروض",
       "restrictedUntil": "مقيّد حتى",
@@ -281,7 +350,7 @@
       "reasonOptional": "السبب (اختياري)",
       "reasonRequired": "السبب (مطلوب)",
       "restrict": {
-        "body": "لا يمكن للمستخدمين المقيّدين إرسال رسائل أو إنشاء منشورات حتى ينتهي التقييد.",
+        "body": "لا يمكن للمستخدمين المقيّدين إرسال رسائل أو إنشاء منشورات حتى ينتهي التقييد",
         "duration": "المدة",
         "durations": {
           "1d": "يوم واحد",
@@ -295,6 +364,14 @@
         "submit": "تقييد",
         "title": "تقييد المستخدم"
       },
+      "setPassword": {
+        "body": "عيّن كلمة مرور جديدة لـ @{{username}}. سيتم تسجيل خروجه من كل مكان ويجب أن يسجّل الدخول بكلمة المرور الجديدة.",
+        "confirmPassword": "تأكيد كلمة المرور الجديدة",
+        "newPassword": "كلمة المرور الجديدة",
+        "submit": "تعيين كلمة المرور",
+        "success": "تم تحديث كلمة المرور لـ @{{username}}",
+        "title": "تعيين كلمة المرور"
+      },
       "warn": {
         "body": "يرسل هذا بريد تحذير إلى @{{username}} ويسجّله في سجل التدقيق. لا يغيّر حالة الحساب.",
         "placeholder": "اشرح سبب التحذير",
@@ -306,7 +383,7 @@
     },
     "notes": {
       "add": "إضافة ملاحظة",
-      "adding": "جارٍ الإضافة...",
+      "adding": "جارٍ الإضافة…",
       "empty": "لا ملاحظات موظفين بعد",
       "errorAdd": "فشل إضافة الملاحظة",
       "placeholder": "اترك ملاحظة لموظفين آخرين — غير مرئية للمستخدم"
@@ -319,5 +396,5 @@
       "revoke": "إلغاء"
     }
   },
-  "working": "جارٍ العمل..."
+  "working": "جارٍ العمل…"
 }

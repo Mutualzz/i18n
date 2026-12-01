@@ -42,8 +42,33 @@
     "showLess": "Показать меньше"
   },
   "add": "Добавить",
+  "announce": {
+    "deafened": "Звук отключён",
+    "muted": "Микрофон выключен",
+    "noUnread": "Нет непрочитанных каналов",
+    "undeafened": "Звук включён",
+    "unmuted": "Микрофон включён"
+  },
   "apply": "Применить",
   "back": "Назад",
+  "badges": {
+    "Artist": "Художник",
+    "BugHunter": "Охотник за багами",
+    "CommunityHelper": "Помощник сообщества",
+    "Creator": "Автор",
+    "Developer": "Разработчик",
+    "EarlySupporter": "Ранний сторонник",
+    "Employee": "Сотрудник Mutualzz",
+    "Founder": "Основатель",
+    "Staff": "Команда Mutualzz",
+    "Tester": "Тестировщик",
+    "label": "Значки",
+    "more_one": "Ещё {{count}} значок",
+    "more_few": "Ещё {{count}} значка",
+    "more_many": "Ещё {{count}} значков",
+    "more_other": "Ещё {{count}} значка",
+    "showLess": "Показать меньше значков"
+  },
   "calendar": {
     "lastDay": "[Вчера в] H:mm",
     "lastWeek": "[В прошлый] dddd [в] H:mm",
@@ -63,8 +88,8 @@
   "crash": {
     "bodyDesktop": "В Mutualzz произошла непредвиденная ошибка. Перезагрузите приложение и попробуйте снова.",
     "bodyMobile": "В Mutualzz произошла непредвиденная ошибка. Полностью закройте приложение и откройте снова.",
-    "hintAndroid": "Откройте список недавних приложений и смахните Mutualzz, пока оно не закроется.",
-    "hintIos": "Проведите вверх от нижнего края экрана, чтобы открыть переключатель приложений, затем смахните Mutualzz.",
+    "hintAndroid": "Откройте список недавних приложений и смахните Mutualzz, пока оно не закроется",
+    "hintIos": "Проведите вверх от нижнего края экрана, чтобы открыть переключатель приложений, затем смахните Mutualzz",
     "orPressShortcut": "Или нажмите {{shortcut}}",
     "title": "Что-то пошло не так"
   },
@@ -79,12 +104,27 @@
     "heading": "Свой статус",
     "label": "Статус",
     "pickEmoji": "Выбрать эмодзи",
-    "placeholder": "Введите статус...",
+    "placeholder": "Введите статус…",
     "removeEmoji": "Убрать эмодзи",
-    "setPlaceholder": "Установить статус...",
-    "setShort": "Установить статус...",
+    "setPlaceholder": "Установить статус…",
+    "setShort": "Установить статус…",
+    "syncLyrics": "Показывать текст песни в статусе во время прослушивания",
     "title": "Установить статус",
     "whatsOnYourMind": "О чём вы думаете?"
+  },
+  "datePicker": {
+    "chooseDate": "Выбрать дату",
+    "chooseTime": "Выбрать время",
+    "dayPeriod": "AM/PM",
+    "done": "Готово",
+    "hours": "Часы",
+    "minutes": "Минуты",
+    "nextMonth": "Следующий месяц",
+    "nextYear": "Следующий год",
+    "nextYears": "Следующие годы",
+    "previousMonth": "Предыдущий месяц",
+    "previousYear": "Предыдущий год",
+    "previousYears": "Предыдущие годы"
   },
   "decline": "Отклонить",
   "delete": "Удалить",
@@ -118,6 +158,7 @@
   "errors": {
     "requestFailed": "Запрос не выполнен",
     "requestFailedWithStatus": "Запрос не выполнен ({{status}})",
+    "sessionExpired": "Сеанс истёк. Войдите снова.",
     "unknown": "Неизвестная ошибка"
   },
   "externalLink": {
@@ -134,7 +175,7 @@
   "finish": "Готово",
   "gotIt": "Понятно",
   "language": {
-    "description": "Выберите язык интерфейса Mutualzz.",
+    "description": "Выберите язык интерфейса Mutualzz",
     "systemDefault": "Язык устройства",
     "title": "Язык"
   },
@@ -181,24 +222,105 @@
   },
   "notifications": {
     "acceptedFriend": "{{name}} принял(а) ваш запрос в друзья",
+    "bookmarkCount": "Закладки: {{count}} / {{max}}",
+    "bookmarks": "Закладки",
+    "clearAllMentions": "Очистить все упоминания",
+    "directMessage": "Личное сообщение",
+    "dismiss": "Скрыть",
+    "earlier": "Ранее",
+    "emptyBookmarksDescription": "Нажмите правой кнопкой на сообщение и выберите <bold>В закладки</bold>. Ваши закладки видны только вам.",
+    "emptyBookmarksTitle": "Сохраняйте сообщения на потом",
+    "emptyForYouDescription": "Здесь появятся заявки в друзья, напоминания и новости об отложенных сообщениях",
+    "emptyForYouTitle": "Для вас ничего нового",
+    "emptyMentionsDescription": "Когда кто-то упомянет вас или одну из ваших ролей, это появится здесь",
+    "emptyMentionsTitle": "Нет новых упоминаний",
+    "emptyRemindersDescription": "Нажмите правой кнопкой на сообщение и выберите <bold>Напомнить</bold>. Мы вернём его сюда, когда придёт время.",
+    "emptyRemindersTitle": "Вернитесь к этому позже",
+    "emptyScheduledDescription": "Напишите сообщение, нажмите <bold>+</bold> и выберите <bold>Отложить сообщение</bold>, чтобы указать время отправки",
+    "emptyScheduledTitle": "Отправьте в нужный момент",
+    "emptyUnreadsDescription": "Здесь появятся новые сообщения из личных и групповых чатов",
+    "emptyUnreadsTitle": "Вы всё прочитали!",
+    "filterEveryone": "Включать упоминания @everyone",
+    "filterRoles": "Включать упоминания ролей",
+    "filterThisSpace": "Только из {{space}}",
+    "filterTitle": "Фильтр",
+    "forYou": "Для вас",
+    "friendRequests": "Заявки в друзья",
     "groupDmChannel": "Групповой ЛС",
+    "inbox": "Входящие",
+    "loadBookmarksFailed": "Не удалось загрузить закладки",
+    "loadMore": "Загрузить ещё",
+    "loadRemindersFailed": "Не удалось загрузить напоминания",
+    "loading": "Загрузка…",
     "markAllAsRead": "Отметить всё прочитанным",
+    "markReminderDone": "Отметить как выполненное",
     "mentions": "Упоминания",
     "messagePlaceholder": "Сообщение",
     "messagesChannel": "Сообщения",
+    "noBookmarks": "Закладок пока нет. Наведите на сообщение и нажмите значок закладки, чтобы сохранить его здесь.",
     "noMentions": "Нет новых упоминаний",
     "noMessagesYet": "Пока нет сообщений",
     "noUnreads": "Нет непрочитанных сообщений",
     "recentlyAccepted": "Недавно принятые",
+    "reminderAt": "Напомним {{time}}",
+    "reminderCount": "Напоминания: {{count}} / {{max}}",
+    "reminderDue": "Напоминание: пора вернуться к сообщению. Откройте входящие, чтобы его увидеть.",
+    "reminderDueNow": "Пора",
+    "reminderEntry": "Напоминание: пора вернуться к сообщению в {{location}}",
+    "reminders": "Напоминания",
+    "removeBookmark": "Удалить из закладок",
+    "removeMention": "Убрать из упоминаний",
     "reply": "Ответить",
     "requests": "Запросы",
+    "scheduled": "Отложенные",
+    "scheduledFailed": "Не удалось отправить отложенное сообщение: {{reason}}",
+    "scheduledFailedEntry": "Не удалось отправить ваше отложенное сообщение в {{location}}: {{reason}}",
+    "scheduledSentEntry": "Ваше отложенное сообщение в {{location}} отправлено",
     "send": "Отправить",
     "sentAttachment": "Отправлено вложение",
+    "spaceFlagGranted": "Команда Mutualzz выдала пространству {{space}} флаг {{flag}}",
+    "spaceFlagRevoked": "Команда Mutualzz сняла с пространства {{space}} флаг {{flag}}",
+    "spacePartnerRejected": "Ваша партнёрская заявка для {{space}} отклонена",
+    "spaceVanityChanged": "Команда Mutualzz изменила персональный URL пространства {{space}} на /invite/{{code}}",
+    "spaceVanityRemoved": "Команда Mutualzz удалила персональный URL пространства {{space}}",
+    "today": "Сегодня",
+    "unreadMentions_one": "{{count}} непрочитанное упоминание",
+    "unreadMentions_few": "{{count}} непрочитанных упоминания",
+    "unreadMentions_many": "{{count}} непрочитанных упоминаний",
+    "unreadMentions_other": "{{count}} непрочитанного упоминания",
     "unreads": "Непрочитанные",
     "youWereMentioned": "Вас упомянули"
   },
   "open": "Открыть",
   "proceed": "Продолжить",
+  "quickSwitcher": {
+    "empty": "Ничего не найдено",
+    "findOrStart": "Найти или начать беседу",
+    "groupDm": "Групповой ЛС",
+    "hints": {
+      "channels": "Каналы",
+      "navigate": "Навигация",
+      "open": "Открыть",
+      "people": "Люди"
+    },
+    "label": "Поиск людей, каналов и личных сообщений",
+    "mutualSpaces_one": "{{count}} общее пространство",
+    "mutualSpaces_few": "{{count}} общих пространства",
+    "mutualSpaces_many": "{{count}} общих пространств",
+    "mutualSpaces_other": "{{count}} общих пространств",
+    "placeholder": "Куда хотите перейти?",
+    "relations": {
+      "friend": "Друг",
+      "pending": "Запрос ожидает"
+    },
+    "sections": {
+      "friends": "Друзья",
+      "recent": "Недавние беседы",
+      "results": "Результаты",
+      "unread": "Непрочитанные каналы"
+    },
+    "unknown": "Неизвестно"
+  },
   "redo": "Повторить",
   "reload": "Перезагрузить приложение",
   "remove": "Убрать",
@@ -217,7 +339,7 @@
       "spam": "Спам"
     },
     "submit": "Отправить жалобу",
-    "submitting": "Отправка...",
+    "submitting": "Отправка…",
     "success": "Жалоба отправлена. Спасибо, что помогаете поддерживать безопасность.",
     "title": "Пожаловаться на {{label}}"
   },
@@ -230,7 +352,7 @@
     "placeholder": "Выберите вариант"
   },
   "seo": {
-    "defaultDescription": "Общайтесь с людьми, которые разделяют ваши интересы. Сейчас активно разрабатывается",
+    "defaultDescription": "Общайтесь с людьми, которые разделяют ваши интересы. Сейчас активно разрабатывается.",
     "defaultTitle": "Mutualzz (ранний доступ)"
   },
   "status": {
@@ -254,8 +376,8 @@
       "feature": "Предложение функции",
       "other": "Другое"
     },
-    "contactEmailGuest": "Напишите нам на {{email}}.",
-    "contactEmailLoggedIn": "Напишите на {{email}} или откройте обращение на этой странице.",
+    "contactEmailGuest": "Напишите нам на {{email}}",
+    "contactEmailLoggedIn": "Напишите на {{email}} или откройте обращение на этой странице",
     "contactSupport": "Связаться с поддержкой",
     "contactUs": "Связаться с нами",
     "createFailed": "Не удалось создать обращение",
@@ -271,7 +393,7 @@
         "q": "Как заблокировать кого-то?"
       },
       "delete": {
-        "a": "Перейдите в Настройки → Мой аккаунт → Удалить аккаунт.",
+        "a": "Перейдите в Настройки → Мой аккаунт → Удалить аккаунт",
         "q": "Как удалить аккаунт?"
       },
       "report": {
@@ -279,11 +401,11 @@
         "q": "Как пожаловаться на пользователя или контент?"
       }
     },
-    "loading": "Загрузка...",
-    "loadingTickets": "Загрузка обращений...",
+    "loading": "Загрузка…",
+    "loadingTickets": "Загрузка обращений…",
     "loadMore": "Загрузить ещё",
     "loginToContact": "Войдите, чтобы связаться с поддержкой",
-    "mobileIntro": "Справка на mutualzz.com/support или напишите нам ниже.",
+    "mobileIntro": "Справка на mutualzz.com/support или напишите нам ниже",
     "myTickets": "Мои обращения",
     "newTicket": "Новое обращение",
     "noTickets": "Пока нет обращений",
@@ -312,10 +434,13 @@
     "subjectPlaceholder": "Тема",
     "submitTicket": "Отправить обращение",
     "termsOfService": "Условия использования",
-    "ticketClosed": "Это обращение закрыто.",
+    "ticketClosed": "Это обращение закрыто",
     "ticketClosedHint": "Это обращение закрыто. Откройте новое, если помощь всё ещё нужна.",
     "updatedAt": "обновлено {{date}}",
     "writeReply": "Написать ответ"
+  },
+  "tray": {
+    "quit": "Выйти"
   },
   "undo": "Отменить",
   "updater": {

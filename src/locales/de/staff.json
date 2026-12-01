@@ -1,5 +1,8 @@
 {
   "activity": {
+    "anyActor": "Alle Teammitglieder",
+    "anyCategory": "Alle Aktionen",
+    "contentCategory": "Inhalte",
     "empty": "Noch keine Staff-Aktionen",
     "removedUser": "ein entfernter Benutzer",
     "removedUserNamed": "@{{name}} (entfernt)"
@@ -22,25 +25,34 @@
     "viewAccount": "Konto anzeigen",
     "viewUser": "Benutzer anzeigen"
   },
+  "applications": {
+    "empty": "Keine Bewerbungen gefunden"
+  },
   "auditActions": {
     "addedNote": "hat eine Staff-Notiz hinzugefügt",
+    "changedSpaceVanity": "hat die eigene URL eines Space geändert",
     "disabledAccount": "hat dieses Konto deaktiviert",
     "enabledAccount": "hat dieses Konto aktiviert",
     "forcedLogout": "hat eine Abmeldung für dieses Konto erzwungen",
     "global": {
       "addedNote": "{{actor}} hat eine Staff-Notiz zu {{target}} hinzugefügt",
+      "changedSpaceVanity": "{{actor}} hat die eigene URL eines Space geändert",
       "deletedChangelog": "{{actor}} hat ein Änderungsprotokoll gelöscht",
       "disabled": "{{actor}} hat {{target}} deaktiviert",
       "enabled": "{{actor}} hat {{target}} aktiviert",
       "forcedLogout": "{{actor}} hat eine Abmeldung für {{target}} erzwungen",
       "grantedFlag": "{{actor}} hat {{target}} das Flag {{flag}} vergeben",
+      "grantedSpaceFlag": "{{actor}} hat einem Space das Flag {{flag}} verliehen",
       "hardDeleted": "{{actor}} hat {{target}} endgültig gelöscht",
       "liftedRestriction": "{{actor}} hat die Einschränkung von {{target}} aufgehoben",
+      "liftedSpaceLockdown": "{{actor}} hat die Sperrung eines Space aufgehoben",
       "lockedDownSpace": "{{actor}} hat einen Space gesperrt",
       "publishedChangelog": "{{actor}} hat ein Änderungsprotokoll veröffentlicht",
+      "rejectedApplication": "{{actor}} hat eine Partnerbewerbung abgelehnt",
       "restricted": "{{actor}} hat {{target}} eingeschränkt",
       "revokedFlag": "{{actor}} hat {{target}} das Flag {{flag}} entzogen",
       "revokedSession": "{{actor}} hat eine Sitzung von {{target}} widerrufen",
+      "revokedSpaceFlag": "{{actor}} hat einem Space das Flag {{flag}} entzogen",
       "shutDownSpace": "{{actor}} hat einen gemeldeten Space geschlossen",
       "softDeleted": "{{actor}} hat {{target}} soft gelöscht",
       "tookDownContent": "{{actor}} hat einen gemeldeten {{type}} entfernt",
@@ -48,12 +60,16 @@
       "warned": "{{actor}} hat {{target}} verwarnt"
     },
     "grantedFlag": "hat das Flag {{flag}} vergeben",
+    "grantedSpaceFlag": "hat einem Space das Flag {{flag}} verliehen",
     "hardDeletedAccount": "hat dieses Konto endgültig gelöscht",
     "liftedRestriction": "hat die Einschränkung dieses Benutzers aufgehoben",
+    "liftedSpaceLockdown": "hat die Sperrung eines Space aufgehoben",
     "lockedDownSpace": "hat einen Space gesperrt",
+    "rejectedApplication": "hat eine Partnerbewerbung abgelehnt",
     "restrictedUser": "hat diesen Benutzer eingeschränkt",
     "revokedFlag": "hat das Flag {{flag}} entzogen",
     "revokedSession": "hat eine Sitzung widerrufen",
+    "revokedSpaceFlag": "hat einem Space das Flag {{flag}} entzogen",
     "shutDownSpace": "hat einen gemeldeten Space geschlossen",
     "softDeletedAccount": "hat dieses Konto soft gelöscht",
     "tookDownContent": "hat einen gemeldeten {{type}} entfernt",
@@ -65,7 +81,7 @@
     "bodyPlaceholder": "Beschreibe die Änderungen…",
     "delete": "Löschen",
     "deleted": "Änderungsprotokoll gelöscht",
-    "description": "Veröffentliche „Was ist neu“-Popups für Nutzer, die auf eine bestimmte App-Version aktualisieren.",
+    "description": "Veröffentliche „Was ist neu“-Popups für Nutzer, die auf eine bestimmte App-Version aktualisieren",
     "desktop": "Desktop {{version}}",
     "desktopVersion": "Desktop-Version",
     "developerRequired": "Nur Entwickler können Änderungsprotokolle verwalten",
@@ -93,24 +109,35 @@
     "anyFlag": "Beliebiges Flag",
     "exactIdLookup": "Exakte ID-Suche",
     "findUser": "Benutzer finden",
-    "findUserDescription": "Suche nach Benutzername oder filtere nach Flag, um ein Konto und die verfügbaren Staff-Aktionen anzuzeigen.",
+    "findUserDescription": "Suche nach Benutzername oder filtere nach Flag, um ein Konto und die verfügbaren Staff-Aktionen anzuzeigen",
     "goToUserId": "Zur Benutzer-ID {{id}}",
-    "loading": "Wird geladen...",
+    "loading": "Wird geladen…",
     "loadMore": "Mehr laden",
     "noUsers": "Keine Benutzer gefunden",
-    "searching": "Suche...",
+    "searching": "Suche…",
     "searchPlaceholder": "Nach Benutzername suchen oder eine Benutzer-ID einfügen"
   },
   "nav": {
     "activity": "Aktivität",
     "appeals": "Einsprüche",
+    "applications": "Bewerbungen",
     "changelogs": "Änderungsprotokolle",
+    "groups": {
+      "logs": "Protokolle",
+      "queues": "Warteschlangen",
+      "tools": "Werkzeuge"
+    },
+    "lookup": "Suche",
+    "playground": "UI-Playground",
     "reports": "Meldungen",
-    "support": "Support"
+    "spaces": "Spaces",
+    "support": "Support",
+    "users": "Benutzer"
   },
   "pages": {
     "activity": "Staff-Aktivität",
     "changelogs": "Änderungsprotokolle",
+    "playground": "UI-Playground",
     "reportDetails": "Meldungsdetails"
   },
   "report": {
@@ -125,7 +152,7 @@
     "backToReports": "Zurück zu Meldungen",
     "content": {
       "dmContext": "Direktnachrichten-Kontext",
-      "dmContextHint": "Aus Datenschutzgründen werden nur begrenzte umliegende Nachrichten angezeigt.",
+      "dmContextHint": "Aus Datenschutzgründen werden nur begrenzte umliegende Nachrichten angezeigt",
       "membersOwnedBy_one": "{{count}} Mitglied · im Besitz von {{owner}}",
       "membersOwnedBy_other": "{{count}} Mitglieder · im Besitz von {{owner}}",
       "messageContext": "Nachrichtenkontext",
@@ -145,6 +172,7 @@
     "loadingReport": "Meldung wird geladen…",
     "markActioned": "Als bearbeitet markieren",
     "markReviewed": "Als geprüft markieren",
+    "openSpacePanel": "Space-Panel öffnen",
     "openUserPanel": "Staff-Benutzerpanel öffnen",
     "reportedBy": "Gemeldet von {{name}}",
     "reportedContent": "Gemeldeter Inhalt",
@@ -180,6 +208,43 @@
     "notes": "Staff-Notizen",
     "sessions": "Aktive Sitzungen"
   },
+  "space": {
+    "actions": {
+      "changeVanity": "Eigene URL ändern",
+      "liftLockdown": "Sperrung aufheben"
+    },
+    "info": {
+      "description": "Beschreibung",
+      "details": "Space-Details",
+      "lockedDown": "Gesperrt",
+      "members": "Mitglieder",
+      "none": "Keine",
+      "owner": "Besitzer",
+      "spaceId": "Space-ID",
+      "vanityInactive": "{{url}} (inaktiv)"
+    },
+    "modals": {
+      "confirmName": "Gib zur Bestätigung {{name}} ein",
+      "deleteBody": "Dadurch wird {{name}} mit allen Kanälen, Nachrichten und Mitgliedern dauerhaft gelöscht. Das kann nicht rückgängig gemacht werden.",
+      "liftBody": "Dadurch wird die Sperrung von {{name}} aufgehoben und der Zugriff wiederhergestellt.",
+      "lockdownBody": "Dadurch wird {{name}} gesperrt, bis die Sperrung aufgehoben wird. Der Besitzer erhält eine E-Mail mit dem Grund und einem Link zum Einspruch.",
+      "reasonPlaceholder": "Erkläre, warum du diese Aktion ausführst",
+      "vanityBody": "Lege die eigene URL von {{name}} fest oder entferne sie. Der Link funktioniert nur, solange der Space offiziell oder Partner ist."
+    },
+    "notFound": "Space nicht gefunden",
+    "toasts": {
+      "deleted": "Space geschlossen",
+      "lockdownLifted": "Sperrung aufgehoben"
+    }
+  },
+  "spaces": {
+    "description": "Finde einen Space und verwalte seine Flags",
+    "empty": "Keine Spaces gefunden",
+    "loadError": "Spaces konnten nicht geladen werden",
+    "ownedBy": "Gehört {{name}}",
+    "searchPlaceholder": "Nach Name, eigenem Code oder Space-ID suchen",
+    "updateError": "Space konnte nicht aktualisiert werden"
+  },
   "support": {
     "anyStatus": "Beliebiger Status",
     "close": "Schließen",
@@ -212,6 +277,7 @@
         "forceLogout": "Abmeldung konnte nicht erzwungen werden",
         "liftRestriction": "Einschränkung konnte nicht aufgehoben werden",
         "restrictUser": "Benutzer konnte nicht eingeschränkt werden",
+        "setPassword": "Passwort konnte nicht festgelegt werden",
         "updateUser": "Benutzer konnte nicht aktualisiert werden",
         "warnUser": "Benutzer konnte nicht verwarnt werden"
       },
@@ -220,6 +286,7 @@
       "hardDeleteAccount": "Konto endgültig löschen",
       "liftRestriction": "Einschränkung aufheben",
       "restrictUser": "Benutzer einschränken",
+      "setPassword": "Passwort festlegen",
       "softDeleteAccount": "Konto soft löschen",
       "softDeletedBanner": "Dieses Konto ist soft gelöscht. Der Benutzer kann sich nicht anmelden, aber die Daten bleiben erhalten.",
       "warnUser": "Benutzer verwarnen"
@@ -239,6 +306,8 @@
       "displayName": "Anzeigename",
       "email": "E-Mail",
       "emailVerified": "E-Mail verifiziert",
+      "lastSeen": "Zuletzt gesehen",
+      "never": "Nie",
       "no": "Nein",
       "noDisplayName": "Kein Anzeigename festgelegt",
       "restrictedUntil": "Eingeschränkt bis",
@@ -277,7 +346,7 @@
       "reasonOptional": "Grund (optional)",
       "reasonRequired": "Grund (erforderlich)",
       "restrict": {
-        "body": "Eingeschränkte Benutzer können keine Nachrichten senden oder Beiträge erstellen, bis die Einschränkung endet.",
+        "body": "Eingeschränkte Benutzer können keine Nachrichten senden oder Beiträge erstellen, bis die Einschränkung endet",
         "duration": "Dauer",
         "durations": {
           "1d": "1 Tag",
@@ -291,6 +360,14 @@
         "submit": "Einschränken",
         "title": "Benutzer einschränken"
       },
+      "setPassword": {
+        "body": "Lege ein neues Passwort für @{{username}} fest. Die Person wird überall abgemeldet und muss sich mit dem neuen Passwort anmelden.",
+        "confirmPassword": "Neues Passwort bestätigen",
+        "newPassword": "Neues Passwort",
+        "submit": "Passwort festlegen",
+        "success": "Passwort für @{{username}} aktualisiert",
+        "title": "Passwort festlegen"
+      },
       "warn": {
         "body": "Dadurch erhält @{{username}} eine Warn-E-Mail, und der Vorgang wird im Audit-Protokoll vermerkt. Der Kontostatus ändert sich nicht.",
         "placeholder": "Erkläre, wofür die Verwarnung gilt",
@@ -302,7 +379,7 @@
     },
     "notes": {
       "add": "Notiz hinzufügen",
-      "adding": "Wird hinzugefügt...",
+      "adding": "Wird hinzugefügt…",
       "empty": "Noch keine Staff-Notizen",
       "errorAdd": "Notiz konnte nicht hinzugefügt werden",
       "placeholder": "Hinterlasse eine Notiz für anderes Staff — für den Benutzer nicht sichtbar"
@@ -315,5 +392,5 @@
       "revoke": "Widerrufen"
     }
   },
-  "working": "Wird bearbeitet..."
+  "working": "Wird bearbeitet…"
 }

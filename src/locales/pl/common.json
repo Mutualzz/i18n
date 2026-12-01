@@ -42,8 +42,33 @@
     "showLess": "Pokaż mniej"
   },
   "add": "Dodać",
+  "announce": {
+    "deafened": "Ogłuszono",
+    "muted": "Wyciszono",
+    "noUnread": "Brak nieprzeczytanych kanałów",
+    "undeafened": "Cofnięto ogłuszenie",
+    "unmuted": "Wyłączono wyciszenie"
+  },
   "apply": "Zastosuj",
   "back": "Wstecz",
+  "badges": {
+    "Artist": "Artysta",
+    "BugHunter": "Łowca błędów",
+    "CommunityHelper": "Pomocnik społeczności",
+    "Creator": "Twórca",
+    "Developer": "Deweloper",
+    "EarlySupporter": "Wczesny wspierający",
+    "Employee": "Pracownik Mutualzz",
+    "Founder": "Założyciel",
+    "Staff": "Ekipa Mutualzz",
+    "Tester": "Tester",
+    "label": "Odznaki",
+    "more_one": "Jeszcze {{count}} odznaka",
+    "more_few": "Jeszcze {{count}} odznaki",
+    "more_many": "Jeszcze {{count}} odznak",
+    "more_other": "Jeszcze {{count}} odznaki",
+    "showLess": "Pokaż mniej odznak"
+  },
   "calendar": {
     "lastDay": "[Wczoraj o] HH:mm",
     "lastWeek": "[W zeszły] dddd [o] HH:mm",
@@ -63,8 +88,8 @@
   "crash": {
     "bodyDesktop": "Mutualzz napotkał nieoczekiwany błąd. Załaduj ponownie aplikację, aby spróbować ponownie.",
     "bodyMobile": "Mutualzz napotkał nieoczekiwany błąd. Zamknij całkowicie aplikację, a następnie otwórz ją ponownie.",
-    "hintAndroid": "Otwórz przegląd ostatnich aplikacji, a następnie przesuń Mutualzz, aż aplikacja się zamknie.",
-    "hintIos": "Przesuń palcem w górę od dołu ekranu, aby otworzyć przełącznik aplikacji, a następnie przesuń Mutualzz w bok.",
+    "hintAndroid": "Otwórz przegląd ostatnich aplikacji, a następnie przesuń Mutualzz, aż aplikacja się zamknie",
+    "hintIos": "Przesuń palcem w górę od dołu ekranu, aby otworzyć przełącznik aplikacji, a następnie przesuń Mutualzz w bok",
     "orPressShortcut": "Lub naciśnij {{shortcut}}",
     "title": "Coś poszło nie tak"
   },
@@ -79,12 +104,27 @@
     "heading": "Stan niestandardowy",
     "label": "Status",
     "pickEmoji": "Wybierz emoji",
-    "placeholder": "Podaj swój status...",
+    "placeholder": "Podaj swój status…",
     "removeEmoji": "Usuń emoji",
-    "setPlaceholder": "Ustaw status niestandardowy...",
-    "setShort": "Ustaw niestandardowy status...",
+    "setPlaceholder": "Ustaw status niestandardowy…",
+    "setShort": "Ustaw niestandardowy status…",
+    "syncLyrics": "Pokazuj tekst piosenki jako mój status podczas słuchania",
     "title": "Ustaw swój status",
     "whatsOnYourMind": "Co masz na myśli?"
+  },
+  "datePicker": {
+    "chooseDate": "Wybierz datę",
+    "chooseTime": "Wybierz godzinę",
+    "dayPeriod": "AM/PM",
+    "done": "Gotowe",
+    "hours": "Godziny",
+    "minutes": "Minuty",
+    "nextMonth": "Następny miesiąc",
+    "nextYear": "Następny rok",
+    "nextYears": "Następne lata",
+    "previousMonth": "Poprzedni miesiąc",
+    "previousYear": "Poprzedni rok",
+    "previousYears": "Poprzednie lata"
   },
   "decline": "Odrzuć",
   "delete": "Usuń",
@@ -118,6 +158,7 @@
   "errors": {
     "requestFailed": "Żądanie nie powiodło się",
     "requestFailedWithStatus": "Żądanie nie powiodło się ({{status}})",
+    "sessionExpired": "Twoja sesja wygasła. Zaloguj się ponownie.",
     "unknown": "Nieznany błąd"
   },
   "externalLink": {
@@ -134,7 +175,7 @@
   "finish": "Zakończ",
   "gotIt": "Rozumiem",
   "language": {
-    "description": "Wybierz język używany w Mutualzz.",
+    "description": "Wybierz język używany w Mutualzz",
     "systemDefault": "Język urządzenia",
     "title": "Język"
   },
@@ -181,24 +222,105 @@
   },
   "notifications": {
     "acceptedFriend": "{{name}} zaakceptował Twoje zaproszenie do grona znajomych",
+    "bookmarkCount": "{{count}} / {{max}} zakładek",
+    "bookmarks": "Zakładki",
+    "clearAllMentions": "Wyczyść wszystkie wzmianki",
+    "directMessage": "Wiadomość bezpośrednia",
+    "dismiss": "Odrzuć",
+    "earlier": "Wcześniej",
+    "emptyBookmarksDescription": "Kliknij wiadomość prawym przyciskiem i wybierz <bold>Dodaj zakładkę</bold>. Tylko Ty widzisz swoje zakładki.",
+    "emptyBookmarksTitle": "Zapisuj wiadomości na później",
+    "emptyForYouDescription": "Tutaj pojawią się zaproszenia do znajomych, przypomnienia i informacje o zaplanowanych wiadomościach",
+    "emptyForYouTitle": "Nic nowego dla Ciebie",
+    "emptyMentionsDescription": "Gdy ktoś wspomni Ciebie lub jedną z Twoich ról, pojawi się to tutaj",
+    "emptyMentionsTitle": "Brak nowych wzmianek",
+    "emptyRemindersDescription": "Kliknij wiadomość prawym przyciskiem i wybierz <bold>Przypomnij mi</bold>. Przypomnimy Ci o niej tutaj, gdy nadejdzie czas.",
+    "emptyRemindersTitle": "Wróć do tego później",
+    "emptyScheduledDescription": "Napisz wiadomość, kliknij <bold>+</bold> i wybierz <bold>Zaplanuj wiadomość</bold>, aby wybrać, kiedy zostanie wysłana",
+    "emptyScheduledTitle": "Wyślij we właściwym momencie",
+    "emptyUnreadsDescription": "Tutaj pojawią się nowe wiadomości z DM-ów i czatów grupowych",
+    "emptyUnreadsTitle": "Jesteś na bieżąco!",
+    "filterEveryone": "Uwzględnij wzmianki @everyone",
+    "filterRoles": "Uwzględnij wzmianki o rolach",
+    "filterThisSpace": "Tylko z {{space}}",
+    "filterTitle": "Filtr",
+    "forYou": "Dla Ciebie",
+    "friendRequests": "Zaproszenia do znajomych",
     "groupDmChannel": "Grupowy kanał DM",
+    "inbox": "Skrzynka",
+    "loadBookmarksFailed": "Nie udało się wczytać zakładek",
+    "loadMore": "Wczytaj więcej",
+    "loadRemindersFailed": "Nie udało się wczytać przypomnień",
+    "loading": "Wczytywanie…",
     "markAllAsRead": "Oznacz wszystko jako przeczytane",
+    "markReminderDone": "Oznacz jako zrobione",
     "mentions": "Wzmianki",
     "messagePlaceholder": "Wiadomość",
     "messagesChannel": "Wiadomości",
+    "noBookmarks": "Brak zakładek. Najedź na wiadomość i kliknij ikonę zakładki, aby ją tu zapisać.",
     "noMentions": "Żadnych nowych wzmianek",
     "noMessagesYet": "Nie ma jeszcze żadnych wiadomości",
     "noUnreads": "Brak nieprzeczytanych wiadomości",
     "recentlyAccepted": "Ostatnio zaakceptowane",
+    "reminderAt": "Przypomnienie {{time}}",
+    "reminderCount": "{{count}} / {{max}} przypomnień",
+    "reminderDue": "Przypomnienie: nadszedł czas na wiadomość, do której chciałeś wrócić. Otwórz skrzynkę, aby ją zobaczyć.",
+    "reminderDueNow": "Teraz",
+    "reminderEntry": "Przypomnienie: nadszedł czas na wiadomość w {{location}}",
+    "reminders": "Przypomnienia",
+    "removeBookmark": "Usuń zakładkę",
+    "removeMention": "Usuń ze wzmianek",
     "reply": "Odpowiedz",
     "requests": "Prośby",
+    "scheduled": "Zaplanowane",
+    "scheduledFailed": "Nie udało się wysłać zaplanowanej wiadomości: {{reason}}",
+    "scheduledFailedEntry": "Nie udało się wysłać Twojej zaplanowanej wiadomości w {{location}}: {{reason}}",
+    "scheduledSentEntry": "Twoja zaplanowana wiadomość w {{location}} została wysłana",
     "send": "Wyślij",
     "sentAttachment": "Wysłałem załącznik",
+    "spaceFlagGranted": "Zespół Mutualzz nadał przestrzeni {{space}} flagę {{flag}}",
+    "spaceFlagRevoked": "Zespół Mutualzz odebrał przestrzeni {{space}} flagę {{flag}}",
+    "spacePartnerRejected": "Twoje zgłoszenie partnerskie dla {{space}} zostało odrzucone",
+    "spaceVanityChanged": "Zespół Mutualzz zmienił własny adres URL przestrzeni {{space}} na /invite/{{code}}",
+    "spaceVanityRemoved": "Zespół Mutualzz usunął własny adres URL przestrzeni {{space}}",
+    "today": "Dzisiaj",
+    "unreadMentions_one": "{{count}} nieprzeczytana wzmianka",
+    "unreadMentions_few": "{{count}} nieprzeczytane wzmianki",
+    "unreadMentions_many": "{{count}} nieprzeczytanych wzmianek",
+    "unreadMentions_other": "{{count}} nieprzeczytanej wzmianki",
     "unreads": "Nieprzeczytane",
     "youWereMentioned": "Wspomniano o Tobie"
   },
   "open": "Otwórz",
   "proceed": "Kontynuuj",
+  "quickSwitcher": {
+    "empty": "Nie znaleziono wyników",
+    "findOrStart": "Znajdź lub rozpocznij rozmowę",
+    "groupDm": "Grupowy DM",
+    "hints": {
+      "channels": "Kanały",
+      "navigate": "Nawigacja",
+      "open": "Otwórz",
+      "people": "Osoby"
+    },
+    "label": "Szukaj osób, kanałów i wiadomości bezpośrednich",
+    "mutualSpaces_one": "{{count}} wspólna przestrzeń",
+    "mutualSpaces_few": "{{count}} wspólne przestrzenie",
+    "mutualSpaces_many": "{{count}} wspólnych przestrzeni",
+    "mutualSpaces_other": "{{count}} wspólnych przestrzeni",
+    "placeholder": "Dokąd chcesz przejść?",
+    "relations": {
+      "friend": "Znajomy",
+      "pending": "Oczekujące zaproszenie"
+    },
+    "sections": {
+      "friends": "Znajomi",
+      "recent": "Ostatnie rozmowy",
+      "results": "Wyniki",
+      "unread": "Nieprzeczytane kanały"
+    },
+    "unknown": "Nieznane"
+  },
   "redo": "Ponów",
   "reload": "Załaduj ponownie aplikację",
   "remove": "Usuń",
@@ -217,7 +339,7 @@
       "spam": "Spam"
     },
     "submit": "Wyślij zgłoszenie",
-    "submitting": "Przedkładający...",
+    "submitting": "Przedkładający…",
     "success": "Raport przesłany. Dziękujemy za pomoc w zapewnieniu bezpieczeństwa.",
     "title": "Zgłoś {{label}}"
   },
@@ -230,7 +352,7 @@
     "placeholder": "Wybierz opcję"
   },
   "seo": {
-    "defaultDescription": "Nawiąż kontakt z innymi ludźmi, którzy podzielają Twoje zainteresowania. Obecnie w fazie intensywnego rozwoju",
+    "defaultDescription": "Nawiąż kontakt z innymi ludźmi, którzy podzielają Twoje zainteresowania. Obecnie w fazie intensywnego rozwoju.",
     "defaultTitle": "Mutualzz (wczesny dostęp)"
   },
   "status": {
@@ -254,8 +376,8 @@
       "feature": "Żądanie funkcji",
       "other": "Inne"
     },
-    "contactEmailGuest": "Napisz do nas na adres {{email}}.",
-    "contactEmailLoggedIn": "Wyślij do nas e-mail na adres {{email}} lub otwórz zgłoszenie do pomocy technicznej z tej strony.",
+    "contactEmailGuest": "Napisz do nas na adres {{email}}",
+    "contactEmailLoggedIn": "Wyślij do nas e-mail na adres {{email}} lub otwórz zgłoszenie do pomocy technicznej z tej strony",
     "contactSupport": "Skontaktuj się z pomocą techniczną",
     "contactUs": "Skontaktuj się z nami",
     "createFailed": "Nie udało się utworzyć biletu",
@@ -271,7 +393,7 @@
         "q": "Jak kogoś zablokować?"
       },
       "delete": {
-        "a": "Przejdź do Ustawienia → Moje konto → Usuń konto.",
+        "a": "Przejdź do Ustawienia → Moje konto → Usuń konto",
         "q": "Jak usunąć swoje konto?"
       },
       "report": {
@@ -279,11 +401,11 @@
         "q": "Jak zgłosić użytkownika lub treść?"
       }
     },
-    "loading": "Ładowanie...",
-    "loadingTickets": "Ładowanie biletów...",
+    "loading": "Ładowanie…",
+    "loadingTickets": "Ładowanie biletów…",
     "loadMore": "Załaduj więcej",
     "loginToContact": "Zaloguj się, aby skontaktować się z obsługą",
-    "mobileIntro": "Przeglądaj pomoc na stronie mutualzz.com/support lub skontaktuj się z nami poniżej.",
+    "mobileIntro": "Przeglądaj pomoc na stronie mutualzz.com/support lub skontaktuj się z nami poniżej",
     "myTickets": "Moje bilety",
     "newTicket": "Nowy bilet",
     "noTickets": "Nie ma jeszcze biletów",
@@ -312,10 +434,13 @@
     "subjectPlaceholder": "Temat",
     "submitTicket": "Wyślij zgłoszenie",
     "termsOfService": "Warunki korzystania",
-    "ticketClosed": "Ten bilet jest zamknięty.",
+    "ticketClosed": "Ten bilet jest zamknięty",
     "ticketClosedHint": "Ten bilet jest zamknięty. Otwórz nowe zgłoszenie, jeśli nadal potrzebujesz pomocy.",
     "updatedAt": "zaktualizowano {{date}}",
     "writeReply": "Napisz odpowiedź"
+  },
+  "tray": {
+    "quit": "Zakończ"
   },
   "undo": "Cofnij",
   "updater": {

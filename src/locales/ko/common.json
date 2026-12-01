@@ -42,8 +42,31 @@
     "showLess": "간략히 보기"
   },
   "add": "추가",
+  "announce": {
+    "deafened": "헤드폰 음소거됨",
+    "muted": "음소거됨",
+    "noUnread": "읽지 않은 채널이 없습니다",
+    "undeafened": "헤드폰 음소거 해제됨",
+    "unmuted": "음소거 해제됨"
+  },
   "apply": "적용",
   "back": "뒤로",
+  "badges": {
+    "Artist": "아티스트",
+    "BugHunter": "버그 헌터",
+    "CommunityHelper": "커뮤니티 도우미",
+    "Creator": "크리에이터",
+    "Developer": "개발자",
+    "EarlySupporter": "얼리 서포터",
+    "Employee": "Mutualzz 직원",
+    "Founder": "창립자",
+    "Staff": "Mutualzz 스태프",
+    "Tester": "테스터",
+    "label": "배지",
+    "more_one": "배지 {{count}}개 더 보기",
+    "more_other": "배지 {{count}}개 더 보기",
+    "showLess": "배지 접기"
+  },
   "calendar": {
     "lastDay": "[어제] A h:mm",
     "lastWeek": "[지난] dddd A h:mm",
@@ -63,8 +86,8 @@
   "crash": {
     "bodyDesktop": "Mutualzz에서 예기치 않은 오류가 발생했습니다. 앱을 다시 로드하여 다시 시도하세요.",
     "bodyMobile": "Mutualzz에서 예기치 않은 오류가 발생했습니다. 앱을 완전히 종료한 다음 다시 여세요.",
-    "hintAndroid": "최근 앱 개요를 연 다음 Mutualzz를 쓸어올려 앱이 닫힐 때까지 닫으세요.",
-    "hintIos": "화면 하단에서 위로 쓸어올려 앱 전환기를 연 다음 Mutualzz를 쓸어올려 닫으세요.",
+    "hintAndroid": "최근 앱 개요를 연 다음 Mutualzz를 쓸어올려 앱이 닫힐 때까지 닫으세요",
+    "hintIos": "화면 하단에서 위로 쓸어올려 앱 전환기를 연 다음 Mutualzz를 쓸어올려 닫으세요",
     "orPressShortcut": "또는 {{shortcut}}을(를) 누르세요",
     "title": "문제가 발생했습니다"
   },
@@ -79,12 +102,27 @@
     "heading": "사용자 지정 상태",
     "label": "상태",
     "pickEmoji": "이모지 선택",
-    "placeholder": "상태를 입력하세요...",
+    "placeholder": "상태를 입력하세요…",
     "removeEmoji": "이모지 제거",
-    "setPlaceholder": "사용자 지정 상태 설정...",
-    "setShort": "사용자 지정 상태 설정...",
+    "setPlaceholder": "사용자 지정 상태 설정…",
+    "setShort": "사용자 지정 상태 설정…",
+    "syncLyrics": "듣는 동안 노래 가사를 상태로 표시",
     "title": "상태 설정",
     "whatsOnYourMind": "무슨 생각을 하고 있나요?"
+  },
+  "datePicker": {
+    "chooseDate": "날짜 선택",
+    "chooseTime": "시간 선택",
+    "dayPeriod": "오전/오후",
+    "done": "완료",
+    "hours": "시",
+    "minutes": "분",
+    "nextMonth": "다음 달",
+    "nextYear": "다음 연도",
+    "nextYears": "다음 12년",
+    "previousMonth": "이전 달",
+    "previousYear": "이전 연도",
+    "previousYears": "이전 12년"
   },
   "decline": "거절",
   "delete": "삭제",
@@ -112,6 +150,7 @@
   "errors": {
     "requestFailed": "요청 실패",
     "requestFailedWithStatus": "요청 실패({{status}})",
+    "sessionExpired": "세션이 만료되었습니다. 다시 로그인하세요.",
     "unknown": "알 수 없는 오류"
   },
   "externalLink": {
@@ -128,7 +167,7 @@
   "finish": "완료",
   "gotIt": "확인",
   "language": {
-    "description": "Mutualzz에서 사용할 언어를 선택하세요.",
+    "description": "Mutualzz에서 사용할 언어를 선택하세요",
     "systemDefault": "기기 언어",
     "title": "언어"
   },
@@ -175,24 +214,101 @@
   },
   "notifications": {
     "acceptedFriend": "{{name}}님이 친구 요청을 수락했습니다",
+    "bookmarkCount": "북마크 {{count}} / {{max}}",
+    "bookmarks": "북마크",
+    "clearAllMentions": "모든 멘션 지우기",
+    "directMessage": "다이렉트 메시지",
+    "dismiss": "닫기",
+    "earlier": "이전",
+    "emptyBookmarksDescription": "메시지를 우클릭하고 <bold>북마크</bold>를 선택하세요. 북마크는 나만 볼 수 있습니다.",
+    "emptyBookmarksTitle": "메시지를 저장해 두고 나중에 보세요",
+    "emptyForYouDescription": "친구 요청, 리마인더, 예약 메시지 소식이 여기에 표시됩니다",
+    "emptyForYouTitle": "새로운 소식이 없습니다",
+    "emptyMentionsDescription": "누군가 나 또는 내 역할을 멘션하면 여기에 표시됩니다",
+    "emptyMentionsTitle": "새 멘션이 없습니다",
+    "emptyRemindersDescription": "메시지를 우클릭하고 <bold>리마인드</bold>를 선택하세요. 시간이 되면 여기로 다시 가져올게요.",
+    "emptyRemindersTitle": "나중에 다시 보기",
+    "emptyScheduledDescription": "메시지를 작성하고 <bold>+</bold>를 클릭한 뒤 <bold>메시지 예약</bold>을 선택해 보낼 시간을 정하세요",
+    "emptyScheduledTitle": "딱 맞는 때에 보내세요",
+    "emptyUnreadsDescription": "DM과 그룹 채팅의 새 메시지가 여기에 표시됩니다",
+    "emptyUnreadsTitle": "모두 확인했어요!",
+    "filterEveryone": "@everyone 멘션 포함",
+    "filterRoles": "역할 멘션 포함",
+    "filterThisSpace": "{{space}}에서만",
+    "filterTitle": "필터",
+    "forYou": "나를 위한 소식",
+    "friendRequests": "친구 요청",
     "groupDmChannel": "그룹 DM 채널",
+    "inbox": "받은 편지함",
+    "loadBookmarksFailed": "북마크를 불러오지 못했습니다",
+    "loadMore": "더 불러오기",
+    "loadRemindersFailed": "리마인더를 불러오지 못했습니다",
+    "loading": "불러오는 중…",
     "markAllAsRead": "모두 읽음으로 표시",
+    "markReminderDone": "완료로 표시",
     "mentions": "멘션",
     "messagePlaceholder": "메시지",
     "messagesChannel": "메시지",
+    "noBookmarks": "아직 북마크가 없습니다. 메시지에 마우스를 올리고 북마크 아이콘을 클릭하면 여기에 저장됩니다.",
     "noMentions": "새 멘션이 없습니다",
     "noMessagesYet": "아직 메시지가 없습니다",
     "noUnreads": "읽지 않은 메시지가 없습니다",
     "recentlyAccepted": "최근 수락됨",
+    "reminderAt": "{{time}}에 리마인드",
+    "reminderCount": "리마인더 {{count}} / {{max}}",
+    "reminderDue": "리마인더: 다시 보려던 메시지의 시간이 되었습니다. 받은 편지함을 열어 확인하세요.",
+    "reminderDueNow": "기한",
+    "reminderEntry": "리마인더: {{location}}의 메시지 시간이 되었습니다",
+    "reminders": "리마인더",
+    "removeBookmark": "북마크 제거",
+    "removeMention": "멘션에서 제거",
     "reply": "답장",
     "requests": "요청",
+    "scheduled": "예약됨",
+    "scheduledFailed": "예약 메시지를 보내지 못했습니다: {{reason}}",
+    "scheduledFailedEntry": "{{location}}의 예약 메시지를 보내지 못했습니다: {{reason}}",
+    "scheduledSentEntry": "{{location}}의 예약 메시지를 보냈습니다",
     "send": "보내기",
     "sentAttachment": "첨부 파일을 보냈습니다",
+    "spaceFlagGranted": "Mutualzz 스태프가 {{space}}에 {{flag}} 플래그를 부여했습니다",
+    "spaceFlagRevoked": "Mutualzz 스태프가 {{space}}에서 {{flag}} 플래그를 회수했습니다",
+    "spacePartnerRejected": "{{space}}의 파트너 신청이 거절되었습니다",
+    "spaceVanityChanged": "Mutualzz 스태프가 {{space}}의 맞춤 URL을 /invite/{{code}}(으)로 변경했습니다",
+    "spaceVanityRemoved": "Mutualzz 스태프가 {{space}}의 맞춤 URL을 제거했습니다",
+    "today": "오늘",
+    "unreadMentions_one": "읽지 않은 멘션 {{count}}개",
+    "unreadMentions_other": "읽지 않은 멘션 {{count}}개",
     "unreads": "읽지 않음",
     "youWereMentioned": "멘션되었습니다"
   },
   "open": "열기",
   "proceed": "계속",
+  "quickSwitcher": {
+    "empty": "결과를 찾을 수 없습니다",
+    "findOrStart": "대화 찾기 또는 시작하기",
+    "groupDm": "그룹 DM",
+    "hints": {
+      "channels": "채널",
+      "navigate": "이동",
+      "open": "열기",
+      "people": "사람"
+    },
+    "label": "사람, 채널 및 다이렉트 메시지 검색",
+    "mutualSpaces_one": "공통 스페이스 {{count}}개",
+    "mutualSpaces_other": "공통 스페이스 {{count}}개",
+    "placeholder": "어디로 갈까요?",
+    "relations": {
+      "friend": "친구",
+      "pending": "대기 중인 요청"
+    },
+    "sections": {
+      "friends": "친구",
+      "recent": "최근 대화",
+      "results": "결과",
+      "unread": "읽지 않은 채널"
+    },
+    "unknown": "알 수 없음"
+  },
   "redo": "다시 실행",
   "reload": "앱 새로고침",
   "remove": "제거",
@@ -211,7 +327,7 @@
       "spam": "스팸"
     },
     "submit": "신고 제출",
-    "submitting": "제출 중...",
+    "submitting": "제출 중…",
     "success": "신고가 제출되었습니다. 안전한 환경을 유지하는 데 도움을 주셔서 감사합니다.",
     "title": "{{label}} 신고"
   },
@@ -224,7 +340,7 @@
     "placeholder": "옵션 선택"
   },
   "seo": {
-    "defaultDescription": "관심사가 비슷한 사람들과 연결하세요. 현재 활발히 개발 중입니다",
+    "defaultDescription": "관심사가 비슷한 사람들과 연결하세요. 현재 활발히 개발 중입니다.",
     "defaultTitle": "Mutualzz (얼리 액세스)"
   },
   "status": {
@@ -248,8 +364,8 @@
       "feature": "기능 요청",
       "other": "기타"
     },
-    "contactEmailGuest": "{{email}}로 이메일을 보내 주세요.",
-    "contactEmailLoggedIn": "{{email}}로 이메일을 보내거나 이 페이지에서 지원 티켓을 여세요.",
+    "contactEmailGuest": "{{email}}로 이메일을 보내 주세요",
+    "contactEmailLoggedIn": "{{email}}로 이메일을 보내거나 이 페이지에서 지원 티켓을 여세요",
     "contactSupport": "지원팀에 문의",
     "contactUs": "문의하기",
     "createFailed": "티켓 생성에 실패했습니다",
@@ -257,15 +373,15 @@
     "faq": "자주 묻는 질문",
     "faqItems": {
       "appeal": {
-        "a": "차단 이메일을 받으셨다면 해당 메시지의 이의 신청 링크를 사용하세요. 스태프가 검토합니다.",
-        "q": "차단에 대해 이의 신청하려면 어떻게 하나요?"
+        "a": "밴 이메일을 받으셨다면 해당 메시지의 이의 신청 링크를 사용하세요. 스태프가 검토합니다.",
+        "q": "밴에 대해 이의 신청하려면 어떻게 하나요?"
       },
       "block": {
         "a": "상대방 프로필을 열고 차단을 선택하세요. 나중에 설정에서 차단을 해제할 수 있습니다.",
         "q": "누군가를 차단하려면 어떻게 하나요?"
       },
       "delete": {
-        "a": "설정 → 내 계정 → 계정 삭제로 이동하세요.",
+        "a": "설정 → 내 계정 → 계정 삭제로 이동하세요",
         "q": "계정을 삭제하려면 어떻게 하나요?"
       },
       "report": {
@@ -273,11 +389,11 @@
         "q": "사용자나 콘텐츠를 신고하려면 어떻게 하나요?"
       }
     },
-    "loading": "로딩 중...",
-    "loadingTickets": "티켓 로딩 중...",
+    "loading": "로딩 중…",
+    "loadingTickets": "티켓 로딩 중…",
     "loadMore": "더 보기",
     "loginToContact": "로그인하여 지원팀에 문의",
-    "mobileIntro": "mutualzz.com/support에서 도움말을 확인하거나 아래에서 문의하세요.",
+    "mobileIntro": "mutualzz.com/support에서 도움말을 확인하거나 아래에서 문의하세요",
     "myTickets": "내 티켓",
     "newTicket": "새 티켓",
     "noTickets": "아직 티켓이 없습니다",
@@ -287,8 +403,8 @@
     "privacyPolicy": "개인정보 처리방침",
     "quickLinkItems": {
       "appeals": {
-        "hint": "차단 이메일의 이의 신청 링크를 사용하세요",
-        "label": "차단 이의 신청"
+        "hint": "밴 이메일의 이의 신청 링크를 사용하세요",
+        "label": "밴 이의 신청"
       },
       "delete": {
         "hint": "설정 → 내 계정 → 계정 삭제",
@@ -306,10 +422,13 @@
     "subjectPlaceholder": "제목",
     "submitTicket": "티켓 제출",
     "termsOfService": "서비스 약관",
-    "ticketClosed": "이 티켓은 종료되었습니다.",
+    "ticketClosed": "이 티켓은 종료되었습니다",
     "ticketClosedHint": "이 티켓은 종료되었습니다. 도움이 더 필요하면 새 티켓을 열어 주세요.",
     "updatedAt": "{{date}}에 업데이트됨",
     "writeReply": "답변 작성"
+  },
+  "tray": {
+    "quit": "종료"
   },
   "undo": "실행 취소",
   "updater": {

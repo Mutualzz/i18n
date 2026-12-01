@@ -42,8 +42,33 @@
     "showLess": "Показати менше"
   },
   "add": "Додати",
+  "announce": {
+    "deafened": "Звук вимкнено",
+    "muted": "Мікрофон вимкнено",
+    "noUnread": "Немає непрочитаних каналів",
+    "undeafened": "Звук увімкнено",
+    "unmuted": "Мікрофон увімкнено"
+  },
   "apply": "Застосувати",
   "back": "Назад",
+  "badges": {
+    "Artist": "Художник",
+    "BugHunter": "Мисливець на баги",
+    "CommunityHelper": "Помічник спільноти",
+    "Creator": "Автор",
+    "Developer": "Розробник",
+    "EarlySupporter": "Ранній прихильник",
+    "Employee": "Співробітник Mutualzz",
+    "Founder": "Засновник",
+    "Staff": "Команда Mutualzz",
+    "Tester": "Тестувальник",
+    "label": "Значки",
+    "more_one": "Ще {{count}} значок",
+    "more_few": "Ще {{count}} значки",
+    "more_many": "Ще {{count}} значків",
+    "more_other": "Ще {{count}} значка",
+    "showLess": "Показати менше значків"
+  },
   "calendar": {
     "lastDay": "[Вчора о] HH:mm",
     "lastWeek": "[Минулого] dddd [о] HH:mm",
@@ -63,8 +88,8 @@
   "crash": {
     "bodyDesktop": "Mutualzz зіткнувся з неочікуваною помилкою. Перезавантажте застосунок, щоб спробувати знову.",
     "bodyMobile": "Mutualzz зіткнувся з неочікуваною помилкою. Повністю закрийте застосунок, потім відкрийте знову.",
-    "hintAndroid": "Відкрийте огляд нещодавніх застосунків, потім проведіть Mutualzz геть, доки застосунок не закриється.",
-    "hintIos": "Проведіть угору від низу екрана, щоб відкрити перемикач застосунків, потім проведіть Mutualzz геть.",
+    "hintAndroid": "Відкрийте огляд нещодавніх застосунків, потім проведіть Mutualzz геть, доки застосунок не закриється",
+    "hintIos": "Проведіть угору від низу екрана, щоб відкрити перемикач застосунків, потім проведіть Mutualzz геть",
     "orPressShortcut": "Або натисніть {{shortcut}}",
     "title": "Щось пішло не так"
   },
@@ -79,12 +104,27 @@
     "heading": "Власний статус",
     "label": "Статус",
     "pickEmoji": "Обрати емодзі",
-    "placeholder": "Введіть свій статус...",
+    "placeholder": "Введіть свій статус…",
     "removeEmoji": "Прибрати емодзі",
-    "setPlaceholder": "Встановити власний статус...",
-    "setShort": "Встановити власний статус...",
+    "setPlaceholder": "Встановити власний статус…",
+    "setShort": "Встановити власний статус…",
+    "syncLyrics": "Показувати текст пісні в статусі під час прослуховування",
     "title": "Встановити статус",
     "whatsOnYourMind": "Про що ви думаєте?"
+  },
+  "datePicker": {
+    "chooseDate": "Вибрати дату",
+    "chooseTime": "Вибрати час",
+    "dayPeriod": "AM/PM",
+    "done": "Готово",
+    "hours": "Години",
+    "minutes": "Хвилини",
+    "nextMonth": "Наступний місяць",
+    "nextYear": "Наступний рік",
+    "nextYears": "Наступні роки",
+    "previousMonth": "Попередній місяць",
+    "previousYear": "Попередній рік",
+    "previousYears": "Попередні роки"
   },
   "decline": "Відхилити",
   "delete": "Видалити",
@@ -118,6 +158,7 @@
   "errors": {
     "requestFailed": "Запит не вдався",
     "requestFailedWithStatus": "Запит не вдався ({{status}})",
+    "sessionExpired": "Сеанс завершився. Увійдіть знову.",
     "unknown": "Невідома помилка"
   },
   "externalLink": {
@@ -134,7 +175,7 @@
   "finish": "Завершити",
   "gotIt": "Зрозуміло",
   "language": {
-    "description": "Оберіть мову, яка використовується в Mutualzz.",
+    "description": "Оберіть мову, яка використовується в Mutualzz",
     "systemDefault": "Мова пристрою",
     "title": "Мова"
   },
@@ -181,24 +222,105 @@
   },
   "notifications": {
     "acceptedFriend": "{{name}} прийняв(ла) ваш запит у друзі",
+    "bookmarkCount": "Закладки: {{count}} / {{max}}",
+    "bookmarks": "Закладки",
+    "clearAllMentions": "Очистити всі згадки",
+    "directMessage": "Особисте повідомлення",
+    "dismiss": "Сховати",
+    "earlier": "Раніше",
+    "emptyBookmarksDescription": "Клацніть правою кнопкою на повідомлення й виберіть <bold>До закладок</bold>. Ваші закладки бачите лише ви.",
+    "emptyBookmarksTitle": "Зберігайте повідомлення на потім",
+    "emptyForYouDescription": "Тут з’являться запити в друзі, нагадування й новини про заплановані повідомлення",
+    "emptyForYouTitle": "Для вас нічого нового",
+    "emptyMentionsDescription": "Коли хтось згадає вас або одну з ваших ролей, це з’явиться тут",
+    "emptyMentionsTitle": "Немає нових згадок",
+    "emptyRemindersDescription": "Клацніть правою кнопкою на повідомлення й виберіть <bold>Нагадати</bold>. Ми повернемо його сюди, коли настане час.",
+    "emptyRemindersTitle": "Поверніться до цього пізніше",
+    "emptyScheduledDescription": "Напишіть повідомлення, натисніть <bold>+</bold> і виберіть <bold>Запланувати повідомлення</bold>, щоб указати час надсилання",
+    "emptyScheduledTitle": "Надішліть у слушний момент",
+    "emptyUnreadsDescription": "Тут з’являться нові повідомлення з особистих і групових чатів",
+    "emptyUnreadsTitle": "Ви все прочитали!",
+    "filterEveryone": "Включати згадки @everyone",
+    "filterRoles": "Включати згадки ролей",
+    "filterThisSpace": "Лише з {{space}}",
+    "filterTitle": "Фільтр",
+    "forYou": "Для вас",
+    "friendRequests": "Запити в друзі",
     "groupDmChannel": "Канал групових ПП",
+    "inbox": "Вхідні",
+    "loadBookmarksFailed": "Не вдалося завантажити закладки",
+    "loadMore": "Завантажити ще",
+    "loadRemindersFailed": "Не вдалося завантажити нагадування",
+    "loading": "Завантаження…",
     "markAllAsRead": "Позначити все як прочитане",
+    "markReminderDone": "Позначити виконаним",
     "mentions": "Згадки",
     "messagePlaceholder": "Повідомлення",
     "messagesChannel": "Повідомлення",
+    "noBookmarks": "Закладок ще немає. Наведіть на повідомлення й натисніть значок закладки, щоб зберегти його тут.",
     "noMentions": "Немає нових згадок",
     "noMessagesYet": "Повідомлень ще немає",
     "noUnreads": "Немає непрочитаних повідомлень",
     "recentlyAccepted": "Нещодавно прийняті",
+    "reminderAt": "Нагадаємо {{time}}",
+    "reminderCount": "Нагадування: {{count}} / {{max}}",
+    "reminderDue": "Нагадування: час повернутися до повідомлення. Відкрийте вхідні, щоб його побачити.",
+    "reminderDueNow": "Час",
+    "reminderEntry": "Нагадування: час повернутися до повідомлення в {{location}}",
+    "reminders": "Нагадування",
+    "removeBookmark": "Видалити із закладок",
+    "removeMention": "Прибрати зі згадок",
     "reply": "Відповісти",
     "requests": "Запити",
+    "scheduled": "Заплановане",
+    "scheduledFailed": "Не вдалося надіслати заплановане повідомлення: {{reason}}",
+    "scheduledFailedEntry": "Не вдалося надіслати ваше заплановане повідомлення в {{location}}: {{reason}}",
+    "scheduledSentEntry": "Ваше заплановане повідомлення в {{location}} надіслано",
     "send": "Надіслати",
     "sentAttachment": "Надіслав(ла) вкладення",
+    "spaceFlagGranted": "Команда Mutualzz надала простору {{space}} прапорець {{flag}}",
+    "spaceFlagRevoked": "Команда Mutualzz зняла з простору {{space}} прапорець {{flag}}",
+    "spacePartnerRejected": "Вашу партнерську заявку для {{space}} відхилено",
+    "spaceVanityChanged": "Команда Mutualzz змінила персональний URL простору {{space}} на /invite/{{code}}",
+    "spaceVanityRemoved": "Команда Mutualzz вилучила персональний URL простору {{space}}",
+    "today": "Сьогодні",
+    "unreadMentions_one": "{{count}} непрочитана згадка",
+    "unreadMentions_few": "{{count}} непрочитані згадки",
+    "unreadMentions_many": "{{count}} непрочитаних згадок",
+    "unreadMentions_other": "{{count}} непрочитаної згадки",
     "unreads": "Непрочитані",
     "youWereMentioned": "Вас згадали"
   },
   "open": "Відкрити",
   "proceed": "Продовжити",
+  "quickSwitcher": {
+    "empty": "Нічого не знайдено",
+    "findOrStart": "Знайти або почати розмову",
+    "groupDm": "Групові ОП",
+    "hints": {
+      "channels": "Канали",
+      "navigate": "Навігація",
+      "open": "Відкрити",
+      "people": "Люди"
+    },
+    "label": "Пошук людей, каналів і особистих повідомлень",
+    "mutualSpaces_one": "{{count}} спільний простір",
+    "mutualSpaces_few": "{{count}} спільні простори",
+    "mutualSpaces_many": "{{count}} спільних просторів",
+    "mutualSpaces_other": "{{count}} спільних просторів",
+    "placeholder": "Куди хочете перейти?",
+    "relations": {
+      "friend": "Друг",
+      "pending": "Запит очікує"
+    },
+    "sections": {
+      "friends": "Друзі",
+      "recent": "Останні розмови",
+      "results": "Результати",
+      "unread": "Непрочитані канали"
+    },
+    "unknown": "Невідомо"
+  },
   "redo": "Повторити",
   "reload": "Перезавантажити застосунок",
   "remove": "Прибрати",
@@ -217,7 +339,7 @@
       "spam": "Спам"
     },
     "submit": "Надіслати скаргу",
-    "submitting": "Надсилання...",
+    "submitting": "Надсилання…",
     "success": "Скаргу надіслано. Дякуємо, що допомагаєте зберігати безпеку.",
     "title": "Поскаржитися на {{label}}"
   },
@@ -230,7 +352,7 @@
     "placeholder": "Оберіть варіант"
   },
   "seo": {
-    "defaultDescription": "Спілкуйтеся з людьми, які поділяють ваші інтереси. Зараз активно розробляється",
+    "defaultDescription": "Спілкуйтеся з людьми, які поділяють ваші інтереси. Зараз активно розробляється.",
     "defaultTitle": "Mutualzz (ранній доступ)"
   },
   "status": {
@@ -254,8 +376,8 @@
       "feature": "Запит функції",
       "other": "Інше"
     },
-    "contactEmailGuest": "Напишіть нам на {{email}}.",
-    "contactEmailLoggedIn": "Напишіть нам на {{email}} або відкрийте звернення до підтримки з цієї сторінки.",
+    "contactEmailGuest": "Напишіть нам на {{email}}",
+    "contactEmailLoggedIn": "Напишіть нам на {{email}} або відкрийте звернення до підтримки з цієї сторінки",
     "contactSupport": "Зв’язатися з підтримкою",
     "contactUs": "Зв’яжіться з нами",
     "createFailed": "Не вдалося створити звернення",
@@ -271,7 +393,7 @@
         "q": "Як заблокувати когось?"
       },
       "delete": {
-        "a": "Перейдіть у Налаштування → Мій обліковий запис → Видалити обліковий запис.",
+        "a": "Перейдіть у Налаштування → Мій обліковий запис → Видалити обліковий запис",
         "q": "Як видалити свій обліковий запис?"
       },
       "report": {
@@ -279,11 +401,11 @@
         "q": "Як поскаржитися на користувача або вміст?"
       }
     },
-    "loading": "Завантаження...",
-    "loadingTickets": "Завантаження звернень...",
+    "loading": "Завантаження…",
+    "loadingTickets": "Завантаження звернень…",
     "loadMore": "Завантажити ще",
     "loginToContact": "Увійдіть, щоб зв’язатися з підтримкою",
-    "mobileIntro": "Перегляньте допомогу на mutualzz.com/support або зв’яжіться з нами нижче.",
+    "mobileIntro": "Перегляньте допомогу на mutualzz.com/support або зв’яжіться з нами нижче",
     "myTickets": "Мої звернення",
     "newTicket": "Нове звернення",
     "noTickets": "Звернень ще немає",
@@ -312,10 +434,13 @@
     "subjectPlaceholder": "Тема",
     "submitTicket": "Надіслати звернення",
     "termsOfService": "Умови використання",
-    "ticketClosed": "Це звернення закрито.",
+    "ticketClosed": "Це звернення закрито",
     "ticketClosedHint": "Це звернення закрито. Відкрийте нове, якщо вам досі потрібна допомога.",
     "updatedAt": "оновлено {{date}}",
     "writeReply": "Написати відповідь"
+  },
+  "tray": {
+    "quit": "Вийти"
   },
   "undo": "Скасувати",
   "updater": {

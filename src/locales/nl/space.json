@@ -8,7 +8,7 @@
     "createInvite": "Uitnodiging maken",
     "createInviteLink": "Maak een uitnodigingslink",
     "createRole": "Rol maken",
-    "creating": "Maken...",
+    "creating": "Maken…",
     "deleteAllInvites": "Verwijder alle uitnodigingen",
     "deleteRole": "Rol verwijderen",
     "deleteSpace": "Ruimte verwijderen",
@@ -18,14 +18,19 @@
     "markAllAsRead": "Alles markeren als gelezen",
     "revokeBan": "Verbod intrekken",
     "unbanMember": "Lid opheffen",
-    "unbanning": "Verbanning ongedaan maken...",
-    "working": "Bezig..."
+    "unbanning": "Verbanning ongedaan maken…",
+    "working": "Bezig…"
+  },
+  "badges": {
+    "Official": "Officiële space",
+    "Partnered": "Partnerspace",
+    "Verified": "Geverifieerde space"
   },
   "bans": {
     "bannedAt": "Verboden bij",
     "bannedBy": "Verboden door",
     "description": "Bekijk en beheer de lijst met uitgesloten gebruikers in deze ruimte. Vanaf nu is het verbod gebaseerd op accounts, we zullen in de toekomst IP-verboden introduceren.",
-    "descriptionShort": "Bekijk en beheer uitgesloten gebruikers in deze ruimte.",
+    "descriptionShort": "Bekijk en beheer uitgesloten gebruikers in deze ruimte",
     "empty": "Er is nog niemand verboden",
     "noReason": "Geen reden opgegeven",
     "reason": "Reden",
@@ -74,12 +79,12 @@
       "title": "Categorie \"{{name}}\" verwijderen?"
     },
     "deleteChannelAction": "Kanaal verwijderen",
-    "empty": "Geen kanalen om opnieuw te ordenen.",
+    "empty": "Geen kanalen om opnieuw te ordenen",
     "failedMoveMember": "Kan lid niet verplaatsen",
-    "nameEmpty": "Kanaalnaam mag niet leeg zijn.",
+    "nameEmpty": "Kanaalnaam mag niet leeg zijn",
     "namePlaceholder": "Kanaalnaam",
     "noCategory": "Geen categorie",
-    "noChannelInvites": "Er zijn nog geen uitnodigingen gemaakt voor #{{channel}}.",
+    "noChannelInvites": "Er zijn nog geen uitnodigingen gemaakt voor #{{channel}}",
     "noSpaceEmojis": "Nog geen ruimte-emoji's",
     "overwrites": "Overschrijft",
     "pages": {
@@ -152,7 +157,7 @@
           "label": "Gebruik externe emoji's"
         },
         "UseExternalStickers": {
-          "description": "Leden toestaan stickers uit andere Spaces te gebruiken",
+          "description": "Leden toestaan stickers uit andere ruimtes te gebruiken",
           "label": "Externe stickers gebruiken"
         },
         "UseVAD": {
@@ -173,18 +178,18 @@
       "noOverwritesYet": "Nog geen overschrijvingen",
       "noResults": "Geen resultaten",
       "roles": "ROLLEN",
-      "selectTargetHint": "Selecteer een rol of lid om kanaalspecifieke machtigingen te configureren.",
-      "selectTargetHintLeft": "Selecteer een rol of lid aan de linkerkant om de rechten voor dit kanaal te bewerken, of klik op + om er een toe te voegen."
+      "selectTargetHint": "Selecteer een rol of lid om kanaalspecifieke machtigingen te configureren",
+      "selectTargetHintLeft": "Selecteer een rol of lid aan de linkerkant om de rechten voor dit kanaal te bewerken, of klik op + om er een toe te voegen"
     },
     "removeIcon": "Pictogram verwijderen",
     "reorderHint": "Versleep kanalen om ze opnieuw te ordenen. Plaats een kanaal direct onder een categorie om het aan die groep toe te voegen. Sleep boven een categorie om deze uit de groep te verwijderen.",
     "restoreIcon": "Icoon herstellen",
     "saveOverwrite": "Opslaan overschrijven",
-    "searchTargets": "Zoek rollen of leden...",
-    "selectOverwriteTarget": "Selecteer een overschrijfdoel om kanaalspecifieke machtigingen te bewerken.",
+    "searchTargets": "Zoek rollen of leden…",
+    "selectOverwriteTarget": "Selecteer een overschrijfdoel om kanaalspecifieke machtigingen te bewerken",
     "settingsTitle": "Kanaalinstellingen",
     "topic": "Kanaalonderwerp",
-    "topicHint": "Wordt bovenaan het kanaal getoond aan leden.",
+    "topicHint": "Wordt bovenaan het kanaal getoond aan leden",
     "topicPlaceholder": "Onderwerp",
     "uploadEmoji": "Emoji uploaden",
     "uploadSticker": "Sticker uploaden"
@@ -197,7 +202,7 @@
     "spaceSettings": "Ruimte-instellingen"
   },
   "confirm": {
-    "cannotUndo": "Deze actie kan niet ongedaan worden gemaakt.",
+    "cannotUndo": "Deze actie kan niet ongedaan worden gemaakt",
     "deleteSpaceBody": "Weet u zeker dat u {{name}} wilt verwijderen? Deze actie kan niet ongedaan worden gemaakt.",
     "deleteSpaceTitle": "'{{name}}' verwijderen?",
     "leaveSpaceBody": "Weet u zeker dat u {{name}} wilt verlaten? Deze actie kan niet ongedaan worden gemaakt.",
@@ -205,13 +210,13 @@
   },
   "expressions": {
     "emojiLimit": "Helaas is de huidige limiet van emoji's die je kunt uploaden 100, omdat de app zich in de bètafase bevindt en opslag voorlopig een probleem is",
-    "emojiLimitMobile": "Bètalimiet: {{limit}} emoji's per ruimte.",
+    "emojiLimitMobile": "Bètalimiet: {{limit}} emoji's per ruimte",
     "emptyEmojis": "Nog geen ruimte-emoji's",
     "emptyStickers": "Nog geen ruimtestickers",
-    "pageDescription": "Upload en beheer aangepaste emoji's en stickers voor deze ruimte.",
+    "pageDescription": "Upload en beheer aangepaste emoji's en stickers voor deze ruimte",
     "pageTitle": "Ruimte-uitdrukkingen",
     "stickerLimit": "Helaas is de huidige limiet van het aantal stickers dat je kunt uploaden 100, omdat de app zich in de bètafase bevindt en opslag voorlopig een probleem is",
-    "stickerLimitMobile": "Bètalimiet: {{limit}}-stickers per ruimte."
+    "stickerLimitMobile": "Bètalimiet: {{limit}}-stickers per ruimte"
   },
   "invites": {
     "activeLinks": "Actieve uitnodigingslinks",
@@ -223,11 +228,11 @@
     },
     "copiedToClipboard": "Gekopieerd naar klembord",
     "copyInviteUrl": "Kopieer de uitnodigings-URL",
-    "createDescriptionChannel": "Creëert een link naar #{{channel}}.",
-    "createDescriptionDefault": "Creëert een link naar het standaardtekstkanaal voor deze ruimte.",
+    "createDescriptionChannel": "Creëert een link naar #{{channel}}",
+    "createDescriptionDefault": "Creëert een link naar het standaardtekstkanaal voor deze ruimte",
     "createFailed": "Kan uitnodiging niet maken",
     "createTitle": "Maak een uitnodigingslink",
-    "empty": "Er zijn nog geen uitnodigingen gemaakt voor deze ruimte.",
+    "empty": "Er zijn nog geen uitnodigingen gemaakt voor deze ruimte",
     "expired": "Verlopen",
     "expiry": {
       "12hours": "12 uur",
@@ -248,6 +253,7 @@
       "noLimit": "Geen limiet"
     },
     "modal": {
+      "createTemporary": "Tijdelijke uitnodiging maken",
       "editTitle": "De huidige uitnodigingslink bewerken",
       "expireAfter": "Verloopt na",
       "expiresAfterUses_one": "of na gebruik van {{count}}",
@@ -258,9 +264,10 @@
       "landingChannel": "Ontvangers komen terecht in #{{channelName}}",
       "maxUses": "Maximaal gebruik",
       "noFriends": "Geen vrienden om uit te nodigen. Deel in plaats daarvan onderstaande link.",
-      "noResults": "Geen resultaten.",
+      "noResults": "Geen resultaten",
       "searchFriends": "Zoek vrienden",
-      "title": "Nodig vrienden uit voor {{spaceName}}"
+      "title": "Nodig vrienden uit voor {{spaceName}}",
+      "useVanity": "Aangepaste URL gebruiken"
     },
     "neverExpires": "Verloopt nooit",
     "tapToCopy": "Tik op de link om te kopiëren",
@@ -268,7 +275,7 @@
     "usesMax": " / {{max}}"
   },
   "lockdown": {
-    "memberMessage": "Berichten en wijzigingen zijn uitgeschakeld terwijl het personeel deze ruimte beoordeelt.",
+    "memberMessage": "Berichten en wijzigingen zijn uitgeschakeld terwijl het personeel deze ruimte beoordeelt",
     "ownerMessage": "Berichten en wijzigingen zijn uitgeschakeld. Controleer uw e-mail op een bezwaarlink als u denkt dat dit een vergissing was.",
     "title": "Deze ruimte is afgesloten",
     "toast": "Deze ruimte is afgesloten. Berichten en wijzigingen zijn uitgeschakeld."
@@ -324,19 +331,32 @@
       "expressions": "Expressies",
       "invites": "Uitnodigingen",
       "minecraftBridge": "Minecraft-bridge",
+      "partner": "Partner",
       "profile": "Profiel",
       "roles": "Rollen",
       "theme": "Thema"
     }
   },
-  "overviewDescription": "Beheer rollen, uitnodigingen, uitdrukkingen en moderatie.",
+  "overviewDescription": "Beheer rollen, uitnodigingen, uitdrukkingen en moderatie",
+  "partner": {
+    "active": "Je space is officieel of partner. De space heeft een badge en kan een aangepaste URL gebruiken, die je instelt onder Uitnodigingen.",
+    "description": "Partnerspaces krijgen een badge en een aangepaste URL. Vertel ons over je space en waarom die partner zou moeten worden.",
+    "pending": "Je aanvraag wordt beoordeeld.",
+    "placeholder": "Beschrijf je space en de community",
+    "rejected": "Je laatste aanvraag is afgewezen.",
+    "rejectedUntil": "Je laatste aanvraag is afgewezen. Je kunt op {{date}} opnieuw een aanvraag doen.",
+    "response": "Reactie van het team: {{text}}",
+    "submit": "Aanvragen",
+    "submitted": "Aanvraag verzonden",
+    "title": "Word partner"
+  },
   "profile": {
     "description": "Beschrijving",
-    "descriptionPlaceholder": "Schrijf iets over je ruimte...",
+    "descriptionPlaceholder": "Schrijf iets over je ruimte…",
     "genericError": "Er is een fout opgetreden",
     "name": "Naam",
     "spaceIcon": "Ruimtepictogram",
-    "updatedSuccess": "Ruimte succesvol bijgewerkt."
+    "updatedSuccess": "Ruimte succesvol bijgewerkt"
   },
   "roles": {
     "actionsColumn": "Acties",
@@ -348,21 +368,21 @@
     "display": {
       "hoist": "Geef rolleden afzonderlijk weer van online leden",
       "mentionable": "Sta iedereen toe deze rol @mention te gebruiken",
-      "mentionableHint": "Leden met de machtiging \"Noem @everyone, @here en alle rollen\" kunnen deze rol vermelden, ongeacht deze instelling.",
-      "mentionableHintShort": "Leden met de machtiging 'iedereen vermelden' kunnen deze rol nog steeds vermelden.",
+      "mentionableHint": "Leden met de machtiging \"Noem @everyone, @here en alle rollen\" kunnen deze rol vermelden, ongeacht deze instelling",
+      "mentionableHintShort": "Leden met de machtiging 'iedereen vermelden' kunnen deze rol nog steeds vermelden",
       "roleColor": "Kleur van de rol",
       "roleName": "Rolnaam"
     },
     "editTitle": "Rol bewerken - {{name}}",
-    "empty": "Er zijn nog geen rollen gemaakt voor deze ruimte.",
-    "emptySearch": "Er zijn geen rollen die overeenkomen met uw zoekopdracht.",
+    "empty": "Er zijn nog geen rollen gemaakt voor deze ruimte",
+    "emptySearch": "Er zijn geen rollen die overeenkomen met uw zoekopdracht",
     "everyoneSubtitle": "@everyone - geldt voor alle leden van de ruimte",
     "everyoneSuffix": " (@everyone)",
     "hierarchy": {
       "cantAssign": "U kunt deze rol niet toewijzen of verwijderen",
-      "cantEditRole": "U kunt deze rol niet bewerken omdat deze zich op of boven uw hoogste rol bevindt.",
+      "cantEditRole": "U kunt deze rol niet bewerken omdat deze zich op of boven uw hoogste rol bevindt",
       "cantManageMember": "U heeft geen toestemming om dit lid te beheren",
-      "cantManageMembers": "U kunt geen leden aan deze rol toewijzen of verwijderen.",
+      "cantManageMembers": "U kunt geen leden aan deze rol toewijzen of verwijderen",
       "cantReorder": "U kunt de rollen niet opnieuw rangschikken op of boven uw hoogste rol",
       "dragToReorder": "Sleep om de volgorde te wijzigen",
       "dragToReorderHierarchy": "Sleep om de hiërarchie opnieuw te rangschikken",
@@ -380,10 +400,10 @@
       "addSuccess_one": "{{count}}-lid toegevoegd aan {{roleName}}",
       "addSuccess_other": "{{count}}-leden toegevoegd aan {{roleName}}",
       "addTitle": "Leden toevoegen",
-      "description": "Bekijk en beheer leden die aan deze rol zijn toegewezen.",
-      "emptyAssigned": "Er zijn geen leden toegewezen aan deze rol.",
-      "emptySearch": "Er zijn geen leden die overeenkomen met uw zoekopdracht.",
-      "noEligible": "Er zijn geen leden beschikbaar om aan deze rol toe te voegen.",
+      "description": "Bekijk en beheer leden die aan deze rol zijn toegewezen",
+      "emptyAssigned": "Er zijn geen leden toegewezen aan deze rol",
+      "emptySearch": "Er zijn geen leden die overeenkomen met uw zoekopdracht",
+      "noEligible": "Er zijn geen leden beschikbaar om aan deze rol toe te voegen",
       "searchPlaceholder": "Zoek leden",
       "selectedCount": "{{selected}}/{{max}} geselecteerd",
       "title": "Rol leden"
@@ -408,7 +428,7 @@
           "label": "Bestanden bijvoegen"
         },
         "BanMembers": {
-          "description": "Ban verwijdert leden uit deze ruimte en voorkomt dat ze weer lid worden totdat de verbanning is opgeheven.",
+          "description": "Ban verwijdert leden uit deze ruimte en voorkomt dat ze weer lid worden totdat de verbanning is opgeheven",
           "label": "Leden verbieden"
         },
         "Connect": {
@@ -416,7 +436,7 @@
           "label": "Verbinden"
         },
         "CreateExpressions": {
-          "description": "Sta leden toe emoji en stickers te maken in deze ruimte.",
+          "description": "Sta leden toe emoji en stickers te maken in deze ruimte",
           "label": "Expressies maken"
         },
         "CreateInvites": {
@@ -440,7 +460,7 @@
           "label": "Beheer kanalen"
         },
         "ManageExpressions": {
-          "description": "Sta leden toe emoji en stickers in deze ruimte te bewerken of te verwijderen.",
+          "description": "Sta leden toe emoji en stickers in deze ruimte te bewerken of te verwijderen",
           "label": "Beheer expressies"
         },
         "ManageMessages": {
@@ -484,7 +504,7 @@
           "label": "Gebruik externe emoji's"
         },
         "UseExternalStickers": {
-          "description": "Leden toestaan stickers uit andere Spaces in hun berichten te gebruiken",
+          "description": "Leden toestaan stickers uit andere ruimtes in hun berichten te gebruiken",
           "label": "Externe stickers gebruiken"
         },
         "UseVAD": {
@@ -504,7 +524,7 @@
         "voice": "Machtigingen voor spraakkanalen"
       },
       "jumpToCategory": "Ga naar categorie…",
-      "searchPlaceholder": "Zoekrechten..."
+      "searchPlaceholder": "Zoekrechten…"
     },
     "saveFailed": "Kan rol niet opslaan",
     "searchPlaceholder": "Zoek rollen",
@@ -519,8 +539,8 @@
   "sheet": {
     "membersCount_one": "{{count}} lid",
     "membersCount_other": "{{count}} leden",
-    "mutedStatus": "Je hebt deze Space gedempt",
-    "muteHelper": "Het dempen van een Space voorkomt ongelezen-badges en meldingsgeluiden, tenzij je wordt vermeld.",
+    "mutedStatus": "Je hebt deze ruimte gedempt",
+    "muteHelper": "Het dempen van een ruimte voorkomt ongelezen-badges en meldingsgeluiden, tenzij je wordt vermeld",
     "muteSpace": "{{spaceName}} dempen",
     "notificationSettingsTitle": "Meldingsinstellingen",
     "onlineCount_one": "{{count}} online",
@@ -531,9 +551,9 @@
       "settings": "Instellingen"
     },
     "serverNotificationSettings": "Serverinstellingen voor meldingen",
-    "serverSettingsTitle": "Space-instellingen",
+    "serverSettingsTitle": "Ruimte-instellingen",
     "settingsSection": "Instellingen",
-    "spaceEmojis": "Space-emoji",
+    "spaceEmojis": "Ruimte-emoji",
     "suppressSettings": "Onderdrukken",
     "unmuteSpace": "Dempen van {{spaceName}} opheffen",
     "userManagementSection": "Gebruikersbeheer"
@@ -544,24 +564,51 @@
     "createSpace": "Maak een ruimte",
     "directMessages": "Privéberichten",
     "doneReordering": "Klaar",
-    "doneReorderingA11y": "Herschikken van Spaces voltooid",
+    "doneReorderingA11y": "Herschikken van ruimtes voltooid",
     "friends": "Vrienden",
     "moreOptions": "Meer opties",
     "reorder": "Herschikken",
-    "reorderA11y": "Spaces herschikken",
+    "reorderA11y": "Ruimtes herschikken",
     "spaces": "Spaties",
     "switchTo": "Schakel over naar",
     "switchToDirectMessages": "Schakel over naar privéberichten",
     "switchToFeed": "Schakel over naar Feed",
     "switchToSpaces": "Schakel over naar Ruimten"
   },
+  "spaceProfile": {
+    "changeNickname": "Bijnaam wijzigen",
+    "changeNicknameTitle": "Bijnaam van {{name}} wijzigen",
+    "description": "Hoe je in elke ruimte verschijnt. Opent de profieleditor voor die ruimte; alles wat je niet wijzigt, volgt je hoofdprofiel.",
+    "failed": "Kon je ruimteprofiel niet opslaan",
+    "menuEdit": "Ruimteprofiel bewerken",
+    "nickname": "Bijnaam",
+    "nicknameChanged": "Bijnaam van {{name}} gewijzigd",
+    "noSpaces": "Join een ruimte om een ruimteprofiel in te stellen",
+    "openInEditor": "Bewerken",
+    "resetNickname": "Resetten",
+    "save": "Opslaan",
+    "settingsTitle": "Ruimteprofielen"
+  },
   "theme": {
     "clear": "Persoonlijk thema gebruiken",
-    "createCustom": "Space-thema aanmaken",
-    "description": "Pas de kanaallijst en chat aan voor iedereen in deze Space. Je persoonlijke thema blijft elders behouden.",
-    "noCustomThemes": "Nog geen aangepaste thema's. Maak er een aan om deze Space een eigen uitstraling te geven.",
-    "spaceThemes": "Deze Space"
+    "createCustom": "Ruimtethema aanmaken",
+    "description": "Pas de kanaallijst en chat aan voor iedereen in deze ruimte. Je persoonlijke thema blijft elders behouden.",
+    "noCustomThemes": "Nog geen aangepaste thema's. Maak er een aan om deze ruimte een eigen uitstraling te geven.",
+    "spaceThemes": "Deze ruimte"
   },
   "title": "Ruimte-instellingen",
-  "titleShort": "Ruimte-instellingen"
+  "titleShort": "Ruimte-instellingen",
+  "vanity": {
+    "copyLink": "Aangepaste URL kopiëren",
+    "description": "Kies een korte link die nooit verloopt. Gebruik 3 tot 32 letters, cijfers of koppeltekens.",
+    "inactive": "Deze link werkt nu niet omdat je space geen aangepaste URL kan gebruiken. De code blijft voor je gereserveerd.",
+    "joins": "Deelnames: {{total}}",
+    "landingAutomatic": "Automatisch",
+    "landingChannel": "Aankomstkanaal",
+    "landingHint": "Mensen komen hier binnen als iedereen het kanaal kan zien.",
+    "remove": "Verwijderen",
+    "save": "Opslaan",
+    "title": "Aangepaste URL",
+    "updated": "Aangepaste URL bijgewerkt"
+  }
 }

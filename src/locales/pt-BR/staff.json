@@ -1,5 +1,8 @@
 {
   "activity": {
+    "anyActor": "Qualquer membro da equipe",
+    "anyCategory": "Qualquer ação",
+    "contentCategory": "Conteúdo",
     "empty": "Ainda não há ações da equipe",
     "removedUser": "um usuário removido",
     "removedUserNamed": "@{{name}} (removido)"
@@ -22,25 +25,34 @@
     "viewAccount": "Ver conta",
     "viewUser": "Ver usuário"
   },
+  "applications": {
+    "empty": "Nenhuma candidatura encontrada"
+  },
   "auditActions": {
     "addedNote": "adicionou uma nota da equipe",
+    "changedSpaceVanity": "alterou a URL personalizada de um espaço",
     "disabledAccount": "desativou esta conta",
     "enabledAccount": "ativou esta conta",
     "forcedLogout": "forçou o logout desta conta",
     "global": {
       "addedNote": "{{actor}} adicionou uma nota da equipe sobre {{target}}",
+      "changedSpaceVanity": "{{actor}} alterou a URL personalizada de um espaço",
       "deletedChangelog": "{{actor}} excluiu um registro de alterações",
       "disabled": "{{actor}} desativou {{target}}",
       "enabled": "{{actor}} ativou {{target}}",
       "forcedLogout": "{{actor}} forçou o logout de {{target}}",
       "grantedFlag": "{{actor}} concedeu a flag {{flag}} a {{target}}",
+      "grantedSpaceFlag": "{{actor}} concedeu a flag {{flag}} a um espaço",
       "hardDeleted": "{{actor}} excluiu permanentemente {{target}}",
       "liftedRestriction": "{{actor}} removeu a restrição de {{target}}",
+      "liftedSpaceLockdown": "{{actor}} removeu o bloqueio de um espaço",
       "lockedDownSpace": "{{actor}} bloqueou um espaço",
       "publishedChangelog": "{{actor}} publicou um registro de alterações",
+      "rejectedApplication": "{{actor}} recusou uma candidatura de parceria",
       "restricted": "{{actor}} restringiu {{target}}",
       "revokedFlag": "{{actor}} revogou a flag {{flag}} de {{target}}",
       "revokedSession": "{{actor}} revogou uma sessão de {{target}}",
+      "revokedSpaceFlag": "{{actor}} removeu a flag {{flag}} de um espaço",
       "shutDownSpace": "{{actor}} encerrou um espaço denunciado",
       "softDeleted": "{{actor}} fez a exclusão suave de {{target}}",
       "tookDownContent": "{{actor}} removeu um {{type}} denunciado",
@@ -48,12 +60,16 @@
       "warned": "{{actor}} advertiu {{target}}"
     },
     "grantedFlag": "concedeu a flag {{flag}}",
+    "grantedSpaceFlag": "concedeu a flag {{flag}} a um espaço",
     "hardDeletedAccount": "excluiu permanentemente esta conta",
     "liftedRestriction": "removeu a restrição deste usuário",
+    "liftedSpaceLockdown": "removeu o bloqueio de um espaço",
     "lockedDownSpace": "bloqueou um espaço",
+    "rejectedApplication": "recusou uma candidatura de parceria",
     "restrictedUser": "restringiu este usuário",
     "revokedFlag": "revogou a flag {{flag}}",
     "revokedSession": "revogou uma sessão",
+    "revokedSpaceFlag": "removeu a flag {{flag}} de um espaço",
     "shutDownSpace": "encerrou um espaço denunciado",
     "softDeletedAccount": "fez a exclusão suave desta conta",
     "tookDownContent": "removeu um {{type}} denunciado",
@@ -65,7 +81,7 @@
     "bodyPlaceholder": "Descreva as alterações…",
     "delete": "Excluir",
     "deleted": "Registro de alterações excluído",
-    "description": "Publique pop-ups de novidades para usuários que atualizam para uma versão do aplicativo de destino.",
+    "description": "Publique pop-ups de novidades para usuários que atualizam para uma versão do aplicativo de destino",
     "desktop": "Desktop {{version}}",
     "desktopVersion": "Versão desktop",
     "developerRequired": "Apenas desenvolvedores podem gerenciar registros de alterações",
@@ -93,24 +109,35 @@
     "anyFlag": "Qualquer flag",
     "exactIdLookup": "Busca exata por ID",
     "findUser": "Encontrar um usuário",
-    "findUserDescription": "Pesquise por nome de usuário ou filtre por flag para ver uma conta e as ações disponíveis da equipe.",
+    "findUserDescription": "Pesquise por nome de usuário ou filtre por flag para ver uma conta e as ações disponíveis da equipe",
     "goToUserId": "Ir para o ID de usuário {{id}}",
-    "loading": "Carregando...",
+    "loading": "Carregando…",
     "loadMore": "Carregar mais",
     "noUsers": "Nenhum usuário encontrado",
-    "searching": "Pesquisando...",
+    "searching": "Pesquisando…",
     "searchPlaceholder": "Pesquise por nome de usuário ou cole um ID de usuário"
   },
   "nav": {
     "activity": "Atividade",
     "appeals": "Recursos",
+    "applications": "Candidaturas",
     "changelogs": "Registros de alterações",
+    "groups": {
+      "logs": "Registros",
+      "queues": "Filas",
+      "tools": "Ferramentas"
+    },
+    "lookup": "Busca",
+    "playground": "Playground de UI",
     "reports": "Denúncias",
-    "support": "Suporte"
+    "spaces": "Espaços",
+    "support": "Suporte",
+    "users": "Usuários"
   },
   "pages": {
     "activity": "Atividade da equipe",
     "changelogs": "Registros de alterações",
+    "playground": "Playground de UI",
     "reportDetails": "Detalhes da denúncia"
   },
   "report": {
@@ -125,7 +152,7 @@
     "backToReports": "Voltar às denúncias",
     "content": {
       "dmContext": "Contexto da mensagem direta",
-      "dmContextHint": "Mensagens próximas limitadas são mostradas por privacidade.",
+      "dmContextHint": "Mensagens próximas limitadas são mostradas por privacidade",
       "membersOwnedBy_one": "{{count}} membro · de {{owner}}",
       "membersOwnedBy_other": "{{count}} membros · de {{owner}}",
       "messageContext": "Contexto da mensagem",
@@ -145,6 +172,7 @@
     "loadingReport": "Carregando denúncia…",
     "markActioned": "Marcar com ação",
     "markReviewed": "Marcar como revisada",
+    "openSpacePanel": "Abrir painel do espaço",
     "openUserPanel": "Abrir painel de usuário da equipe",
     "reportedBy": "Denunciado por {{name}}",
     "reportedContent": "Conteúdo denunciado",
@@ -180,6 +208,43 @@
     "notes": "Notas da equipe",
     "sessions": "Sessões ativas"
   },
+  "space": {
+    "actions": {
+      "changeVanity": "Alterar URL personalizada",
+      "liftLockdown": "Remover bloqueio"
+    },
+    "info": {
+      "description": "Descrição",
+      "details": "Detalhes do espaço",
+      "lockedDown": "Bloqueado",
+      "members": "Membros",
+      "none": "Nenhum",
+      "owner": "Proprietário",
+      "spaceId": "ID do espaço",
+      "vanityInactive": "{{url}} (inativa)"
+    },
+    "modals": {
+      "confirmName": "Digite {{name}} para confirmar",
+      "deleteBody": "Isso exclui permanentemente {{name}} com todos os seus canais, mensagens e membros. Não é possível desfazer.",
+      "liftBody": "Isso remove o bloqueio de {{name}} e restaura o acesso.",
+      "lockdownBody": "Isso bloqueia {{name}} até que o bloqueio seja removido. O proprietário recebe um e-mail com o motivo e um link para recorrer.",
+      "reasonPlaceholder": "Explique por que você está tomando esta ação",
+      "vanityBody": "Defina ou remova a URL personalizada de {{name}}. O link só funciona enquanto o espaço for oficial ou parceiro."
+    },
+    "notFound": "Espaço não encontrado",
+    "toasts": {
+      "deleted": "Espaço encerrado",
+      "lockdownLifted": "Bloqueio removido"
+    }
+  },
+  "spaces": {
+    "description": "Encontre um espaço e gerencie suas flags",
+    "empty": "Nenhum espaço encontrado",
+    "loadError": "Falha ao carregar os espaços",
+    "ownedBy": "Pertence a {{name}}",
+    "searchPlaceholder": "Buscar por nome, código personalizado ou ID do espaço",
+    "updateError": "Falha ao atualizar o espaço"
+  },
   "support": {
     "anyStatus": "Qualquer status",
     "close": "Fechar",
@@ -212,6 +277,7 @@
         "forceLogout": "Falha ao forçar o logout do usuário",
         "liftRestriction": "Falha ao remover a restrição",
         "restrictUser": "Falha ao restringir o usuário",
+        "setPassword": "Falha ao definir a senha",
         "updateUser": "Falha ao atualizar o usuário",
         "warnUser": "Falha ao advertir o usuário"
       },
@@ -220,6 +286,7 @@
       "hardDeleteAccount": "Exclusão permanente da conta",
       "liftRestriction": "Remover restrição",
       "restrictUser": "Restringir usuário",
+      "setPassword": "Definir senha",
       "softDeleteAccount": "Exclusão suave da conta",
       "softDeletedBanner": "Esta conta está com exclusão suave. O usuário não pode entrar, mas os dados são mantidos.",
       "warnUser": "Advertir usuário"
@@ -239,6 +306,8 @@
       "displayName": "Nome de exibição",
       "email": "E-mail",
       "emailVerified": "E-mail verificado",
+      "lastSeen": "Visto por último",
+      "never": "Nunca",
       "no": "Não",
       "noDisplayName": "Nenhum nome de exibição definido",
       "restrictedUntil": "Restrita até",
@@ -277,7 +346,7 @@
       "reasonOptional": "Motivo (opcional)",
       "reasonRequired": "Motivo (obrigatório)",
       "restrict": {
-        "body": "Usuários restritos não podem enviar mensagens nem criar posts até o fim da restrição.",
+        "body": "Usuários restritos não podem enviar mensagens nem criar posts até o fim da restrição",
         "duration": "Duração",
         "durations": {
           "1d": "1 dia",
@@ -291,6 +360,14 @@
         "submit": "Restringir",
         "title": "Restringir usuário"
       },
+      "setPassword": {
+        "body": "Defina uma nova senha para @{{username}}. A sessão será encerrada em todos os lugares e será preciso entrar com a nova senha.",
+        "confirmPassword": "Confirmar nova senha",
+        "newPassword": "Nova senha",
+        "submit": "Definir senha",
+        "success": "Senha atualizada para @{{username}}",
+        "title": "Definir senha"
+      },
       "warn": {
         "body": "Isso envia a @{{username}} um e-mail de advertência e registra no histórico de auditoria. Não altera o estado da conta.",
         "placeholder": "Explique o motivo da advertência",
@@ -302,7 +379,7 @@
     },
     "notes": {
       "add": "Adicionar nota",
-      "adding": "Adicionando...",
+      "adding": "Adicionando…",
       "empty": "Ainda não há notas da equipe",
       "errorAdd": "Falha ao adicionar a nota",
       "placeholder": "Deixe uma nota para a equipe — não visível ao usuário"
@@ -315,5 +392,5 @@
       "revoke": "Revogar"
     }
   },
-  "working": "Trabalhando..."
+  "working": "Trabalhando…"
 }

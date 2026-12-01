@@ -1,5 +1,8 @@
 {
   "activity": {
+    "anyActor": "すべてのスタッフ",
+    "anyCategory": "すべての操作",
+    "contentCategory": "コンテンツ",
     "empty": "スタッフアクションはまだありません",
     "removedUser": "削除されたユーザー",
     "removedUserNamed": "@{{name}}（削除済み）"
@@ -22,25 +25,34 @@
     "viewAccount": "アカウントを表示",
     "viewUser": "ユーザーを表示"
   },
+  "applications": {
+    "empty": "申請が見つかりません"
+  },
   "auditActions": {
     "addedNote": "スタッフメモを追加しました",
+    "changedSpaceVanity": "スペースのカスタムURLを変更しました",
     "disabledAccount": "このアカウントを無効化しました",
     "enabledAccount": "このアカウントを有効化しました",
     "forcedLogout": "このアカウントを強制ログアウトしました",
     "global": {
       "addedNote": "{{actor}} が {{target}} にスタッフメモを追加しました",
+      "changedSpaceVanity": "{{actor}} がスペースのカスタムURLを変更しました",
       "deletedChangelog": "{{actor}} が変更ログを削除しました",
       "disabled": "{{actor}} が {{target}} を無効化しました",
       "enabled": "{{actor}} が {{target}} を有効化しました",
       "forcedLogout": "{{actor}} が {{target}} を強制ログアウトしました",
       "grantedFlag": "{{actor}} が {{target}} に {{flag}} フラグを付与しました",
+      "grantedSpaceFlag": "{{actor}} がスペースに {{flag}} フラグを付与しました",
       "hardDeleted": "{{actor}} が {{target}} を完全削除しました",
       "liftedRestriction": "{{actor}} が {{target}} の制限を解除しました",
+      "liftedSpaceLockdown": "{{actor}} がスペースのロックダウンを解除しました",
       "lockedDownSpace": "{{actor}} がスペースをロックダウンしました",
       "publishedChangelog": "{{actor}} が変更ログを公開しました",
+      "rejectedApplication": "{{actor}} がパートナー申請を却下しました",
       "restricted": "{{actor}} が {{target}} を制限しました",
       "revokedFlag": "{{actor}} が {{target}} から {{flag}} フラグを取り消しました",
       "revokedSession": "{{actor}} が {{target}} のセッションを取り消しました",
+      "revokedSpaceFlag": "{{actor}} がスペースから {{flag}} フラグを取り消しました",
       "shutDownSpace": "{{actor}} が通報されたスペースを閉鎖しました",
       "softDeleted": "{{actor}} が {{target}} をソフト削除しました",
       "tookDownContent": "{{actor}} が通報された{{type}}を削除しました",
@@ -48,12 +60,16 @@
       "warned": "{{actor}} が {{target}} に警告しました"
     },
     "grantedFlag": "{{flag}} フラグを付与しました",
+    "grantedSpaceFlag": "スペースに {{flag}} フラグを付与しました",
     "hardDeletedAccount": "このアカウントを完全削除しました",
     "liftedRestriction": "このユーザーの制限を解除しました",
+    "liftedSpaceLockdown": "スペースのロックダウンを解除しました",
     "lockedDownSpace": "スペースをロックダウンしました",
+    "rejectedApplication": "パートナー申請を却下しました",
     "restrictedUser": "このユーザーを制限しました",
     "revokedFlag": "{{flag}} フラグを取り消しました",
     "revokedSession": "セッションを取り消しました",
+    "revokedSpaceFlag": "スペースから {{flag}} フラグを取り消しました",
     "shutDownSpace": "通報されたスペースを閉鎖しました",
     "softDeletedAccount": "このアカウントをソフト削除しました",
     "tookDownContent": "通報された{{type}}を削除しました",
@@ -65,7 +81,7 @@
     "bodyPlaceholder": "変更点を説明してください…",
     "delete": "消去",
     "deleted": "変更ログが削除されました",
-    "description": "対象のアプリ バージョンに更新するユーザー向けに新機能ポップアップを公開します。",
+    "description": "対象のアプリ バージョンに更新するユーザー向けに新機能ポップアップを公開します",
     "desktop": "デスクトップ {{version}}",
     "desktopVersion": "デスクトップ版",
     "developerRequired": "開発者のみが変更ログを管理できる",
@@ -93,24 +109,35 @@
     "anyFlag": "すべてのフラグ",
     "exactIdLookup": "IDの完全一致検索",
     "findUser": "ユーザーを探す",
-    "findUserDescription": "ユーザー名で検索するか、フラグで絞り込んで、アカウントと利用可能なスタッフアクションを表示します。",
+    "findUserDescription": "ユーザー名で検索するか、フラグで絞り込んで、アカウントと利用可能なスタッフアクションを表示します",
     "goToUserId": "ユーザーID {{id}} へ",
-    "loading": "読み込み中...",
+    "loading": "読み込み中…",
     "loadMore": "さらに読み込む",
     "noUsers": "ユーザーが見つかりません",
-    "searching": "検索中...",
+    "searching": "検索中…",
     "searchPlaceholder": "ユーザー名で検索、またはユーザーIDを貼り付け"
   },
   "nav": {
     "activity": "アクティビティ",
     "appeals": "異議申し立て",
+    "applications": "申請",
     "changelogs": "変更履歴",
+    "groups": {
+      "logs": "ログ",
+      "queues": "キュー",
+      "tools": "ツール"
+    },
+    "lookup": "検索",
+    "playground": "UI プレイグラウンド",
     "reports": "通報",
-    "support": "サポート"
+    "spaces": "スペース",
+    "support": "サポート",
+    "users": "ユーザー"
   },
   "pages": {
     "activity": "スタッフアクティビティ",
     "changelogs": "変更履歴",
+    "playground": "UI プレイグラウンド",
     "reportDetails": "通報の詳細"
   },
   "report": {
@@ -125,7 +152,7 @@
     "backToReports": "通報一覧に戻る",
     "content": {
       "dmContext": "ダイレクトメッセージのコンテキスト",
-      "dmContextHint": "プライバシーのため、周囲のメッセージは限定的に表示されます。",
+      "dmContextHint": "プライバシーのため、周囲のメッセージは限定的に表示されます",
       "membersOwnedBy_one": "{{count}} 人のメンバー · オーナー: {{owner}}",
       "membersOwnedBy_other": "{{count}} 人のメンバー · オーナー: {{owner}}",
       "messageContext": "メッセージのコンテキスト",
@@ -145,6 +172,7 @@
     "loadingReport": "通報を読み込み中…",
     "markActioned": "対応済みにする",
     "markReviewed": "確認済みにする",
+    "openSpacePanel": "スペースのスタッフパネルを開く",
     "openUserPanel": "スタッフユーザーパネルを開く",
     "reportedBy": "{{name}} による通報",
     "reportedContent": "通報されたコンテンツ",
@@ -180,6 +208,43 @@
     "notes": "スタッフメモ",
     "sessions": "アクティブなセッション"
   },
+  "space": {
+    "actions": {
+      "changeVanity": "カスタムURLを変更",
+      "liftLockdown": "ロックダウンを解除"
+    },
+    "info": {
+      "description": "説明",
+      "details": "スペースの詳細",
+      "lockedDown": "ロックダウン中",
+      "members": "メンバー",
+      "none": "なし",
+      "owner": "所有者",
+      "spaceId": "スペースID",
+      "vanityInactive": "{{url}}（無効）"
+    },
+    "modals": {
+      "confirmName": "確認のため {{name}} と入力してください",
+      "deleteBody": "{{name}} をすべてのチャンネル、メッセージ、メンバーとともに完全に削除します。この操作は取り消せません。",
+      "liftBody": "{{name}} のロックダウンを解除し、アクセスを復元します。",
+      "lockdownBody": "解除されるまで {{name}} をロックダウンします。所有者には理由と異議申し立てのリンクがメールで送られます。",
+      "reasonPlaceholder": "この操作を行う理由を説明してください",
+      "vanityBody": "{{name}} のカスタムURLを設定または削除します。リンクはスペースが公式またはパートナーの間のみ有効です。"
+    },
+    "notFound": "スペースが見つかりません",
+    "toasts": {
+      "deleted": "スペースを閉鎖しました",
+      "lockdownLifted": "ロックダウンを解除しました"
+    }
+  },
+  "spaces": {
+    "description": "スペースを検索してフラグを管理します",
+    "empty": "スペースが見つかりません",
+    "loadError": "スペースを読み込めませんでした",
+    "ownedBy": "所有者: {{name}}",
+    "searchPlaceholder": "名前、カスタムコード、スペースIDで検索",
+    "updateError": "スペースを更新できませんでした"
+  },
   "support": {
     "anyStatus": "すべてのステータス",
     "close": "クローズ",
@@ -212,6 +277,7 @@
         "forceLogout": "強制ログアウトに失敗しました",
         "liftRestriction": "制限の解除に失敗しました",
         "restrictUser": "ユーザーの制限に失敗しました",
+        "setPassword": "パスワードの設定に失敗しました",
         "updateUser": "ユーザーの更新に失敗しました",
         "warnUser": "ユーザーへの警告に失敗しました"
       },
@@ -220,6 +286,7 @@
       "hardDeleteAccount": "アカウントを完全削除",
       "liftRestriction": "制限を解除",
       "restrictUser": "ユーザーを制限",
+      "setPassword": "パスワードを設定",
       "softDeleteAccount": "アカウントをソフト削除",
       "softDeletedBanner": "このアカウントはソフト削除されています。ユーザーはログインできませんが、データは保持されます。",
       "warnUser": "ユーザーに警告"
@@ -239,6 +306,8 @@
       "displayName": "表示名",
       "email": "メール",
       "emailVerified": "メール確認済み",
+      "lastSeen": "最終ログイン",
+      "never": "なし",
       "no": "いいえ",
       "noDisplayName": "表示名が設定されていません",
       "restrictedUntil": "制限解除日時",
@@ -277,7 +346,7 @@
       "reasonOptional": "理由（任意）",
       "reasonRequired": "理由（必須）",
       "restrict": {
-        "body": "制限されたユーザーは、制限が終わるまでメッセージの送信や投稿の作成ができません。",
+        "body": "制限されたユーザーは、制限が終わるまでメッセージの送信や投稿の作成ができません",
         "duration": "期間",
         "durations": {
           "1d": "1日",
@@ -291,6 +360,14 @@
         "submit": "制限する",
         "title": "ユーザーを制限"
       },
+      "setPassword": {
+        "body": "@{{username}} の新しいパスワードを設定します。すべての端末からサインアウトされ、新しいパスワードでログインする必要があります。",
+        "confirmPassword": "新しいパスワード（確認）",
+        "newPassword": "新しいパスワード",
+        "submit": "パスワードを設定",
+        "success": "@{{username}} のパスワードを更新しました",
+        "title": "パスワードを設定"
+      },
       "warn": {
         "body": "@{{username}} に警告メールを送信し、監査ログに記録します。アカウントの状態は変わりません。",
         "placeholder": "警告の理由を説明してください",
@@ -302,7 +379,7 @@
     },
     "notes": {
       "add": "メモを追加",
-      "adding": "追加中...",
+      "adding": "追加中…",
       "empty": "スタッフメモはまだありません",
       "errorAdd": "メモの追加に失敗しました",
       "placeholder": "他のスタッフ向けのメモを残す — ユーザーには表示されません"
@@ -315,5 +392,5 @@
       "revoke": "取り消す"
     }
   },
-  "working": "処理中..."
+  "working": "処理中…"
 }

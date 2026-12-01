@@ -1,4 +1,12 @@
 {
+  "announce": {
+    "bookmarkRemoved": "Закладка удалена",
+    "bookmarked": "Сообщение добавлено в закладки",
+    "deleted": "Сообщение удалено",
+    "pinned": "Сообщение закреплено",
+    "replyingTo": "Ответ для {{name}}",
+    "unpinned": "Сообщение откреплено"
+  },
   "a11y": {
     "embedImage": "Встроенное изображение",
     "embedTitle": "Заголовок встраивания",
@@ -9,6 +17,8 @@
   },
   "actions": {
     "addReaction": "Добавить реакцию",
+    "bookmark": "В закладки",
+    "copyMessageLink": "Копировать ссылку на сообщение",
     "copyText": "Копировать текст",
     "delete": "Удалить",
     "deleteMessage": "Удалить сообщение",
@@ -16,11 +26,22 @@
     "editMessage": "Изменить сообщение",
     "pinMessage": "Закрепить сообщение",
     "reactWith": "Реакция {{emoji}}",
+    "remindMe": "Напомнить",
+    "removeBookmark": "Удалить из закладок",
+    "removeReminder": "Удалить напоминание",
     "reply": "Ответить",
     "reportMessage": "Пожаловаться на сообщение",
     "unpinMessage": "Открепить сообщение"
   },
   "blocked": "Заблокирован",
+  "blockedMessages": {
+    "count_one": "{{count}} заблокированное сообщение",
+    "count_few": "{{count}} заблокированных сообщения",
+    "count_many": "{{count}} заблокированных сообщений",
+    "count_other": "{{count}} заблокированного сообщения",
+    "hide": "Скрыть",
+    "show": "Показать"
+  },
   "call": {
     "accept": "Принять",
     "active": "Звонок активен",
@@ -34,11 +55,15 @@
     "join": "Присоединиться к звонку",
     "missed": "Пропущенный звонок",
     "missedFrom": "Вы пропустили звонок от {{name}}",
-    "soloTimeout": "Вы не можете так долго оставаться на этом канале — пропускная способность не растёт на деревьях.",
+    "soloTimeout": "Вы не можете так долго оставаться на этом канале — пропускная способность не растёт на деревьях",
     "start": "Начать звонок",
     "startHint": "Начать звонок — Shift+клик, чтобы присоединиться без звонка"
   },
   "cannotMessagePerson": "Вы не можете написать этому человеку",
+  "codeBlock": {
+    "copied": "Скопировано!",
+    "copy": "Копировать код"
+  },
   "composer": {
     "addAttachment": "Добавить вложение",
     "attachFiles": "Прикрепить файлы",
@@ -57,6 +82,7 @@
     "openExpressionPicker": "Открыть выбор выражений",
     "openGifPicker": "Открыть выбор GIF",
     "openStickerPicker": "Открыть выбор стикеров",
+    "openTimestampPicker": "Открыть выбор метки времени",
     "placeholder": {
       "blocked": "Вы не можете написать этому человеку, потому что заблокировали его",
       "channel": "Сообщение в #{{channel}}",
@@ -65,12 +91,21 @@
       "dmFallback": "Сообщение в этой беседе",
       "edit": "Редактировать сообщение",
       "groupFallback": "Сообщение группе",
-      "noPermission": "Вам не разрешено отправлять сообщения в этом канале."
+      "noPermission": "Вам не разрешено отправлять сообщения в этом канале"
     },
     "remove": "Убрать",
     "removeAttachment": "Убрать вложение",
     "removeSticker": "Убрать стикер",
-    "stickerPicker": "Выбор стикеров"
+    "stickerPicker": "Выбор стикеров",
+    "timestamp": {
+      "countdown": "Обратный отсчёт",
+      "date": "Дата",
+      "dateTime": "Дата и время",
+      "insert": "Вставить",
+      "showsAs": "Отображается как",
+      "time": "Время"
+    },
+    "timestampPicker": "Выбор метки времени"
   },
   "contextMenu": {
     "acceptFriendRequest": "Принять запрос в друзья",
@@ -80,6 +115,8 @@
     "cancelFriendRequest": "Отменить запрос в друзья",
     "channelSettings": "Настройки канала",
     "closeDm": "Закрыть ЛС",
+    "copyLink": "Копировать ссылку",
+    "copyProfileLink": "Копировать ссылку на профиль",
     "createCategory": "Создать категорию",
     "createChannel": "Создать канал",
     "createRole": "Создать роль",
@@ -92,6 +129,8 @@
     "editChannel": "Изменить канал",
     "editGroup": "Изменить группу",
     "editProfile": "Редактировать профиль",
+    "inviteSendFailed": "Не удалось отправить приглашение",
+    "inviteSent": "Приглашение отправлено {{displayName}}",
     "inviteToChannel": "Пригласить в канал",
     "inviteToSpace": "Пригласить в пространство",
     "kickMember": "Кикнуть {{username}}",
@@ -113,6 +152,7 @@
     "muteUntilTurnBackOn": "Пока я не включу снова",
     "noRolesAssigned": "Роли не назначены",
     "noRolesToAssign": "Нет ролей для назначения",
+    "noSpacesToInvite": "Нет пространств для приглашения",
     "notificationAll": "Все сообщения",
     "notificationFrequency": "Частота",
     "notificationGeneral": "Общие",
@@ -143,10 +183,10 @@
   },
   "deletedUser": "Удалённый пользователь",
   "dm": {
-    "addFriendsHint_one": "Можно добавить ещё {{count}} друга.",
-    "addFriendsHint_few": "Можно добавить ещё {{count}} друзей.",
-    "addFriendsHint_many": "Можно добавить ещё {{count}} друзей.",
-    "addFriendsHint_other": "Можно добавить ещё {{count}} друзей.",
+    "addFriendsHint_one": "Можно добавить ещё {{count}} друга",
+    "addFriendsHint_few": "Можно добавить ещё {{count}} друзей",
+    "addFriendsHint_many": "Можно добавить ещё {{count}} друзей",
+    "addFriendsHint_other": "Можно добавить ещё {{count}} друзей",
     "createFailed": "Не удалось создать ЛС",
     "createGroupA11y": "Создать групповой ЛС",
     "createGroupMessage": "Создать групповое сообщение",
@@ -160,7 +200,7 @@
     "selected": "Выбрано",
     "title": "Личные сообщения"
   },
-  "downloading": "Скачивание...",
+  "downloading": "Скачивание…",
   "edit": {
     "banner": "Редактирование сообщения",
     "cancelA11y": "Отменить редактирование",
@@ -169,7 +209,7 @@
   "empty": {
     "channel": {
       "noHistory": "У вас нет прав читать историю сообщений",
-      "start": "Это начало канала #{{channel}}.",
+      "start": "Это начало канала #{{channel}}",
       "welcome": "Добро пожаловать в #{{channel}}!"
     },
     "dm": {
@@ -178,7 +218,7 @@
     }
   },
   "expressionPreview": {
-    "defaultEmoji": "Это стандартный эмодзи. Его можно использовать везде в Mutualzz",
+    "defaultEmoji": "Это стандартный эмодзи. Его можно использовать везде в Mutualzz.",
     "emojiFromSpace": "Этот эмодзи из пространства",
     "emojiFromSpaceBelong": "Этот эмодзи из одного из ваших пространств",
     "emojiFromUser": "Этот эмодзи от пользователя",
@@ -242,12 +282,12 @@
       "loadingPost": "Загрузка поста…"
     },
     "empty": {
-      "comments": "Пока нет комментариев.",
-      "posts": "Пока нет постов.",
-      "postUnavailable": "Этого поста нет или он больше недоступен.",
-      "saved": "Пока нет сохранённых постов.",
-      "scheduled": "У вас нет отложенных постов.",
-      "shareTargets": "Пока нет бесед или друзей, с кем можно поделиться."
+      "comments": "Пока нет комментариев",
+      "posts": "Пока нет постов",
+      "postUnavailable": "Этого поста нет или он больше недоступен",
+      "saved": "Пока нет сохранённых постов",
+      "scheduled": "У вас нет отложенных постов",
+      "shareTargets": "Пока нет бесед или друзей, с кем можно поделиться"
     },
     "header": {
       "createPost": "Создать пост",
@@ -294,7 +334,7 @@
     "title": "Лента"
   },
   "friends": {
-    "addDescription": "Можно добавить друзей по имени пользователя Mutualzz.",
+    "addDescription": "Можно добавить друзей по имени пользователя Mutualzz",
     "addTitle": "Добавить в друзья",
     "allCount_one": "Все — {{count}}",
     "allCount_few": "Все — {{count}}",
@@ -305,11 +345,11 @@
     "blockedBeforeRequest": "Вы заблокировали этого пользователя. Разблокируйте его перед отправкой запроса.",
     "copied": "Скопировано",
     "copy": "Копировать",
-    "creatingLink": "Создание вашей ссылки для друзей...",
+    "creatingLink": "Создание вашей ссылки для друзей…",
     "emptyAll": "У вас пока нет друзей. Нажмите «Добавить в друзья», чтобы отправить запросы.",
     "emptyOnline": "Никто из друзей не в сети. Нажмите «Добавить в друзья», чтобы отправить запросы.",
     "emptyPending": "Нет ожидающих запросов в друзья. Нажмите «Добавить в друзья», чтобы отправить запросы.",
-    "emptyYet": "Друзей пока нет.",
+    "emptyYet": "Друзей пока нет",
     "friendLinkDescription": "Поделитесь этой ссылкой, чтобы люди могли отправить вам запрос в друзья. В чате они увидят кнопку «Добавить в друзья».",
     "friendLinkTitle": "Ваша ссылка для друзей",
     "friendsSectionCount": "Друзья — {{value}}",
@@ -347,7 +387,7 @@
     "delete": "Удалить группу",
     "deleteFailed": "Не удалось удалить группу",
     "edit": "Изменить группу",
-    "groupFullCount": "Группа заполнена ({{current}}/{{max}}).",
+    "groupFullCount": "Группа заполнена ({{current}}/{{max}})",
     "leave": "Покинуть группу",
     "leaveFailed": "Не удалось покинуть группу",
     "manage": {
@@ -368,7 +408,7 @@
     "maxRecipients": "В групповом ЛС не больше 9 получателей (10 вместе с вами)",
     "membersCount": "Участники — {{value}}",
     "namePlaceholder": "напр. Игровой вечер",
-    "noFriendsToAdd": "Нет друзей для добавления.",
+    "noFriendsToAdd": "Нет друзей для добавления",
     "removeMemberFailed": "Не удалось удалить участника",
     "saveFailed": "Не удалось сохранить группу",
     "spotsRemaining_one": "Осталось {{count}} место",
@@ -394,22 +434,39 @@
   },
   "home": "Главная",
   "loading": "Загрузка…",
-  "loadingChannel": "Загрузка канала...",
-  "loadingMembersEllipsis": "Загрузка участников...",
+  "loadingChannel": "Загрузка канала…",
+  "loadingMembersEllipsis": "Загрузка участников…",
   "mentions": {
+    "channelNoAccess": "Нет доступа",
+    "channels": "Каналы",
+    "channelsMatching": "Каналы по запросу «{{query}}»",
     "members": "Участники",
     "membersMatching": "Участники по запросу «{{query}}»",
     "notifyEveryone": "Уведомить всех, у кого есть доступ к каналу",
     "notifyHere": "Уведомить всех онлайн, у кого есть доступ к каналу",
     "notifyRole": "Уведомить пользователей с этой ролью, у которых есть доступ к каналу",
-    "role": "Роль"
+    "post": "Публикация",
+    "postBy": "Публикация {{name}}",
+    "role": "Роль",
+    "unknownRole": "Неизвестная роль"
   },
   "message": {
+    "deleteFailed": "Не удалось удалить сообщение: {{error}}",
     "edited": "(изменено)",
+    "jumpFailed": "Не удалось найти это сообщение",
+    "reactedBy": "Реакция {{emoji}}: {{names}}",
+    "reactedByMore_one": "Реакция {{emoji}}: {{names}} и ещё {{count}} человек",
+    "reactedByMore_few": "Реакция {{emoji}}: {{names}} и ещё {{count}} человека",
+    "reactedByMore_many": "Реакция {{emoji}}: {{names}} и ещё {{count}} человек",
+    "reactedByMore_other": "Реакция {{emoji}}: {{names}} и ещё {{count}} человека",
+    "reactionFailed": "Не удалось обновить реакцию: {{error}}",
     "scrollToLatestA11y": "Прокрутить к последним сообщениям"
   },
+  "messageList": {
+    "label": "Сообщения в {{name}}"
+  },
   "messageTooLong": "Сообщение не может превышать 2000 символов",
-  "noMembersToShow": "Нет участников для отображения.",
+  "noMembersToShow": "Нет участников для отображения",
   "offline": "Не в сети",
   "online": "В сети",
   "owner": "Владелец",
@@ -456,9 +513,9 @@
     "yourStickers": "Ваши стикеры"
   },
   "pins": {
-    "count_one": "{{count}} закреплённое сообщение в этом канале.",
-    "count_other": "{{count}} закреплённых сообщений в этом канале.",
-    "empty": "На этом канале нет закреплённых сообщений.",
+    "count_one": "{{count}} закреплённое сообщение в этом канале",
+    "count_other": "{{count}} закреплённых сообщений в этом канале",
+    "empty": "На этом канале нет закреплённых сообщений",
     "index": "{{current}} из {{total}}",
     "jump": "Перейти",
     "next": "Следующее закреплённое сообщение",
@@ -466,12 +523,62 @@
     "previous": "Предыдущее закреплённое сообщение"
   },
   "privateSpace": "Приватное пространство",
+  "reminders": {
+    "custom": "Своё время…",
+    "customInvalid": "Выберите время не раньше чем через минуту и не позже чем через год",
+    "customTitle": "Напомнить в…",
+    "presets": {
+      "1h": "Через 1 час",
+      "1w": "Через 1 неделю",
+      "20m": "Через 20 минут",
+      "3h": "Через 3 часа",
+      "tomorrow": "Завтра"
+    },
+    "set": "Создать напоминание"
+  },
   "reply": {
     "banner": "Ответ {{name}}",
+    "blockedMessage": "Заблокированное сообщение",
     "replyPreviewMissing": "Не удалось найти сообщение, на которое отвечают"
   },
   "report": {
     "thisMessage": "это сообщение"
+  },
+  "scheduledMessages": {
+    "attachmentCount_other": "{{count}} вложения",
+    "attachmentCount_many": "{{count}} вложений",
+    "attachmentCount_few": "{{count}} вложения",
+    "attachmentCount_one": "{{count}} вложение",
+    "cancel": "Отмена",
+    "cancelScheduling": "Отменить отложку",
+    "channelNotice_other": "У вас {{count}} отложенного сообщения в этом канале",
+    "channelNotice_many": "У вас {{count}} отложенных сообщений в этом канале",
+    "channelNotice_few": "У вас {{count}} отложенных сообщения в этом канале",
+    "channelNotice_one": "У вас {{count}} отложенное сообщение в этом канале",
+    "dayAt": "{{day}} в {{time}}",
+    "editText": "Изменить текст",
+    "editTitle": "Изменить отложенное сообщение",
+    "empty": "Пока ничего не запланировано",
+    "failed": "Не удалось отправить: {{reason}}",
+    "menuTitle": "Отложить сообщение",
+    "messages": "Сообщения",
+    "pickDateTime": "Выберите дату и время",
+    "pickTitle": "Отложить сообщение",
+    "plusMenu": "Ещё",
+    "posts": "Посты",
+    "reschedule": "Перенести",
+    "rescheduleTitle": "Перенести сообщение",
+    "retry": "Повторить сейчас",
+    "save": "Сохранить",
+    "schedule": "Отложить",
+    "scheduledToast": "Сообщение запланировано на {{time}}",
+    "schedulingBanner": "Сообщение будет отправлено {{time}}",
+    "sendNow": "Отправить сейчас",
+    "sending": "Отправка…",
+    "sendsAt": "Отправка {{time}}",
+    "setTime": "Задать время",
+    "tomorrowAt": "Завтра в {{time}}",
+    "uploadFile": "Загрузить файл"
   },
   "search": {
     "activeAfter": "После {{date}}",
@@ -481,7 +588,7 @@
     "activeInChannel": "В #{{channel}}",
     "activeMentionsUser": "Упоминает @{{user}}",
     "close": "Закрыть поиск",
-    "empty": "Сообщения не найдены.",
+    "empty": "Сообщения не найдены",
     "filterAfter": "После (ГГГГ-ММ-ДД)",
     "filterBefore": "До (ГГГГ-ММ-ДД)",
     "filterDates": "Дата",
@@ -502,8 +609,8 @@
       "sticker": "Стикер",
       "video": "Видео"
     },
-    "hint": "Введите минимум 2 символа для поиска в этом пространстве.",
-    "hintConversation": "Введите не менее 2 символов для поиска в этом диалоге.",
+    "hint": "Введите минимум 2 символа для поиска в этом пространстве",
+    "hintConversation": "Введите не менее 2 символов для поиска в этом диалоге",
     "hintConversationFilters": "Введите ключевые слова или используйте фильтры, например from:me has:link",
     "hintFilters": "Введите ключевые слова или используйте фильтры, например from:me has:link",
     "noText": "Вложение или embed",
@@ -533,16 +640,16 @@
   "system": {
     "dismissMessage": "Скрыть сообщение",
     "ephemeralOnlyYou": "Видно только вам •",
-    "pinnedMessage": "{{name}} закрепил(а) сообщение в этом канале."
+    "pinnedMessage": "{{name}} закрепил(а) сообщение в этом канале"
   },
   "toast": {
     "onlyMentioned": "Вас только упомянули в этом сообщении",
     "openChannel": "Открыть канал"
   },
   "typing": {
-    "many": "{{name1}}, {{name2}} и другие печатают...",
-    "one": "{{name}} печатает...",
-    "two": "{{name1}} и {{name2}} печатают..."
+    "many": "{{name1}}, {{name2}} и другие печатают…",
+    "one": "{{name}} печатает…",
+    "two": "{{name1}} и {{name2}} печатают…"
   },
   "unknown": "Неизвестно",
   "unknownError": "Неизвестная ошибка",
@@ -552,7 +659,7 @@
     "channelOccupied": "Канал занят {{time}}",
     "connection": {
       "connected": "Подключено к голосу",
-      "connecting": "Подключение к голосу...",
+      "connecting": "Подключение к голосу…",
       "disconnect": "Отключиться",
       "disconnectA11y": "Отключиться от голоса",
       "failed": "Ошибка подключения",
@@ -602,6 +709,8 @@
     },
     "elapsedInChannel": "В голосовом канале {{time}}",
     "errors": {
+      "cameraFailed": "Не удалось запустить камеру",
+      "channelFull": "Этот голосовой канал заполнен",
       "closed": "Голосовое соединение закрыто",
       "credentialsMissing": "Учётные данные голосового сервера не предоставлены",
       "differentDevice": "Подключено с другого устройства",
@@ -612,6 +721,7 @@
       "movedChannel": "Перемещён(а) в другой голосовой канал",
       "notConfigured": "Голосовой сервер не настроен",
       "timedOut": "Время подключения к голосу истекло",
+      "tooManyVideos": "В этом канале слишком много камер или демонстраций экрана",
       "unableToJoin": "Не удалось присоединиться к голосовому каналу",
       "watchStreamFailed": "Не удалось присоединиться к демонстрации экрана"
     },
@@ -627,7 +737,7 @@
       "spaceMuteToggle": "Заглушение в пространстве",
       "title": "Модерация голоса"
     },
-    "noOneConnectedYet": "Пока никто не подключён.",
+    "noOneConnectedYet": "Пока никто не подключён",
     "noOneInVoice": "Сейчас никто не в голосовом канале",
     "openChat": "Открыть чат",
     "participant": {
@@ -636,28 +746,28 @@
       "speaking": "Говорит",
       "you": "(Вы)"
     },
-    "peopleInVoice_one": "{{count}} человек в голосовом канале.",
-    "peopleInVoice_few": "{{count}} человек в голосовом канале.",
-    "peopleInVoice_many": "{{count}} человек в голосовом канале.",
-    "peopleInVoice_other": "{{count}} человек в голосовом канале.",
+    "peopleInVoice_one": "{{count}} человек в голосовом канале",
+    "peopleInVoice_few": "{{count}} человек в голосовом канале",
+    "peopleInVoice_many": "{{count}} человек в голосовом канале",
+    "peopleInVoice_other": "{{count}} человек в голосовом канале",
     "screenLabel": "Экран {{name}}",
     "screenShare": {
       "applicationWindow_one": "Окно приложения ({{count}})",
       "applicationWindow_few": "Окно приложения ({{count}})",
       "applicationWindow_many": "Окно приложения ({{count}})",
       "applicationWindow_other": "Окно приложения ({{count}})",
-      "browserPickerHint": "Браузер спросит, какой экран или окно показать, когда вы нажмёте «В эфир».",
-      "devBuildHint": "Dev-сборка: разрешите запись экрана для {{appName}} (часто Electron) в системных настройках macOS.",
+      "browserPickerHint": "Браузер спросит, какой экран или окно показать, когда вы нажмёте «В эфир»",
+      "devBuildHint": "Dev-сборка: разрешите запись экрана для {{appName}} (часто Electron) в системных настройках macOS",
       "entireScreen_one": "Весь экран ({{count}})",
       "entireScreen_few": "Весь экран ({{count}})",
       "entireScreen_many": "Весь экран ({{count}})",
       "entireScreen_other": "Весь экран ({{count}})",
       "goLive": "В эфир",
-      "noScreens": "Нет доступных экранов.",
-      "noWindows": "Нет доступных окон.",
+      "noScreens": "Нет доступных экранов",
+      "noWindows": "Нет доступных окон",
       "openSystemSettings": "Открыть системные настройки",
-      "permissionDevHint": "В разработке обычно указано как Electron.",
-      "permissionHint": "Включите запись экрана для {{appName}} в системных настройках.",
+      "permissionDevHint": "В разработке обычно указано как Electron",
+      "permissionHint": "Включите запись экрана для {{appName}} в системных настройках",
       "quality": {
         "1080p30": "1080p 30 кадр/с",
         "1080p60": "1080p 60 кадр/с",
@@ -673,17 +783,27 @@
     },
     "sharingScreen": "{{name}} демонстрирует экран",
     "spaceModerated": {
-      "deafenedBody": "У этого канала особые права. Чтобы слушать, модератор или администратор должен включить вам звук",
+      "deafenedBody": "У этого канала особые права. Чтобы слушать, модератор или администратор должен включить вам звук.",
       "deafenedTitle": "Звук отключён в пространстве",
       "dismiss": "Хорошо!",
       "dismissMobile": "Понятно",
-      "mutedBody": "У этого канала особые права. Чтобы говорить, модератор или администратор должен снять с вас заглушение",
+      "mutedBody": "У этого канала особые права. Чтобы говорить, модератор или администратор должен снять с вас заглушение.",
       "mutedTitle": "Заглушён в пространстве"
     },
-    "startingScreenShare": "Запуск демонстрации экрана...",
+    "startingScreenShare": "Запуск демонстрации экрана…",
     "stopWatching": "Прекратить просмотр",
     "title": "Голос",
-    "watchStream": "Смотреть трансляцию"
+    "watchStream": "Смотреть трансляцию",
+    "stage": {
+      "enlarge": "Увеличить",
+      "backToGrid": "Вернуться к сетке",
+      "fullScreen": "Полный экран",
+      "exitFullScreen": "Выйти из полного экрана",
+      "hideOthers": "Скрыть остальных",
+      "showOthers": "Показать остальных",
+      "returnToCall": "Вернуться к звонку",
+      "hidePlayer": "Скрыть плеер"
+    }
   },
   "you": "Вы"
 }

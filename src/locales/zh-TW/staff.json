@@ -1,5 +1,8 @@
 {
   "activity": {
+    "anyActor": "任意工作人員",
+    "anyCategory": "任意操作",
+    "contentCategory": "內容",
     "empty": "尚無員工操作",
     "removedUser": "已移除的使用者",
     "removedUserNamed": "@{{name}}（已移除）"
@@ -12,7 +15,7 @@
     "errorUpdate": "更新申訴失敗",
     "reject": "拒絕",
     "responsePlaceholder": "給使用者的回覆（選填）",
-    "spaceLockdownAppeal": "空間封鎖申訴",
+    "spaceLockdownAppeal": "空間鎖定申訴",
     "staffResponse": "員工回覆：{{text}}",
     "status": {
       "accepted": "已接受",
@@ -22,25 +25,34 @@
     "viewAccount": "查看帳戶",
     "viewUser": "查看使用者"
   },
+  "applications": {
+    "empty": "找不到申請"
+  },
   "auditActions": {
     "addedNote": "新增了員工備註",
+    "changedSpaceVanity": "變更了一個空間的自訂連結",
     "disabledAccount": "停用了此帳戶",
     "enabledAccount": "啟用了此帳戶",
     "forcedLogout": "強制登出了此帳戶",
     "global": {
       "addedNote": "{{actor}} 為 {{target}} 新增了員工備註",
+      "changedSpaceVanity": "{{actor}} 變更了一個空間的自訂連結",
       "deletedChangelog": "{{actor}} 刪除了變更日誌",
       "disabled": "{{actor}} 停用了 {{target}}",
       "enabled": "{{actor}} 啟用了 {{target}}",
       "forcedLogout": "{{actor}} 強制登出了 {{target}}",
       "grantedFlag": "{{actor}} 向 {{target}} 授予了 {{flag}} 旗標",
+      "grantedSpaceFlag": "{{actor}} 為一個空間授予了 {{flag}} 標記",
       "hardDeleted": "{{actor}} 硬刪除了 {{target}}",
       "liftedRestriction": "{{actor}} 解除了 {{target}} 的限制",
-      "lockedDownSpace": "{{actor}} 封鎖了空間",
+      "liftedSpaceLockdown": "{{actor}} 解除了一個空間的鎖定",
+      "lockedDownSpace": "{{actor}} 鎖定了空間",
       "publishedChangelog": "{{actor}} 發布了變更日誌",
+      "rejectedApplication": "{{actor}} 拒絕了一個合作申請",
       "restricted": "{{actor}} 限制了 {{target}}",
       "revokedFlag": "{{actor}} 從 {{target}} 撤銷了 {{flag}} 旗標",
       "revokedSession": "{{actor}} 撤銷了 {{target}} 的工作階段",
+      "revokedSpaceFlag": "{{actor}} 撤銷了一個空間的 {{flag}} 標記",
       "shutDownSpace": "{{actor}} 關閉了被檢舉的空間",
       "softDeleted": "{{actor}} 軟刪除了 {{target}}",
       "tookDownContent": "{{actor}} 下架了被檢舉的{{type}}",
@@ -48,12 +60,16 @@
       "warned": "{{actor}} 警告了 {{target}}"
     },
     "grantedFlag": "授予了 {{flag}} 旗標",
+    "grantedSpaceFlag": "為一個空間授予了 {{flag}} 標記",
     "hardDeletedAccount": "硬刪除了此帳戶",
     "liftedRestriction": "解除了此使用者的限制",
-    "lockedDownSpace": "封鎖了空間",
+    "liftedSpaceLockdown": "解除了一個空間的鎖定",
+    "lockedDownSpace": "鎖定了空間",
+    "rejectedApplication": "拒絕了一個合作申請",
     "restrictedUser": "限制了此使用者",
     "revokedFlag": "撤銷了 {{flag}} 旗標",
     "revokedSession": "撤銷了工作階段",
+    "revokedSpaceFlag": "撤銷了一個空間的 {{flag}} 標記",
     "shutDownSpace": "關閉了被檢舉的空間",
     "softDeletedAccount": "軟刪除了此帳戶",
     "tookDownContent": "下架了被檢舉的{{type}}",
@@ -65,7 +81,7 @@
     "bodyPlaceholder": "描述一下變化…",
     "delete": "刪除",
     "deleted": "更新日誌已刪除",
-    "description": "為更新至目標應用程式版本的使用者發布新增功能彈出視窗。",
+    "description": "為更新至目標應用程式版本的使用者發布新增功能彈出視窗",
     "desktop": "桌面{{version}}",
     "desktopVersion": "桌面版",
     "developerRequired": "只有開發人員可以管理變更日誌",
@@ -93,30 +109,41 @@
     "anyFlag": "任意旗標",
     "exactIdLookup": "精確 ID 查詢",
     "findUser": "尋找使用者",
-    "findUserDescription": "依使用者名稱搜尋，或依旗標篩選，以查看帳戶及可用的員工操作。",
+    "findUserDescription": "依使用者名稱搜尋，或依旗標篩選，以查看帳戶及可用的員工操作",
     "goToUserId": "前往使用者 ID {{id}}",
-    "loading": "載入中...",
+    "loading": "載入中…",
     "loadMore": "載入更多",
     "noUsers": "找不到使用者",
-    "searching": "搜尋中...",
+    "searching": "搜尋中…",
     "searchPlaceholder": "依使用者名稱搜尋，或貼上使用者 ID"
   },
   "nav": {
     "activity": "活動",
     "appeals": "申訴",
+    "applications": "申請",
     "changelogs": "變更日誌",
+    "groups": {
+      "logs": "記錄",
+      "queues": "佇列",
+      "tools": "工具"
+    },
+    "lookup": "查詢",
+    "playground": "UI 遊樂場",
     "reports": "檢舉",
-    "support": "支援"
+    "spaces": "空間",
+    "support": "支援",
+    "users": "使用者"
   },
   "pages": {
     "activity": "員工活動",
     "changelogs": "變更日誌",
+    "playground": "UI 遊樂場",
     "reportDetails": "檢舉詳情"
   },
   "report": {
     "actionedShort": "已處理",
     "actions": {
-      "lockDownSpace": "封鎖空間",
+      "lockDownSpace": "鎖定空間",
       "shutDownSpace": "關閉空間",
       "takeDownContent": "下架內容"
     },
@@ -125,7 +152,7 @@
     "backToReports": "返回檢舉列表",
     "content": {
       "dmContext": "私人訊息脈絡",
-      "dmContextHint": "出於隱私考量，僅顯示有限的相鄰訊息。",
+      "dmContextHint": "出於隱私考量，僅顯示有限的相鄰訊息",
       "membersOwnedBy_one": "{{count}} 位成員 · 擁有者 {{owner}}",
       "membersOwnedBy_other": "{{count}} 位成員 · 擁有者 {{owner}}",
       "messageContext": "訊息脈絡",
@@ -138,13 +165,14 @@
     "empty": "找不到檢舉",
     "errors": {
       "action": "完成操作失敗",
-      "lockdown": "封鎖空間失敗",
+      "lockdown": "鎖定空間失敗",
       "update": "更新檢舉失敗"
     },
     "loadFailed": "載入檢舉失敗",
     "loadingReport": "正在載入檢舉…",
     "markActioned": "標為已處理",
     "markReviewed": "標為已審核",
+    "openSpacePanel": "開啟空間管理面板",
     "openUserPanel": "開啟員工使用者面板",
     "reportedBy": "由 {{name}} 檢舉",
     "reportedContent": "被檢舉內容",
@@ -168,7 +196,7 @@
       "actionCompleted": "操作已完成",
       "actionCompletedMarked": "操作已完成，檢舉已標為已處理",
       "alreadyRemoved": "目標已被移除",
-      "lockdownSuccess": "空間已封鎖並已通知擁有者"
+      "lockdownSuccess": "空間已鎖定並已通知擁有者"
     },
     "viewDetails": "查看詳情"
   },
@@ -179,6 +207,43 @@
     "info": "資訊",
     "notes": "員工備註",
     "sessions": "作用中工作階段"
+  },
+  "space": {
+    "actions": {
+      "changeVanity": "變更自訂連結",
+      "liftLockdown": "解除鎖定"
+    },
+    "info": {
+      "description": "描述",
+      "details": "空間詳細資料",
+      "lockedDown": "已鎖定",
+      "members": "成員",
+      "none": "無",
+      "owner": "擁有者",
+      "spaceId": "空間 ID",
+      "vanityInactive": "{{url}}（未啟用）"
+    },
+    "modals": {
+      "confirmName": "輸入 {{name}} 以確認",
+      "deleteBody": "這將永久刪除 {{name}} 及其所有頻道、訊息和成員。此操作無法復原。",
+      "liftBody": "這將解除 {{name}} 的鎖定並恢復存取。",
+      "lockdownBody": "這將鎖定 {{name}}，直到解除鎖定為止。擁有者會收到包含原因和申訴連結的電子郵件。",
+      "reasonPlaceholder": "說明執行此操作的原因",
+      "vanityBody": "設定或移除 {{name}} 的自訂連結。此連結僅在空間為官方或合作空間時有效。"
+    },
+    "notFound": "找不到空間",
+    "toasts": {
+      "deleted": "空間已關閉",
+      "lockdownLifted": "已解除鎖定"
+    }
+  },
+  "spaces": {
+    "description": "尋找空間並管理其標記",
+    "empty": "找不到空間",
+    "loadError": "載入空間失敗",
+    "ownedBy": "擁有者：{{name}}",
+    "searchPlaceholder": "依名稱、自訂代碼或空間 ID 搜尋",
+    "updateError": "更新空間失敗"
   },
   "support": {
     "anyStatus": "任意狀態",
@@ -212,6 +277,7 @@
         "forceLogout": "強制登出失敗",
         "liftRestriction": "解除限制失敗",
         "restrictUser": "限制使用者失敗",
+        "setPassword": "設定密碼失敗",
         "updateUser": "更新使用者失敗",
         "warnUser": "警告使用者失敗"
       },
@@ -220,6 +286,7 @@
       "hardDeleteAccount": "硬刪除帳戶",
       "liftRestriction": "解除限制",
       "restrictUser": "限制使用者",
+      "setPassword": "設定密碼",
       "softDeleteAccount": "軟刪除帳戶",
       "softDeletedBanner": "此帳戶已軟刪除。使用者無法登入，但其資料仍保留。",
       "warnUser": "警告使用者"
@@ -239,6 +306,8 @@
       "displayName": "顯示名稱",
       "email": "電子郵件",
       "emailVerified": "電子郵件已驗證",
+      "lastSeen": "最後上線",
+      "never": "從未",
       "no": "否",
       "noDisplayName": "未設定顯示名稱",
       "restrictedUntil": "限制至",
@@ -277,7 +346,7 @@
       "reasonOptional": "原因（選填）",
       "reasonRequired": "原因（必填）",
       "restrict": {
-        "body": "被限制的使用者在限制結束前無法傳送訊息或建立貼文。",
+        "body": "被限制的使用者在限制結束前無法傳送訊息或建立貼文",
         "duration": "時長",
         "durations": {
           "1d": "1 天",
@@ -291,6 +360,14 @@
         "submit": "限制",
         "title": "限制使用者"
       },
+      "setPassword": {
+        "body": "為 @{{username}} 設定新密碼。對方將在所有裝置上登出，且必須使用新密碼登入。",
+        "confirmPassword": "確認新密碼",
+        "newPassword": "新密碼",
+        "submit": "設定密碼",
+        "success": "已更新 @{{username}} 的密碼",
+        "title": "設定密碼"
+      },
       "warn": {
         "body": "這將向 @{{username}} 傳送警告郵件並記入稽核紀錄。不會改變其帳戶狀態。",
         "placeholder": "說明警告原因",
@@ -302,7 +379,7 @@
     },
     "notes": {
       "add": "新增備註",
-      "adding": "新增中...",
+      "adding": "新增中…",
       "empty": "尚無員工備註",
       "errorAdd": "新增備註失敗",
       "placeholder": "給其他員工留言 — 使用者不可見"
@@ -315,5 +392,5 @@
       "revoke": "撤銷"
     }
   },
-  "working": "處理中..."
+  "working": "處理中…"
 }

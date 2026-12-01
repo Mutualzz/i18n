@@ -1,5 +1,8 @@
 {
   "activity": {
+    "anyActor": "Elk teamlid",
+    "anyCategory": "Elke actie",
+    "contentCategory": "Inhoud",
     "empty": "Nog geen personeelsacties",
     "removedUser": "een verwijderde gebruiker",
     "removedUserNamed": "@{{name}} (verwijderd)"
@@ -22,25 +25,34 @@
     "viewAccount": "Bekijk account",
     "viewUser": "Bekijk gebruiker"
   },
+  "applications": {
+    "empty": "Geen aanvragen gevonden"
+  },
   "auditActions": {
     "addedNote": "een personeelsnotitie toegevoegd",
+    "changedSpaceVanity": "heeft de aangepaste URL van een space gewijzigd",
     "disabledAccount": "heb dit account uitgeschakeld",
     "enabledAccount": "heeft dit account ingeschakeld",
     "forcedLogout": "gedwongen uitloggen voor dit account",
     "global": {
       "addedNote": "{{actor}} heeft een notenbalk toegevoegd over {{target}}",
+      "changedSpaceVanity": "{{actor}} heeft de aangepaste URL van een space gewijzigd",
       "deletedChangelog": "{{actor}} heeft een changelog verwijderd",
       "disabled": "{{actor}} uitgeschakeld {{target}}",
       "enabled": "{{actor}} ingeschakeld {{target}}",
       "forcedLogout": "{{actor}} dwong uitloggen voor {{target}} af",
       "grantedFlag": "{{actor}} kende de {{flag}}-vlag toe aan {{target}}",
+      "grantedSpaceFlag": "{{actor}} heeft een space de vlag {{flag}} gegeven",
       "hardDeleted": "{{actor}} hard verwijderd {{target}}",
       "liftedRestriction": "{{actor}} heeft de beperking voor {{target}} opgeheven",
+      "liftedSpaceLockdown": "{{actor}} heeft de vergrendeling van een space opgeheven",
       "lockedDownSpace": "{{actor}} heeft een spatie vergrendeld",
       "publishedChangelog": "{{actor}} heeft een changelog gepubliceerd",
+      "rejectedApplication": "{{actor}} heeft een partneraanvraag afgewezen",
       "restricted": "{{actor}} beperkte {{target}}",
       "revokedFlag": "{{actor}} heeft de {{flag}}-vlag van {{target}} ingetrokken",
       "revokedSession": "{{actor}} heeft een sessie voor {{target}} ingetrokken",
+      "revokedSpaceFlag": "{{actor}} heeft de vlag {{flag}} van een space ingetrokken",
       "shutDownSpace": "{{actor}} heeft een gerapporteerde ruimte afgesloten",
       "softDeleted": "{{actor}} zacht verwijderd {{target}}",
       "tookDownContent": "{{actor}} heeft een gemelde {{type}} uitgeschakeld",
@@ -48,12 +60,16 @@
       "warned": "{{actor}} waarschuwde {{target}}"
     },
     "grantedFlag": "verleende de {{flag}}-vlag",
+    "grantedSpaceFlag": "heeft een space de vlag {{flag}} gegeven",
     "hardDeletedAccount": "heb dit account hard verwijderd",
     "liftedRestriction": "heeft de beperking voor deze gebruiker opgeheven",
+    "liftedSpaceLockdown": "heeft de vergrendeling van een space opgeheven",
     "lockedDownSpace": "een ruimte afgesloten",
+    "rejectedApplication": "heeft een partneraanvraag afgewezen",
     "restrictedUser": "heeft deze gebruiker beperkt",
     "revokedFlag": "heeft de {{flag}}-vlag ingetrokken",
     "revokedSession": "een sessie ingetrokken",
+    "revokedSpaceFlag": "heeft de vlag {{flag}} van een space ingetrokken",
     "shutDownSpace": "een gerapporteerde ruimte afsluiten",
     "softDeletedAccount": "dit account zacht verwijderd",
     "tookDownContent": "heeft een gerapporteerde {{type}} verwijderd",
@@ -65,7 +81,7 @@
     "bodyPlaceholder": "Beschrijf de wijzigingen…",
     "delete": "Verwijderen",
     "deleted": "Changelog verwijderd",
-    "description": "Publiceer 'Wat is nieuw'-pop-ups voor gebruikers die updaten naar een specifieke app-versie.",
+    "description": "Publiceer 'Wat is nieuw'-pop-ups voor gebruikers die updaten naar een specifieke app-versie",
     "desktop": "Desktop {{version}}",
     "desktopVersion": "Desktopversie",
     "developerRequired": "Alleen ontwikkelaars kunnen changelogs beheren",
@@ -93,24 +109,35 @@
     "anyFlag": "Welke vlag dan ook",
     "exactIdLookup": "Exacte ID opzoeken",
     "findUser": "Zoek een gebruiker",
-    "findUserDescription": "Zoek op gebruikersnaam of filter op vlag om een ​​account en de beschikbare personeelsacties te bekijken.",
+    "findUserDescription": "Zoek op gebruikersnaam of filter op vlag om een ​​account en de beschikbare personeelsacties te bekijken",
     "goToUserId": "Ga naar gebruikers-ID {{id}}",
-    "loading": "Laden...",
+    "loading": "Laden…",
     "loadMore": "Laad meer",
     "noUsers": "Geen gebruikers gevonden",
-    "searching": "Zoeken...",
+    "searching": "Zoeken…",
     "searchPlaceholder": "Zoek op gebruikersnaam of plak een gebruikers-ID"
   },
   "nav": {
     "activity": "Activiteit",
     "appeals": "Beroepen",
+    "applications": "Aanvragen",
     "changelogs": "Wijzigingslogboeken",
+    "groups": {
+      "logs": "Logboeken",
+      "queues": "Wachtrijen",
+      "tools": "Hulpmiddelen"
+    },
+    "lookup": "Zoeken",
+    "playground": "UI-playground",
     "reports": "Rapporten",
-    "support": "Ondersteuning"
+    "spaces": "Spaces",
+    "support": "Ondersteuning",
+    "users": "Gebruikers"
   },
   "pages": {
     "activity": "Personeelsactiviteit",
     "changelogs": "Wijzigingslogboeken",
+    "playground": "UI-playground",
     "reportDetails": "Rapportdetails"
   },
   "report": {
@@ -125,7 +152,7 @@
     "backToReports": "Terug naar rapporten",
     "content": {
       "dmContext": "Context van directe berichten",
-      "dmContextHint": "Om privacyredenen worden er beperkte omringende berichten weergegeven.",
+      "dmContextHint": "Om privacyredenen worden er beperkte omringende berichten weergegeven",
       "membersOwnedBy_one": "{{count}}-lid · eigendom van {{owner}}",
       "membersOwnedBy_other": "{{count}}-leden · eigendom van {{owner}}",
       "messageContext": "Berichtcontext",
@@ -145,6 +172,7 @@
     "loadingReport": "Rapport laden…",
     "markActioned": "Markeer actie",
     "markReviewed": "Markeer beoordeeld",
+    "openSpacePanel": "Spacepaneel openen",
     "openUserPanel": "Open het personeelsgebruikerspaneel",
     "reportedBy": "Gerapporteerd door {{name}}",
     "reportedContent": "Gerapporteerde inhoud",
@@ -180,6 +208,43 @@
     "notes": "Notities van het personeel",
     "sessions": "Actieve sessies"
   },
+  "space": {
+    "actions": {
+      "changeVanity": "Aangepaste URL wijzigen",
+      "liftLockdown": "Vergrendeling opheffen"
+    },
+    "info": {
+      "description": "Beschrijving",
+      "details": "Spacegegevens",
+      "lockedDown": "Vergrendeld",
+      "members": "Leden",
+      "none": "Geen",
+      "owner": "Eigenaar",
+      "spaceId": "Space-ID",
+      "vanityInactive": "{{url}} (inactief)"
+    },
+    "modals": {
+      "confirmName": "Typ {{name}} om te bevestigen",
+      "deleteBody": "Dit verwijdert {{name}} permanent met alle kanalen, berichten en leden. Dit kan niet ongedaan worden gemaakt.",
+      "liftBody": "Dit heft de vergrendeling van {{name}} op en herstelt de toegang.",
+      "lockdownBody": "Dit vergrendelt {{name}} totdat de vergrendeling wordt opgeheven. De eigenaar krijgt een e-mail met de reden en een link om bezwaar te maken.",
+      "reasonPlaceholder": "Leg uit waarom je deze actie uitvoert",
+      "vanityBody": "Stel de aangepaste URL van {{name}} in of verwijder deze. De link werkt alleen zolang de space officieel of partner is."
+    },
+    "notFound": "Space niet gevonden",
+    "toasts": {
+      "deleted": "Space gesloten",
+      "lockdownLifted": "Vergrendeling opgeheven"
+    }
+  },
+  "spaces": {
+    "description": "Zoek een space en beheer de vlaggen ervan",
+    "empty": "Geen spaces gevonden",
+    "loadError": "Spaces laden mislukt",
+    "ownedBy": "Eigendom van {{name}}",
+    "searchPlaceholder": "Zoek op naam, aangepaste code of space-ID",
+    "updateError": "Space bijwerken mislukt"
+  },
   "support": {
     "anyStatus": "Elke status",
     "close": "Sluiten",
@@ -212,6 +277,7 @@
         "forceLogout": "Het is niet gelukt om de gebruiker af te melden",
         "liftRestriction": "Kan de beperking niet opheffen",
         "restrictUser": "Kan gebruiker niet beperken",
+        "setPassword": "Kon wachtwoord niet instellen",
         "updateUser": "Kan gebruiker niet updaten",
         "warnUser": "Kan gebruiker niet waarschuwen"
       },
@@ -220,6 +286,7 @@
       "hardDeleteAccount": "Account moeilijk verwijderen",
       "liftRestriction": "Beperking opheffen",
       "restrictUser": "Gebruiker beperken",
+      "setPassword": "Wachtwoord instellen",
       "softDeleteAccount": "Account zacht verwijderen",
       "softDeletedBanner": "Dit account is voorlopig verwijderd. De gebruiker kan niet inloggen, maar zijn gegevens blijven behouden.",
       "warnUser": "Waarschuw gebruiker"
@@ -239,6 +306,8 @@
       "displayName": "Weergavenaam",
       "email": "E-mail",
       "emailVerified": "E-mail geverifieerd",
+      "lastSeen": "Laatst gezien",
+      "never": "Nooit",
       "no": "Nee",
       "noDisplayName": "Geen weergavenaam ingesteld",
       "restrictedUntil": "Beperkt tot",
@@ -277,7 +346,7 @@
       "reasonOptional": "Reden (optioneel)",
       "reasonRequired": "Reden (verplicht)",
       "restrict": {
-        "body": "Beperkte gebruikers kunnen geen berichten verzenden of berichten maken totdat de beperking eindigt.",
+        "body": "Beperkte gebruikers kunnen geen berichten verzenden of berichten maken totdat de beperking eindigt",
         "duration": "Duur",
         "durations": {
           "1d": "1 dag",
@@ -291,6 +360,14 @@
         "submit": "Beperken",
         "title": "Gebruiker beperken"
       },
+      "setPassword": {
+        "body": "Stel een nieuw wachtwoord in voor @{{username}}. Diegene wordt overal uitgelogd en moet inloggen met het nieuwe wachtwoord.",
+        "confirmPassword": "Nieuw wachtwoord bevestigen",
+        "newPassword": "Nieuw wachtwoord",
+        "submit": "Wachtwoord instellen",
+        "success": "Wachtwoord bijgewerkt voor @{{username}}",
+        "title": "Wachtwoord instellen"
+      },
       "warn": {
         "body": "Hierdoor wordt @{{username}} een waarschuwings-e-mail gestuurd en vastgelegd in hun audittrail. Het verandert niets aan hun accountstatus.",
         "placeholder": "Leg uit waar de waarschuwing voor is",
@@ -302,7 +379,7 @@
     },
     "notes": {
       "add": "Notitie toevoegen",
-      "adding": "Toevoegen...",
+      "adding": "Toevoegen…",
       "empty": "Nog geen personeelsaantekeningen",
       "errorAdd": "Kan notitie niet toevoegen",
       "placeholder": "Laat een notitie achter voor ander personeel – niet zichtbaar voor de gebruiker"
@@ -315,5 +392,5 @@
       "revoke": "Herroepen"
     }
   },
-  "working": "Bezig..."
+  "working": "Bezig…"
 }

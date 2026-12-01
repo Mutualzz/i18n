@@ -8,7 +8,7 @@
     "createInvite": "Skapa inbjudan",
     "createInviteLink": "Skapa inbjudningslänk",
     "createRole": "Skapa roll",
-    "creating": "Skapar...",
+    "creating": "Skapar…",
     "deleteAllInvites": "Ta bort alla inbjudningar",
     "deleteRole": "Ta bort roll",
     "deleteSpace": "Ta bort utrymme",
@@ -18,14 +18,19 @@
     "markAllAsRead": "Markera alla som lästa",
     "revokeBan": "Återkalla bannlysning",
     "unbanMember": "Häv bannlysning",
-    "unbanning": "Häver bannlysning...",
-    "working": "Arbetar..."
+    "unbanning": "Häver bannlysning…",
+    "working": "Arbetar…"
+  },
+  "badges": {
+    "Official": "Officiellt space",
+    "Partnered": "Partnerspace",
+    "Verified": "Verifierat space"
   },
   "bans": {
     "bannedAt": "Bannlyst den",
     "bannedBy": "Bannlyst av",
     "description": "Visa och hantera listan över bannlysta användare i detta utrymme. Just nu är bannlysningen kontbaserad; vi kommer att införa IP-bannlysningar i framtiden.",
-    "descriptionShort": "Visa och hantera bannlysta användare i detta utrymme.",
+    "descriptionShort": "Visa och hantera bannlysta användare i detta utrymme",
     "empty": "Ingen har bannlysts ännu",
     "noReason": "Ingen anledning angiven",
     "reason": "Anledning",
@@ -74,12 +79,12 @@
       "title": "Ta bort kategorin \"{{name}}\"?"
     },
     "deleteChannelAction": "Ta bort kanal",
-    "empty": "Inga kanaler att ordna om.",
+    "empty": "Inga kanaler att ordna om",
     "failedMoveMember": "Kunde inte flytta medlem",
-    "nameEmpty": "Kanalnamnet får inte vara tomt.",
+    "nameEmpty": "Kanalnamnet får inte vara tomt",
     "namePlaceholder": "Kanalnamn",
     "noCategory": "Ingen kategori",
-    "noChannelInvites": "Inga inbjudningar har skapats för #{{channel}} ännu.",
+    "noChannelInvites": "Inga inbjudningar har skapats för #{{channel}} ännu",
     "noSpaceEmojis": "Inga utrymmesemojis ännu",
     "overwrites": "Överskrivningar",
     "pages": {
@@ -173,18 +178,18 @@
       "noOverwritesYet": "Inga överskrivningar ännu",
       "noResults": "Inga resultat",
       "roles": "ROLLER",
-      "selectTargetHint": "Välj en roll eller medlem för att konfigurera kanalspecifika behörigheter.",
-      "selectTargetHintLeft": "Välj en roll eller medlem till vänster för att redigera deras behörigheter för denna kanal, eller klicka på + för att lägga till en."
+      "selectTargetHint": "Välj en roll eller medlem för att konfigurera kanalspecifika behörigheter",
+      "selectTargetHintLeft": "Välj en roll eller medlem till vänster för att redigera deras behörigheter för denna kanal, eller klicka på + för att lägga till en"
     },
     "removeIcon": "Ta bort ikon",
     "reorderHint": "Dra kanaler för att ändra ordning. Placera en kanal direkt under en kategori för att lägga till den i den gruppen. Dra ovanför en kategori för att ta bort den från gruppen.",
     "restoreIcon": "Återställ ikon",
     "saveOverwrite": "Spara överskrivning",
     "searchTargets": "Sök roller eller medlemmar…",
-    "selectOverwriteTarget": "Välj ett överskrivningsmål för att redigera kanalspecifika behörigheter.",
+    "selectOverwriteTarget": "Välj ett överskrivningsmål för att redigera kanalspecifika behörigheter",
     "settingsTitle": "Kanalinställningar",
     "topic": "Kanalämne",
-    "topicHint": "Visas för medlemmar högst upp i kanalen.",
+    "topicHint": "Visas för medlemmar högst upp i kanalen",
     "topicPlaceholder": "Ämne",
     "uploadEmoji": "Ladda upp emoji",
     "uploadSticker": "Ladda upp dekal"
@@ -197,7 +202,7 @@
     "spaceSettings": "Utrymmesinställningar"
   },
   "confirm": {
-    "cannotUndo": "Denna åtgärd kan inte ångras.",
+    "cannotUndo": "Denna åtgärd kan inte ångras",
     "deleteSpaceBody": "Är du säker på att du vill ta bort {{name}}? Denna åtgärd kan inte ångras.",
     "deleteSpaceTitle": "Ta bort \"{{name}}\"?",
     "leaveSpaceBody": "Är du säker på att du vill lämna {{name}}? Denna åtgärd kan inte ångras.",
@@ -205,13 +210,13 @@
   },
   "expressions": {
     "emojiLimit": "Tyvärr är den nuvarande gränsen för emojis du kan ladda upp 100, eftersom appen är i beta och lagring är ett problem just nu",
-    "emojiLimitMobile": "Betagräns: {{limit}} emojis per utrymme.",
+    "emojiLimitMobile": "Betagräns: {{limit}} emojis per utrymme",
     "emptyEmojis": "Inga utrymmesemojis ännu",
     "emptyStickers": "Inga utrymmesdekaler ännu",
-    "pageDescription": "Ladda upp och hantera anpassade emojis och dekaler för detta utrymme.",
+    "pageDescription": "Ladda upp och hantera anpassade emojis och dekaler för detta utrymme",
     "pageTitle": "Utrymmesuttryck",
     "stickerLimit": "Tyvärr är den nuvarande gränsen för dekaler du kan ladda upp 100, eftersom appen är i beta och lagring är ett problem just nu",
-    "stickerLimitMobile": "Betagräns: {{limit}} dekaler per utrymme."
+    "stickerLimitMobile": "Betagräns: {{limit}} dekaler per utrymme"
   },
   "invites": {
     "activeLinks": "Aktiva inbjudningslänkar",
@@ -223,11 +228,11 @@
     },
     "copiedToClipboard": "Kopierat till urklipp",
     "copyInviteUrl": "Kopiera inbjudnings-URL",
-    "createDescriptionChannel": "Skapar en länk till #{{channel}}.",
-    "createDescriptionDefault": "Skapar en länk till standardtextkanalen för detta utrymme.",
+    "createDescriptionChannel": "Skapar en länk till #{{channel}}",
+    "createDescriptionDefault": "Skapar en länk till standardtextkanalen för detta utrymme",
     "createFailed": "Kunde inte skapa inbjudan",
     "createTitle": "Skapa inbjudningslänk",
-    "empty": "Inga inbjudningar har skapats för detta utrymme ännu.",
+    "empty": "Inga inbjudningar har skapats för detta utrymme ännu",
     "expired": "Utgången",
     "expiry": {
       "12hours": "12 timmar",
@@ -248,6 +253,7 @@
       "noLimit": "Ingen gräns"
     },
     "modal": {
+      "createTemporary": "Skapa en tillfällig inbjudan",
       "editTitle": "Redigerar den aktuella inbjudningslänken",
       "expireAfter": "Gå ut efter",
       "expiresAfterUses_one": " eller efter {{count}} användning",
@@ -258,9 +264,10 @@
       "landingChannel": "Mottagare landar i #{{channelName}}",
       "maxUses": "Max användningar",
       "noFriends": "Inga vänner att bjuda in. Dela länken nedan istället.",
-      "noResults": "Inga resultat.",
+      "noResults": "Inga resultat",
       "searchFriends": "Sök vänner",
-      "title": "Bjud in vänner till {{spaceName}}"
+      "title": "Bjud in vänner till {{spaceName}}",
+      "useVanity": "Använd den egna URL:en"
     },
     "neverExpires": "Går aldrig ut",
     "tapToCopy": "Tryck på länken för att kopiera",
@@ -268,7 +275,7 @@
     "usesMax": " / {{max}}"
   },
   "lockdown": {
-    "memberMessage": "Meddelanden och ändringar är inaktiverade medan personal granskar detta utrymme.",
+    "memberMessage": "Meddelanden och ändringar är inaktiverade medan personal granskar detta utrymme",
     "ownerMessage": "Meddelanden och ändringar är inaktiverade. Kontrollera din e-post för en överklagandelänk om du tror att detta var ett misstag.",
     "title": "Detta utrymme är i lockdown",
     "toast": "Detta utrymme är i lockdown. Meddelanden och ändringar är inaktiverade."
@@ -324,19 +331,32 @@
       "expressions": "Uttryck",
       "invites": "Inbjudningar",
       "minecraftBridge": "Minecraft-bridge",
+      "partner": "Partner",
       "profile": "Profil",
       "roles": "Roller",
       "theme": "Tema"
     }
   },
-  "overviewDescription": "Hantera roller, inbjudningar, uttryck och moderering.",
+  "overviewDescription": "Hantera roller, inbjudningar, uttryck och moderering",
+  "partner": {
+    "active": "Ditt space är officiellt eller partner. Det har ett märke och kan använda en egen URL, som du ställer in under Inbjudningar.",
+    "description": "Partnerspaces får ett märke och en egen URL. Berätta om ditt space och varför det borde bli partner.",
+    "pending": "Din ansökan granskas.",
+    "placeholder": "Beskriv ditt space och dess community",
+    "rejected": "Din senaste ansökan avslogs.",
+    "rejectedUntil": "Din senaste ansökan avslogs. Du kan ansöka igen den {{date}}.",
+    "response": "Svar från teamet: {{text}}",
+    "submit": "Ansök",
+    "submitted": "Ansökan skickad",
+    "title": "Bli partner"
+  },
   "profile": {
     "description": "Beskrivning",
-    "descriptionPlaceholder": "Skriv något om ditt utrymme...",
+    "descriptionPlaceholder": "Skriv något om ditt utrymme…",
     "genericError": "Ett fel uppstod",
     "name": "Namn",
     "spaceIcon": "Utrymmesikon",
-    "updatedSuccess": "Utrymmet har uppdaterats."
+    "updatedSuccess": "Utrymmet har uppdaterats"
   },
   "roles": {
     "actionsColumn": "Åtgärder",
@@ -348,21 +368,21 @@
     "display": {
       "hoist": "Visa rollmedlemmar separat från online-medlemmar",
       "mentionable": "Tillåt alla att @mention denna roll",
-      "mentionableHint": "Medlemmar med behörigheten \"Nämn @everyone, @here och alla roller\" kan nämna denna roll oavsett denna inställning.",
-      "mentionableHintShort": "Medlemmar med behörigheten att nämna alla kan fortfarande nämna denna roll.",
+      "mentionableHint": "Medlemmar med behörigheten \"Nämn @everyone, @here och alla roller\" kan nämna denna roll oavsett denna inställning",
+      "mentionableHintShort": "Medlemmar med behörigheten att nämna alla kan fortfarande nämna denna roll",
       "roleColor": "Rollfärg",
       "roleName": "Rollnamn"
     },
     "editTitle": "Redigera roll – {{name}}",
-    "empty": "Inga roller har skapats för detta utrymme ännu.",
-    "emptySearch": "Inga roller matchar din sökning.",
+    "empty": "Inga roller har skapats för detta utrymme ännu",
+    "emptySearch": "Inga roller matchar din sökning",
     "everyoneSubtitle": "@everyone – gäller alla utrymmesmedlemmar",
     "everyoneSuffix": " (@everyone)",
     "hierarchy": {
       "cantAssign": "Du kan inte tilldela eller ta bort denna roll",
-      "cantEditRole": "Du kan inte redigera denna roll eftersom den är på eller över din högsta roll.",
+      "cantEditRole": "Du kan inte redigera denna roll eftersom den är på eller över din högsta roll",
       "cantManageMember": "Du har inte behörighet att hantera denna medlem",
-      "cantManageMembers": "Du kan inte tilldela eller ta bort medlemmar från denna roll.",
+      "cantManageMembers": "Du kan inte tilldela eller ta bort medlemmar från denna roll",
       "cantReorder": "Du kan inte ändra ordningen på roller på eller över din högsta roll",
       "dragToReorder": "Dra för att ändra ordning",
       "dragToReorderHierarchy": "Dra för att ändra hierarki",
@@ -380,10 +400,10 @@
       "addSuccess_one": "Lade till {{count}} medlem i {{roleName}}",
       "addSuccess_other": "Lade till {{count}} medlemmar i {{roleName}}",
       "addTitle": "Lägg till medlemmar",
-      "description": "Visa och hantera medlemmar som tilldelats denna roll.",
-      "emptyAssigned": "Inga medlemmar har tilldelats denna roll.",
-      "emptySearch": "Inga medlemmar matchar din sökning.",
-      "noEligible": "Inga medlemmar tillgängliga att lägga till i denna roll.",
+      "description": "Visa och hantera medlemmar som tilldelats denna roll",
+      "emptyAssigned": "Inga medlemmar har tilldelats denna roll",
+      "emptySearch": "Inga medlemmar matchar din sökning",
+      "noEligible": "Inga medlemmar tillgängliga att lägga till i denna roll",
       "searchPlaceholder": "Sök medlemmar",
       "selectedCount": "{{selected}}/{{max}} valda",
       "title": "Rollmedlemmar"
@@ -408,7 +428,7 @@
           "label": "Bifoga filer"
         },
         "BanMembers": {
-          "description": "Bannlysning tar bort medlemmar från detta utrymme och förhindrar dem från att gå med igen tills bannlysningen hävs.",
+          "description": "Bannlysning tar bort medlemmar från detta utrymme och förhindrar dem från att gå med igen tills bannlysningen hävs",
           "label": "Bannlys medlemmar"
         },
         "Connect": {
@@ -416,7 +436,7 @@
           "label": "Anslut"
         },
         "CreateExpressions": {
-          "description": "Tillåt medlemmar att skapa emoji och dekaler i detta utrymme.",
+          "description": "Tillåt medlemmar att skapa emoji och dekaler i detta utrymme",
           "label": "Skapa uttryck"
         },
         "CreateInvites": {
@@ -440,7 +460,7 @@
           "label": "Hantera kanaler"
         },
         "ManageExpressions": {
-          "description": "Tillåt medlemmar att redigera eller ta bort emoji och dekaler i detta utrymme.",
+          "description": "Tillåt medlemmar att redigera eller ta bort emoji och dekaler i detta utrymme",
           "label": "Hantera uttryck"
         },
         "ManageMessages": {
@@ -504,7 +524,7 @@
         "voice": "Behörigheter för röstkanaler"
       },
       "jumpToCategory": "Hoppa till kategori…",
-      "searchPlaceholder": "Sök behörigheter..."
+      "searchPlaceholder": "Sök behörigheter…"
     },
     "saveFailed": "Kunde inte spara rollen",
     "searchPlaceholder": "Sök roller",
@@ -520,7 +540,7 @@
     "membersCount_one": "{{count}} medlem",
     "membersCount_other": "{{count}} medlemmar",
     "mutedStatus": "Du har tystat den här Space",
-    "muteHelper": "Att tysta en Space förhindrar olästa märken och aviseringsljud om du inte blir omnämnd.",
+    "muteHelper": "Att tysta en Space förhindrar olästa märken och aviseringsljud om du inte blir omnämnd",
     "muteSpace": "Tysta {{spaceName}}",
     "notificationSettingsTitle": "Aviseringsinställningar",
     "onlineCount_one": "{{count}} online",
@@ -555,6 +575,20 @@
     "switchToFeed": "Växla till flöde",
     "switchToSpaces": "Växla till utrymmen"
   },
+  "spaceProfile": {
+    "changeNickname": "Ändra smeknamn",
+    "changeNicknameTitle": "Ändra {{name}}s smeknamn",
+    "description": "Hur du visas i varje utrymme. Öppnar profilredigeraren för det utrymmet; allt du inte ändrar följer din huvudprofil.",
+    "failed": "Kunde inte spara din utrymmesprofil",
+    "menuEdit": "Redigera utrymmesprofil",
+    "nickname": "Smeknamn",
+    "nicknameChanged": "Ändrade {{name}}s smeknamn",
+    "noSpaces": "Gå med i ett utrymme för att ställa in en utrymmesprofil",
+    "openInEditor": "Redigera",
+    "resetNickname": "Återställ",
+    "save": "Spara",
+    "settingsTitle": "Utrymmesprofiler"
+  },
   "theme": {
     "clear": "Använd personligt tema",
     "createCustom": "Skapa Space-tema",
@@ -563,5 +597,18 @@
     "spaceThemes": "Den här Space"
   },
   "title": "Utrymmesinställningar",
-  "titleShort": "Utrymmesinställningar"
+  "titleShort": "Utrymmesinställningar",
+  "vanity": {
+    "copyLink": "Kopiera egen URL",
+    "description": "Välj en kort länk som aldrig upphör. Använd 3–32 bokstäver, siffror eller bindestreck.",
+    "inactive": "Länken fungerar inte just nu eftersom ditt space inte kan använda en egen URL. Koden är fortfarande reserverad för dig.",
+    "joins": "Anslutna: {{total}}",
+    "landingAutomatic": "Automatisk",
+    "landingChannel": "Landningskanal",
+    "landingHint": "Nya medlemmar hamnar här om alla kan se kanalen.",
+    "remove": "Ta bort",
+    "save": "Spara",
+    "title": "Egen URL",
+    "updated": "Egen URL uppdaterad"
+  }
 }

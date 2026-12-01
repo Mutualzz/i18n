@@ -101,7 +101,39 @@ import ukSettings from "./locales/uk/settings.json" with { type: "json" };
 import ukSpace from "./locales/uk/space.json" with { type: "json" };
 import ukStaff from "./locales/uk/staff.json" with { type: "json" };
 
-export const resources = {
+export type AppLocale =
+  | "en"
+  | "es"
+  | "pt-BR"
+  | "fr"
+  | "de"
+  | "ja"
+  | "ko"
+  | "it"
+  | "nl"
+  | "pl"
+  | "ru"
+  | "zh-CN"
+  | "zh-TW"
+  | "ar"
+  | "tr"
+  | "sv"
+  | "uk";
+
+type TranslationNamespace =
+  | "common"
+  | "settings"
+  | "auth"
+  | "chat"
+  | "space"
+  | "staff";
+
+type TranslationCatalog = Record<string, unknown>;
+
+export const resources: Record<
+  AppLocale,
+  Record<TranslationNamespace, TranslationCatalog>
+> = {
   en: {
     common: enCommon,
     settings: enSettings,
@@ -238,9 +270,7 @@ export const resources = {
     space: ukSpace,
     staff: ukStaff,
   },
-} as const;
-
-export type AppLocale = keyof typeof resources;
+};
 
 export const supportedLocales: AppLocale[] = [
   "en",
@@ -343,6 +373,7 @@ export const settingsCategoryTitleKeys = {
 export const spacePageTitleKeys = {
   profile: "nav.pages.profile",
   theme: "nav.pages.theme",
+  partner: "nav.pages.partner",
   roles: "nav.pages.roles",
   channels: "nav.pages.channels",
   invites: "nav.pages.invites",
@@ -371,6 +402,7 @@ export const staffSectionTitleKeys = {
   actions: "sections.actions",
   sessions: "sections.sessions",
   notes: "sections.notes",
+  reports: "nav.reports",
   audit: "sections.audit",
 } as const;
 

@@ -34,7 +34,7 @@
   },
   "accept": "قبول",
   "activity": {
-    "elapsed": "انقضى {{الوقت}}.",
+    "elapsed": "انقضى {{time}}",
     "listened": "استمع",
     "listening": "الاستماع",
     "played": "لعبت",
@@ -42,8 +42,35 @@
     "showLess": "عرض أقل"
   },
   "add": "إضافة",
+  "announce": {
+    "deafened": "مصموم",
+    "muted": "مكتوم",
+    "noUnread": "لا توجد قنوات غير مقروءة",
+    "undeafened": "تم إلغاء الصمّ",
+    "unmuted": "تم إلغاء الكتم"
+  },
   "apply": "تطبيق",
   "back": "رجوع",
+  "badges": {
+    "Artist": "فنان",
+    "BugHunter": "صائد الأخطاء",
+    "CommunityHelper": "مساعد المجتمع",
+    "Creator": "صانع محتوى",
+    "Developer": "مطوّر",
+    "EarlySupporter": "داعم مبكر",
+    "Employee": "موظف Mutualzz",
+    "Founder": "مؤسس",
+    "Staff": "فريق Mutualzz",
+    "Tester": "مختبِر",
+    "label": "الشارات",
+    "more_zero": "{{count}} شارات أخرى",
+    "more_one": "{{count}} شارة أخرى",
+    "more_two": "{{count}} شارتان أخريان",
+    "more_few": "{{count}} شارات أخرى",
+    "more_many": "{{count}} شارة أخرى",
+    "more_other": "{{count}} شارة أخرى",
+    "showLess": "عرض شارات أقل"
+  },
   "calendar": {
     "lastDay": "[أمس الساعة] h:mm A",
     "lastWeek": "[آخر] dddd [الساعة] h:mm A",
@@ -63,8 +90,8 @@
   "crash": {
     "bodyDesktop": "واجه Mutualzz خطأ غير متوقع. أعد تحميل التطبيق للمحاولة مرة أخرى.",
     "bodyMobile": "واجه Mutualzz خطأ غير متوقع. أغلق التطبيق تمامًا ثم افتحه مجددًا.",
-    "hintAndroid": "افتح نظرة عامة على التطبيقات الأخيرة، ثم اسحب Mutualzz بعيدًا حتى يُغلق التطبيق.",
-    "hintIos": "اسحب لأعلى من أسفل الشاشة لفتح مبدّل التطبيقات، ثم اسحب Mutualzz بعيدًا.",
+    "hintAndroid": "افتح نظرة عامة على التطبيقات الأخيرة، ثم اسحب Mutualzz بعيدًا حتى يُغلق التطبيق",
+    "hintIos": "اسحب لأعلى من أسفل الشاشة لفتح مبدّل التطبيقات، ثم اسحب Mutualzz بعيدًا",
     "orPressShortcut": "أو اضغط {{shortcut}}",
     "title": "حدث خطأ ما"
   },
@@ -79,12 +106,27 @@
     "heading": "حالة مخصصة",
     "label": "الحالة",
     "pickEmoji": "اختر رمزًا تعبيريًا",
-    "placeholder": "أدخل حالتك...",
+    "placeholder": "أدخل حالتك…",
     "removeEmoji": "إزالة الرمز",
-    "setPlaceholder": "تعيين حالة مخصصة...",
-    "setShort": "تعيين حالة مخصصة...",
+    "setPlaceholder": "تعيين حالة مخصصة…",
+    "setShort": "تعيين حالة مخصصة…",
+    "syncLyrics": "عرض كلمات الأغنية كحالتي أثناء الاستماع",
     "title": "تعيين حالتك",
     "whatsOnYourMind": "بماذا تفكر؟"
+  },
+  "datePicker": {
+    "chooseDate": "اختر التاريخ",
+    "chooseTime": "اختر الوقت",
+    "dayPeriod": "ص/م",
+    "done": "تم",
+    "hours": "الساعات",
+    "minutes": "الدقائق",
+    "nextMonth": "الشهر التالي",
+    "nextYear": "السنة التالية",
+    "nextYears": "السنوات التالية",
+    "previousMonth": "الشهر السابق",
+    "previousYear": "السنة السابقة",
+    "previousYears": "السنوات السابقة"
   },
   "decline": "رفض",
   "delete": "حذف",
@@ -123,7 +165,8 @@
   },
   "errors": {
     "requestFailed": "فشل الطلب",
-    "requestFailedWithStatus": "فشل الطلب ({{الحالة}})",
+    "requestFailedWithStatus": "فشل الطلب ({{status}})",
+    "sessionExpired": "انتهت صلاحية جلستك. سجّل الدخول مرة أخرى.",
     "unknown": "خطأ غير معروف"
   },
   "externalLink": {
@@ -140,7 +183,7 @@
   "finish": "إنهاء",
   "gotIt": "حسنًا",
   "language": {
-    "description": "اختر اللغة المستخدمة في Mutualzz.",
+    "description": "اختر اللغة المستخدمة في Mutualzz",
     "systemDefault": "لغة الجهاز",
     "title": "اللغة"
   },
@@ -187,24 +230,109 @@
   },
   "notifications": {
     "acceptedFriend": "قبل {{name}} طلب صداقتك",
+    "bookmarkCount": "{{count}} / {{max}} إشارات مرجعية",
+    "bookmarks": "الإشارات المرجعية",
+    "clearAllMentions": "مسح كل الإشارات",
+    "directMessage": "رسالة مباشرة",
+    "dismiss": "تجاهل",
+    "earlier": "سابقًا",
+    "emptyBookmarksDescription": "انقر بزر الماوس الأيمن على رسالة واختر <bold>إشارة مرجعية</bold>. أنت فقط من يرى إشاراتك المرجعية.",
+    "emptyBookmarksTitle": "احفظ الرسائل لوقت لاحق",
+    "emptyForYouDescription": "ستظهر هنا طلبات الصداقة والتذكيرات وتحديثات الرسائل المجدولة",
+    "emptyForYouTitle": "لا جديد لك",
+    "emptyMentionsDescription": "عندما يشير إليك أحد أو إلى أحد أدوارك، سيظهر ذلك هنا",
+    "emptyMentionsTitle": "لا توجد إشارات جديدة",
+    "emptyRemindersDescription": "انقر بزر الماوس الأيمن على رسالة واختر <bold>ذكّرني</bold>. سنعيدها إلى هنا عندما يحين موعدها.",
+    "emptyRemindersTitle": "ارجع إليها لاحقًا",
+    "emptyScheduledDescription": "اكتب رسالة، وانقر على <bold>+</bold> واختر <bold>جدولة رسالة</bold> لتحديد وقت إرسالها",
+    "emptyScheduledTitle": "أرسلها في الوقت المناسب",
+    "emptyUnreadsDescription": "ستظهر هنا الرسائل الجديدة من رسائلك المباشرة ومحادثاتك الجماعية",
+    "emptyUnreadsTitle": "لقد اطّلعت على كل شيء!",
+    "filterEveryone": "تضمين إشارات @everyone",
+    "filterRoles": "تضمين إشارات الأدوار",
+    "filterThisSpace": "من {{space}} فقط",
+    "filterTitle": "تصفية",
+    "forYou": "لك",
+    "friendRequests": "طلبات الصداقة",
     "groupDmChannel": "قناة رسائل جماعية",
+    "inbox": "صندوق الوارد",
+    "loadBookmarksFailed": "فشل تحميل الإشارات المرجعية",
+    "loadMore": "تحميل المزيد",
+    "loadRemindersFailed": "فشل تحميل التذكيرات",
+    "loading": "جارٍ التحميل…",
     "markAllAsRead": "تعليم الكل كمقروء",
+    "markReminderDone": "تحديد كمنجز",
     "mentions": "الإشارات",
     "messagePlaceholder": "رسالة",
     "messagesChannel": "الرسائل",
+    "noBookmarks": "لا توجد إشارات مرجعية بعد. مرّر المؤشر فوق رسالة وانقر على أيقونة الإشارة المرجعية لحفظها هنا.",
     "noMentions": "لا إشارات جديدة",
     "noMessagesYet": "لا رسائل بعد",
     "noUnreads": "لا رسائل غير مقروءة",
     "recentlyAccepted": "قُبلت مؤخرًا",
+    "reminderAt": "يذكّرك {{time}}",
+    "reminderCount": "{{count}} / {{max}} تذكيرات",
+    "reminderDue": "تذكير: حان موعد رسالة أردت الرجوع إليها. افتح صندوق الوارد لرؤيتها.",
+    "reminderDueNow": "حان الموعد",
+    "reminderEntry": "تذكير: حان موعد رسالة في {{location}}",
+    "reminders": "التذكيرات",
+    "removeBookmark": "إزالة الإشارة المرجعية",
+    "removeMention": "إزالة من الإشارات",
     "reply": "رد",
     "requests": "الطلبات",
+    "scheduled": "المجدولة",
+    "scheduledFailed": "تعذّر إرسال رسالة مجدولة: {{reason}}",
+    "scheduledFailedEntry": "تعذّر إرسال رسالتك المجدولة في {{location}}: {{reason}}",
+    "scheduledSentEntry": "تم إرسال رسالتك المجدولة في {{location}}",
     "send": "إرسال",
     "sentAttachment": "أرسل مرفقًا",
+    "spaceFlagGranted": "منح فريق Mutualzz علامة {{flag}} لـ {{space}}",
+    "spaceFlagRevoked": "سحب فريق Mutualzz علامة {{flag}} من {{space}}",
+    "spacePartnerRejected": "تم رفض طلب الشراكة الخاص بـ {{space}}",
+    "spaceVanityChanged": "غيّر فريق Mutualzz الرابط المخصص لـ {{space}} إلى ‎/invite/{{code}}",
+    "spaceVanityRemoved": "أزال فريق Mutualzz الرابط المخصص لـ {{space}}",
+    "today": "اليوم",
+    "unreadMentions_zero": "{{count}} إشارات غير مقروءة",
+    "unreadMentions_one": "{{count}} إشارة غير مقروءة",
+    "unreadMentions_two": "{{count}} إشارتان غير مقروءتين",
+    "unreadMentions_few": "{{count}} إشارات غير مقروءة",
+    "unreadMentions_many": "{{count}} إشارة غير مقروءة",
+    "unreadMentions_other": "{{count}} إشارة غير مقروءة",
     "unreads": "غير مقروءة",
     "youWereMentioned": "تمت الإشارة إليك"
   },
   "open": "فتح",
   "proceed": "متابعة",
+  "quickSwitcher": {
+    "empty": "لم يتم العثور على نتائج",
+    "findOrStart": "ابحث عن محادثة أو ابدأ واحدة",
+    "groupDm": "رسائل جماعية",
+    "hints": {
+      "channels": "القنوات",
+      "navigate": "التنقل",
+      "open": "فتح",
+      "people": "الأشخاص"
+    },
+    "label": "البحث في الأشخاص والقنوات والرسائل المباشرة",
+    "mutualSpaces_zero": "{{count}} مساحة مشتركة",
+    "mutualSpaces_one": "مساحة مشتركة واحدة ({{count}})",
+    "mutualSpaces_two": "مساحتان مشتركتان ({{count}})",
+    "mutualSpaces_few": "{{count}} مساحات مشتركة",
+    "mutualSpaces_many": "{{count}} مساحة مشتركة",
+    "mutualSpaces_other": "{{count}} مساحة مشتركة",
+    "placeholder": "إلى أين تريد الذهاب؟",
+    "relations": {
+      "friend": "صديق",
+      "pending": "طلب معلق"
+    },
+    "sections": {
+      "friends": "الأصدقاء",
+      "recent": "المحادثات الأخيرة",
+      "results": "النتائج",
+      "unread": "القنوات غير المقروءة"
+    },
+    "unknown": "غير معروف"
+  },
   "redo": "إعادة",
   "reload": "إعادة تحميل التطبيق",
   "remove": "إزالة",
@@ -223,7 +351,7 @@
       "spam": "رسائل مزعجة"
     },
     "submit": "إرسال البلاغ",
-    "submitting": "جارٍ الإرسال...",
+    "submitting": "جارٍ الإرسال…",
     "success": "تم إرسال البلاغ. شكرًا لمساعدتك في الحفاظ على الأمان.",
     "title": "الإبلاغ عن {{label}}"
   },
@@ -236,7 +364,7 @@
     "placeholder": "اختر خيارًا"
   },
   "seo": {
-    "defaultDescription": "تواصل مع أشخاص يشاركونك اهتماماتك. قيد التطوير المكثف حاليًا",
+    "defaultDescription": "تواصل مع أشخاص يشاركونك اهتماماتك. قيد التطوير المكثف حاليًا.",
     "defaultTitle": "Mutualzz (وصول مبكر)"
   },
   "status": {
@@ -260,8 +388,8 @@
       "feature": "طلب ميزة",
       "other": "أخرى"
     },
-    "contactEmailGuest": "راسلنا على {{email}}.",
-    "contactEmailLoggedIn": "راسلنا على {{email}} أو افتح تذكرة دعم من هذه الصفحة.",
+    "contactEmailGuest": "راسلنا على {{email}}",
+    "contactEmailLoggedIn": "راسلنا على {{email}} أو افتح تذكرة دعم من هذه الصفحة",
     "contactSupport": "التواصل مع الدعم",
     "contactUs": "تواصل معنا",
     "createFailed": "فشل إنشاء التذكرة",
@@ -273,11 +401,11 @@
         "q": "كيف أستأنف حظرًا؟"
       },
       "block": {
-        "a": "افتح ملفه الشخصي واختر حظر. يمكنك إلغاء الحظر لاحقًا من الإعدادات.",
-        "q": "كيف أحظر شخصًا؟"
+        "a": "افتح ملفه الشخصي واختر حجب. يمكنك إلغاء الحجب لاحقًا من الإعدادات.",
+        "q": "كيف أحجب شخصًا؟"
       },
       "delete": {
-        "a": "انتقل إلى الإعدادات ← حسابي ← حذف الحساب.",
+        "a": "انتقل إلى الإعدادات ← حسابي ← حذف الحساب",
         "q": "كيف أحذف حسابي؟"
       },
       "report": {
@@ -285,11 +413,11 @@
         "q": "كيف أبلغ عن مستخدم أو محتوى؟"
       }
     },
-    "loading": "جارٍ التحميل...",
-    "loadingTickets": "جارٍ تحميل التذاكر...",
+    "loading": "جارٍ التحميل…",
+    "loadingTickets": "جارٍ تحميل التذاكر…",
     "loadMore": "تحميل المزيد",
     "loginToContact": "سجّل الدخول للتواصل مع الدعم",
-    "mobileIntro": "تصفح المساعدة على mutualzz.com/support أو تواصل معنا أدناه.",
+    "mobileIntro": "تصفح المساعدة على mutualzz.com/support أو تواصل معنا أدناه",
     "myTickets": "تذاكري",
     "newTicket": "تذكرة جديدة",
     "noTickets": "لا تذاكر بعد",
@@ -318,24 +446,27 @@
     "subjectPlaceholder": "الموضوع",
     "submitTicket": "إرسال التذكرة",
     "termsOfService": "شروط الخدمة",
-    "ticketClosed": "هذه التذكرة مغلقة.",
+    "ticketClosed": "هذه التذكرة مغلقة",
     "ticketClosedHint": "هذه التذكرة مغلقة. افتح تذكرة جديدة إذا ما زلت بحاجة للمساعدة.",
     "updatedAt": "حُدّثت {{date}}",
     "writeReply": "اكتب ردًا"
   },
+  "tray": {
+    "quit": "إنهاء"
+  },
   "undo": "تراجع",
   "updater": {
-    "downloadedOnly": "{{تم التنزيل}} ميغابايت",
-    "downloadProgress": "{{pct}}% · {{تم التنزيل}}/{{الإجمالي}} ميغابايت{{eta}}",
-    "etaHoursMinutes": "{{ساعة}}ساعة {{دقيقة}}دقيقة متبقية",
-    "etaMinutesSeconds": "{{دقيقة}} دقيقة {{ثانية}} ثانية متبقية",
-    "etaSeconds": "{{ثواني}} متبقية",
-    "installing": "جارٍ تثبيت التحديث...",
+    "downloadedOnly": "{{downloaded}} ميغابايت",
+    "downloadProgress": "{{pct}}% · {{downloaded}}/{{total}} ميغابايت{{eta}}",
+    "etaHoursMinutes": "{{hours}} ساعة {{minutes}} دقيقة متبقية",
+    "etaMinutesSeconds": "{{minutes}} دقيقة {{seconds}} ثانية متبقية",
+    "etaSeconds": "{{seconds}} ثانية متبقية",
+    "installing": "جارٍ تثبيت التحديث…",
     "installUpdate": "تثبيت التحديث",
     "pleaseWait": "جارٍ التحديث… يرجى الانتظار",
-    "restarting": "جارٍ إعادة التشغيل...",
+    "restarting": "جارٍ إعادة التشغيل…",
     "restartToUpdate": "أعد التشغيل للتحديث",
-    "updateReady": "تحديث {{الإصدار}} جاهز"
+    "updateReady": "التحديث {{version}} جاهز"
   },
   "uploadCustomFont": "رفع خط مخصص",
   "whatsNew": {

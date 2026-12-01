@@ -8,7 +8,7 @@
     "createInvite": "Einladung erstellen",
     "createInviteLink": "Einladungslink erstellen",
     "createRole": "Rolle erstellen",
-    "creating": "Wird erstellt...",
+    "creating": "Wird erstellt…",
     "deleteAllInvites": "Alle Einladungen löschen",
     "deleteRole": "Rolle löschen",
     "deleteSpace": "Space löschen",
@@ -18,14 +18,19 @@
     "markAllAsRead": "Alle als gelesen markieren",
     "revokeBan": "Bann aufheben",
     "unbanMember": "Mitglied entbannen",
-    "unbanning": "Entbannen...",
-    "working": "Wird bearbeitet..."
+    "unbanning": "Entbannen…",
+    "working": "Wird bearbeitet…"
+  },
+  "badges": {
+    "Official": "Offizieller Space",
+    "Partnered": "Partner-Space",
+    "Verified": "Verifizierter Space"
   },
   "bans": {
     "bannedAt": "Gebannt am",
     "bannedBy": "Gebannt von",
     "description": "Zeige und verwalte die Liste der gebannten Nutzer in diesem Space. Derzeit basiert der Bann auf dem Konto; IP-Banns werden in Zukunft eingeführt.",
-    "descriptionShort": "Gebannte Nutzer in diesem Space anzeigen und verwalten.",
+    "descriptionShort": "Gebannte Nutzer in diesem Space anzeigen und verwalten",
     "empty": "Noch niemand wurde gebannt",
     "noReason": "Kein Grund angegeben",
     "reason": "Grund",
@@ -74,12 +79,12 @@
       "title": "Kategorie „{{name}}“ löschen?"
     },
     "deleteChannelAction": "Kanal löschen",
-    "empty": "Keine Kanäle zum Neuordnen.",
+    "empty": "Keine Kanäle zum Neuordnen",
     "failedMoveMember": "Mitglied konnte nicht verschoben werden",
-    "nameEmpty": "Kanalname darf nicht leer sein.",
+    "nameEmpty": "Kanalname darf nicht leer sein",
     "namePlaceholder": "Kanalname",
     "noCategory": "Keine Kategorie",
-    "noChannelInvites": "Für #{{channel}} wurden noch keine Einladungen erstellt.",
+    "noChannelInvites": "Für #{{channel}} wurden noch keine Einladungen erstellt",
     "noSpaceEmojis": "Noch keine Space-Emojis",
     "overwrites": "Überschreibungen",
     "pages": {
@@ -173,18 +178,18 @@
       "noOverwritesYet": "Noch keine Überschreibungen",
       "noResults": "Keine Ergebnisse",
       "roles": "ROLLEN",
-      "selectTargetHint": "Wähle eine Rolle oder ein Mitglied aus, um kanalspezifische Berechtigungen zu konfigurieren.",
-      "selectTargetHintLeft": "Wähle links eine Rolle oder ein Mitglied aus, um deren Berechtigungen für diesen Kanal zu bearbeiten, oder klicke auf +, um eine hinzuzufügen."
+      "selectTargetHint": "Wähle eine Rolle oder ein Mitglied aus, um kanalspezifische Berechtigungen zu konfigurieren",
+      "selectTargetHintLeft": "Wähle links eine Rolle oder ein Mitglied aus, um deren Berechtigungen für diesen Kanal zu bearbeiten, oder klicke auf +, um eine hinzuzufügen"
     },
     "removeIcon": "Symbol entfernen",
     "reorderHint": "Ziehe Kanäle, um sie neu anzuordnen. Platziere einen Kanal direkt unter einer Kategorie, um ihn dieser Gruppe hinzuzufügen. Ziehe ihn über eine Kategorie, um ihn aus der Gruppe zu entfernen.",
     "restoreIcon": "Symbol wiederherstellen",
     "saveOverwrite": "Überschreibung speichern",
     "searchTargets": "Rollen oder Mitglieder suchen…",
-    "selectOverwriteTarget": "Wähle ein Überschreibungsziel aus, um kanalspezifische Berechtigungen zu bearbeiten.",
+    "selectOverwriteTarget": "Wähle ein Überschreibungsziel aus, um kanalspezifische Berechtigungen zu bearbeiten",
     "settingsTitle": "Kanaleinstellungen",
     "topic": "Kanalthema",
-    "topicHint": "Wird Mitgliedern oben im Kanal angezeigt.",
+    "topicHint": "Wird Mitgliedern oben im Kanal angezeigt",
     "topicPlaceholder": "Thema",
     "uploadEmoji": "Emoji hochladen",
     "uploadSticker": "Sticker hochladen"
@@ -197,7 +202,7 @@
     "spaceSettings": "Space-Einstellungen"
   },
   "confirm": {
-    "cannotUndo": "Diese Aktion kann nicht rückgängig gemacht werden.",
+    "cannotUndo": "Diese Aktion kann nicht rückgängig gemacht werden",
     "deleteSpaceBody": "Möchtest du {{name}} wirklich löschen? Diese Aktion kann nicht rückgängig gemacht werden.",
     "deleteSpaceTitle": "„{{name}}“ löschen?",
     "leaveSpaceBody": "Möchtest du {{name}} wirklich verlassen? Diese Aktion kann nicht rückgängig gemacht werden.",
@@ -205,13 +210,13 @@
   },
   "expressions": {
     "emojiLimit": "Leider liegt das aktuelle Limit für hochladbare Emojis bei 100, da die App noch in der Beta ist und Speicherplatz derzeit ein Problem darstellt",
-    "emojiLimitMobile": "Beta-Limit: {{limit}} Emojis pro Space.",
+    "emojiLimitMobile": "Beta-Limit: {{limit}} Emojis pro Space",
     "emptyEmojis": "Noch keine Space-Emojis",
     "emptyStickers": "Noch keine Space-Sticker",
-    "pageDescription": "Lade benutzerdefinierte Emojis und Sticker für diesen Space hoch und verwalte sie.",
+    "pageDescription": "Lade benutzerdefinierte Emojis und Sticker für diesen Space hoch und verwalte sie",
     "pageTitle": "Space-Ausdrücke",
     "stickerLimit": "Leider liegt das aktuelle Limit für hochladbare Sticker bei 100, da die App noch in der Beta ist und Speicherplatz derzeit ein Problem darstellt",
-    "stickerLimitMobile": "Beta-Limit: {{limit}} Sticker pro Space."
+    "stickerLimitMobile": "Beta-Limit: {{limit}} Sticker pro Space"
   },
   "invites": {
     "activeLinks": "Aktive Einladungslinks",
@@ -223,11 +228,11 @@
     },
     "copiedToClipboard": "In die Zwischenablage kopiert",
     "copyInviteUrl": "Einladungs-URL kopieren",
-    "createDescriptionChannel": "Erstellt einen Link zu #{{channel}}.",
-    "createDescriptionDefault": "Erstellt einen Link zum Standard-Textkanal dieses Spaces.",
+    "createDescriptionChannel": "Erstellt einen Link zu #{{channel}}",
+    "createDescriptionDefault": "Erstellt einen Link zum Standard-Textkanal dieses Spaces",
     "createFailed": "Einladung konnte nicht erstellt werden",
     "createTitle": "Einladungslink erstellen",
-    "empty": "Für diesen Space wurden noch keine Einladungen erstellt.",
+    "empty": "Für diesen Space wurden noch keine Einladungen erstellt",
     "expired": "Abgelaufen",
     "expiry": {
       "12hours": "12 Stunden",
@@ -248,6 +253,7 @@
       "noLimit": "Kein Limit"
     },
     "modal": {
+      "createTemporary": "Temporäre Einladung erstellen",
       "editTitle": "Aktuellen Einladungslink bearbeiten",
       "expireAfter": "Ablaufen nach",
       "expiresAfterUses_one": " oder nach {{count}} Nutzung",
@@ -258,9 +264,10 @@
       "landingChannel": "Empfänger landen in #{{channelName}}",
       "maxUses": "Max. Nutzungen",
       "noFriends": "Keine Freunde zum Einladen. Teile stattdessen den Link unten.",
-      "noResults": "Keine Ergebnisse.",
+      "noResults": "Keine Ergebnisse",
       "searchFriends": "Freunde suchen",
-      "title": "Freunde zu {{spaceName}} einladen"
+      "title": "Freunde zu {{spaceName}} einladen",
+      "useVanity": "Eigene URL verwenden"
     },
     "neverExpires": "Läuft nie ab",
     "tapToCopy": "Tippe auf den Link zum Kopieren",
@@ -268,7 +275,7 @@
     "usesMax": " / {{max}}"
   },
   "lockdown": {
-    "memberMessage": "Nachrichten und Änderungen sind deaktiviert, während das Team diesen Space überprüft.",
+    "memberMessage": "Nachrichten und Änderungen sind deaktiviert, während das Team diesen Space überprüft",
     "ownerMessage": "Nachrichten und Änderungen sind deaktiviert. Prüfe deine E-Mail auf einen Einspruchslink, wenn du glaubst, dass dies ein Fehler war.",
     "title": "Dieser Space ist im Lockdown",
     "toast": "Dieser Space ist im Lockdown. Nachrichten und Änderungen sind deaktiviert."
@@ -324,19 +331,32 @@
       "expressions": "Ausdrücke",
       "invites": "Einladungen",
       "minecraftBridge": "Minecraft-Bridge",
+      "partner": "Partner",
       "profile": "Profil",
       "roles": "Rollen",
       "theme": "Design"
     }
   },
-  "overviewDescription": "Verwalte Rollen, Einladungen, Ausdrücke und Moderation.",
+  "overviewDescription": "Verwalte Rollen, Einladungen, Ausdrücke und Moderation",
+  "partner": {
+    "active": "Dein Space ist offiziell oder Partner. Er hat ein Abzeichen und kann eine eigene URL verwenden, die du unter Einladungen einrichtest.",
+    "description": "Partner-Spaces erhalten ein Abzeichen und eine eigene URL. Erzähle uns von deinem Space und warum er Partner werden sollte.",
+    "pending": "Deine Bewerbung wird geprüft.",
+    "placeholder": "Beschreibe deinen Space und die Community",
+    "rejected": "Deine letzte Bewerbung wurde abgelehnt.",
+    "rejectedUntil": "Deine letzte Bewerbung wurde abgelehnt. Du kannst dich ab {{date}} erneut bewerben.",
+    "response": "Antwort des Teams: {{text}}",
+    "submit": "Bewerben",
+    "submitted": "Bewerbung gesendet",
+    "title": "Partner werden"
+  },
   "profile": {
     "description": "Beschreibung",
-    "descriptionPlaceholder": "Schreibe etwas über deinen Space...",
+    "descriptionPlaceholder": "Schreibe etwas über deinen Space…",
     "genericError": "Ein Fehler ist aufgetreten",
     "name": "Name",
     "spaceIcon": "Space-Symbol",
-    "updatedSuccess": "Space erfolgreich aktualisiert."
+    "updatedSuccess": "Space erfolgreich aktualisiert"
   },
   "roles": {
     "actionsColumn": "Aktionen",
@@ -348,21 +368,21 @@
     "display": {
       "hoist": "Rollenmitglieder getrennt von Online-Mitgliedern anzeigen",
       "mentionable": "Allen erlauben, diese Rolle zu @erwähnen",
-      "mentionableHint": "Mitglieder mit der Berechtigung „@everyone, @here und alle Rollen erwähnen“ können diese Rolle unabhängig von dieser Einstellung erwähnen.",
-      "mentionableHintShort": "Mitglieder mit der Berechtigung zum Erwähnen aller können diese Rolle trotzdem erwähnen.",
+      "mentionableHint": "Mitglieder mit der Berechtigung „@everyone, @here und alle Rollen erwähnen“ können diese Rolle unabhängig von dieser Einstellung erwähnen",
+      "mentionableHintShort": "Mitglieder mit der Berechtigung zum Erwähnen aller können diese Rolle trotzdem erwähnen",
       "roleColor": "Rollenfarbe",
       "roleName": "Rollenname"
     },
     "editTitle": "Rolle bearbeiten - {{name}}",
-    "empty": "Für diesen Space wurden noch keine Rollen erstellt.",
-    "emptySearch": "Keine Rollen entsprechen deiner Suche.",
+    "empty": "Für diesen Space wurden noch keine Rollen erstellt",
+    "emptySearch": "Keine Rollen entsprechen deiner Suche",
     "everyoneSubtitle": "@everyone - gilt für alle Space-Mitglieder",
     "everyoneSuffix": " (@everyone)",
     "hierarchy": {
       "cantAssign": "Du kannst diese Rolle nicht zuweisen oder entfernen",
-      "cantEditRole": "Du kannst diese Rolle nicht bearbeiten, weil sie auf oder über deiner höchsten Rolle liegt.",
+      "cantEditRole": "Du kannst diese Rolle nicht bearbeiten, weil sie auf oder über deiner höchsten Rolle liegt",
       "cantManageMember": "Du hast keine Berechtigung, dieses Mitglied zu verwalten",
-      "cantManageMembers": "Du kannst dieser Rolle keine Mitglieder zuweisen oder entfernen.",
+      "cantManageMembers": "Du kannst dieser Rolle keine Mitglieder zuweisen oder entfernen",
       "cantReorder": "Du kannst Rollen auf oder über deiner höchsten Rolle nicht neu anordnen",
       "dragToReorder": "Ziehen zum Neuordnen",
       "dragToReorderHierarchy": "Ziehen, um die Hierarchie neu anzuordnen",
@@ -380,10 +400,10 @@
       "addSuccess_one": "{{count}} Mitglied zu {{roleName}} hinzugefügt",
       "addSuccess_other": "{{count}} Mitglieder zu {{roleName}} hinzugefügt",
       "addTitle": "Mitglieder hinzufügen",
-      "description": "Mitglieder anzeigen und verwalten, die dieser Rolle zugewiesen sind.",
-      "emptyAssigned": "Dieser Rolle wurden keine Mitglieder zugewiesen.",
-      "emptySearch": "Keine Mitglieder entsprechen deiner Suche.",
-      "noEligible": "Keine Mitglieder verfügbar, die dieser Rolle hinzugefügt werden können.",
+      "description": "Mitglieder anzeigen und verwalten, die dieser Rolle zugewiesen sind",
+      "emptyAssigned": "Dieser Rolle wurden keine Mitglieder zugewiesen",
+      "emptySearch": "Keine Mitglieder entsprechen deiner Suche",
+      "noEligible": "Keine Mitglieder verfügbar, die dieser Rolle hinzugefügt werden können",
       "searchPlaceholder": "Mitglieder suchen",
       "selectedCount": "{{selected}}/{{max}} ausgewählt",
       "title": "Rollenmitglieder"
@@ -408,7 +428,7 @@
           "label": "Dateien anhängen"
         },
         "BanMembers": {
-          "description": "Bannen entfernt Mitglieder aus diesem Space und verhindert den Wiedereintritt, bis sie entbannt werden.",
+          "description": "Bannen entfernt Mitglieder aus diesem Space und verhindert den Wiedereintritt, bis sie entbannt werden",
           "label": "Mitglieder bannen"
         },
         "Connect": {
@@ -416,7 +436,7 @@
           "label": "Verbinden"
         },
         "CreateExpressions": {
-          "description": "Erlaubt Mitgliedern, Emojis und Sticker in diesem Space zu erstellen.",
+          "description": "Erlaubt Mitgliedern, Emojis und Sticker in diesem Space zu erstellen",
           "label": "Ausdrücke erstellen"
         },
         "CreateInvites": {
@@ -440,7 +460,7 @@
           "label": "Kanäle verwalten"
         },
         "ManageExpressions": {
-          "description": "Erlaubt Mitgliedern, Emojis und Sticker in diesem Space zu bearbeiten oder zu löschen.",
+          "description": "Erlaubt Mitgliedern, Emojis und Sticker in diesem Space zu bearbeiten oder zu löschen",
           "label": "Ausdrücke verwalten"
         },
         "ManageMessages": {
@@ -504,7 +524,7 @@
         "voice": "Sprachkanal-Berechtigungen"
       },
       "jumpToCategory": "Zur Kategorie springen…",
-      "searchPlaceholder": "Berechtigungen suchen..."
+      "searchPlaceholder": "Berechtigungen suchen…"
     },
     "saveFailed": "Rolle konnte nicht gespeichert werden",
     "searchPlaceholder": "Rollen suchen",
@@ -520,7 +540,7 @@
     "membersCount_one": "{{count}} Mitglied",
     "membersCount_other": "{{count}} Mitglieder",
     "mutedStatus": "Du hast diesen Space stummgeschaltet",
-    "muteHelper": "Das Stummschalten eines Space verhindert Ungelesen-Abzeichen und Benachrichtigungstöne, außer du wirst erwähnt.",
+    "muteHelper": "Das Stummschalten eines Space verhindert Ungelesen-Abzeichen und Benachrichtigungstöne, außer du wirst erwähnt",
     "muteSpace": "{{spaceName}} stummschalten",
     "notificationSettingsTitle": "Benachrichtigungseinstellungen",
     "onlineCount_one": "{{count}} online",
@@ -555,6 +575,20 @@
     "switchToFeed": "Zum Feed wechseln",
     "switchToSpaces": "Zu Spaces wechseln"
   },
+  "spaceProfile": {
+    "changeNickname": "Nickname ändern",
+    "changeNicknameTitle": "Nickname von {{name}} ändern",
+    "description": "Wie du in jedem Space erscheinst. Öffnet den Profil-Editor für diesen Space; alles, was du nicht änderst, folgt deinem Hauptprofil.",
+    "failed": "Dein Space-Profil konnte nicht gespeichert werden",
+    "menuEdit": "Space-Profil bearbeiten",
+    "nickname": "Nickname",
+    "nicknameChanged": "Nickname von {{name}} geändert",
+    "noSpaces": "Tritt einem Space bei, um ein Space-Profil festzulegen",
+    "openInEditor": "Bearbeiten",
+    "resetNickname": "Zurücksetzen",
+    "save": "Speichern",
+    "settingsTitle": "Space-Profile"
+  },
   "theme": {
     "clear": "Persönliches Theme verwenden",
     "createCustom": "Space-Theme erstellen",
@@ -563,5 +597,18 @@
     "spaceThemes": "Dieser Space"
   },
   "title": "Space-Einstellungen",
-  "titleShort": "Space-Einstellungen"
+  "titleShort": "Space-Einstellungen",
+  "vanity": {
+    "copyLink": "Eigene URL kopieren",
+    "description": "Wähle einen kurzen Link, der nie abläuft. Verwende 3–32 Buchstaben, Zahlen oder Bindestriche.",
+    "inactive": "Dieser Link funktioniert derzeit nicht, weil dein Space keine eigene URL verwenden kann. Der Code bleibt für dich reserviert.",
+    "joins": "Beitritte: {{total}}",
+    "landingAutomatic": "Automatisch",
+    "landingChannel": "Ankunftskanal",
+    "landingHint": "Neue Mitglieder landen hier, wenn alle den Kanal sehen können.",
+    "remove": "Entfernen",
+    "save": "Speichern",
+    "title": "Eigene URL",
+    "updated": "Eigene URL aktualisiert"
+  }
 }

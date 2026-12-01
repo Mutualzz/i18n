@@ -1,5 +1,8 @@
 {
   "activity": {
+    "anyActor": "Alla i teamet",
+    "anyCategory": "Alla åtgärder",
+    "contentCategory": "Innehåll",
     "empty": "Inga personalåtgärder ännu",
     "removedUser": "en borttagen användare",
     "removedUserNamed": "@{{name}} (borttagen)"
@@ -22,25 +25,34 @@
     "viewAccount": "Visa konto",
     "viewUser": "Visa användare"
   },
+  "applications": {
+    "empty": "Inga ansökningar hittades"
+  },
   "auditActions": {
     "addedNote": "lade till en personalanteckning",
+    "changedSpaceVanity": "ändrade ett spaces egna URL",
     "disabledAccount": "inaktiverade det här kontot",
     "enabledAccount": "aktiverade det här kontot",
     "forcedLogout": "tvingade en utloggning för det här kontot",
     "global": {
       "addedNote": "{{actor}} lade till en personalanteckning om {{target}}",
+      "changedSpaceVanity": "{{actor}} ändrade ett spaces egna URL",
       "deletedChangelog": "{{actor}} tog bort en ändringslogg",
       "disabled": "{{actor}} inaktiverade {{target}}",
       "enabled": "{{actor}} aktiverade {{target}}",
       "forcedLogout": "{{actor}} tvingade en utloggning för {{target}}",
       "grantedFlag": "{{actor}} tilldelade flaggan {{flag}} till {{target}}",
+      "grantedSpaceFlag": "{{actor}} gav ett space flaggan {{flag}}",
       "hardDeleted": "{{actor}} hårdraderade {{target}}",
       "liftedRestriction": "{{actor}} hävde begränsningen för {{target}}",
+      "liftedSpaceLockdown": "{{actor}} hävde låsningen av ett space",
       "lockedDownSpace": "{{actor}} läste ner ett utrymme",
       "publishedChangelog": "{{actor}} publicerade en ändringslogg",
+      "rejectedApplication": "{{actor}} avslog en partneransökan",
       "restricted": "{{actor}} begränsade {{target}}",
       "revokedFlag": "{{actor}} återkallade flaggan {{flag}} från {{target}}",
       "revokedSession": "{{actor}} återkallade en session för {{target}}",
+      "revokedSpaceFlag": "{{actor}} tog bort flaggan {{flag}} från ett space",
       "shutDownSpace": "{{actor}} stängde ner ett anmält utrymme",
       "softDeleted": "{{actor}} mjukraderade {{target}}",
       "tookDownContent": "{{actor}} tog ner en anmäld {{type}}",
@@ -48,12 +60,16 @@
       "warned": "{{actor}} varnade {{target}}"
     },
     "grantedFlag": "tilldelade flaggan {{flag}}",
+    "grantedSpaceFlag": "gav ett space flaggan {{flag}}",
     "hardDeletedAccount": "hårdraderade det här kontot",
     "liftedRestriction": "hävde begränsningen för den här användaren",
+    "liftedSpaceLockdown": "hävde låsningen av ett space",
     "lockedDownSpace": "läste ner ett utrymme",
+    "rejectedApplication": "avslog en partneransökan",
     "restrictedUser": "begränsade den här användaren",
     "revokedFlag": "återkallade flaggan {{flag}}",
     "revokedSession": "återkallade en session",
+    "revokedSpaceFlag": "tog bort flaggan {{flag}} från ett space",
     "shutDownSpace": "stängde ner ett anmält utrymme",
     "softDeletedAccount": "mjukraderade det här kontot",
     "tookDownContent": "tog ner en anmäld {{type}}",
@@ -65,7 +81,7 @@
     "bodyPlaceholder": "Beskriv ändringarna…",
     "delete": "Ta bort",
     "deleted": "Ändringslogg borttagen",
-    "description": "Publicera popup-fönster med Nyheter för användare som uppdaterar till en viss appversion.",
+    "description": "Publicera popup-fönster med Nyheter för användare som uppdaterar till en viss appversion",
     "desktop": "Skrivbord {{version}}",
     "desktopVersion": "Desktopversion",
     "developerRequired": "Endast utvecklare kan hantera ändringsloggar",
@@ -93,24 +109,35 @@
     "anyFlag": "Valfri flagga",
     "exactIdLookup": "Exakt ID-sökning",
     "findUser": "Hitta en användare",
-    "findUserDescription": "Sök efter användarnamn eller filtrera efter flagga för att visa ett konto och tillgängliga personalåtgärder.",
+    "findUserDescription": "Sök efter användarnamn eller filtrera efter flagga för att visa ett konto och tillgängliga personalåtgärder",
     "goToUserId": "Gå till användar-ID {{id}}",
-    "loading": "Laddar...",
+    "loading": "Laddar…",
     "loadMore": "Ladda mer",
     "noUsers": "Inga användare hittades",
-    "searching": "Söker...",
+    "searching": "Söker…",
     "searchPlaceholder": "Sök efter användarnamn eller klistra in ett användar-ID"
   },
   "nav": {
     "activity": "Aktivitet",
     "appeals": "Överklaganden",
+    "applications": "Ansökningar",
     "changelogs": "Ändringsloggar",
+    "groups": {
+      "logs": "Loggar",
+      "queues": "Köer",
+      "tools": "Verktyg"
+    },
+    "lookup": "Sök",
+    "playground": "UI-lekplats",
     "reports": "Anmälningar",
-    "support": "Support"
+    "spaces": "Spaces",
+    "support": "Support",
+    "users": "Användare"
   },
   "pages": {
     "activity": "Personalaktivitet",
     "changelogs": "Ändringsloggar",
+    "playground": "UI-lekplats",
     "reportDetails": "Anmälningsdetaljer"
   },
   "report": {
@@ -125,7 +152,7 @@
     "backToReports": "Tillbaka till anmälningar",
     "content": {
       "dmContext": "Kontext för direktmeddelande",
-      "dmContextHint": "Begränsade omgivande meddelanden visas av integritetsskäl.",
+      "dmContextHint": "Begränsade omgivande meddelanden visas av integritetsskäl",
       "membersOwnedBy_one": "{{count}} medlem · ägs av {{owner}}",
       "membersOwnedBy_other": "{{count}} medlemmar · ägs av {{owner}}",
       "messageContext": "Meddelandekontext",
@@ -145,6 +172,7 @@
     "loadingReport": "Laddar anmälan…",
     "markActioned": "Markera som åtgärdad",
     "markReviewed": "Markera som granskad",
+    "openSpacePanel": "Öppna spacepanelen",
     "openUserPanel": "Öppna personalens användarpanel",
     "reportedBy": "Anmäld av {{name}}",
     "reportedContent": "Anmält innehåll",
@@ -180,6 +208,43 @@
     "notes": "Personalanteckningar",
     "sessions": "Aktiva sessioner"
   },
+  "space": {
+    "actions": {
+      "changeVanity": "Ändra egen URL",
+      "liftLockdown": "Häv låsning"
+    },
+    "info": {
+      "description": "Beskrivning",
+      "details": "Spaceinformation",
+      "lockedDown": "Låst",
+      "members": "Medlemmar",
+      "none": "Ingen",
+      "owner": "Ägare",
+      "spaceId": "Space-ID",
+      "vanityInactive": "{{url}} (inaktiv)"
+    },
+    "modals": {
+      "confirmName": "Skriv {{name}} för att bekräfta",
+      "deleteBody": "Detta tar permanent bort {{name}} med alla kanaler, meddelanden och medlemmar. Det går inte att ångra.",
+      "liftBody": "Detta häver låsningen av {{name}} och återställer åtkomsten.",
+      "lockdownBody": "Detta låser {{name}} tills låsningen hävs. Ägaren får ett mejl med anledningen och en länk för att överklaga.",
+      "reasonPlaceholder": "Förklara varför du utför åtgärden",
+      "vanityBody": "Ange eller ta bort den egna URL:en för {{name}}. Länken fungerar bara så länge spacet är officiellt eller partner."
+    },
+    "notFound": "Spacet hittades inte",
+    "toasts": {
+      "deleted": "Spacet stängt",
+      "lockdownLifted": "Låsningen hävd"
+    }
+  },
+  "spaces": {
+    "description": "Hitta ett space och hantera dess flaggor",
+    "empty": "Inga spaces hittades",
+    "loadError": "Det gick inte att läsa in spaces",
+    "ownedBy": "Ägs av {{name}}",
+    "searchPlaceholder": "Sök på namn, egen kod eller space-ID",
+    "updateError": "Det gick inte att uppdatera spacet"
+  },
   "support": {
     "anyStatus": "Valfri status",
     "close": "Stäng",
@@ -212,6 +277,7 @@
         "forceLogout": "Kunde inte tvinga utloggning",
         "liftRestriction": "Kunde inte häva begränsning",
         "restrictUser": "Kunde inte begränsa användare",
+        "setPassword": "Kunde inte ange lösenord",
         "updateUser": "Kunde inte uppdatera användare",
         "warnUser": "Kunde inte varna användare"
       },
@@ -220,6 +286,7 @@
       "hardDeleteAccount": "Hårdradera konto",
       "liftRestriction": "Häva begränsning",
       "restrictUser": "Begränsa användare",
+      "setPassword": "Ange lösenord",
       "softDeleteAccount": "Mjukradera konto",
       "softDeletedBanner": "Det här kontot är mjukraderat. Användaren kan inte logga in, men deras data behålls.",
       "warnUser": "Varna användare"
@@ -239,6 +306,8 @@
       "displayName": "Visningsnamn",
       "email": "E-post",
       "emailVerified": "E-post verifierad",
+      "lastSeen": "Senast sedd",
+      "never": "Aldrig",
       "no": "Nej",
       "noDisplayName": "Inget visningsnamn angivet",
       "restrictedUntil": "Begränsad till",
@@ -277,7 +346,7 @@
       "reasonOptional": "Orsak (valfri)",
       "reasonRequired": "Orsak (obligatorisk)",
       "restrict": {
-        "body": "Begränsade användare kan inte skicka meddelanden eller skapa inlägg förrän begränsningen upphör.",
+        "body": "Begränsade användare kan inte skicka meddelanden eller skapa inlägg förrän begränsningen upphör",
         "duration": "Varaktighet",
         "durations": {
           "1d": "1 dag",
@@ -291,6 +360,14 @@
         "submit": "Begränsa",
         "title": "Begränsa användare"
       },
+      "setPassword": {
+        "body": "Ange ett nytt lösenord för @{{username}}. De loggas ut överallt och måste logga in med det nya lösenordet.",
+        "confirmPassword": "Bekräfta nytt lösenord",
+        "newPassword": "Nytt lösenord",
+        "submit": "Ange lösenord",
+        "success": "Lösenordet uppdaterat för @{{username}}",
+        "title": "Ange lösenord"
+      },
       "warn": {
         "body": "Detta skickar @{{username}} ett varningsmejl och loggar det i deras granskningsspår. Det ändrar inte kontots tillstånd.",
         "placeholder": "Förklara vad varningen gäller",
@@ -302,7 +379,7 @@
     },
     "notes": {
       "add": "Lägg till anteckning",
-      "adding": "Lägger till...",
+      "adding": "Lägger till…",
       "empty": "Inga personalanteckningar ännu",
       "errorAdd": "Kunde inte lägga till anteckning",
       "placeholder": "Lämna en anteckning till annan personal — syns inte för användaren"
@@ -315,5 +392,5 @@
       "revoke": "Återkalla"
     }
   },
-  "working": "Arbetar..."
+  "working": "Arbetar…"
 }

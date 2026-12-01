@@ -8,7 +8,7 @@
     "createInvite": "Créer une invitation",
     "createInviteLink": "Créer un lien d'invitation",
     "createRole": "Créer un rôle",
-    "creating": "Création...",
+    "creating": "Création…",
     "deleteAllInvites": "Supprimer toutes les invitations",
     "deleteRole": "Supprimer le rôle",
     "deleteSpace": "Supprimer l'espace",
@@ -18,14 +18,19 @@
     "markAllAsRead": "Tout marquer comme lu",
     "revokeBan": "Révoquer le bannissement",
     "unbanMember": "Débannir le membre",
-    "unbanning": "Débannissement...",
-    "working": "Traitement..."
+    "unbanning": "Débannissement…",
+    "working": "Traitement…"
+  },
+  "badges": {
+    "Official": "Espace officiel",
+    "Partnered": "Espace partenaire",
+    "Verified": "Espace vérifié"
   },
   "bans": {
     "bannedAt": "Banni le",
     "bannedBy": "Banni par",
     "description": "Afficher et gérer la liste des utilisateurs bannis dans cet espace. Pour l'instant, le bannissement est basé sur le compte ; nous introduirons les bannissements par IP à l'avenir.",
-    "descriptionShort": "Afficher et gérer les utilisateurs bannis dans cet espace.",
+    "descriptionShort": "Afficher et gérer les utilisateurs bannis dans cet espace",
     "empty": "Personne n'a encore été banni",
     "noReason": "Aucun motif fourni",
     "reason": "Motif",
@@ -74,12 +79,12 @@
       "title": "Supprimer la catégorie « {{name}} » ?"
     },
     "deleteChannelAction": "Supprimer le canal",
-    "empty": "Aucun canal à réorganiser.",
+    "empty": "Aucun canal à réorganiser",
     "failedMoveMember": "Échec du déplacement du membre",
-    "nameEmpty": "Le nom du canal ne peut pas être vide.",
+    "nameEmpty": "Le nom du canal ne peut pas être vide",
     "namePlaceholder": "Nom du canal",
     "noCategory": "Aucune catégorie",
-    "noChannelInvites": "Aucune invitation n'a encore été créée pour #{{channel}}.",
+    "noChannelInvites": "Aucune invitation n'a encore été créée pour #{{channel}}",
     "noSpaceEmojis": "Aucun émoji d'espace pour le moment",
     "overwrites": "Exceptions",
     "pages": {
@@ -173,18 +178,18 @@
       "noOverwritesYet": "Aucune exception pour le moment",
       "noResults": "Aucun résultat",
       "roles": "RÔLES",
-      "selectTargetHint": "Sélectionnez un rôle ou un membre pour configurer les permissions spécifiques au canal.",
-      "selectTargetHintLeft": "Sélectionnez un rôle ou un membre à gauche pour modifier ses permissions pour ce salon, ou cliquez sur + pour en ajouter un."
+      "selectTargetHint": "Sélectionnez un rôle ou un membre pour configurer les permissions spécifiques au canal",
+      "selectTargetHintLeft": "Sélectionnez un rôle ou un membre à gauche pour modifier ses permissions pour ce salon, ou cliquez sur + pour en ajouter un"
     },
     "removeIcon": "Supprimer l'icône",
     "reorderHint": "Faites glisser les canaux pour les réorganiser. Placez un canal directement sous une catégorie pour l'ajouter à ce groupe. Faites-le glisser au-dessus d'une catégorie pour le retirer du groupe.",
     "restoreIcon": "Restaurer l'icône",
     "saveOverwrite": "Enregistrer l'écrasement",
     "searchTargets": "Rechercher des rôles ou des membres…",
-    "selectOverwriteTarget": "Sélectionnez une cible d'exception pour modifier les permissions spécifiques au canal.",
+    "selectOverwriteTarget": "Sélectionnez une cible d'exception pour modifier les permissions spécifiques au canal",
     "settingsTitle": "Paramètres du canal",
     "topic": "Sujet du salon",
-    "topicHint": "Affiché aux membres en haut du salon.",
+    "topicHint": "Affiché aux membres en haut du salon",
     "topicPlaceholder": "Sujet",
     "uploadEmoji": "Importer un émoji",
     "uploadSticker": "Importer un sticker"
@@ -197,7 +202,7 @@
     "spaceSettings": "Paramètres de l'espace"
   },
   "confirm": {
-    "cannotUndo": "Cette action est irréversible.",
+    "cannotUndo": "Cette action est irréversible",
     "deleteSpaceBody": "Voulez-vous vraiment supprimer {{name}} ? Cette action est irréversible.",
     "deleteSpaceTitle": "Supprimer « {{name}} » ?",
     "leaveSpaceBody": "Voulez-vous vraiment quitter {{name}} ? Cette action est irréversible.",
@@ -205,13 +210,13 @@
   },
   "expressions": {
     "emojiLimit": "Malheureusement, la limite actuelle d'émojis que vous pouvez importer est de 100, car l'application est en bêta et le stockage pose encore problème",
-    "emojiLimitMobile": "Limite bêta : {{limit}} émojis par espace.",
+    "emojiLimitMobile": "Limite bêta : {{limit}} émojis par espace",
     "emptyEmojis": "Aucun émoji d'espace pour le moment",
     "emptyStickers": "Aucun sticker d'espace pour le moment",
-    "pageDescription": "Importez et gérez des émojis et stickers personnalisés pour cet espace.",
+    "pageDescription": "Importez et gérez des émojis et stickers personnalisés pour cet espace",
     "pageTitle": "Expressions de l'espace",
     "stickerLimit": "Malheureusement, la limite actuelle de stickers que vous pouvez importer est de 100, car l'application est en bêta et le stockage pose encore problème",
-    "stickerLimitMobile": "Limite bêta : {{limit}} stickers par espace."
+    "stickerLimitMobile": "Limite bêta : {{limit}} stickers par espace"
   },
   "invites": {
     "activeLinks": "Liens d'invitation actifs",
@@ -223,11 +228,11 @@
     },
     "copiedToClipboard": "Copié dans le presse-papiers",
     "copyInviteUrl": "Copier l'URL d'invitation",
-    "createDescriptionChannel": "Crée un lien vers #{{channel}}.",
-    "createDescriptionDefault": "Crée un lien vers le canal textuel par défaut de cet espace.",
+    "createDescriptionChannel": "Crée un lien vers #{{channel}}",
+    "createDescriptionDefault": "Crée un lien vers le canal textuel par défaut de cet espace",
     "createFailed": "Échec de la création de l'invitation",
     "createTitle": "Créer un lien d'invitation",
-    "empty": "Aucune invitation n'a encore été créée pour cet espace.",
+    "empty": "Aucune invitation n'a encore été créée pour cet espace",
     "expired": "Expiré",
     "expiry": {
       "12hours": "12 heures",
@@ -248,6 +253,7 @@
       "noLimit": "Aucune limite"
     },
     "modal": {
+      "createTemporary": "Créer une invitation temporaire",
       "editTitle": "Modification du lien d'invitation actuel",
       "expireAfter": "Expirer après",
       "expiresAfterUses_one": " ou après {{count}} utilisation",
@@ -258,9 +264,10 @@
       "landingChannel": "Les destinataires arriveront dans #{{channelName}}",
       "maxUses": "Utilisations max.",
       "noFriends": "Aucun ami à inviter. Partagez plutôt le lien ci-dessous.",
-      "noResults": "Aucun résultat.",
+      "noResults": "Aucun résultat",
       "searchFriends": "Rechercher des amis",
-      "title": "Inviter des amis sur {{spaceName}}"
+      "title": "Inviter des amis sur {{spaceName}}",
+      "useVanity": "Utiliser l'URL personnalisée"
     },
     "neverExpires": "N'expire jamais",
     "tapToCopy": "Appuyez sur le lien pour copier",
@@ -268,7 +275,7 @@
     "usesMax": " / {{max}}"
   },
   "lockdown": {
-    "memberMessage": "Les messages et les modifications sont désactivés pendant que l'équipe examine cet espace.",
+    "memberMessage": "Les messages et les modifications sont désactivés pendant que l'équipe examine cet espace",
     "ownerMessage": "Les messages et les modifications sont désactivés. Consultez votre e-mail pour un lien de recours si vous pensez qu'il s'agit d'une erreur.",
     "title": "Cet espace est en verrouillage",
     "toast": "Cet espace est en verrouillage. Les messages et les modifications sont désactivés."
@@ -324,19 +331,32 @@
       "expressions": "Expressions",
       "invites": "Invitations",
       "minecraftBridge": "Pont Minecraft",
+      "partner": "Partenariat",
       "profile": "Profil",
       "roles": "Rôles",
       "theme": "Thème"
     }
   },
-  "overviewDescription": "Gérez les rôles, les invitations, les expressions et la modération.",
+  "overviewDescription": "Gérez les rôles, les invitations, les expressions et la modération",
+  "partner": {
+    "active": "Votre espace est officiel ou partenaire. Il a un badge et peut utiliser une URL personnalisée, à configurer dans Invitations.",
+    "description": "Les espaces partenaires obtiennent un badge et une URL personnalisée. Parlez-nous de votre espace et dites-nous pourquoi il devrait être partenaire.",
+    "pending": "Votre candidature est en cours d'examen.",
+    "placeholder": "Décrivez votre espace et sa communauté",
+    "rejected": "Votre dernière candidature a été refusée.",
+    "rejectedUntil": "Votre dernière candidature a été refusée. Vous pourrez postuler à nouveau le {{date}}.",
+    "response": "Réponse de l'équipe : {{text}}",
+    "submit": "Postuler",
+    "submitted": "Candidature envoyée",
+    "title": "Devenir partenaire"
+  },
   "profile": {
     "description": "Description",
-    "descriptionPlaceholder": "Écrivez quelque chose sur votre espace...",
+    "descriptionPlaceholder": "Écrivez quelque chose sur votre espace…",
     "genericError": "Une erreur s'est produite",
     "name": "Nom",
     "spaceIcon": "Icône de l'espace",
-    "updatedSuccess": "Espace mis à jour avec succès."
+    "updatedSuccess": "Espace mis à jour avec succès"
   },
   "roles": {
     "actionsColumn": "Actions",
@@ -348,21 +368,21 @@
     "display": {
       "hoist": "Afficher les membres du rôle séparément des membres en ligne",
       "mentionable": "Autoriser tout le monde à @mentionner ce rôle",
-      "mentionableHint": "Les membres disposant de la permission « Mentionner @everyone, @here et tous les rôles » peuvent mentionner ce rôle indépendamment de ce paramètre.",
-      "mentionableHintShort": "Les membres disposant de la permission de mentionner tout le monde peuvent toujours mentionner ce rôle.",
+      "mentionableHint": "Les membres disposant de la permission « Mentionner @everyone, @here et tous les rôles » peuvent mentionner ce rôle indépendamment de ce paramètre",
+      "mentionableHintShort": "Les membres disposant de la permission de mentionner tout le monde peuvent toujours mentionner ce rôle",
       "roleColor": "Couleur du rôle",
       "roleName": "Nom du rôle"
     },
     "editTitle": "Modifier le rôle - {{name}}",
-    "empty": "Aucun rôle n'a encore été créé pour cet espace.",
-    "emptySearch": "Aucun rôle ne correspond à votre recherche.",
+    "empty": "Aucun rôle n'a encore été créé pour cet espace",
+    "emptySearch": "Aucun rôle ne correspond à votre recherche",
     "everyoneSubtitle": "@everyone - s'applique à tous les membres de l'espace",
     "everyoneSuffix": " (@everyone)",
     "hierarchy": {
       "cantAssign": "Vous ne pouvez pas assigner ou retirer ce rôle",
-      "cantEditRole": "Vous ne pouvez pas modifier ce rôle car il est à votre niveau ou au-dessus de votre rôle le plus élevé.",
+      "cantEditRole": "Vous ne pouvez pas modifier ce rôle car il est à votre niveau ou au-dessus de votre rôle le plus élevé",
       "cantManageMember": "Vous n'avez pas la permission de gérer ce membre",
-      "cantManageMembers": "Vous ne pouvez pas assigner ou retirer des membres de ce rôle.",
+      "cantManageMembers": "Vous ne pouvez pas assigner ou retirer des membres de ce rôle",
       "cantReorder": "Vous ne pouvez pas réorganiser les rôles à votre niveau ou au-dessus de votre rôle le plus élevé",
       "dragToReorder": "Faites glisser pour réorganiser",
       "dragToReorderHierarchy": "Faites glisser pour réorganiser la hiérarchie",
@@ -380,10 +400,10 @@
       "addSuccess_one": "{{count}} membre ajouté à {{roleName}}",
       "addSuccess_other": "{{count}} membres ajoutés à {{roleName}}",
       "addTitle": "Ajouter des membres",
-      "description": "Afficher et gérer les membres assignés à ce rôle.",
-      "emptyAssigned": "Aucun membre n'a été assigné à ce rôle.",
-      "emptySearch": "Aucun membre ne correspond à votre recherche.",
-      "noEligible": "Aucun membre disponible à ajouter à ce rôle.",
+      "description": "Afficher et gérer les membres assignés à ce rôle",
+      "emptyAssigned": "Aucun membre n'a été assigné à ce rôle",
+      "emptySearch": "Aucun membre ne correspond à votre recherche",
+      "noEligible": "Aucun membre disponible à ajouter à ce rôle",
       "searchPlaceholder": "Rechercher des membres",
       "selectedCount": "{{selected}}/{{max}} sélectionnés",
       "title": "Membres du rôle"
@@ -408,7 +428,7 @@
           "label": "Joindre des fichiers"
         },
         "BanMembers": {
-          "description": "Bannir retirera les membres de cet espace et les empêchera de le rejoindre jusqu'à ce qu'ils soient débannis.",
+          "description": "Bannir retirera les membres de cet espace et les empêchera de le rejoindre jusqu'à ce qu'ils soient débannis",
           "label": "Bannir des membres"
         },
         "Connect": {
@@ -416,7 +436,7 @@
           "label": "Se connecter"
         },
         "CreateExpressions": {
-          "description": "Autoriser les membres à créer des émojis et stickers dans cet espace.",
+          "description": "Autoriser les membres à créer des émojis et stickers dans cet espace",
           "label": "Créer des expressions"
         },
         "CreateInvites": {
@@ -440,7 +460,7 @@
           "label": "Gérer les canaux"
         },
         "ManageExpressions": {
-          "description": "Autoriser les membres à modifier ou supprimer des émojis et stickers dans cet espace.",
+          "description": "Autoriser les membres à modifier ou supprimer des émojis et stickers dans cet espace",
           "label": "Gérer les expressions"
         },
         "ManageMessages": {
@@ -504,7 +524,7 @@
         "voice": "Permissions des canaux vocaux"
       },
       "jumpToCategory": "Aller à la catégorie…",
-      "searchPlaceholder": "Rechercher des permissions..."
+      "searchPlaceholder": "Rechercher des permissions…"
     },
     "saveFailed": "Échec de l'enregistrement du rôle",
     "searchPlaceholder": "Rechercher des rôles",
@@ -520,7 +540,7 @@
     "membersCount_one": "{{count}} membre",
     "membersCount_other": "{{count}} membres",
     "mutedStatus": "Vous avez mis cet espace en sourdine",
-    "muteHelper": "Mettre un espace en sourdine empêche les badges non lus et les sons de notification, sauf si vous êtes mentionné.",
+    "muteHelper": "Mettre un espace en sourdine empêche les badges non lus et les sons de notification, sauf si vous êtes mentionné",
     "muteSpace": "Mettre {{spaceName}} en sourdine",
     "notificationSettingsTitle": "Paramètres de notification",
     "onlineCount_one": "{{count}} en ligne",
@@ -555,6 +575,20 @@
     "switchToFeed": "Passer au Feed",
     "switchToSpaces": "Passer aux espaces"
   },
+  "spaceProfile": {
+    "changeNickname": "Changer le pseudo",
+    "changeNicknameTitle": "Changer le pseudo de {{name}}",
+    "description": "Votre apparence dans chaque espace. Ouvre l'éditeur de profil sur cet espace ; tout ce que vous ne changez pas suit votre profil principal.",
+    "failed": "Impossible d'enregistrer votre profil d'espace",
+    "menuEdit": "Modifier le profil d'espace",
+    "nickname": "Pseudo",
+    "nicknameChanged": "Pseudo de {{name}} modifié",
+    "noSpaces": "Rejoignez un espace pour définir un profil d'espace",
+    "openInEditor": "Modifier",
+    "resetNickname": "Réinitialiser",
+    "save": "Enregistrer",
+    "settingsTitle": "Profils d'espace"
+  },
   "theme": {
     "clear": "Utiliser le thème personnel",
     "createCustom": "Créer un thème d'espace",
@@ -563,5 +597,18 @@
     "spaceThemes": "Cet espace"
   },
   "title": "Paramètres de l'espace",
-  "titleShort": "Paramètres de l'espace"
+  "titleShort": "Paramètres de l'espace",
+  "vanity": {
+    "copyLink": "Copier l'URL personnalisée",
+    "description": "Choisissez un lien court qui n'expire jamais. Utilisez de 3 à 32 lettres, chiffres ou tirets.",
+    "inactive": "Ce lien ne fonctionne pas actuellement, car votre espace ne peut pas utiliser d'URL personnalisée. Le code vous reste réservé.",
+    "joins": "Arrivées : {{total}}",
+    "landingAutomatic": "Automatique",
+    "landingChannel": "Salon d'arrivée",
+    "landingHint": "Les nouveaux arrivent ici si tout le monde peut voir le salon.",
+    "remove": "Retirer",
+    "save": "Enregistrer",
+    "title": "URL personnalisée",
+    "updated": "URL personnalisée mise à jour"
+  }
 }

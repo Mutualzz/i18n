@@ -1,4 +1,12 @@
 {
+  "announce": {
+    "bookmarkRemoved": "تمت إزالة الإشارة المرجعية",
+    "bookmarked": "تم حفظ الرسالة في الإشارات المرجعية",
+    "deleted": "تم حذف الرسالة",
+    "pinned": "تم تثبيت الرسالة",
+    "replyingTo": "الرد على {{name}}",
+    "unpinned": "تم إلغاء تثبيت الرسالة"
+  },
   "a11y": {
     "embedImage": "صورة مضمّنة",
     "embedTitle": "عنوان مضمّن",
@@ -9,6 +17,8 @@
   },
   "actions": {
     "addReaction": "إضافة تفاعل",
+    "bookmark": "إشارة مرجعية",
+    "copyMessageLink": "نسخ رابط الرسالة",
     "copyText": "نسخ النص",
     "delete": "حذف",
     "deleteMessage": "حذف الرسالة",
@@ -16,11 +26,24 @@
     "editMessage": "تعديل الرسالة",
     "pinMessage": "تثبيت الرسالة",
     "reactWith": "تفاعل بـ {{emoji}}",
+    "remindMe": "ذكّرني",
+    "removeBookmark": "إزالة الإشارة المرجعية",
+    "removeReminder": "إزالة التذكير",
     "reply": "رد",
     "reportMessage": "الإبلاغ عن الرسالة",
     "unpinMessage": "إلغاء تثبيت الرسالة"
   },
-  "blocked": "محظور",
+  "blocked": "محجوب",
+  "blockedMessages": {
+    "count_zero": "لا رسائل محجوبة",
+    "count_one": "رسالة محجوبة واحدة",
+    "count_two": "رسالتان محجوبتان",
+    "count_few": "{{count}} رسائل محجوبة",
+    "count_many": "{{count}} رسالة محجوبة",
+    "count_other": "{{count}} رسالة محجوبة",
+    "hide": "إخفاء",
+    "show": "إظهار"
+  },
   "call": {
     "accept": "موافق",
     "active": "الاتصال نشط",
@@ -34,11 +57,15 @@
     "join": "الانضمام إلى المكالمة",
     "missed": "مكالمة فائتة",
     "missedFrom": "فاتتك مكالمة من {{name}}",
-    "soloTimeout": "لا يمكنك البقاء في هذه القناة لفترة طويلة — عرض النطاق الترددي لا ينمو على الأشجار.",
+    "soloTimeout": "لا يمكنك البقاء في هذه القناة لفترة طويلة — عرض النطاق الترددي لا ينمو على الأشجار",
     "start": "بدء اتصال",
     "startHint": "بدء المكالمة — Shift+انقر للانضمام دون رنين"
   },
   "cannotMessagePerson": "لا يمكنك مراسلة هذا الشخص",
+  "codeBlock": {
+    "copied": "تم النسخ!",
+    "copy": "نسخ الكود"
+  },
   "composer": {
     "addAttachment": "إضافة مرفق",
     "attachFiles": "إرفاق ملفات",
@@ -57,29 +84,41 @@
     "openExpressionPicker": "فتح منتقي التعبيرات",
     "openGifPicker": "فتح منتقي GIF",
     "openStickerPicker": "فتح منتقي الملصقات",
+    "openTimestampPicker": "فتح محدد الطابع الزمني",
     "placeholder": {
-      "blocked": "لا يمكنك مراسلة هذا الشخص لأنك حظرته",
+      "blocked": "لا يمكنك مراسلة هذا الشخص لأنك حجبته",
       "channel": "راسل #{{channel}}",
-      "channelFallback": "راسل #في هذه القناة",
+      "channelFallback": "راسل في هذه القناة",
       "dm": "راسل {{name}}",
       "dmFallback": "راسل في هذه المحادثة",
       "edit": "تعديل الرسالة",
       "groupFallback": "راسل المجموعة",
-      "noPermission": "غير مسموح لك بإرسال رسائل في هذه القناة."
+      "noPermission": "غير مسموح لك بإرسال رسائل في هذه القناة"
     },
     "remove": "إزالة",
     "removeAttachment": "إزالة المرفق",
     "removeSticker": "إزالة الملصق",
-    "stickerPicker": "منتقي الملصقات"
+    "stickerPicker": "منتقي الملصقات",
+    "timestamp": {
+      "countdown": "العد التنازلي",
+      "date": "التاريخ",
+      "dateTime": "التاريخ والوقت",
+      "insert": "إدراج",
+      "showsAs": "يظهر كـ",
+      "time": "الوقت"
+    },
+    "timestampPicker": "محدد الطابع الزمني"
   },
   "contextMenu": {
     "acceptFriendRequest": "قبول طلب الصداقة",
     "addFriend": "إضافة صديق",
     "banMember": "حظر {{username}}",
-    "block": "حظر",
+    "block": "حجب",
     "cancelFriendRequest": "إلغاء طلب الصداقة",
     "channelSettings": "إعدادات القناة",
     "closeDm": "إغلاق الرسالة المباشرة",
+    "copyLink": "نسخ الرابط",
+    "copyProfileLink": "نسخ رابط الملف الشخصي",
     "createCategory": "إنشاء فئة",
     "createChannel": "إنشاء قناة",
     "createRole": "إنشاء دور",
@@ -92,6 +131,8 @@
     "editChannel": "تعديل القناة",
     "editGroup": "تعديل المجموعة",
     "editProfile": "تعديل الملف",
+    "inviteSendFailed": "تعذّر إرسال الدعوة",
+    "inviteSent": "تم إرسال الدعوة إلى {{displayName}}",
     "inviteToChannel": "دعوة إلى القناة",
     "inviteToSpace": "دعوة إلى المساحة",
     "kickMember": "طرد {{username}}",
@@ -113,6 +154,7 @@
     "muteUntilTurnBackOn": "حتى أقوم بتشغيله مرة أخرى",
     "noRolesAssigned": "لا أدوار معيّنة",
     "noRolesToAssign": "لا أدوار للتعيين",
+    "noSpacesToInvite": "لا توجد مساحات للدعوة إليها",
     "notificationAll": "جميع الرسائل",
     "notificationFrequency": "تكرار",
     "notificationGeneral": "عام",
@@ -130,7 +172,7 @@
     "roles": "الأدوار",
     "suppressEveryone": "قمع @everyone",
     "suppressRoles": "منع إشارات @role",
-    "unblock": "إلغاء الحظر",
+    "unblock": "إلغاء الحجب",
     "unmuteChannel": "إلغاء كتم صوت القناة",
     "unmuteNotifications": "إلغاء تجاهل الإشعارات",
     "unmuteSpace": "إلغاء تجاهل المساحة",
@@ -143,12 +185,12 @@
   },
   "deletedUser": "مستخدم محذوف",
   "dm": {
-    "addFriendsHint_zero": "يمكنك إضافة {{count}} صديق آخر.",
-    "addFriendsHint_one": "يمكنك إضافة {{count}} صديق آخر.",
-    "addFriendsHint_two": "يمكنك إضافة {{count}} صديق آخر.",
-    "addFriendsHint_few": "يمكنك إضافة {{count}} أصدقاء آخرين.",
-    "addFriendsHint_many": "يمكنك إضافة {{count}} أصدقاء آخرين.",
-    "addFriendsHint_other": "يمكنك إضافة {{count}} أصدقاء آخرين.",
+    "addFriendsHint_zero": "يمكنك إضافة {{count}} صديق آخر",
+    "addFriendsHint_one": "يمكنك إضافة {{count}} صديق آخر",
+    "addFriendsHint_two": "يمكنك إضافة {{count}} صديق آخر",
+    "addFriendsHint_few": "يمكنك إضافة {{count}} أصدقاء آخرين",
+    "addFriendsHint_many": "يمكنك إضافة {{count}} أصدقاء آخرين",
+    "addFriendsHint_other": "يمكنك إضافة {{count}} أصدقاء آخرين",
     "createFailed": "فشل إنشاء الرسالة المباشرة",
     "createGroupA11y": "إنشاء مجموعة رسائل مباشرة",
     "createGroupMessage": "إنشاء رسالة جماعية",
@@ -162,7 +204,7 @@
     "selected": "المحدد",
     "title": "الرسائل المباشرة"
   },
-  "downloading": "جارٍ التنزيل...",
+  "downloading": "جارٍ التنزيل…",
   "edit": {
     "banner": "تعديل الرسالة",
     "cancelA11y": "إلغاء التعديل",
@@ -171,7 +213,7 @@
   "empty": {
     "channel": {
       "noHistory": "ليس لديك صلاحية لقراءة سجل الرسائل",
-      "start": "هذه بداية قناة #{{channel}}.",
+      "start": "هذه بداية قناة #{{channel}}",
       "welcome": "مرحبًا بك في #{{channel}}!"
     },
     "dm": {
@@ -180,7 +222,7 @@
     }
   },
   "expressionPreview": {
-    "defaultEmoji": "هذا رمز تعبيري افتراضي. يمكنك استخدامه في أي مكان على Mutualzz",
+    "defaultEmoji": "هذا رمز تعبيري افتراضي. يمكنك استخدامه في أي مكان على Mutualzz.",
     "emojiFromSpace": "هذا الرمز التعبيري من مساحة",
     "emojiFromSpaceBelong": "هذا الرمز التعبيري من إحدى المساحات التي تنتمي إليها",
     "emojiFromUser": "هذا الرمز التعبيري من مستخدم",
@@ -248,12 +290,12 @@
       "loadingPost": "جارٍ تحميل المنشور…"
     },
     "empty": {
-      "comments": "لا تعليقات بعد.",
-      "posts": "لا منشورات بعد.",
-      "postUnavailable": "هذا المنشور غير موجود أو لم يعد متاحًا.",
-      "saved": "لا منشورات محفوظة بعد.",
-      "scheduled": "ليس لديك منشورات مجدولة.",
-      "shareTargets": "ليس لديك محادثات أو أصدقاء للمشاركة معهم بعد."
+      "comments": "لا تعليقات بعد",
+      "posts": "لا منشورات بعد",
+      "postUnavailable": "هذا المنشور غير موجود أو لم يعد متاحًا",
+      "saved": "لا منشورات محفوظة بعد",
+      "scheduled": "ليس لديك منشورات مجدولة",
+      "shareTargets": "ليس لديك محادثات أو أصدقاء للمشاركة معهم بعد"
     },
     "header": {
       "createPost": "إنشاء منشور",
@@ -300,7 +342,7 @@
     "title": "الخلاصة"
   },
   "friends": {
-    "addDescription": "يمكنك إضافة أصدقاء باسم مستخدم Mutualzz الخاص بهم.",
+    "addDescription": "يمكنك إضافة أصدقاء باسم مستخدم Mutualzz الخاص بهم",
     "addTitle": "إضافة صديق",
     "allCount_zero": "الكل - {{count}}",
     "allCount_one": "الكل - {{count}}",
@@ -310,14 +352,14 @@
     "allCount_other": "الكل - {{count}}",
     "alreadyFriends": "أصدقاء بالفعل",
     "alreadySent": "تم إرسال الطلب بالفعل",
-    "blockedBeforeRequest": "لقد حظرت هذا المستخدم. ألغِ الحظر قبل إرسال طلب.",
+    "blockedBeforeRequest": "لقد حجبت هذا المستخدم. ألغِ الحجب قبل إرسال طلب.",
     "copied": "تم النسخ",
     "copy": "نسخ",
-    "creatingLink": "جارٍ إنشاء رابط صداقتك...",
+    "creatingLink": "جارٍ إنشاء رابط صداقتك…",
     "emptyAll": "ليس لديك أي أصدقاء. انقر على زر \"إضافة صديق\" لإرسال طلبات صداقة.",
     "emptyOnline": "لا أحد من أصدقائك متصل. انقر على زر \"إضافة صديق\" لإرسال طلبات صداقة.",
     "emptyPending": "لا توجد طلبات صداقة قيد الانتظار. انقر على زر \"إضافة صديق\" لإرسال طلبات صداقة.",
-    "emptyYet": "لا أصدقاء بعد.",
+    "emptyYet": "لا أصدقاء بعد",
     "friendLinkDescription": "شارك هذا الرابط ليتمكن الآخرون من إرسال طلب صداقة إليك. سيرون زر إضافة صديق في الدردشة.",
     "friendLinkTitle": "رابط صداقتك",
     "friendsSectionCount": "الأصدقاء — {{value}}",
@@ -361,7 +403,7 @@
     "delete": "حذف المجموعة",
     "deleteFailed": "فشل حذف المجموعة",
     "edit": "تعديل المجموعة",
-    "groupFullCount": "هذه المجموعة ممتلئة ({{current}}/{{max}}).",
+    "groupFullCount": "هذه المجموعة ممتلئة ({{current}}/{{max}})",
     "leave": "مغادرة المجموعة",
     "leaveFailed": "فشل مغادرة المجموعة",
     "manage": {
@@ -382,7 +424,7 @@
     "maxRecipients": "لا يمكن أن تتجاوز الرسائل الجماعية المباشرة 9 مستلمين (10 بما فيك)",
     "membersCount": "الأعضاء - {{value}}",
     "namePlaceholder": "مثلًا: ليلة ألعاب",
-    "noFriendsToAdd": "لا أصدقاء لإضافتهم.",
+    "noFriendsToAdd": "لا أصدقاء لإضافتهم",
     "removeMemberFailed": "فشل إزالة العضو",
     "saveFailed": "فشل حفظ المجموعة",
     "spotsRemaining_zero": "مكان {{count}} متبقٍ",
@@ -410,22 +452,41 @@
   },
   "home": "الرئيسية",
   "loading": "جارٍ التحميل…",
-  "loadingChannel": "جارٍ تحميل القناة...",
-  "loadingMembersEllipsis": "جارٍ تحميل الأعضاء...",
+  "loadingChannel": "جارٍ تحميل القناة…",
+  "loadingMembersEllipsis": "جارٍ تحميل الأعضاء…",
   "mentions": {
+    "channelNoAccess": "لا يوجد وصول",
+    "channels": "القنوات",
+    "channelsMatching": "قنوات تطابق \"{{query}}\"",
     "members": "الأعضاء",
     "membersMatching": "أعضاء يطابقون \"{{query}}\"",
     "notifyEveryone": "إشعار الجميع ممن لديهم صلاحية عرض هذه القناة",
     "notifyHere": "إشعار الجميع المتصلين ممن لديهم صلاحية عرض هذه القناة",
     "notifyRole": "إشعار المستخدمين بهذا الدور ممن لديهم صلاحية عرض هذه القناة",
-    "role": "دور"
+    "post": "منشور",
+    "postBy": "منشور من {{name}}",
+    "role": "دور",
+    "unknownRole": "دور غير معروف"
   },
   "message": {
+    "deleteFailed": "فشل حذف الرسالة: {{error}}",
     "edited": "(معدّلة)",
+    "jumpFailed": "تعذر العثور على هذه الرسالة",
+    "reactedBy": "تفاعل {{names}} بـ {{emoji}}",
+    "reactedByMore_zero": "تفاعل {{names}} و{{count}} آخرين بـ {{emoji}}",
+    "reactedByMore_one": "تفاعل {{names}} و{{count}} آخر بـ {{emoji}}",
+    "reactedByMore_two": "تفاعل {{names}} و{{count}} آخران بـ {{emoji}}",
+    "reactedByMore_few": "تفاعل {{names}} و{{count}} آخرين بـ {{emoji}}",
+    "reactedByMore_many": "تفاعل {{names}} و{{count}} آخرين بـ {{emoji}}",
+    "reactedByMore_other": "تفاعل {{names}} و{{count}} آخرين بـ {{emoji}}",
+    "reactionFailed": "فشل تحديث التفاعل: {{error}}",
     "scrollToLatestA11y": "التمرير إلى أحدث الرسائل"
   },
+  "messageList": {
+    "label": "الرسائل في {{name}}"
+  },
   "messageTooLong": "لا يمكن أن تتجاوز الرسالة 2000 حرف",
-  "noMembersToShow": "لا يوجد أعضاء لعرضهم.",
+  "noMembersToShow": "لا يوجد أعضاء لعرضهم",
   "offline": "غير متصل",
   "online": "متصل",
   "owner": "المالك",
@@ -474,9 +535,9 @@
     "yourStickers": "ملصقاتك"
   },
   "pins": {
-    "count_one": "{{count}} رسالة مثبتة في هذه القناة.",
-    "count_other": "{{count}} رسائل مثبتة في هذه القناة.",
-    "empty": "لا توجد رسائل مثبتة في هذه القناة.",
+    "count_one": "{{count}} رسالة مثبتة في هذه القناة",
+    "count_other": "{{count}} رسائل مثبتة في هذه القناة",
+    "empty": "لا توجد رسائل مثبتة في هذه القناة",
     "index": "{{current}} من {{total}}",
     "jump": "انتقال",
     "next": "الرسالة المثبتة التالية",
@@ -484,12 +545,66 @@
     "previous": "الرسالة المثبتة السابقة"
   },
   "privateSpace": "مساحة خاصة",
+  "reminders": {
+    "custom": "مخصص…",
+    "customInvalid": "اختر وقتًا بعد دقيقة على الأقل من الآن وخلال سنة",
+    "customTitle": "ذكّرني في…",
+    "presets": {
+      "1h": "بعد ساعة",
+      "1w": "بعد أسبوع",
+      "20m": "بعد 20 دقيقة",
+      "3h": "بعد 3 ساعات",
+      "tomorrow": "غدًا"
+    },
+    "set": "ضبط التذكير"
+  },
   "reply": {
     "banner": "الرد على {{name}}",
+    "blockedMessage": "رسالة محجوبة",
     "replyPreviewMissing": "تعذر العثور على الرسالة المُرد عليها"
   },
   "report": {
     "thisMessage": "هذه الرسالة"
+  },
+  "scheduledMessages": {
+    "attachmentCount_other": "{{count}} مرفق",
+    "attachmentCount_many": "{{count}} مرفقًا",
+    "attachmentCount_few": "{{count}} مرفقات",
+    "attachmentCount_two": "{{count}} مرفقان",
+    "attachmentCount_one": "{{count}} مرفق",
+    "attachmentCount_zero": "{{count}} مرفقات",
+    "cancel": "إلغاء",
+    "cancelScheduling": "إيقاف الجدولة",
+    "channelNotice_other": "لديك {{count}} رسالة مجدولة في هذه القناة",
+    "channelNotice_many": "لديك {{count}} رسالة مجدولة في هذه القناة",
+    "channelNotice_few": "لديك {{count}} رسائل مجدولة في هذه القناة",
+    "channelNotice_two": "لديك {{count}} رسالتان مجدولتان في هذه القناة",
+    "channelNotice_one": "لديك {{count}} رسالة مجدولة في هذه القناة",
+    "channelNotice_zero": "لديك {{count}} رسائل مجدولة في هذه القناة",
+    "dayAt": "{{day}} الساعة {{time}}",
+    "editText": "تعديل النص",
+    "editTitle": "تعديل الرسالة المجدولة",
+    "empty": "لا يوجد شيء مجدول بعد",
+    "failed": "تعذّر الإرسال: {{reason}}",
+    "menuTitle": "جدولة رسالة",
+    "messages": "الرسائل",
+    "pickDateTime": "اختر التاريخ والوقت",
+    "pickTitle": "جدولة رسالة",
+    "plusMenu": "خيارات إضافية",
+    "posts": "المنشورات",
+    "reschedule": "إعادة الجدولة",
+    "rescheduleTitle": "إعادة جدولة الرسالة",
+    "retry": "إعادة المحاولة الآن",
+    "save": "حفظ",
+    "schedule": "جدولة",
+    "scheduledToast": "تمت جدولة الرسالة في {{time}}",
+    "schedulingBanner": "جدولة الرسالة في {{time}}",
+    "sendNow": "إرسال الآن",
+    "sending": "جارٍ الإرسال…",
+    "sendsAt": "تُرسل {{time}}",
+    "setTime": "ضبط الوقت",
+    "tomorrowAt": "غدًا الساعة {{time}}",
+    "uploadFile": "رفع ملف"
   },
   "search": {
     "activeAfter": "بعد {{date}}",
@@ -499,7 +614,7 @@
     "activeInChannel": "في #{{channel}}",
     "activeMentionsUser": "يذكر @{{user}}",
     "close": "إغلاق البحث",
-    "empty": "لم يتم العثور على رسائل.",
+    "empty": "لم يتم العثور على رسائل",
     "filterAfter": "بعد (YYYY-MM-DD)",
     "filterBefore": "قبل (YYYY-MM-DD)",
     "filterDates": "التاريخ",
@@ -520,8 +635,8 @@
       "sticker": "ملصق",
       "video": "فيديو"
     },
-    "hint": "اكتب حرفين على الأقل للبحث في هذه المساحة.",
-    "hintConversation": "اكتب حرفين على الأقل للبحث في هذه المحادثة.",
+    "hint": "اكتب حرفين على الأقل للبحث في هذه المساحة",
+    "hintConversation": "اكتب حرفين على الأقل للبحث في هذه المحادثة",
     "hintConversationFilters": "اكتب كلمات مفتاحية أو استخدم مرشحات مثل from:me has:link",
     "hintFilters": "اكتب كلمات مفتاحية أو استخدم مرشحات مثل from:me has:link",
     "noText": "مرفق أو تضمين",
@@ -553,16 +668,16 @@
   "system": {
     "dismissMessage": "تجاهل الرسالة",
     "ephemeralOnlyYou": "أنت فقط من يمكنه رؤية هذا •",
-    "pinnedMessage": "{{name}} ثبت رسالة في هذه القناة."
+    "pinnedMessage": "{{name}} ثبت رسالة في هذه القناة"
   },
   "toast": {
     "onlyMentioned": "تمت الإشارة إليك فقط في هذه الرسالة",
     "openChannel": "فتح القناة"
   },
   "typing": {
-    "many": "{{name1}} و{{name2}} وآخرون يكتبون...",
-    "one": "{{name}} يكتب...",
-    "two": "{{name1}} و{{name2}} يكتبان..."
+    "many": "{{name1}} و{{name2}} وآخرون يكتبون…",
+    "one": "{{name}} يكتب…",
+    "two": "{{name1}} و{{name2}} يكتبان…"
   },
   "unknown": "غير معروف",
   "unknownError": "خطأ غير معروف",
@@ -572,7 +687,7 @@
     "channelOccupied": "القناة مشغولة لمدة {{time}}",
     "connection": {
       "connected": "متصل بالصوت",
-      "connecting": "جارٍ الاتصال بالصوت...",
+      "connecting": "جارٍ الاتصال بالصوت…",
       "disconnect": "قطع الاتصال",
       "disconnectA11y": "قطع الاتصال بالصوت",
       "failed": "فشل الاتصال",
@@ -622,6 +737,8 @@
     },
     "elapsedInChannel": "بصوت لمدة {{time}}",
     "errors": {
+      "cameraFailed": "تعذّر تشغيل الكاميرا",
+      "channelFull": "قناة الصوت هذه ممتلئة",
       "closed": "أُغلق اتصال الصوت",
       "credentialsMissing": "لم تُقدَّم بيانات اعتماد خادم الصوت",
       "differentDevice": "تم الاتصال من جهاز آخر",
@@ -632,6 +749,7 @@
       "movedChannel": "تم النقل إلى قناة صوت أخرى",
       "notConfigured": "خادم الصوت غير مُعدّ",
       "timedOut": "انتهت مهلة اتصال الصوت",
+      "tooManyVideos": "عدد الكاميرات أو مشاركات الشاشة في هذه القناة كبير جدًا",
       "unableToJoin": "تعذر الانضمام إلى قناة الصوت",
       "watchStreamFailed": "تعذر الانضمام إلى مشاركة الشاشة"
     },
@@ -647,7 +765,7 @@
       "spaceMuteToggle": "كتم المساحة",
       "title": "إشراف الصوت"
     },
-    "noOneConnectedYet": "لا أحد متصل بعد.",
+    "noOneConnectedYet": "لا أحد متصل بعد",
     "noOneInVoice": "لا أحد في الصوت حاليًا",
     "openChat": "فتح الدردشة",
     "participant": {
@@ -656,12 +774,12 @@
       "speaking": "يتحدث",
       "you": "(أنت)"
     },
-    "peopleInVoice_zero": "شخص {{count}} في الصوت.",
-    "peopleInVoice_one": "شخص {{count}} في الصوت.",
-    "peopleInVoice_two": "شخص {{count}} في الصوت.",
-    "peopleInVoice_few": "{{count}} أشخاص في الصوت.",
-    "peopleInVoice_many": "{{count}} أشخاص في الصوت.",
-    "peopleInVoice_other": "{{count}} أشخاص في الصوت.",
+    "peopleInVoice_zero": "شخص {{count}} في الصوت",
+    "peopleInVoice_one": "شخص {{count}} في الصوت",
+    "peopleInVoice_two": "شخص {{count}} في الصوت",
+    "peopleInVoice_few": "{{count}} أشخاص في الصوت",
+    "peopleInVoice_many": "{{count}} أشخاص في الصوت",
+    "peopleInVoice_other": "{{count}} أشخاص في الصوت",
     "screenLabel": "شاشة {{name}}",
     "screenShare": {
       "applicationWindow_zero": "نافذة التطبيق ({{count}})",
@@ -670,8 +788,8 @@
       "applicationWindow_few": "نافذة التطبيق ({{count}})",
       "applicationWindow_many": "نافذة التطبيق ({{count}})",
       "applicationWindow_other": "نافذة التطبيق ({{count}})",
-      "browserPickerHint": "سيطلب متصفحك اختيار الشاشة أو النافذة للمشاركة عند النقر على Go Live.",
-      "devBuildHint": "بناء التطوير: امنح تسجيل الشاشة لـ {{appName}} (غالبًا Electron) في إعدادات نظام macOS.",
+      "browserPickerHint": "سيطلب متصفحك اختيار الشاشة أو النافذة للمشاركة عند النقر على Go Live",
+      "devBuildHint": "بناء التطوير: امنح تسجيل الشاشة لـ {{appName}} (غالبًا Electron) في إعدادات نظام macOS",
       "entireScreen_zero": "الشاشة بالكامل ({{count}})",
       "entireScreen_one": "الشاشة بالكامل ({{count}})",
       "entireScreen_two": "الشاشة بالكامل ({{count}})",
@@ -679,11 +797,11 @@
       "entireScreen_many": "الشاشة بالكامل ({{count}})",
       "entireScreen_other": "الشاشة بالكامل ({{count}})",
       "goLive": "بدء التشغيل",
-      "noScreens": "لا شاشات متاحة.",
-      "noWindows": "لا نوافذ متاحة.",
+      "noScreens": "لا شاشات متاحة",
+      "noWindows": "لا نوافذ متاحة",
       "openSystemSettings": "فتح إعدادات النظام",
-      "permissionDevHint": "في التطوير عادةً ما يُدرج باسم Electron.",
-      "permissionHint": "فعّل تسجيل الشاشة لـ {{appName}} في إعدادات النظام.",
+      "permissionDevHint": "في التطوير عادةً ما يُدرج باسم Electron",
+      "permissionHint": "فعّل تسجيل الشاشة لـ {{appName}} في إعدادات النظام",
       "quality": {
         "1080p30": "1080 بيكسل × 30 إطار بالثانية",
         "1080p60": "1080p 60 إطارًا في الثانية",
@@ -699,17 +817,27 @@
     },
     "sharingScreen": "{{name}} يشارك شاشته",
     "spaceModerated": {
-      "deafenedBody": "لهذه القناة صلاحيات خاصة. للاستماع فيها، ستحتاج إلى شخص مثل مشرف أو مسؤول المساحة لإلغاء صمّك",
+      "deafenedBody": "لهذه القناة صلاحيات خاصة. للاستماع فيها، ستحتاج إلى شخص مثل مشرف أو مسؤول المساحة لإلغاء صمّك.",
       "deafenedTitle": "مصموم في المساحة",
       "dismiss": "حسنًا!",
       "dismissMobile": "فهمت",
-      "mutedBody": "لهذه القناة صلاحيات خاصة. للتحدث فيها، ستحتاج إلى شخص مثل مشرف أو مسؤول المساحة لإلغاء كتمك",
+      "mutedBody": "لهذه القناة صلاحيات خاصة. للتحدث فيها، ستحتاج إلى شخص مثل مشرف أو مسؤول المساحة لإلغاء كتمك.",
       "mutedTitle": "مكتوم في المساحة"
     },
-    "startingScreenShare": "جارٍ بدء مشاركة شاشتك...",
+    "startingScreenShare": "جارٍ بدء مشاركة شاشتك…",
     "stopWatching": "إيقاف المشاهدة",
     "title": "صوت",
-    "watchStream": "مشاهدة البث"
+    "watchStream": "مشاهدة البث",
+    "stage": {
+      "enlarge": "تكبير",
+      "backToGrid": "العودة إلى الشبكة",
+      "fullScreen": "ملء الشاشة",
+      "exitFullScreen": "إنهاء ملء الشاشة",
+      "hideOthers": "إخفاء الآخرين",
+      "showOthers": "إظهار الآخرين",
+      "returnToCall": "العودة إلى المكالمة",
+      "hidePlayer": "إخفاء المشغّل"
+    }
   },
   "you": "أنت"
 }

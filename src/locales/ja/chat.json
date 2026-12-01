@@ -1,4 +1,12 @@
 {
+  "announce": {
+    "bookmarkRemoved": "ブックマークを削除しました",
+    "bookmarked": "メッセージをブックマークしました",
+    "deleted": "メッセージを削除しました",
+    "pinned": "メッセージをピン留めしました",
+    "replyingTo": "{{name}} に返信中",
+    "unpinned": "メッセージのピン留めを外しました"
+  },
   "a11y": {
     "embedImage": "埋め込み画像",
     "embedTitle": "埋め込みタイトル",
@@ -9,6 +17,8 @@
   },
   "actions": {
     "addReaction": "リアクションを追加",
+    "bookmark": "ブックマーク",
+    "copyMessageLink": "メッセージリンクをコピー",
     "copyText": "テキストをコピー",
     "delete": "削除",
     "deleteMessage": "メッセージを削除",
@@ -16,11 +26,20 @@
     "editMessage": "メッセージを編集",
     "pinMessage": "メッセージをピン留め",
     "reactWith": "{{emoji}} でリアクション",
+    "remindMe": "リマインド",
+    "removeBookmark": "ブックマークを削除",
+    "removeReminder": "リマインダーを削除",
     "reply": "返信",
     "reportMessage": "メッセージを報告",
     "unpinMessage": "ピン留めを外す"
   },
   "blocked": "ブロック済み",
+  "blockedMessages": {
+    "count_one": "ブロックしたメッセージ {{count}} 件",
+    "count_other": "ブロックしたメッセージ {{count}} 件",
+    "hide": "非表示",
+    "show": "表示"
+  },
   "call": {
     "accept": "受け入れる",
     "active": "通話中",
@@ -34,11 +53,15 @@
     "join": "通話に参加する",
     "missed": "不在着信",
     "missedFrom": "{{name}} からの電話に出られませんでした",
-    "soloTimeout": "このチャネルにそれほど長く滞在することはできません。帯域幅はツリー上で増加しません。",
+    "soloTimeout": "このチャネルにそれほど長く滞在することはできません。帯域幅はツリー上で増加しません",
     "start": "通話を開始する",
     "startHint": "通話を開始 — Shift キーを押しながらクリックすると、呼び出し音を鳴らさずに参加できます"
   },
   "cannotMessagePerson": "このユーザーにはメッセージを送信できません",
+  "codeBlock": {
+    "copied": "コピーしました！",
+    "copy": "コードをコピー"
+  },
   "composer": {
     "addAttachment": "添付ファイルを追加",
     "attachFiles": "ファイルを添付",
@@ -57,20 +80,30 @@
     "openExpressionPicker": "エクスプレッションピッカーを開く",
     "openGifPicker": "GIFピッカーを開く",
     "openStickerPicker": "スタンプピッカーを開く",
+    "openTimestampPicker": "タイムスタンプピッカーを開く",
     "placeholder": {
       "blocked": "このユーザーをブロックしているため、メッセージを送信できません",
       "channel": "#{{channel}} にメッセージを送信",
-      "channelFallback": "#このチャンネル にメッセージを送信",
+      "channelFallback": "このチャンネルにメッセージを送信",
       "dm": "{{name}} にメッセージを送信",
       "dmFallback": "この会話にメッセージを送信",
       "edit": "メッセージを編集",
       "groupFallback": "グループにメッセージを送信",
-      "noPermission": "このチャンネルでメッセージを送信する権限がありません。"
+      "noPermission": "このチャンネルでメッセージを送信する権限がありません"
     },
     "remove": "削除",
     "removeAttachment": "添付ファイルを削除",
     "removeSticker": "ステッカーを削除",
-    "stickerPicker": "スタンプピッカー"
+    "stickerPicker": "スタンプピッカー",
+    "timestamp": {
+      "countdown": "カウントダウン",
+      "date": "日付",
+      "dateTime": "日付と時刻",
+      "insert": "挿入",
+      "showsAs": "表示例",
+      "time": "時刻"
+    },
+    "timestampPicker": "タイムスタンプピッカー"
   },
   "contextMenu": {
     "acceptFriendRequest": "フレンドリクエストを承認",
@@ -80,6 +113,8 @@
     "cancelFriendRequest": "フレンドリクエストをキャンセル",
     "channelSettings": "チャンネル設定",
     "closeDm": "DM を閉じる",
+    "copyLink": "リンクをコピー",
+    "copyProfileLink": "プロフィールリンクをコピー",
     "createCategory": "カテゴリを作成",
     "createChannel": "チャンネルを作成",
     "createRole": "ロールを作成",
@@ -92,6 +127,8 @@
     "editChannel": "チャンネルを編集",
     "editGroup": "グループを編集",
     "editProfile": "プロフィールを編集",
+    "inviteSendFailed": "招待を送信できませんでした",
+    "inviteSent": "{{displayName}} に招待を送信しました",
     "inviteToChannel": "チャンネルに招待",
     "inviteToSpace": "スペースに招待",
     "kickMember": "{{username}} をキック",
@@ -113,6 +150,7 @@
     "muteUntilTurnBackOn": "再び電源を入れるまで",
     "noRolesAssigned": "ロールが割り当てられていません",
     "noRolesToAssign": "割り当て可能なロールがありません",
+    "noSpacesToInvite": "招待できるスペースがありません",
     "notificationAll": "すべてのメッセージ",
     "notificationFrequency": "頻度",
     "notificationGeneral": "一般的な",
@@ -143,8 +181,8 @@
   },
   "deletedUser": "削除されたユーザー",
   "dm": {
-    "addFriendsHint_one": "あと{{count}}人のフレンドを追加できます。",
-    "addFriendsHint_other": "あと{{count}}人のフレンドを追加できます。",
+    "addFriendsHint_one": "あと{{count}}人のフレンドを追加できます",
+    "addFriendsHint_other": "あと{{count}}人のフレンドを追加できます",
     "createFailed": "DMの作成に失敗しました",
     "createGroupA11y": "グループDMを作成",
     "createGroupMessage": "グループメッセージを作成",
@@ -158,7 +196,7 @@
     "selected": "選択済み",
     "title": "ダイレクトメッセージ"
   },
-  "downloading": "ダウンロード中...",
+  "downloading": "ダウンロード中…",
   "edit": {
     "banner": "メッセージを編集中",
     "cancelA11y": "編集をキャンセル",
@@ -167,7 +205,7 @@
   "empty": {
     "channel": {
       "noHistory": "メッセージ履歴を読む権限がありません",
-      "start": "これが #{{channel}} チャンネルの始まりです。",
+      "start": "これが #{{channel}} チャンネルの始まりです",
       "welcome": "#{{channel}} へようこそ！"
     },
     "dm": {
@@ -176,7 +214,7 @@
     }
   },
   "expressionPreview": {
-    "defaultEmoji": "これはデフォルトの絵文字です。Mutualzzのどこでも使えます",
+    "defaultEmoji": "これはデフォルトの絵文字です。Mutualzzのどこでも使えます。",
     "emojiFromSpace": "この絵文字はスペースのものです",
     "emojiFromSpaceBelong": "この絵文字は、あなたが所属しているスペースのものです",
     "emojiFromUser": "この絵文字はユーザーのものです",
@@ -236,12 +274,12 @@
       "loadingPost": "投稿を読み込み中…"
     },
     "empty": {
-      "comments": "まだコメントがありません。",
-      "posts": "まだ投稿がありません。",
-      "postUnavailable": "この投稿は存在しないか、利用できなくなりました。",
-      "saved": "まだ保存した投稿がありません。",
-      "scheduled": "予約投稿はありません。",
-      "shareTargets": "共有できる会話やフレンドがまだありません。"
+      "comments": "まだコメントがありません",
+      "posts": "まだ投稿がありません",
+      "postUnavailable": "この投稿は存在しないか、利用できなくなりました",
+      "saved": "まだ保存した投稿がありません",
+      "scheduled": "予約投稿はありません",
+      "shareTargets": "共有できる会話やフレンドがまだありません"
     },
     "header": {
       "createPost": "投稿を作成",
@@ -288,7 +326,7 @@
     "title": "フィード"
   },
   "friends": {
-    "addDescription": "Mutualzzのユーザー名でフレンドを追加できます。",
+    "addDescription": "Mutualzzのユーザー名でフレンドを追加できます",
     "addTitle": "フレンドを追加",
     "allCount_one": "すべて - {{count}}",
     "allCount_other": "すべて - {{count}}",
@@ -297,11 +335,11 @@
     "blockedBeforeRequest": "このユーザーをブロックしています。リクエストを送信する前にブロックを解除してください。",
     "copied": "コピーしました",
     "copy": "コピー",
-    "creatingLink": "フレンドリンクを作成中...",
+    "creatingLink": "フレンドリンクを作成中…",
     "emptyAll": "フレンドがいません。「フレンドを追加」ボタンをクリックしてフレンドリクエストを送信しましょう。",
     "emptyOnline": "オンラインのフレンドはいません。「フレンドを追加」ボタンをクリックしてフレンドリクエストを送信しましょう。",
     "emptyPending": "保留中のフレンドリクエストはありません。「フレンドを追加」ボタンをクリックしてフレンドリクエストを送信しましょう。",
-    "emptyYet": "まだフレンドがいません。",
+    "emptyYet": "まだフレンドがいません",
     "friendLinkDescription": "このリンクを共有すると、相手からフレンドリクエストを送れます。チャットに「フレンドを追加」ボタンが表示されます。",
     "friendLinkTitle": "あなたのフレンドリンク",
     "friendsSectionCount": "フレンド — {{value}}",
@@ -333,7 +371,7 @@
     "delete": "グループを削除",
     "deleteFailed": "グループの削除に失敗しました",
     "edit": "グループを編集",
-    "groupFullCount": "このグループは満員です（{{current}}/{{max}}）。",
+    "groupFullCount": "このグループは満員です（{{current}}/{{max}}）",
     "leave": "グループを退出",
     "leaveFailed": "グループの退出に失敗しました",
     "manage": {
@@ -354,7 +392,7 @@
     "maxRecipients": "グループDMの受信者は9人までです（自分を含めて10人）",
     "membersCount": "メンバー - {{value}}",
     "namePlaceholder": "例: ゲームナイト",
-    "noFriendsToAdd": "追加できるフレンドがいません。",
+    "noFriendsToAdd": "追加できるフレンドがいません",
     "removeMemberFailed": "メンバーの削除に失敗しました",
     "saveFailed": "グループの保存に失敗しました",
     "spotsRemaining_one": "残り{{count}}枠",
@@ -378,22 +416,37 @@
   },
   "home": "ホーム",
   "loading": "読み込み中…",
-  "loadingChannel": "チャンネルを読み込み中...",
-  "loadingMembersEllipsis": "メンバーを読み込み中...",
+  "loadingChannel": "チャンネルを読み込み中…",
+  "loadingMembersEllipsis": "メンバーを読み込み中…",
   "mentions": {
+    "channelNoAccess": "アクセス権なし",
+    "channels": "チャンネル",
+    "channelsMatching": "「{{query}}」に一致するチャンネル",
     "members": "メンバー",
     "membersMatching": "「{{query}}」に一致するメンバー",
     "notifyEveryone": "このチャンネルを表示する権限を持つ全員に通知します",
     "notifyHere": "このチャンネルを表示する権限を持つオンラインの全員に通知します",
     "notifyRole": "このチャンネルを表示する権限を持つ、このロールのユーザーに通知します",
-    "role": "ロール"
+    "post": "投稿",
+    "postBy": "{{name}}の投稿",
+    "role": "ロール",
+    "unknownRole": "不明なロール"
   },
   "message": {
+    "deleteFailed": "メッセージの削除に失敗しました: {{error}}",
     "edited": "(編集済み)",
+    "jumpFailed": "メッセージが見つかりませんでした",
+    "reactedBy": "{{names}} が {{emoji}} でリアクション",
+    "reactedByMore_one": "{{names}} と他 {{count}} 人が {{emoji}} でリアクション",
+    "reactedByMore_other": "{{names}} と他 {{count}} 人が {{emoji}} でリアクション",
+    "reactionFailed": "リアクションの更新に失敗しました: {{error}}",
     "scrollToLatestA11y": "最新のメッセージへスクロール"
   },
+  "messageList": {
+    "label": "{{name}} のメッセージ"
+  },
   "messageTooLong": "メッセージは2000文字を超えることはできません",
-  "noMembersToShow": "表示するメンバーがいません。",
+  "noMembersToShow": "表示するメンバーがいません",
   "offline": "オフライン",
   "online": "オンライン",
   "owner": "オーナー",
@@ -438,9 +491,9 @@
     "yourStickers": "あなたのスタンプ"
   },
   "pins": {
-    "count_one": "このチャンネルにピン留めされたメッセージは{{count}}件です。",
-    "count_other": "このチャンネルにピン留めされたメッセージは{{count}}件です。",
-    "empty": "このチャンネルには固定メッセージがありません。",
+    "count_one": "このチャンネルにピン留めされたメッセージは{{count}}件です",
+    "count_other": "このチャンネルにピン留めされたメッセージは{{count}}件です",
+    "empty": "このチャンネルには固定メッセージがありません",
     "index": "{{current}} / {{total}}",
     "jump": "ジャンプ",
     "next": "次のピン留めメッセージ",
@@ -448,12 +501,58 @@
     "previous": "前のピン留めメッセージ"
   },
   "privateSpace": "プライベートスペース",
+  "reminders": {
+    "custom": "カスタム…",
+    "customInvalid": "1分後から1年以内の時刻を選んでください",
+    "customTitle": "リマインドする日時…",
+    "presets": {
+      "1h": "1時間後",
+      "1w": "1週間後",
+      "20m": "20分後",
+      "3h": "3時間後",
+      "tomorrow": "明日"
+    },
+    "set": "リマインダーを設定"
+  },
   "reply": {
     "banner": "{{name}} に返信中",
+    "blockedMessage": "ブロックしたメッセージ",
     "replyPreviewMissing": "返信先のメッセージが見つかりませんでした"
   },
   "report": {
     "thisMessage": "このメッセージ"
+  },
+  "scheduledMessages": {
+    "attachmentCount_other": "添付ファイル {{count}} 件",
+    "attachmentCount_one": "添付ファイル {{count}} 件",
+    "cancel": "キャンセル",
+    "cancelScheduling": "予約をやめる",
+    "channelNotice_other": "このチャンネルに予約メッセージが {{count}} 件あります",
+    "channelNotice_one": "このチャンネルに予約メッセージが {{count}} 件あります",
+    "dayAt": "{{day}} {{time}}",
+    "editText": "テキストを編集",
+    "editTitle": "予約メッセージを編集",
+    "empty": "予約はまだありません",
+    "failed": "送信できませんでした: {{reason}}",
+    "menuTitle": "メッセージを予約",
+    "messages": "メッセージ",
+    "pickDateTime": "日時を選択",
+    "pickTitle": "メッセージを予約",
+    "plusMenu": "その他のオプション",
+    "posts": "投稿",
+    "reschedule": "日時を変更",
+    "rescheduleTitle": "予約日時を変更",
+    "retry": "今すぐ再試行",
+    "save": "保存",
+    "schedule": "予約",
+    "scheduledToast": "メッセージを {{time}} に予約しました",
+    "schedulingBanner": "{{time}} に送信予約中",
+    "sendNow": "今すぐ送信",
+    "sending": "送信中…",
+    "sendsAt": "{{time}} に送信",
+    "setTime": "時刻を設定",
+    "tomorrowAt": "明日 {{time}}",
+    "uploadFile": "ファイルをアップロード"
   },
   "search": {
     "activeAfter": "{{date}} 以降",
@@ -463,7 +562,7 @@
     "activeInChannel": "#{{channel}} 内",
     "activeMentionsUser": "@{{user}} へのメンション",
     "close": "検索を閉じる",
-    "empty": "メッセージが見つかりません。",
+    "empty": "メッセージが見つかりません",
     "filterAfter": "以降 (YYYY-MM-DD)",
     "filterBefore": "以前 (YYYY-MM-DD)",
     "filterDates": "日付",
@@ -484,8 +583,8 @@
       "sticker": "ステッカー",
       "video": "動画"
     },
-    "hint": "このスペースを検索するには2文字以上入力してください。",
-    "hintConversation": "この会話を検索するには2文字以上入力してください。",
+    "hint": "このスペースを検索するには2文字以上入力してください",
+    "hintConversation": "この会話を検索するには2文字以上入力してください",
     "hintConversationFilters": "キーワードを入力するか、from:me has:link などのフィルターを使用",
     "hintFilters": "キーワードを入力するか、from:me has:link などのフィルターを使用",
     "noText": "添付ファイルまたは埋め込み",
@@ -513,16 +612,16 @@
   "system": {
     "dismissMessage": "メッセージを閉じる",
     "ephemeralOnlyYou": "あなただけがこれを見ることができます •",
-    "pinnedMessage": "{{name}}がこのチャンネルにメッセージをピン留めしました。"
+    "pinnedMessage": "{{name}}がこのチャンネルにメッセージをピン留めしました"
   },
   "toast": {
     "onlyMentioned": "このメッセージではメンションされただけです",
     "openChannel": "チャンネルを開く"
   },
   "typing": {
-    "many": "{{name1}}、{{name2}} などが入力中...",
-    "one": "{{name}} が入力中...",
-    "two": "{{name1}} と {{name2}} が入力中..."
+    "many": "{{name1}}、{{name2}} などが入力中…",
+    "one": "{{name}} が入力中…",
+    "two": "{{name1}} と {{name2}} が入力中…"
   },
   "unknown": "不明",
   "unknownError": "不明なエラー",
@@ -532,7 +631,7 @@
     "channelOccupied": "{{time}} のチャネルが占有されています",
     "connection": {
       "connected": "ボイスに接続しました",
-      "connecting": "ボイスに接続中...",
+      "connecting": "ボイスに接続中…",
       "disconnect": "切断",
       "disconnectA11y": "ボイスから切断",
       "failed": "接続に失敗しました",
@@ -582,6 +681,8 @@
     },
     "elapsedInChannel": "{{time}} の声で",
     "errors": {
+      "cameraFailed": "カメラを起動できませんでした",
+      "channelFull": "このボイスチャンネルは満員です",
       "closed": "ボイス接続が閉じられました",
       "credentialsMissing": "ボイスサーバーの認証情報が提供されませんでした",
       "differentDevice": "別のデバイスから接続されました",
@@ -592,6 +693,7 @@
       "movedChannel": "別のボイスチャンネルに移動しました",
       "notConfigured": "ボイスサーバーが設定されていません",
       "timedOut": "ボイス接続がタイムアウトしました",
+      "tooManyVideos": "このチャンネルのカメラまたは画面共有が多すぎます",
       "unableToJoin": "ボイスチャンネルに参加できません",
       "watchStreamFailed": "画面共有に参加できませんでした"
     },
@@ -607,7 +709,7 @@
       "spaceMuteToggle": "スペースミュート",
       "title": "ボイスモデレーション"
     },
-    "noOneConnectedYet": "まだ誰も接続していません。",
+    "noOneConnectedYet": "まだ誰も接続していません",
     "noOneInVoice": "現在ボイスチャンネルに誰もいません",
     "openChat": "チャットを開く",
     "participant": {
@@ -616,22 +718,22 @@
       "speaking": "発話中",
       "you": "（あなた）"
     },
-    "peopleInVoice_one": "{{count}} 人がボイスチャンネルにいます。",
-    "peopleInVoice_other": "{{count}} 人がボイスチャンネルにいます。",
+    "peopleInVoice_one": "{{count}} 人がボイスチャンネルにいます",
+    "peopleInVoice_other": "{{count}} 人がボイスチャンネルにいます",
     "screenLabel": "{{name}} の画面",
     "screenShare": {
       "applicationWindow_one": "アプリケーションウィンドウ ({{count}})",
       "applicationWindow_other": "アプリケーションウィンドウ ({{count}})",
-      "browserPickerHint": "ライブ配信をクリックすると、ブラウザが共有する画面またはウィンドウを尋ねます。",
-      "devBuildHint": "開発ビルド：macOS のシステム設定で {{appName}}（多くの場合 Electron）に画面収録を許可してください。",
+      "browserPickerHint": "ライブ配信をクリックすると、ブラウザが共有する画面またはウィンドウを尋ねます",
+      "devBuildHint": "開発ビルド：macOS のシステム設定で {{appName}}（多くの場合 Electron）に画面収録を許可してください",
       "entireScreen_one": "画面全体 ({{count}})",
       "entireScreen_other": "画面全体 ({{count}})",
       "goLive": "ライブ配信",
-      "noScreens": "利用可能な画面がありません。",
-      "noWindows": "利用可能なウィンドウがありません。",
+      "noScreens": "利用可能な画面がありません",
+      "noWindows": "利用可能なウィンドウがありません",
       "openSystemSettings": "システム設定を開く",
-      "permissionDevHint": "開発環境では通常 Electron として表示されます。",
-      "permissionHint": "システム設定で {{appName}} の画面収録を有効にしてください。",
+      "permissionDevHint": "開発環境では通常 Electron として表示されます",
+      "permissionHint": "システム設定で {{appName}} の画面収録を有効にしてください",
       "quality": {
         "1080p30": "1080p 30fps",
         "1080p60": "1080p 60fps",
@@ -647,17 +749,27 @@
     },
     "sharingScreen": "{{name}} が画面を共有しています",
     "spaceModerated": {
-      "deafenedBody": "このチャンネルには特別な権限があります。聞くには、スペースモデレーターや管理者などがスピーカーミュートを解除する必要があります",
+      "deafenedBody": "このチャンネルには特別な権限があります。聞くには、スペースモデレーターや管理者などがスピーカーミュートを解除する必要があります。",
       "deafenedTitle": "スペーススピーカーミュート",
       "dismiss": "了解！",
       "dismissMobile": "わかりました",
-      "mutedBody": "このチャンネルには特別な権限があります。話すには、スペースモデレーターや管理者などがミュートを解除する必要があります",
+      "mutedBody": "このチャンネルには特別な権限があります。話すには、スペースモデレーターや管理者などがミュートを解除する必要があります。",
       "mutedTitle": "スペースミュート"
     },
-    "startingScreenShare": "画面共有を開始しています...",
+    "startingScreenShare": "画面共有を開始しています…",
     "stopWatching": "視聴を停止",
     "title": "ボイス",
-    "watchStream": "ストリームを視聴"
+    "watchStream": "ストリームを視聴",
+    "stage": {
+      "enlarge": "拡大",
+      "backToGrid": "グリッドに戻る",
+      "fullScreen": "全画面表示",
+      "exitFullScreen": "全画面表示を終了",
+      "hideOthers": "他の参加者を隠す",
+      "showOthers": "他の参加者を表示",
+      "returnToCall": "通話に戻る",
+      "hidePlayer": "プレーヤーを隠す"
+    }
   },
   "you": "あなた"
 }

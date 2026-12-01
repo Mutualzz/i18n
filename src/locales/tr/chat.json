@@ -1,4 +1,12 @@
 {
+  "announce": {
+    "bookmarkRemoved": "Yer imi kaldırıldı",
+    "bookmarked": "Mesaj yer imlerine eklendi",
+    "deleted": "Mesaj silindi",
+    "pinned": "Mesaj sabitlendi",
+    "replyingTo": "Yanıtlanan: {{name}}",
+    "unpinned": "Mesajın sabitlemesi kaldırıldı"
+  },
   "a11y": {
     "embedImage": "Gömülü görsel",
     "embedTitle": "Gömülü başlık",
@@ -9,6 +17,8 @@
   },
   "actions": {
     "addReaction": "Tepki ekle",
+    "bookmark": "Yer imlerine ekle",
+    "copyMessageLink": "Mesaj Bağlantısını Kopyala",
     "copyText": "Metni Kopyala",
     "delete": "Sil",
     "deleteMessage": "Mesajı Sil",
@@ -16,11 +26,20 @@
     "editMessage": "Mesajı Düzenle",
     "pinMessage": "Mesajı sabitle",
     "reactWith": "{{emoji}} ile tepki ver",
+    "remindMe": "Bana hatırlat",
+    "removeBookmark": "Yer imini kaldır",
+    "removeReminder": "Hatırlatıcıyı kaldır",
     "reply": "Yanıtla",
     "reportMessage": "Mesajı Bildir",
     "unpinMessage": "Sabitlemeyi kaldır"
   },
   "blocked": "Engellendi",
+  "blockedMessages": {
+    "count_one": "{{count}} engellenmiş mesaj",
+    "count_other": "{{count}} engellenmiş mesaj",
+    "hide": "Gizle",
+    "show": "Göster"
+  },
   "call": {
     "accept": "Kabul etmek",
     "active": "Arama etkin",
@@ -34,11 +53,15 @@
     "join": "Çağrıya Katılın",
     "missed": "Cevapsız çağrı",
     "missedFrom": "{{name}} adlı kişiden gelen bir çağrıyı kaçırdınız",
-    "soloTimeout": "Bu kanalda o kadar uzun süre kalamazsınız; bant genişliği ağaçlarda büyümez.",
+    "soloTimeout": "Bu kanalda o kadar uzun süre kalamazsınız; bant genişliği ağaçlarda büyümez",
     "start": "Aramayı Başlat",
     "startHint": "Aramayı başlat — Zil çalmadan katılmak için Shift+tıklama"
   },
   "cannotMessagePerson": "Bu kişiye mesaj gönderemezsin",
+  "codeBlock": {
+    "copied": "Kopyalandı!",
+    "copy": "Kodu kopyala"
+  },
   "composer": {
     "addAttachment": "Ek ekle",
     "attachFiles": "Dosya ekle",
@@ -57,20 +80,30 @@
     "openExpressionPicker": "İfade seçiciyi aç",
     "openGifPicker": "GIF seçiciyi aç",
     "openStickerPicker": "Çıkartma seçiciyi aç",
+    "openTimestampPicker": "Zaman Damgası Seçiciyi Aç",
     "placeholder": {
       "blocked": "Bu kişiyi engellediğin için mesaj gönderemezsin",
       "channel": "#{{channel}} kanalına mesaj yaz",
-      "channelFallback": "#bu kanala mesaj yaz",
+      "channelFallback": "Bu kanala mesaj yaz",
       "dm": "{{name}} adlı kişiye mesaj yaz",
       "dmFallback": "Bu konuşmaya mesaj yaz",
       "edit": "Mesajı düzenle",
       "groupFallback": "Gruba mesaj yaz",
-      "noPermission": "Bu kanalda mesaj gönderme iznin yok."
+      "noPermission": "Bu kanalda mesaj gönderme iznin yok"
     },
     "remove": "Kaldır",
     "removeAttachment": "Eki kaldır",
     "removeSticker": "Çıkartmayı kaldır",
-    "stickerPicker": "Çıkartma seçici"
+    "stickerPicker": "Çıkartma seçici",
+    "timestamp": {
+      "countdown": "Geri Sayım",
+      "date": "Tarih",
+      "dateTime": "Tarih ve Saat",
+      "insert": "Ekle",
+      "showsAs": "Görünüm",
+      "time": "Saat"
+    },
+    "timestampPicker": "Zaman Damgası Seçici"
   },
   "contextMenu": {
     "acceptFriendRequest": "Arkadaşlık İsteğini Kabul Et",
@@ -80,6 +113,8 @@
     "cancelFriendRequest": "Arkadaşlık İsteğini İptal Et",
     "channelSettings": "Kanal ayarları",
     "closeDm": "DM'yi Kapat",
+    "copyLink": "Bağlantıyı Kopyala",
+    "copyProfileLink": "Profil Bağlantısını Kopyala",
     "createCategory": "Kategori Oluştur",
     "createChannel": "Kanal Oluştur",
     "createRole": "Rol oluştur",
@@ -92,6 +127,8 @@
     "editChannel": "Kanalı Düzenle",
     "editGroup": "Grubu Düzenle",
     "editProfile": "Profili Düzenle",
+    "inviteSendFailed": "Davet gönderilemedi",
+    "inviteSent": "Davet gönderildi: {{displayName}}",
     "inviteToChannel": "Kanala Davet Et",
     "inviteToSpace": "Alana Davet Et",
     "kickMember": "{{username}} adlı kişiyi at",
@@ -113,6 +150,7 @@
     "muteUntilTurnBackOn": "Ben onu tekrar açana kadar",
     "noRolesAssigned": "Atanmış rol yok",
     "noRolesToAssign": "Atanacak rol yok",
+    "noSpacesToInvite": "Davet edilebilecek alan yok",
     "notificationAll": "Tüm mesajlar",
     "notificationFrequency": "Sıklık",
     "notificationGeneral": "Genel",
@@ -143,8 +181,8 @@
   },
   "deletedUser": "Silinmiş Kullanıcı",
   "dm": {
-    "addFriendsHint_one": "{{count}} arkadaş daha ekleyebilirsin.",
-    "addFriendsHint_other": "{{count}} arkadaş daha ekleyebilirsin.",
+    "addFriendsHint_one": "{{count}} arkadaş daha ekleyebilirsin",
+    "addFriendsHint_other": "{{count}} arkadaş daha ekleyebilirsin",
     "createFailed": "DM oluşturulamadı",
     "createGroupA11y": "Grup DM oluştur",
     "createGroupMessage": "Grup Mesajı Oluştur",
@@ -158,7 +196,7 @@
     "selected": "Seçildi",
     "title": "Direkt Mesajlar"
   },
-  "downloading": "İndiriliyor...",
+  "downloading": "İndiriliyor…",
   "edit": {
     "banner": "Mesaj düzenleniyor",
     "cancelA11y": "Düzenlemeyi iptal et",
@@ -167,7 +205,7 @@
   "empty": {
     "channel": {
       "noHistory": "Mesaj geçmişini okuma iznin yok",
-      "start": "Bu, #{{channel}} kanalının başlangıcı.",
+      "start": "Bu, #{{channel}} kanalının başlangıcı",
       "welcome": "#{{channel}} kanalına hoş geldin!"
     },
     "dm": {
@@ -176,7 +214,7 @@
     }
   },
   "expressionPreview": {
-    "defaultEmoji": "Bu varsayılan bir emoji. Mutualzz'da her yerde kullanabilirsin",
+    "defaultEmoji": "Bu varsayılan bir emoji. Mutualzz'da her yerde kullanabilirsin.",
     "emojiFromSpace": "Bu emoji bir alana ait",
     "emojiFromSpaceBelong": "Bu emoji, üye olduğun alanlardan birine ait",
     "emojiFromUser": "Bu emoji bir kullanıcıya ait",
@@ -236,12 +274,12 @@
       "loadingPost": "Gönderi yükleniyor…"
     },
     "empty": {
-      "comments": "Henüz yorum yok.",
-      "posts": "Henüz gönderi yok.",
-      "postUnavailable": "Bu gönderi yok veya artık kullanılabilir değil.",
-      "saved": "Henüz kaydedilmiş gönderi yok.",
-      "scheduled": "Zamanlanmış gönderin yok.",
-      "shareTargets": "Henüz paylaşacak konuşman veya arkadaşın yok."
+      "comments": "Henüz yorum yok",
+      "posts": "Henüz gönderi yok",
+      "postUnavailable": "Bu gönderi yok veya artık kullanılabilir değil",
+      "saved": "Henüz kaydedilmiş gönderi yok",
+      "scheduled": "Zamanlanmış gönderin yok",
+      "shareTargets": "Henüz paylaşacak konuşman veya arkadaşın yok"
     },
     "header": {
       "createPost": "Gönderi oluştur",
@@ -288,7 +326,7 @@
     "title": "Akış"
   },
   "friends": {
-    "addDescription": "Arkadaşlarını Mutualzz kullanıcı adlarıyla ekleyebilirsin.",
+    "addDescription": "Arkadaşlarını Mutualzz kullanıcı adlarıyla ekleyebilirsin",
     "addTitle": "Arkadaş Ekle",
     "allCount_one": "Tümü - {{count}}",
     "allCount_other": "Tümü - {{count}}",
@@ -297,11 +335,11 @@
     "blockedBeforeRequest": "Bu kullanıcıyı engelledin. İstek göndermeden önce engeli kaldır.",
     "copied": "Kopyalandı",
     "copy": "Kopyala",
-    "creatingLink": "Arkadaşlık bağlantın oluşturuluyor...",
+    "creatingLink": "Arkadaşlık bağlantın oluşturuluyor…",
     "emptyAll": "Hiç arkadaşın yok. Arkadaşlık isteği göndermek için \"Arkadaş Ekle\" düğmesine tıkla.",
     "emptyOnline": "Arkadaşlarından hiçbiri çevrimiçi değil. Arkadaşlık isteği göndermek için \"Arkadaş Ekle\" düğmesine tıkla.",
     "emptyPending": "Bekleyen arkadaşlık isteği yok. Arkadaşlık isteği göndermek için \"Arkadaş Ekle\" düğmesine tıkla.",
-    "emptyYet": "Henüz arkadaş yok.",
+    "emptyYet": "Henüz arkadaş yok",
     "friendLinkDescription": "İnsanların sana arkadaşlık isteği göndermesi için bu bağlantıyı paylaş. Sohbette bir Arkadaş Ekle düğmesi görecekler.",
     "friendLinkTitle": "Arkadaşlık Bağlantın",
     "friendsSectionCount": "Arkadaşlar — {{value}}",
@@ -333,7 +371,7 @@
     "delete": "Grubu Sil",
     "deleteFailed": "Grup silinemedi",
     "edit": "Grubu Düzenle",
-    "groupFullCount": "Bu grup dolu ({{current}}/{{max}}).",
+    "groupFullCount": "Bu grup dolu ({{current}}/{{max}})",
     "leave": "Gruptan Ayrıl",
     "leaveFailed": "Gruptan ayrılınamadı",
     "manage": {
@@ -354,7 +392,7 @@
     "maxRecipients": "Grup DM'ler 9 alıcıyı aşamaz (sen dahil 10)",
     "membersCount": "Üyeler - {{value}}",
     "namePlaceholder": "örn. Oyun Gecesi",
-    "noFriendsToAdd": "Eklenecek arkadaş yok.",
+    "noFriendsToAdd": "Eklenecek arkadaş yok",
     "removeMemberFailed": "Üye kaldırılamadı",
     "saveFailed": "Grup kaydedilemedi",
     "spotsRemaining_one": "{{count}} yer kaldı",
@@ -378,22 +416,37 @@
   },
   "home": "Ana Sayfa",
   "loading": "Yükleniyor…",
-  "loadingChannel": "Kanal yükleniyor...",
-  "loadingMembersEllipsis": "Üyeler yükleniyor...",
+  "loadingChannel": "Kanal yükleniyor…",
+  "loadingMembersEllipsis": "Üyeler yükleniyor…",
   "mentions": {
+    "channelNoAccess": "Erişim Yok",
+    "channels": "Kanallar",
+    "channelsMatching": "\"{{query}}\" ile eşleşen kanallar",
     "members": "Üyeler",
     "membersMatching": "\"{{query}}\" ile eşleşen üyeler",
     "notifyEveryone": "Bu kanalı görme izni olan herkesi bilgilendir",
     "notifyHere": "Bu kanalı görme izni olan çevrimiçi herkesi bilgilendir",
     "notifyRole": "Bu kanalı görme izni olan bu role sahip kullanıcıları bilgilendir",
-    "role": "Rol"
+    "post": "Gönderi",
+    "postBy": "{{name}} Gönderisi",
+    "role": "Rol",
+    "unknownRole": "Bilinmeyen Rol"
   },
   "message": {
+    "deleteFailed": "Mesaj silinemedi: {{error}}",
     "edited": "(düzenlendi)",
+    "jumpFailed": "Bu mesaj bulunamadı",
+    "reactedBy": "{{emoji}} tepkisi verenler: {{names}}",
+    "reactedByMore_one": "{{emoji}} tepkisi verenler: {{names}} ve {{count}} kişi daha",
+    "reactedByMore_other": "{{emoji}} tepkisi verenler: {{names}} ve {{count}} kişi daha",
+    "reactionFailed": "Tepki güncellenemedi: {{error}}",
     "scrollToLatestA11y": "En son mesajlara kaydır"
   },
+  "messageList": {
+    "label": "{{name}} içindeki mesajlar"
+  },
   "messageTooLong": "Mesaj 2000 karakteri aşamaz",
-  "noMembersToShow": "Gösterilecek üye yok.",
+  "noMembersToShow": "Gösterilecek üye yok",
   "offline": "Çevrimdışı",
   "online": "Çevrimiçi",
   "owner": "Sahip",
@@ -438,9 +491,9 @@
     "yourStickers": "Çıkartmaların"
   },
   "pins": {
-    "count_one": "Bu kanalda {{count}} sabitlenmiş mesaj.",
-    "count_other": "Bu kanalda {{count}} sabitlenmiş mesaj.",
-    "empty": "Bu kanalda sabitlenmiş mesaj yok.",
+    "count_one": "Bu kanalda {{count}} sabitlenmiş mesaj",
+    "count_other": "Bu kanalda {{count}} sabitlenmiş mesaj",
+    "empty": "Bu kanalda sabitlenmiş mesaj yok",
     "index": "{{current}} / {{total}}",
     "jump": "Git",
     "next": "Sonraki sabitlenmiş mesaj",
@@ -448,12 +501,58 @@
     "previous": "Önceki sabitlenmiş mesaj"
   },
   "privateSpace": "Özel Alan",
+  "reminders": {
+    "custom": "Özel…",
+    "customInvalid": "Şu andan en az bir dakika sonrası ve bir yıl içinde bir zaman seç",
+    "customTitle": "Şu zaman hatırlat…",
+    "presets": {
+      "1h": "1 saat sonra",
+      "1w": "1 hafta sonra",
+      "20m": "20 dakika sonra",
+      "3h": "3 saat sonra",
+      "tomorrow": "Yarın"
+    },
+    "set": "Hatırlatıcı kur"
+  },
   "reply": {
     "banner": "{{name}} adlı kişiye yanıtlanıyor",
+    "blockedMessage": "Engellenmiş mesaj",
     "replyPreviewMissing": "Yanıtlanan mesaj bulunamadı"
   },
   "report": {
     "thisMessage": "bu mesaj"
+  },
+  "scheduledMessages": {
+    "attachmentCount_other": "{{count}} ek",
+    "attachmentCount_one": "{{count}} ek",
+    "cancel": "İptal",
+    "cancelScheduling": "Zamanlamayı durdur",
+    "channelNotice_other": "Bu kanalda {{count}} zamanlanmış mesajın var",
+    "channelNotice_one": "Bu kanalda {{count}} zamanlanmış mesajın var",
+    "dayAt": "{{day}}, {{time}}",
+    "editText": "Metni düzenle",
+    "editTitle": "Zamanlanmış mesajı düzenle",
+    "empty": "Henüz zamanlanmış bir şey yok",
+    "failed": "Gönderilemedi: {{reason}}",
+    "menuTitle": "Mesajı zamanla",
+    "messages": "Mesajlar",
+    "pickDateTime": "Tarih ve saat seç",
+    "pickTitle": "Mesajı zamanla",
+    "plusMenu": "Diğer seçenekler",
+    "posts": "Gönderiler",
+    "reschedule": "Yeniden zamanla",
+    "rescheduleTitle": "Mesajı yeniden zamanla",
+    "retry": "Şimdi yeniden dene",
+    "save": "Kaydet",
+    "schedule": "Zamanla",
+    "scheduledToast": "Mesaj şu zamana planlandı: {{time}}",
+    "schedulingBanner": "Mesaj şu zamana planlanıyor: {{time}}",
+    "sendNow": "Şimdi gönder",
+    "sending": "Gönderiliyor…",
+    "sendsAt": "Gönderim: {{time}}",
+    "setTime": "Saati ayarla",
+    "tomorrowAt": "Yarın {{time}}",
+    "uploadFile": "Dosya yükle"
   },
   "search": {
     "activeAfter": "{{date}} sonra",
@@ -463,7 +562,7 @@
     "activeInChannel": "#{{channel}} içinde",
     "activeMentionsUser": "@{{user}} bahsediyor",
     "close": "Aramayı kapat",
-    "empty": "Mesaj bulunamadı.",
+    "empty": "Mesaj bulunamadı",
     "filterAfter": "Sonra (YYYY-MM-DD)",
     "filterBefore": "Önce (YYYY-MM-DD)",
     "filterDates": "Tarih",
@@ -484,8 +583,8 @@
       "sticker": "Çıkartma",
       "video": "Video"
     },
-    "hint": "Bu alanda aramak için en az 2 karakter yazın.",
-    "hintConversation": "Bu sohbette aramak için en az 2 karakter yazın.",
+    "hint": "Bu alanda aramak için en az 2 karakter yazın",
+    "hintConversation": "Bu sohbette aramak için en az 2 karakter yazın",
     "hintConversationFilters": "Anahtar kelimeler yazın veya from:me has:link gibi filtreler kullanın",
     "hintFilters": "Anahtar kelimeler yazın veya from:me has:link gibi filtreler kullanın",
     "noText": "Ek veya gömülü içerik",
@@ -513,16 +612,16 @@
   "system": {
     "dismissMessage": "Mesajı kapat",
     "ephemeralOnlyYou": "Bunu yalnızca sen görebilirsin •",
-    "pinnedMessage": "{{name}} bu kanala bir mesaj sabitledi."
+    "pinnedMessage": "{{name}} bu kanala bir mesaj sabitledi"
   },
   "toast": {
     "onlyMentioned": "Bu mesajda yalnızca senden bahsedildi",
     "openChannel": "Kanalı aç"
   },
   "typing": {
-    "many": "{{name1}}, {{name2}} ve diğerleri yazıyor...",
-    "one": "{{name}} yazıyor...",
-    "two": "{{name1}} ve {{name2}} yazıyor..."
+    "many": "{{name1}}, {{name2}} ve diğerleri yazıyor…",
+    "one": "{{name}} yazıyor…",
+    "two": "{{name1}} ve {{name2}} yazıyor…"
   },
   "unknown": "Bilinmiyor",
   "unknownError": "Bilinmeyen hata",
@@ -532,7 +631,7 @@
     "channelOccupied": "Kanal {{time}} için meşgul",
     "connection": {
       "connected": "Sese bağlandı",
-      "connecting": "Sese bağlanılıyor...",
+      "connecting": "Sese bağlanılıyor…",
       "disconnect": "Bağlantıyı Kes",
       "disconnectA11y": "Sesten bağlantıyı kes",
       "failed": "Bağlantı Başarısız",
@@ -582,6 +681,8 @@
     },
     "elapsedInChannel": "{{time}} için sesli olarak",
     "errors": {
+      "cameraFailed": "Kamera başlatılamadı",
+      "channelFull": "Bu ses kanalı dolu",
       "closed": "Ses bağlantısı kapatıldı",
       "credentialsMissing": "Ses sunucusu kimlik bilgileri sağlanmadı",
       "differentDevice": "Farklı bir cihazdan bağlanıldı",
@@ -592,6 +693,7 @@
       "movedChannel": "Başka bir ses kanalına taşındı",
       "notConfigured": "Ses sunucusu yapılandırılmamış",
       "timedOut": "Ses bağlantısı zaman aşımına uğradı",
+      "tooManyVideos": "Bu kanalda çok fazla kamera veya ekran paylaşımı var",
       "unableToJoin": "Ses kanalına katılınamıyor",
       "watchStreamFailed": "Ekran paylaşımına katılamadım"
     },
@@ -607,7 +709,7 @@
       "spaceMuteToggle": "Alan Susturma",
       "title": "Ses moderasyonu"
     },
-    "noOneConnectedYet": "Henüz kimse bağlı değil.",
+    "noOneConnectedYet": "Henüz kimse bağlı değil",
     "noOneInVoice": "Şu anda seste kimse yok",
     "openChat": "Sohbeti Aç",
     "participant": {
@@ -616,22 +718,22 @@
       "speaking": "Konuşuyor",
       "you": "(Sen)"
     },
-    "peopleInVoice_one": "{{count}} kişi seste.",
-    "peopleInVoice_other": "{{count}} kişi seste.",
+    "peopleInVoice_one": "{{count}} kişi seste",
+    "peopleInVoice_other": "{{count}} kişi seste",
     "screenLabel": "{{name}} adlı kişinin Ekranı",
     "screenShare": {
       "applicationWindow_one": "Uygulama Penceresi ({{count}})",
       "applicationWindow_other": "Uygulama Penceresi ({{count}})",
-      "browserPickerHint": "Go Live'a tıkladığında tarayıcın hangi ekranı veya pencereyi paylaşacağını soracak.",
-      "devBuildHint": "Geliştirme derlemesi: macOS Sistem Ayarlarında {{appName}} (genellikle Electron) için Ekran Kaydı izni ver.",
+      "browserPickerHint": "Go Live'a tıkladığında tarayıcın hangi ekranı veya pencereyi paylaşacağını soracak",
+      "devBuildHint": "Geliştirme derlemesi: macOS Sistem Ayarlarında {{appName}} (genellikle Electron) için Ekran Kaydı izni ver",
       "entireScreen_one": "Tüm Ekran ({{count}})",
       "entireScreen_other": "Tüm Ekran ({{count}})",
       "goLive": "Canlı Yayına Geçin",
-      "noScreens": "Kullanılabilir ekran yok.",
-      "noWindows": "Kullanılabilir pencere yok.",
+      "noScreens": "Kullanılabilir ekran yok",
+      "noWindows": "Kullanılabilir pencere yok",
       "openSystemSettings": "Sistem Ayarlarını Aç",
-      "permissionDevHint": "Geliştirmede bu genellikle Electron olarak listelenir.",
-      "permissionHint": "Sistem Ayarlarında {{appName}} için Ekran Kaydı'nı etkinleştir.",
+      "permissionDevHint": "Geliştirmede bu genellikle Electron olarak listelenir",
+      "permissionHint": "Sistem Ayarlarında {{appName}} için Ekran Kaydı'nı etkinleştir",
       "quality": {
         "1080p30": "1080p 30fps",
         "1080p60": "1080p 60fps",
@@ -647,17 +749,27 @@
     },
     "sharingScreen": "{{name}} ekranını paylaşıyor",
     "spaceModerated": {
-      "deafenedBody": "Bu kanalın özel izinleri var. Burada dinlemek için bir alan moderatörü veya yöneticisinin sağırlaştırmanı kaldırması gerekir",
+      "deafenedBody": "Bu kanalın özel izinleri var. Burada dinlemek için bir alan moderatörü veya yöneticisinin sağırlaştırmanı kaldırması gerekir.",
       "deafenedTitle": "Alan Sağırlaştırıldı",
       "dismiss": "Tamam!",
       "dismissMobile": "Anladım",
-      "mutedBody": "Bu kanalın özel izinleri var. Burada konuşmak için bir alan moderatörü veya yöneticisinin susturmanı kaldırması gerekir",
+      "mutedBody": "Bu kanalın özel izinleri var. Burada konuşmak için bir alan moderatörü veya yöneticisinin susturmanı kaldırması gerekir.",
       "mutedTitle": "Alan Susturuldu"
     },
-    "startingScreenShare": "Ekran paylaşımın başlatılıyor...",
+    "startingScreenShare": "Ekran paylaşımın başlatılıyor…",
     "stopWatching": "İzlemeyi Durdur",
     "title": "Ses",
-    "watchStream": "Yayını İzle"
+    "watchStream": "Yayını İzle",
+    "stage": {
+      "enlarge": "Büyüt",
+      "backToGrid": "Izgaraya dön",
+      "fullScreen": "Tam ekran",
+      "exitFullScreen": "Tam ekrandan çık",
+      "hideOthers": "Diğerlerini gizle",
+      "showOthers": "Diğerlerini göster",
+      "returnToCall": "Aramaya dön",
+      "hidePlayer": "Oynatıcıyı gizle"
+    }
   },
   "you": "Sen"
 }

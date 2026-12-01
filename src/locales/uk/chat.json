@@ -1,4 +1,12 @@
 {
+  "announce": {
+    "bookmarkRemoved": "Закладку видалено",
+    "bookmarked": "Повідомлення додано до закладок",
+    "deleted": "Повідомлення видалено",
+    "pinned": "Повідомлення закріплено",
+    "replyingTo": "Відповідь для {{name}}",
+    "unpinned": "Повідомлення відкріплено"
+  },
   "a11y": {
     "embedImage": "Вбудоване зображення",
     "embedTitle": "Вбудований заголовок",
@@ -9,6 +17,8 @@
   },
   "actions": {
     "addReaction": "Додати реакцію",
+    "bookmark": "До закладок",
+    "copyMessageLink": "Копіювати посилання на повідомлення",
     "copyText": "Копіювати текст",
     "delete": "Видалити",
     "deleteMessage": "Видалити повідомлення",
@@ -16,11 +26,22 @@
     "editMessage": "Редагувати повідомлення",
     "pinMessage": "Закріпити повідомлення",
     "reactWith": "Відреагувати {{emoji}}",
+    "remindMe": "Нагадати",
+    "removeBookmark": "Видалити із закладок",
+    "removeReminder": "Видалити нагадування",
     "reply": "Відповісти",
     "reportMessage": "Поскаржитися на повідомлення",
     "unpinMessage": "Відкріпити повідомлення"
   },
   "blocked": "Заблоковано",
+  "blockedMessages": {
+    "count_one": "{{count}} заблоковане повідомлення",
+    "count_few": "{{count}} заблоковані повідомлення",
+    "count_many": "{{count}} заблокованих повідомлень",
+    "count_other": "{{count}} заблокованого повідомлення",
+    "hide": "Сховати",
+    "show": "Показати"
+  },
   "call": {
     "accept": "Прийняти",
     "active": "Дзвінок активний",
@@ -34,11 +55,15 @@
     "join": "Приєднатися до дзвінка",
     "missed": "Пропущений дзвінок",
     "missedFrom": "Ви пропустили дзвінок від {{name}}",
-    "soloTimeout": "Ви не можете так довго залишатися на цьому каналі — пропускна здатність не росте на деревах.",
+    "soloTimeout": "Ви не можете так довго залишатися на цьому каналі — пропускна здатність не росте на деревах",
     "start": "Почати дзвінок",
     "startHint": "Почати дзвінок — Shift+клік, щоб приєднатися без дзвінка"
   },
   "cannotMessagePerson": "Ви не можете написати цій людині",
+  "codeBlock": {
+    "copied": "Скопійовано!",
+    "copy": "Копіювати код"
+  },
   "composer": {
     "addAttachment": "Додати вкладення",
     "attachFiles": "Прикріпити файли",
@@ -57,20 +82,30 @@
     "openExpressionPicker": "Відкрити вибір виразів",
     "openGifPicker": "Відкрити вибір GIF",
     "openStickerPicker": "Відкрити вибір стікерів",
+    "openTimestampPicker": "Відкрити вибір мітки часу",
     "placeholder": {
       "blocked": "Ви не можете написати цій людині, бо заблокували її",
       "channel": "Написати в #{{channel}}",
-      "channelFallback": "Написати в #цьому каналі",
+      "channelFallback": "Написати в цьому каналі",
       "dm": "Написати {{name}}",
       "dmFallback": "Написати в цій розмові",
       "edit": "Редагувати повідомлення",
       "groupFallback": "Написати групі",
-      "noPermission": "Вам не дозволено надсилати повідомлення в цьому каналі."
+      "noPermission": "Вам не дозволено надсилати повідомлення в цьому каналі"
     },
     "remove": "Видалити",
     "removeAttachment": "Видалити вкладення",
     "removeSticker": "Видалити стікер",
-    "stickerPicker": "Вибір стікерів"
+    "stickerPicker": "Вибір стікерів",
+    "timestamp": {
+      "countdown": "Зворотний відлік",
+      "date": "Дата",
+      "dateTime": "Дата й час",
+      "insert": "Вставити",
+      "showsAs": "Відображається як",
+      "time": "Час"
+    },
+    "timestampPicker": "Вибір мітки часу"
   },
   "contextMenu": {
     "acceptFriendRequest": "Прийняти запит у друзі",
@@ -80,6 +115,8 @@
     "cancelFriendRequest": "Скасувати запит у друзі",
     "channelSettings": "Налаштування каналу",
     "closeDm": "Закрити ОП",
+    "copyLink": "Копіювати посилання",
+    "copyProfileLink": "Копіювати посилання на профіль",
     "createCategory": "Створити категорію",
     "createChannel": "Створити канал",
     "createRole": "Створити роль",
@@ -92,6 +129,8 @@
     "editChannel": "Редагувати канал",
     "editGroup": "Редагувати групу",
     "editProfile": "Редагувати профіль",
+    "inviteSendFailed": "Не вдалося надіслати запрошення",
+    "inviteSent": "Запрошення надіслано {{displayName}}",
     "inviteToChannel": "Запросити до каналу",
     "inviteToSpace": "Запросити до простору",
     "kickMember": "Вигнати {{username}}",
@@ -113,6 +152,7 @@
     "muteUntilTurnBackOn": "Доки я не увімкну знову",
     "noRolesAssigned": "Ролей не призначено",
     "noRolesToAssign": "Немає ролей для призначення",
+    "noSpacesToInvite": "Немає просторів для запрошення",
     "notificationAll": "Усі повідомлення",
     "notificationFrequency": "Частота",
     "notificationGeneral": "Загальні",
@@ -143,10 +183,10 @@
   },
   "deletedUser": "Видалений користувач",
   "dm": {
-    "addFriendsHint_one": "Ви можете додати ще {{count}} друга.",
-    "addFriendsHint_few": "Ви можете додати ще {{count}} друзів.",
-    "addFriendsHint_many": "Ви можете додати ще {{count}} друзів.",
-    "addFriendsHint_other": "Ви можете додати ще {{count}} друзів.",
+    "addFriendsHint_one": "Ви можете додати ще {{count}} друга",
+    "addFriendsHint_few": "Ви можете додати ще {{count}} друзів",
+    "addFriendsHint_many": "Ви можете додати ще {{count}} друзів",
+    "addFriendsHint_other": "Ви можете додати ще {{count}} друзів",
     "createFailed": "Не вдалося створити ОП",
     "createGroupA11y": "Створити групову ОП",
     "createGroupMessage": "Створити групове повідомлення",
@@ -160,7 +200,7 @@
     "selected": "Вибрано",
     "title": "Особисті повідомлення"
   },
-  "downloading": "Завантаження...",
+  "downloading": "Завантаження…",
   "edit": {
     "banner": "Редагування повідомлення",
     "cancelA11y": "Скасувати редагування",
@@ -169,7 +209,7 @@
   "empty": {
     "channel": {
       "noHistory": "У вас немає дозволу читати історію повідомлень",
-      "start": "Це початок каналу #{{channel}}.",
+      "start": "Це початок каналу #{{channel}}",
       "welcome": "Ласкаво просимо до #{{channel}}!"
     },
     "dm": {
@@ -178,7 +218,7 @@
     }
   },
   "expressionPreview": {
-    "defaultEmoji": "Це стандартний емодзі. Ви можете використовувати його будь-де на Mutualzz",
+    "defaultEmoji": "Це стандартний емодзі. Ви можете використовувати його будь-де на Mutualzz.",
     "emojiFromSpace": "Цей емодзі з простору",
     "emojiFromSpaceBelong": "Цей емодзі з одного з просторів, до яких ви належите",
     "emojiFromUser": "Цей емодзі від користувача",
@@ -242,12 +282,12 @@
       "loadingPost": "Завантаження допису…"
     },
     "empty": {
-      "comments": "Коментарів ще немає.",
-      "posts": "Дописів ще немає.",
-      "postUnavailable": "Цей допис не існує або більше недоступний.",
-      "saved": "Збережених дописів ще немає.",
-      "scheduled": "У вас немає запланованих дописів.",
-      "shareTargets": "У вас ще немає розмов або друзів, з ким можна поділитися."
+      "comments": "Коментарів ще немає",
+      "posts": "Дописів ще немає",
+      "postUnavailable": "Цей допис не існує або більше недоступний",
+      "saved": "Збережених дописів ще немає",
+      "scheduled": "У вас немає запланованих дописів",
+      "shareTargets": "У вас ще немає розмов або друзів, з ким можна поділитися"
     },
     "header": {
       "createPost": "Створити допис",
@@ -294,7 +334,7 @@
     "title": "Стрічка"
   },
   "friends": {
-    "addDescription": "Ви можете додавати друзів за їхнім іменем користувача Mutualzz.",
+    "addDescription": "Ви можете додавати друзів за їхнім іменем користувача Mutualzz",
     "addTitle": "Додати в друзі",
     "allCount_one": "Усі - {{count}}",
     "allCount_few": "Усі - {{count}}",
@@ -305,11 +345,11 @@
     "blockedBeforeRequest": "Ви заблокували цього користувача. Розблокуйте його, перш ніж надсилати запит.",
     "copied": "Скопійовано",
     "copy": "Копіювати",
-    "creatingLink": "Створення вашого посилання для друзів...",
+    "creatingLink": "Створення вашого посилання для друзів…",
     "emptyAll": "У вас немає друзів. Натисніть кнопку «Додати в друзі», щоб надіслати запити.",
     "emptyOnline": "Жоден із ваших друзів не онлайн. Натисніть кнопку «Додати в друзі», щоб надіслати запити.",
     "emptyPending": "Немає запитів у друзі, що очікують. Натисніть кнопку «Додати в друзі», щоб надіслати запити.",
-    "emptyYet": "Друзів ще немає.",
+    "emptyYet": "Друзів ще немає",
     "friendLinkDescription": "Поділіться цим посиланням, щоб люди могли надіслати вам запит у друзі. Вони побачать кнопку «Додати в друзі» в чаті.",
     "friendLinkTitle": "Ваше посилання для друзів",
     "friendsSectionCount": "Друзі — {{value}}",
@@ -347,7 +387,7 @@
     "delete": "Видалити групу",
     "deleteFailed": "Не вдалося видалити групу",
     "edit": "Редагувати групу",
-    "groupFullCount": "Ця група заповнена ({{current}}/{{max}}).",
+    "groupFullCount": "Ця група заповнена ({{current}}/{{max}})",
     "leave": "Покинути групу",
     "leaveFailed": "Не вдалося покинути групу",
     "manage": {
@@ -368,7 +408,7 @@
     "maxRecipients": "Групові ОП не можуть перевищувати 9 отримувачів (10 разом із вами)",
     "membersCount": "Учасники - {{value}}",
     "namePlaceholder": "напр. Ігровий вечір",
-    "noFriendsToAdd": "Немає друзів для додавання.",
+    "noFriendsToAdd": "Немає друзів для додавання",
     "removeMemberFailed": "Не вдалося видалити учасника",
     "saveFailed": "Не вдалося зберегти групу",
     "spotsRemaining_one": "Залишилося {{count}} місце",
@@ -394,22 +434,39 @@
   },
   "home": "Головна",
   "loading": "Завантаження…",
-  "loadingChannel": "Завантаження каналу...",
-  "loadingMembersEllipsis": "Завантаження учасників...",
+  "loadingChannel": "Завантаження каналу…",
+  "loadingMembersEllipsis": "Завантаження учасників…",
   "mentions": {
+    "channelNoAccess": "Немає доступу",
+    "channels": "Канали",
+    "channelsMatching": "Канали за запитом «{{query}}»",
     "members": "Учасники",
     "membersMatching": "Учасники за запитом «{{query}}»",
     "notifyEveryone": "Сповістити всіх, хто має дозвіл переглядати цей канал",
     "notifyHere": "Сповістити всіх онлайн, хто має дозвіл переглядати цей канал",
     "notifyRole": "Сповістити користувачів із цією роллю, які мають дозвіл переглядати цей канал",
-    "role": "Роль"
+    "post": "Допис",
+    "postBy": "Допис {{name}}",
+    "role": "Роль",
+    "unknownRole": "Невідома роль"
   },
   "message": {
+    "deleteFailed": "Не вдалося видалити повідомлення: {{error}}",
     "edited": "(редаговано)",
+    "jumpFailed": "Не вдалося знайти це повідомлення",
+    "reactedBy": "Реакція {{emoji}}: {{names}}",
+    "reactedByMore_one": "Реакція {{emoji}}: {{names}} та ще {{count}} особа",
+    "reactedByMore_few": "Реакція {{emoji}}: {{names}} та ще {{count}} особи",
+    "reactedByMore_many": "Реакція {{emoji}}: {{names}} та ще {{count}} осіб",
+    "reactedByMore_other": "Реакція {{emoji}}: {{names}} та ще {{count}} особи",
+    "reactionFailed": "Не вдалося оновити реакцію: {{error}}",
     "scrollToLatestA11y": "Прокрутити до останніх повідомлень"
   },
+  "messageList": {
+    "label": "Повідомлення в {{name}}"
+  },
   "messageTooLong": "Повідомлення не може перевищувати 2000 символів",
-  "noMembersToShow": "Немає учасників для показу.",
+  "noMembersToShow": "Немає учасників для показу",
   "offline": "Офлайн",
   "online": "Онлайн",
   "owner": "Власник",
@@ -456,9 +513,9 @@
     "yourStickers": "Ваші стікери"
   },
   "pins": {
-    "count_one": "{{count}} закріплене повідомлення в цьому каналі.",
-    "count_other": "{{count}} закріплених повідомлень у цьому каналі.",
-    "empty": "На цьому каналі немає закріплених повідомлень.",
+    "count_one": "{{count}} закріплене повідомлення в цьому каналі",
+    "count_other": "{{count}} закріплених повідомлень у цьому каналі",
+    "empty": "На цьому каналі немає закріплених повідомлень",
     "index": "{{current}} з {{total}}",
     "jump": "Перейти",
     "next": "Наступне закріплене повідомлення",
@@ -466,12 +523,62 @@
     "previous": "Попереднє закріплене повідомлення"
   },
   "privateSpace": "Приватний простір",
+  "reminders": {
+    "custom": "Свій час…",
+    "customInvalid": "Виберіть час не раніше ніж за хвилину і не пізніше ніж за рік",
+    "customTitle": "Нагадати о…",
+    "presets": {
+      "1h": "Через 1 годину",
+      "1w": "Через 1 тиждень",
+      "20m": "Через 20 хвилин",
+      "3h": "Через 3 години",
+      "tomorrow": "Завтра"
+    },
+    "set": "Створити нагадування"
+  },
   "reply": {
     "banner": "Відповідь {{name}}",
+    "blockedMessage": "Заблоковане повідомлення",
     "replyPreviewMissing": "Не вдалося знайти повідомлення, на яке відповідають"
   },
   "report": {
     "thisMessage": "це повідомлення"
+  },
+  "scheduledMessages": {
+    "attachmentCount_other": "{{count}} вкладення",
+    "attachmentCount_many": "{{count}} вкладень",
+    "attachmentCount_few": "{{count}} вкладення",
+    "attachmentCount_one": "{{count}} вкладення",
+    "cancel": "Скасувати",
+    "cancelScheduling": "Скасувати планування",
+    "channelNotice_other": "У вас {{count}} запланованого повідомлення в цьому каналі",
+    "channelNotice_many": "У вас {{count}} запланованих повідомлень у цьому каналі",
+    "channelNotice_few": "У вас {{count}} заплановані повідомлення в цьому каналі",
+    "channelNotice_one": "У вас {{count}} заплановане повідомлення в цьому каналі",
+    "dayAt": "{{day}} о {{time}}",
+    "editText": "Змінити текст",
+    "editTitle": "Змінити заплановане повідомлення",
+    "empty": "Поки нічого не заплановано",
+    "failed": "Не вдалося надіслати: {{reason}}",
+    "menuTitle": "Запланувати повідомлення",
+    "messages": "Повідомлення",
+    "pickDateTime": "Виберіть дату й час",
+    "pickTitle": "Запланувати повідомлення",
+    "plusMenu": "Більше",
+    "posts": "Дописи",
+    "reschedule": "Перенести",
+    "rescheduleTitle": "Перенести повідомлення",
+    "retry": "Повторити зараз",
+    "save": "Зберегти",
+    "schedule": "Запланувати",
+    "scheduledToast": "Повідомлення заплановано на {{time}}",
+    "schedulingBanner": "Повідомлення буде надіслано {{time}}",
+    "sendNow": "Надіслати зараз",
+    "sending": "Надсилання…",
+    "sendsAt": "Надсилання {{time}}",
+    "setTime": "Задати час",
+    "tomorrowAt": "Завтра о {{time}}",
+    "uploadFile": "Завантажити файл"
   },
   "search": {
     "activeAfter": "Після {{date}}",
@@ -481,7 +588,7 @@
     "activeInChannel": "У #{{channel}}",
     "activeMentionsUser": "Згадує @{{user}}",
     "close": "Закрити пошук",
-    "empty": "Повідомлень не знайдено.",
+    "empty": "Повідомлень не знайдено",
     "filterAfter": "Після (РРРР-ММ-ДД)",
     "filterBefore": "До (РРРР-ММ-ДД)",
     "filterDates": "Дата",
@@ -502,8 +609,8 @@
       "sticker": "Стікер",
       "video": "Відео"
     },
-    "hint": "Введіть щонайменше 2 символи для пошуку в цьому просторі.",
-    "hintConversation": "Введіть щонайменше 2 символи для пошуку в цій розмові.",
+    "hint": "Введіть щонайменше 2 символи для пошуку в цьому просторі",
+    "hintConversation": "Введіть щонайменше 2 символи для пошуку в цій розмові",
     "hintConversationFilters": "Введіть ключові слова або використовуйте фільтри, наприклад from:me has:link",
     "hintFilters": "Введіть ключові слова або використовуйте фільтри, наприклад from:me has:link",
     "noText": "Вкладення або embed",
@@ -533,16 +640,16 @@
   "system": {
     "dismissMessage": "Закрити повідомлення",
     "ephemeralOnlyYou": "Це бачите лише ви •",
-    "pinnedMessage": "{{name}} закріпив(ла) повідомлення в цьому каналі."
+    "pinnedMessage": "{{name}} закріпив(ла) повідомлення в цьому каналі"
   },
   "toast": {
     "onlyMentioned": "Вас лише згадали в цьому повідомленні",
     "openChannel": "Відкрити канал"
   },
   "typing": {
-    "many": "{{name1}}, {{name2}} та інші друкують...",
-    "one": "{{name}} друкує...",
-    "two": "{{name1}} і {{name2}} друкують..."
+    "many": "{{name1}}, {{name2}} та інші друкують…",
+    "one": "{{name}} друкує…",
+    "two": "{{name1}} і {{name2}} друкують…"
   },
   "unknown": "Невідомо",
   "unknownError": "Невідома помилка",
@@ -552,7 +659,7 @@
     "channelOccupied": "Канал зайнятий {{time}}",
     "connection": {
       "connected": "Підключено до голосу",
-      "connecting": "Підключення до голосу...",
+      "connecting": "Підключення до голосу…",
       "disconnect": "Від’єднатися",
       "disconnectA11y": "Від’єднатися від голосу",
       "failed": "Помилка з’єднання",
@@ -602,6 +709,8 @@
     },
     "elapsedInChannel": "У голосовому каналі {{time}}",
     "errors": {
+      "cameraFailed": "Не вдалося запустити камеру",
+      "channelFull": "Цей голосовий канал заповнений",
       "closed": "Голосове з’єднання закрито",
       "credentialsMissing": "Облікові дані голосового сервера не надано",
       "differentDevice": "Підключено з іншого пристрою",
@@ -612,6 +721,7 @@
       "movedChannel": "Переміщено до іншого голосового каналу",
       "notConfigured": "Голосовий сервер не налаштовано",
       "timedOut": "Час очікування голосового з’єднання минув",
+      "tooManyVideos": "У цьому каналі забагато камер або демонстрацій екрана",
       "unableToJoin": "Неможливо приєднатися до голосового каналу",
       "watchStreamFailed": "Не вдалося приєднатися до демонстрації екрана"
     },
@@ -627,7 +737,7 @@
       "spaceMuteToggle": "Мікрофон у просторі",
       "title": "Модерація голосу"
     },
-    "noOneConnectedYet": "Ще ніхто не підключився.",
+    "noOneConnectedYet": "Ще ніхто не підключився",
     "noOneInVoice": "Зараз нікого немає в голосі",
     "openChat": "Відкрити чат",
     "participant": {
@@ -636,28 +746,28 @@
       "speaking": "Говорить",
       "you": "(Ви)"
     },
-    "peopleInVoice_one": "{{count}} особа в голосі.",
-    "peopleInVoice_few": "{{count}} осіб у голосі.",
-    "peopleInVoice_many": "{{count}} осіб у голосі.",
-    "peopleInVoice_other": "{{count}} осіб у голосі.",
+    "peopleInVoice_one": "{{count}} особа в голосі",
+    "peopleInVoice_few": "{{count}} осіб у голосі",
+    "peopleInVoice_many": "{{count}} осіб у голосі",
+    "peopleInVoice_other": "{{count}} осіб у голосі",
     "screenLabel": "Екран {{name}}",
     "screenShare": {
       "applicationWindow_one": "Вікно програми ({{count}})",
       "applicationWindow_few": "Вікно програми ({{count}})",
       "applicationWindow_many": "Вікно програми ({{count}})",
       "applicationWindow_other": "Вікно програми ({{count}})",
-      "browserPickerHint": "Браузер запитає, який екран або вікно демонструвати, коли ви натиснете Go Live.",
-      "devBuildHint": "Dev-збірка: надайте запис екрана для {{appName}} (часто Electron) у Системних налаштуваннях macOS.",
+      "browserPickerHint": "Браузер запитає, який екран або вікно демонструвати, коли ви натиснете Go Live",
+      "devBuildHint": "Dev-збірка: надайте запис екрана для {{appName}} (часто Electron) у Системних налаштуваннях macOS",
       "entireScreen_one": "Весь екран ({{count}})",
       "entireScreen_few": "Весь екран ({{count}})",
       "entireScreen_many": "Весь екран ({{count}})",
       "entireScreen_other": "Весь екран ({{count}})",
       "goLive": "В ефір",
-      "noScreens": "Немає доступних екранів.",
-      "noWindows": "Немає доступних вікон.",
+      "noScreens": "Немає доступних екранів",
+      "noWindows": "Немає доступних вікон",
       "openSystemSettings": "Відкрити системні налаштування",
-      "permissionDevHint": "У розробці це зазвичай відображається як Electron.",
-      "permissionHint": "Увімкніть запис екрана для {{appName}} у Системних налаштуваннях.",
+      "permissionDevHint": "У розробці це зазвичай відображається як Electron",
+      "permissionHint": "Увімкніть запис екрана для {{appName}} у Системних налаштуваннях",
       "quality": {
         "1080p30": "1080p 30 к/с",
         "1080p60": "1080p 60 к/с",
@@ -673,17 +783,27 @@
     },
     "sharingScreen": "{{name}} демонструє екран",
     "spaceModerated": {
-      "deafenedBody": "У цього каналу особливі дозволи. Щоб слухати, хтось на кшталт модератора або адміністратора простору має увімкнути ваш звук",
+      "deafenedBody": "У цього каналу особливі дозволи. Щоб слухати, хтось на кшталт модератора або адміністратора простору має увімкнути ваш звук.",
       "deafenedTitle": "Звук вимкнено в просторі",
       "dismiss": "Гаразд!",
       "dismissMobile": "Зрозуміло",
-      "mutedBody": "У цього каналу особливі дозволи. Щоб говорити, хтось на кшталт модератора або адміністратора простору має увімкнути ваш мікрофон",
+      "mutedBody": "У цього каналу особливі дозволи. Щоб говорити, хтось на кшталт модератора або адміністратора простору має увімкнути ваш мікрофон.",
       "mutedTitle": "Мікрофон вимкнено в просторі"
     },
-    "startingScreenShare": "Запуск демонстрації екрана...",
+    "startingScreenShare": "Запуск демонстрації екрана…",
     "stopWatching": "Припинити перегляд",
     "title": "Голос",
-    "watchStream": "Дивитися трансляцію"
+    "watchStream": "Дивитися трансляцію",
+    "stage": {
+      "enlarge": "Збільшити",
+      "backToGrid": "Повернутися до сітки",
+      "fullScreen": "На весь екран",
+      "exitFullScreen": "Вийти з повноекранного режиму",
+      "hideOthers": "Сховати інших",
+      "showOthers": "Показати інших",
+      "returnToCall": "Повернутися до дзвінка",
+      "hidePlayer": "Сховати плеєр"
+    }
   },
   "you": "Ви"
 }

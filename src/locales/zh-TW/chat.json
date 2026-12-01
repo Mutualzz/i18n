@@ -1,4 +1,12 @@
 {
+  "announce": {
+    "bookmarkRemoved": "已移除書籤",
+    "bookmarked": "已將訊息加入書籤",
+    "deleted": "訊息已刪除",
+    "pinned": "訊息已釘選",
+    "replyingTo": "正在回覆 {{name}}",
+    "unpinned": "已取消釘選訊息"
+  },
   "a11y": {
     "embedImage": "嵌入圖片",
     "embedTitle": "嵌入標題",
@@ -9,6 +17,8 @@
   },
   "actions": {
     "addReaction": "新增反應",
+    "bookmark": "加入書籤",
+    "copyMessageLink": "複製訊息連結",
     "copyText": "複製文字",
     "delete": "刪除",
     "deleteMessage": "刪除訊息",
@@ -16,11 +26,20 @@
     "editMessage": "編輯訊息",
     "pinMessage": "釘選訊息",
     "reactWith": "用 {{emoji}} 反應",
+    "remindMe": "提醒我",
+    "removeBookmark": "移除書籤",
+    "removeReminder": "移除提醒",
     "reply": "回覆",
     "reportMessage": "檢舉訊息",
     "unpinMessage": "取消釘選"
   },
   "blocked": "已封鎖",
+  "blockedMessages": {
+    "count_one": "{{count}} 則已封鎖的訊息",
+    "count_other": "{{count}} 則已封鎖的訊息",
+    "hide": "隱藏",
+    "show": "顯示"
+  },
   "call": {
     "accept": "接受",
     "active": "通話活躍",
@@ -34,11 +53,15 @@
     "join": "加入通話",
     "missed": "未接來電",
     "missedFrom": "您錯過了 {{name}} 打來的電話",
-    "soloTimeout": "你不能在這個頻道停留那麼久——頻寬不會在樹上增長。",
+    "soloTimeout": "你不能在這個頻道停留那麼久——頻寬不會在樹上增長",
     "start": "開始通話",
     "startHint": "開始通話 — 按住 Shift 鍵並點選即可加入，無需響鈴"
   },
   "cannotMessagePerson": "你無法向此人傳送訊息",
+  "codeBlock": {
+    "copied": "已複製！",
+    "copy": "複製程式碼"
+  },
   "composer": {
     "addAttachment": "新增附件",
     "attachFiles": "附加檔案",
@@ -57,6 +80,7 @@
     "openExpressionPicker": "開啟表情選擇器",
     "openGifPicker": "開啟 GIF 選擇器",
     "openStickerPicker": "開啟貼圖選擇器",
+    "openTimestampPicker": "開啟時間戳記選擇器",
     "placeholder": {
       "blocked": "你無法向此人傳送訊息，因為你已封鎖對方",
       "channel": "傳送訊息到 #{{channel}}",
@@ -65,21 +89,32 @@
       "dmFallback": "在此對話中傳訊息",
       "edit": "編輯訊息",
       "groupFallback": "給群組傳訊息",
-      "noPermission": "你無權在此頻道傳送訊息。"
+      "noPermission": "你無權在此頻道傳送訊息"
     },
     "remove": "移除",
     "removeAttachment": "移除附件",
     "removeSticker": "移除貼圖",
-    "stickerPicker": "貼圖選擇器"
+    "stickerPicker": "貼圖選擇器",
+    "timestamp": {
+      "countdown": "倒數計時",
+      "date": "日期",
+      "dateTime": "日期與時間",
+      "insert": "插入",
+      "showsAs": "顯示為",
+      "time": "時間"
+    },
+    "timestampPicker": "時間戳記選擇器"
   },
   "contextMenu": {
     "acceptFriendRequest": "接受好友請求",
     "addFriend": "新增好友",
-    "banMember": "封鎖 {{username}}",
+    "banMember": "停權 {{username}}",
     "block": "封鎖",
     "cancelFriendRequest": "取消好友請求",
     "channelSettings": "頻道設定",
     "closeDm": "關閉私人訊息",
+    "copyLink": "複製連結",
+    "copyProfileLink": "複製個人檔案連結",
     "createCategory": "建立分類",
     "createChannel": "建立頻道",
     "createRole": "建立角色",
@@ -92,6 +127,8 @@
     "editChannel": "編輯頻道",
     "editGroup": "編輯群組",
     "editProfile": "編輯個人檔案",
+    "inviteSendFailed": "無法傳送邀請",
+    "inviteSent": "已傳送邀請給 {{displayName}}",
     "inviteToChannel": "邀請到頻道",
     "inviteToSpace": "邀請到空間",
     "kickMember": "踢出 {{username}}",
@@ -109,10 +146,11 @@
     "muteDuration8h": "8小時",
     "muteNotifications": "靜音通知",
     "muteSpace": "靜音空間",
-    "muteSpaceForDuration": "靜音一段時間...",
+    "muteSpaceForDuration": "靜音一段時間…",
     "muteUntilTurnBackOn": "直到我重新打開它",
     "noRolesAssigned": "未指派角色",
     "noRolesToAssign": "沒有可指派的角色",
+    "noSpacesToInvite": "沒有可邀請加入的空間",
     "notificationAll": "所有訊息",
     "notificationFrequency": "頻率",
     "notificationGeneral": "一般的",
@@ -143,8 +181,8 @@
   },
   "deletedUser": "已刪除的使用者",
   "dm": {
-    "addFriendsHint_one": "還可以再新增 {{count}} 位好友。",
-    "addFriendsHint_other": "還可以再新增 {{count}} 位好友。",
+    "addFriendsHint_one": "還可以再新增 {{count}} 位好友",
+    "addFriendsHint_other": "還可以再新增 {{count}} 位好友",
     "createFailed": "建立私人訊息失敗",
     "createGroupA11y": "建立群組私人訊息",
     "createGroupMessage": "建立群組訊息",
@@ -158,7 +196,7 @@
     "selected": "已選",
     "title": "私人訊息"
   },
-  "downloading": "下載中...",
+  "downloading": "下載中…",
   "edit": {
     "banner": "正在編輯訊息",
     "cancelA11y": "取消編輯",
@@ -167,7 +205,7 @@
   "empty": {
     "channel": {
       "noHistory": "你沒有權限閱讀訊息紀錄",
-      "start": "這是 #{{channel}} 頻道的開始。",
+      "start": "這是 #{{channel}} 頻道的開始",
       "welcome": "歡迎來到 #{{channel}}！"
     },
     "dm": {
@@ -176,7 +214,7 @@
     }
   },
   "expressionPreview": {
-    "defaultEmoji": "這是預設表情。可在 Mutualzz 任意位置使用",
+    "defaultEmoji": "這是預設表情。可在 Mutualzz 任意位置使用。",
     "emojiFromSpace": "此表情來自空間",
     "emojiFromSpaceBelong": "此表情來自你所屬的某個空間",
     "emojiFromUser": "此表情來自使用者",
@@ -205,7 +243,7 @@
       "close": "關閉評論",
       "hideReplies": "隱藏回覆",
       "loading": "正在載入留言…",
-      "loadingMore": "加載更多...",
+      "loadingMore": "加載更多…",
       "loadMore": "加載更多評論",
       "placeholder": "寫留言…",
       "reply": "回覆",
@@ -236,12 +274,12 @@
       "loadingPost": "正在載入貼文…"
     },
     "empty": {
-      "comments": "尚無留言。",
-      "posts": "尚無貼文。",
-      "postUnavailable": "此貼文不存在或已不可用。",
-      "saved": "尚無已儲存的貼文。",
-      "scheduled": "你沒有已排程的貼文。",
-      "shareTargets": "你還沒有任何可分享的對話或好友。"
+      "comments": "尚無留言",
+      "posts": "尚無貼文",
+      "postUnavailable": "此貼文不存在或已不可用",
+      "saved": "尚無已儲存的貼文",
+      "scheduled": "你沒有已排程的貼文",
+      "shareTargets": "你還沒有任何可分享的對話或好友"
     },
     "header": {
       "createPost": "發佈貼文",
@@ -288,7 +326,7 @@
     "title": "動態"
   },
   "friends": {
-    "addDescription": "你可以用 Mutualzz 使用者名稱新增好友。",
+    "addDescription": "你可以用 Mutualzz 使用者名稱新增好友",
     "addTitle": "新增好友",
     "allCount_one": "全部 — {{count}}",
     "allCount_other": "全部 — {{count}}",
@@ -297,11 +335,11 @@
     "blockedBeforeRequest": "你已封鎖此使用者。請先取消封鎖再傳送請求。",
     "copied": "已複製",
     "copy": "複製",
-    "creatingLink": "正在建立你的好友連結...",
+    "creatingLink": "正在建立你的好友連結…",
     "emptyAll": "你還沒有好友。點擊「新增好友」傳送好友請求。",
     "emptyOnline": "沒有好友在線上。點擊「新增好友」傳送好友請求。",
     "emptyPending": "沒有待處理的好友請求。點擊「新增好友」傳送好友請求。",
-    "emptyYet": "尚無好友。",
+    "emptyYet": "尚無好友",
     "friendLinkDescription": "分享此連結，讓他人向你傳送好友請求。他們會在聊天中看到「新增好友」按鈕。",
     "friendLinkTitle": "你的好友連結",
     "friendsSectionCount": "好友 — {{value}}",
@@ -333,7 +371,7 @@
     "delete": "刪除群組",
     "deleteFailed": "刪除群組失敗",
     "edit": "編輯群組",
-    "groupFullCount": "此群組已滿（{{current}}/{{max}}）。",
+    "groupFullCount": "此群組已滿（{{current}}/{{max}}）",
     "leave": "離開群組",
     "leaveFailed": "離開群組失敗",
     "manage": {
@@ -354,7 +392,7 @@
     "maxRecipients": "群組私人訊息不能超過 9 名收件人（含你共 10 人）",
     "membersCount": "成員 — {{value}}",
     "namePlaceholder": "例如：遊戲之夜",
-    "noFriendsToAdd": "沒有可新增的好友。",
+    "noFriendsToAdd": "沒有可新增的好友",
     "removeMemberFailed": "移除成員失敗",
     "saveFailed": "儲存群組失敗",
     "spotsRemaining_one": "剩餘 {{count}} 個名額",
@@ -378,22 +416,37 @@
   },
   "home": "首頁",
   "loading": "載入中…",
-  "loadingChannel": "正在載入頻道...",
-  "loadingMembersEllipsis": "正在載入成員...",
+  "loadingChannel": "正在載入頻道…",
+  "loadingMembersEllipsis": "正在載入成員…",
   "mentions": {
+    "channelNoAccess": "無存取權限",
+    "channels": "頻道",
+    "channelsMatching": "符合「{{query}}」的頻道",
     "members": "成員",
     "membersMatching": "符合「{{query}}」的成員",
     "notifyEveryone": "通知所有有權檢視此頻道的人",
     "notifyHere": "通知所有線上且有權檢視此頻道的人",
     "notifyRole": "通知擁有此角色且有權檢視此頻道的使用者",
-    "role": "角色"
+    "post": "貼文",
+    "postBy": "{{name}} 的貼文",
+    "role": "角色",
+    "unknownRole": "未知角色"
   },
   "message": {
+    "deleteFailed": "刪除訊息失敗：{{error}}",
     "edited": "（已編輯）",
+    "jumpFailed": "找不到該訊息",
+    "reactedBy": "{{names}} 以 {{emoji}} 回應",
+    "reactedByMore_one": "{{names}} 和其他 {{count}} 人以 {{emoji}} 回應",
+    "reactedByMore_other": "{{names}} 和其他 {{count}} 人以 {{emoji}} 回應",
+    "reactionFailed": "更新反應失敗：{{error}}",
     "scrollToLatestA11y": "捲動到最新訊息"
   },
+  "messageList": {
+    "label": "{{name}} 中的訊息"
+  },
   "messageTooLong": "訊息不能超過 2000 個字元",
-  "noMembersToShow": "沒有可顯示的成員。",
+  "noMembersToShow": "沒有可顯示的成員",
   "offline": "離線",
   "online": "線上",
   "owner": "擁有者",
@@ -438,9 +491,9 @@
     "yourStickers": "你的貼圖"
   },
   "pins": {
-    "count_one": "此頻道有 {{count}} 則釘選訊息。",
-    "count_other": "此頻道有 {{count}} 則釘選訊息。",
-    "empty": "此頻道中沒有固定訊息。",
+    "count_one": "此頻道有 {{count}} 則釘選訊息",
+    "count_other": "此頻道有 {{count}} 則釘選訊息",
+    "empty": "此頻道中沒有固定訊息",
     "index": "{{current}} / {{total}}",
     "jump": "跳轉",
     "next": "下一則釘選訊息",
@@ -448,12 +501,58 @@
     "previous": "上一則釘選訊息"
   },
   "privateSpace": "私人空間",
+  "reminders": {
+    "custom": "自訂…",
+    "customInvalid": "請選擇一分鐘後到一年內的時間",
+    "customTitle": "提醒時間…",
+    "presets": {
+      "1h": "1 小時後",
+      "1w": "1 週後",
+      "20m": "20 分鐘後",
+      "3h": "3 小時後",
+      "tomorrow": "明天"
+    },
+    "set": "設定提醒"
+  },
   "reply": {
     "banner": "回覆 {{name}}",
+    "blockedMessage": "已封鎖的訊息",
     "replyPreviewMissing": "找不到被回覆的訊息"
   },
   "report": {
     "thisMessage": "此訊息"
+  },
+  "scheduledMessages": {
+    "attachmentCount_other": "{{count}} 個附件",
+    "attachmentCount_one": "{{count}} 個附件",
+    "cancel": "取消",
+    "cancelScheduling": "取消排程",
+    "channelNotice_other": "你在此頻道有 {{count}} 則排程訊息",
+    "channelNotice_one": "你在此頻道有 {{count}} 則排程訊息",
+    "dayAt": "{{day}} {{time}}",
+    "editText": "編輯文字",
+    "editTitle": "編輯排程訊息",
+    "empty": "還沒有任何排程",
+    "failed": "無法傳送：{{reason}}",
+    "menuTitle": "排程訊息",
+    "messages": "訊息",
+    "pickDateTime": "選擇日期和時間",
+    "pickTitle": "排程訊息",
+    "plusMenu": "更多選項",
+    "posts": "貼文",
+    "reschedule": "重新排程",
+    "rescheduleTitle": "重新排程訊息",
+    "retry": "立即重試",
+    "save": "儲存",
+    "schedule": "排程",
+    "scheduledToast": "訊息已排程於 {{time}} 傳送",
+    "schedulingBanner": "訊息將於 {{time}} 傳送",
+    "sendNow": "立即傳送",
+    "sending": "正在傳送…",
+    "sendsAt": "{{time}} 傳送",
+    "setTime": "設定時間",
+    "tomorrowAt": "明天 {{time}}",
+    "uploadFile": "上傳檔案"
   },
   "search": {
     "activeAfter": "晚於 {{date}}",
@@ -463,7 +562,7 @@
     "activeInChannel": "在 #{{channel}}",
     "activeMentionsUser": "提及 @{{user}}",
     "close": "關閉搜尋",
-    "empty": "找不到訊息。",
+    "empty": "找不到訊息",
     "filterAfter": "晚於 (YYYY-MM-DD)",
     "filterBefore": "早於 (YYYY-MM-DD)",
     "filterDates": "日期",
@@ -484,8 +583,8 @@
       "sticker": "貼圖",
       "video": "影片"
     },
-    "hint": "請輸入至少 2 個字元以在此空間中搜尋。",
-    "hintConversation": "輸入至少 2 個字元以搜尋此對話。",
+    "hint": "請輸入至少 2 個字元以在此空間中搜尋",
+    "hintConversation": "輸入至少 2 個字元以搜尋此對話",
     "hintConversationFilters": "輸入關鍵字或使用 from:me has:link 等篩選",
     "hintFilters": "輸入關鍵字或使用 from:me has:link 等篩選",
     "noText": "附件或嵌入內容",
@@ -513,16 +612,16 @@
   "system": {
     "dismissMessage": "關閉訊息",
     "ephemeralOnlyYou": "僅你可見 •",
-    "pinnedMessage": "{{name}} 在此頻道釘選了一則訊息。"
+    "pinnedMessage": "{{name}} 在此頻道釘選了一則訊息"
   },
   "toast": {
     "onlyMentioned": "你僅在此訊息中被提及",
     "openChannel": "開啟頻道"
   },
   "typing": {
-    "many": "{{name1}}、{{name2}} 和其他人正在輸入...",
-    "one": "{{name}} 正在輸入...",
-    "two": "{{name1}} 和 {{name2}} 正在輸入..."
+    "many": "{{name1}}、{{name2}} 和其他人正在輸入…",
+    "one": "{{name}} 正在輸入…",
+    "two": "{{name1}} 和 {{name2}} 正在輸入…"
   },
   "unknown": "未知",
   "unknownError": "未知錯誤",
@@ -532,7 +631,7 @@
     "channelOccupied": "{{time}} 佔用的通道",
     "connection": {
       "connected": "已連線語音",
-      "connecting": "正在連線語音...",
+      "connecting": "正在連線語音…",
       "disconnect": "中斷連線",
       "disconnectA11y": "中斷語音連線",
       "failed": "連線失敗",
@@ -582,6 +681,8 @@
     },
     "elapsedInChannel": "為 {{time}} 發聲",
     "errors": {
+      "cameraFailed": "無法啟動攝影機",
+      "channelFull": "此語音頻道已滿",
       "closed": "語音連線已關閉",
       "credentialsMissing": "未提供語音伺服器憑證",
       "differentDevice": "已從其他裝置連線",
@@ -592,6 +693,7 @@
       "movedChannel": "已移至其他語音頻道",
       "notConfigured": "語音伺服器未設定",
       "timedOut": "語音連線逾時",
+      "tooManyVideos": "此頻道中的攝影機或螢幕分享過多",
       "unableToJoin": "無法加入語音頻道",
       "watchStreamFailed": "無法加入螢幕分享"
     },
@@ -607,7 +709,7 @@
       "spaceMuteToggle": "空間靜音",
       "title": "語音審核"
     },
-    "noOneConnectedYet": "尚無人連線。",
+    "noOneConnectedYet": "尚無人連線",
     "noOneInVoice": "目前無人在語音中",
     "openChat": "開啟聊天",
     "participant": {
@@ -616,22 +718,22 @@
       "speaking": "正在說話",
       "you": "（你）"
     },
-    "peopleInVoice_one": "{{count}} 人在語音中。",
-    "peopleInVoice_other": "{{count}} 人在語音中。",
+    "peopleInVoice_one": "{{count}} 人在語音中",
+    "peopleInVoice_other": "{{count}} 人在語音中",
     "screenLabel": "{{name}} 的螢幕",
     "screenShare": {
       "applicationWindow_one": "應用程式視窗（{{count}}）",
       "applicationWindow_other": "應用程式視窗（{{count}}）",
-      "browserPickerHint": "點擊「開始直播」時，瀏覽器會詢問要分享哪個螢幕或視窗。",
-      "devBuildHint": "開發版：請在 macOS 系統設定中為 {{appName}}（通常為 Electron）授予螢幕錄製權限。",
+      "browserPickerHint": "點擊「開始直播」時，瀏覽器會詢問要分享哪個螢幕或視窗",
+      "devBuildHint": "開發版：請在 macOS 系統設定中為 {{appName}}（通常為 Electron）授予螢幕錄製權限",
       "entireScreen_one": "整個螢幕（{{count}}）",
       "entireScreen_other": "整個螢幕（{{count}}）",
       "goLive": "開始直播",
-      "noScreens": "沒有可用螢幕。",
-      "noWindows": "沒有可用視窗。",
+      "noScreens": "沒有可用螢幕",
+      "noWindows": "沒有可用視窗",
       "openSystemSettings": "開啟系統設定",
-      "permissionDevHint": "開發環境下通常顯示為 Electron。",
-      "permissionHint": "請在系統設定中為 {{appName}} 啟用螢幕錄製。",
+      "permissionDevHint": "開發環境下通常顯示為 Electron",
+      "permissionHint": "請在系統設定中為 {{appName}} 啟用螢幕錄製",
       "quality": {
         "1080p30": "1080p 30幀",
         "1080p60": "1080p 60幀",
@@ -647,17 +749,27 @@
     },
     "sharingScreen": "{{name}} 正在分享螢幕",
     "spaceModerated": {
-      "deafenedBody": "此頻道有特殊權限。要在其中收聽，需要空間版主或管理員取消你的拒聽",
+      "deafenedBody": "此頻道有特殊權限。要在其中收聽，需要空間版主或管理員取消你的拒聽。",
       "deafenedTitle": "空間拒聽",
       "dismiss": "好的！",
       "dismissMobile": "知道了",
-      "mutedBody": "此頻道有特殊權限。要在其中發言，需要空間版主或管理員取消你的靜音",
+      "mutedBody": "此頻道有特殊權限。要在其中發言，需要空間版主或管理員取消你的靜音。",
       "mutedTitle": "空間靜音"
     },
-    "startingScreenShare": "正在開始螢幕分享...",
+    "startingScreenShare": "正在開始螢幕分享…",
     "stopWatching": "停止觀看",
     "title": "語音",
-    "watchStream": "觀看直播"
+    "watchStream": "觀看直播",
+    "stage": {
+      "enlarge": "放大",
+      "backToGrid": "返回網格",
+      "fullScreen": "全螢幕",
+      "exitFullScreen": "結束全螢幕",
+      "hideOthers": "隱藏其他人",
+      "showOthers": "顯示其他人",
+      "returnToCall": "返回通話",
+      "hidePlayer": "隱藏播放器"
+    }
   },
   "you": "你"
 }

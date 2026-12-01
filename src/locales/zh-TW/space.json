@@ -3,12 +3,12 @@
     "addMembers": "新增成員",
     "addMembersCount_one": "新增（{{count}}）",
     "addMembersCount_other": "新增（{{count}}）",
-    "ban": "封鎖",
+    "ban": "停權",
     "clearPermissions": "清除權限",
     "createInvite": "建立邀請",
     "createInviteLink": "建立邀請連結",
     "createRole": "建立角色",
-    "creating": "建立中...",
+    "creating": "建立中…",
     "deleteAllInvites": "刪除全部邀請",
     "deleteRole": "刪除角色",
     "deleteSpace": "刪除空間",
@@ -16,24 +16,29 @@
     "kick": "踢出",
     "leaveSpace": "離開空間",
     "markAllAsRead": "全部標為已讀",
-    "revokeBan": "撤銷封鎖",
-    "unbanMember": "解除成員封鎖",
-    "unbanning": "正在解除封鎖...",
-    "working": "處理中..."
+    "revokeBan": "撤銷停權",
+    "unbanMember": "解除成員停權",
+    "unbanning": "正在解除停權…",
+    "working": "處理中…"
+  },
+  "badges": {
+    "Official": "官方空間",
+    "Partnered": "合作空間",
+    "Verified": "已認證空間"
   },
   "bans": {
-    "bannedAt": "封鎖時間",
-    "bannedBy": "封鎖者",
-    "description": "查看並管理此空間中被封鎖的使用者。目前封鎖基於帳戶，我們之後會引入 IP 封鎖。",
-    "descriptionShort": "查看並管理此空間中被封鎖的使用者。",
-    "empty": "尚未有人被封鎖",
+    "bannedAt": "停權時間",
+    "bannedBy": "停權者",
+    "description": "查看並管理此空間中被停權的使用者。目前停權基於帳戶，我們之後會引入 IP 停權。",
+    "descriptionShort": "查看並管理此空間中被停權的使用者",
+    "empty": "尚未有人被停權",
     "noReason": "未提供原因",
     "reason": "原因",
-    "searchPlaceholder": "依使用者 ID、使用者名稱或顯示名稱搜尋封鎖",
+    "searchPlaceholder": "依使用者 ID、使用者名稱或顯示名稱搜尋停權",
     "searchPlaceholderShort": "依使用者名稱或使用者 ID 搜尋",
-    "title": "空間封鎖列表",
-    "unbanSuccess": "已成功解除封鎖 {{name}}",
-    "unbanTitle": "解除封鎖 {{name}}？"
+    "title": "空間停權列表",
+    "unbanSuccess": "已成功解除停權 {{name}}",
+    "unbanTitle": "解除停權 {{name}}？"
   },
   "channels": {
     "channelInvites": "頻道邀請",
@@ -74,12 +79,12 @@
       "title": "刪除分類「{{name}}」？"
     },
     "deleteChannelAction": "刪除頻道",
-    "empty": "沒有可重新排序的頻道。",
+    "empty": "沒有可重新排序的頻道",
     "failedMoveMember": "移動成員失敗",
-    "nameEmpty": "頻道名稱不能為空。",
+    "nameEmpty": "頻道名稱不能為空",
     "namePlaceholder": "頻道名稱",
     "noCategory": "無分類",
-    "noChannelInvites": "#{{channel}} 尚未建立任何邀請。",
+    "noChannelInvites": "#{{channel}} 尚未建立任何邀請",
     "noSpaceEmojis": "尚無空間表情",
     "overwrites": "覆寫",
     "pages": {
@@ -173,18 +178,18 @@
       "noOverwritesYet": "尚無覆寫",
       "noResults": "無結果",
       "roles": "角色",
-      "selectTargetHint": "選擇角色或成員以設定頻道專屬權限。",
-      "selectTargetHintLeft": "在左側選擇角色或成員以編輯其對此頻道的權限，或點擊 + 新增。"
+      "selectTargetHint": "選擇角色或成員以設定頻道專屬權限",
+      "selectTargetHintLeft": "在左側選擇角色或成員以編輯其對此頻道的權限，或點擊 + 新增"
     },
     "removeIcon": "移除圖示",
     "reorderHint": "拖曳頻道以重新排序。將頻道放在分類正下方可加入該分組。拖到分類上方可移出分組。",
     "restoreIcon": "還原圖示",
     "saveOverwrite": "儲存覆寫",
     "searchTargets": "搜尋角色或成員…",
-    "selectOverwriteTarget": "選擇覆寫目標以編輯頻道專屬權限。",
+    "selectOverwriteTarget": "選擇覆寫目標以編輯頻道專屬權限",
     "settingsTitle": "頻道設定",
     "topic": "頻道主題",
-    "topicHint": "顯示在頻道頂部供成員查看。",
+    "topicHint": "顯示在頻道頂部供成員查看",
     "topicPlaceholder": "主題",
     "uploadEmoji": "上傳表情",
     "uploadSticker": "上傳貼圖"
@@ -197,7 +202,7 @@
     "spaceSettings": "空間設定"
   },
   "confirm": {
-    "cannotUndo": "此操作無法復原。",
+    "cannotUndo": "此操作無法復原",
     "deleteSpaceBody": "確定要刪除 {{name}} 嗎？此操作無法復原。",
     "deleteSpaceTitle": "刪除「{{name}}」？",
     "leaveSpaceBody": "確定要離開 {{name}} 嗎？此操作無法復原。",
@@ -205,13 +210,13 @@
   },
   "expressions": {
     "emojiLimit": "很抱歉，目前每個帳戶最多可上傳 100 個表情，因為應用程式仍在測試階段且儲存空間有限",
-    "emojiLimitMobile": "測試版限制：每個空間 {{limit}} 個表情符號。",
+    "emojiLimitMobile": "測試版限制：每個空間 {{limit}} 個表情符號",
     "emptyEmojis": "尚無空間表情",
     "emptyStickers": "尚無空間貼圖",
-    "pageDescription": "為此空間上傳並管理自訂表情和貼圖。",
+    "pageDescription": "為此空間上傳並管理自訂表情和貼圖",
     "pageTitle": "空間表情與貼圖",
     "stickerLimit": "很抱歉，目前每個帳戶最多可上傳 100 個貼圖，因為應用程式仍在測試階段且儲存空間有限",
-    "stickerLimitMobile": "測試版限制：每個空間 {{limit}} 個貼圖。"
+    "stickerLimitMobile": "測試版限制：每個空間 {{limit}} 個貼圖"
   },
   "invites": {
     "activeLinks": "有效邀請連結",
@@ -223,11 +228,11 @@
     },
     "copiedToClipboard": "已複製到剪貼簿",
     "copyInviteUrl": "複製邀請 URL",
-    "createDescriptionChannel": "建立指向 #{{channel}} 的連結。",
-    "createDescriptionDefault": "建立指向此空間預設文字頻道的連結。",
+    "createDescriptionChannel": "建立指向 #{{channel}} 的連結",
+    "createDescriptionDefault": "建立指向此空間預設文字頻道的連結",
     "createFailed": "建立邀請失敗",
     "createTitle": "建立邀請連結",
-    "empty": "此空間尚未建立任何邀請。",
+    "empty": "此空間尚未建立任何邀請",
     "expired": "已過期",
     "expiry": {
       "12hours": "12 小時",
@@ -248,6 +253,7 @@
       "noLimit": "無限制"
     },
     "modal": {
+      "createTemporary": "建立臨時邀請",
       "editTitle": "編輯目前邀請連結",
       "expireAfter": "過期時間",
       "expiresAfterUses_one": " 或使用 {{count}} 次後過期",
@@ -258,9 +264,10 @@
       "landingChannel": "接收者將進入 #{{channelName}}",
       "maxUses": "最大使用次數",
       "noFriends": "沒有可邀請的好友。請改用下方連結分享。",
-      "noResults": "無結果。",
+      "noResults": "無結果",
       "searchFriends": "搜尋好友",
-      "title": "邀請好友加入 {{spaceName}}"
+      "title": "邀請好友加入 {{spaceName}}",
+      "useVanity": "使用自訂連結"
     },
     "neverExpires": "永不過期",
     "tapToCopy": "點一下連結以複製",
@@ -268,10 +275,10 @@
     "usesMax": "/{{max}}"
   },
   "lockdown": {
-    "memberMessage": "在工作人員審核此空間期間，訊息和變更已停用。",
+    "memberMessage": "在工作人員審核此空間期間，訊息和變更已停用",
     "ownerMessage": "訊息和變更已停用。若你認為這是誤判，請查收郵件中的申訴連結。",
-    "title": "此空間處於封鎖狀態",
-    "toast": "此空間處於封鎖狀態。訊息和變更已停用。"
+    "title": "此空間處於鎖定狀態",
+    "toast": "此空間處於鎖定狀態。訊息和變更已停用。"
   },
   "menu": {
     "deleteSpace": "刪除空間",
@@ -286,7 +293,7 @@
       "other": "其他",
       "suspicious": "可疑或垃圾帳戶"
     },
-    "banTitle": "封鎖 {{name}}？",
+    "banTitle": "停權 {{name}}？",
     "deleteMessages": {
       "allMessages": "全部訊息",
       "deleteAllMessages": "刪除全部訊息",
@@ -305,10 +312,10 @@
     "kickSuccess": "已將 {{name}} 踢出空間",
     "kickTitle": "踢出 {{name}}？",
     "reason": "原因",
-    "reasonForBan": "封鎖原因 *",
+    "reasonForBan": "停權原因 *",
     "reasonForKick": "踢出原因",
     "reasonOptional": "原因（選填）",
-    "youWereBanned": "你已被 {{name}} 封鎖",
+    "youWereBanned": "你已被 {{name}} 停權",
     "youWereKicked": "你已被踢出 {{name}}"
   },
   "nav": {
@@ -319,24 +326,37 @@
       "people": "成員"
     },
     "pages": {
-      "bans": "封鎖",
+      "bans": "停權",
       "channels": "頻道",
       "expressions": "表情與貼圖",
       "invites": "邀請",
       "minecraftBridge": "Minecraft 橋",
+      "partner": "合作夥伴",
       "profile": "個人檔案",
       "roles": "角色",
       "theme": "主題"
     }
   },
-  "overviewDescription": "管理角色、邀請、表情與貼圖以及審核。",
+  "overviewDescription": "管理角色、邀請、表情與貼圖以及審核",
+  "partner": {
+    "active": "你的空間是官方或合作空間。它擁有徽章並可使用自訂連結，你可以在邀請頁面中設定。",
+    "description": "合作空間會獲得徽章和自訂連結。請介紹你的空間，以及為什麼它應該成為合作夥伴。",
+    "pending": "你的申請正在審核中。",
+    "placeholder": "介紹你的空間和社群",
+    "rejected": "你上次的申請已被拒絕。",
+    "rejectedUntil": "你上次的申請已被拒絕。你可以在 {{date}} 再次申請。",
+    "response": "工作人員回覆：{{text}}",
+    "submit": "申請",
+    "submitted": "申請已送出",
+    "title": "成為合作夥伴"
+  },
   "profile": {
     "description": "描述",
-    "descriptionPlaceholder": "寫點關於你的空間的內容...",
+    "descriptionPlaceholder": "寫點關於你的空間的內容…",
     "genericError": "發生錯誤",
     "name": "名稱",
     "spaceIcon": "空間圖示",
-    "updatedSuccess": "空間已成功更新。"
+    "updatedSuccess": "空間已成功更新"
   },
   "roles": {
     "actionsColumn": "操作",
@@ -348,21 +368,21 @@
     "display": {
       "hoist": "將角色成員與線上成員分開顯示",
       "mentionable": "允許任何人 @提及此角色",
-      "mentionableHint": "擁有「提及 @everyone、@here 和所有角色」權限的成員仍可提及此角色，不受此設定影響。",
-      "mentionableHintShort": "擁有提及所有人權限的成員仍可提及此角色。",
+      "mentionableHint": "擁有「提及 @everyone、@here 和所有角色」權限的成員仍可提及此角色，不受此設定影響",
+      "mentionableHintShort": "擁有提及所有人權限的成員仍可提及此角色",
       "roleColor": "角色顏色",
       "roleName": "角色名稱"
     },
     "editTitle": "編輯角色 — {{name}}",
-    "empty": "此空間尚未建立任何角色。",
-    "emptySearch": "沒有符合搜尋的角色。",
+    "empty": "此空間尚未建立任何角色",
+    "emptySearch": "沒有符合搜尋的角色",
     "everyoneSubtitle": "@everyone — 適用於所有空間成員",
     "everyoneSuffix": "（@每個人）",
     "hierarchy": {
       "cantAssign": "你無法指派或移除此角色",
-      "cantEditRole": "你無法編輯此角色，因為它等於或高於你的最高角色。",
+      "cantEditRole": "你無法編輯此角色，因為它等於或高於你的最高角色",
       "cantManageMember": "你沒有權限管理此成員",
-      "cantManageMembers": "你無法從此角色指派或移除成員。",
+      "cantManageMembers": "你無法從此角色指派或移除成員",
       "cantReorder": "你無法重新排序等於或高於你最高角色的角色",
       "dragToReorder": "拖曳以重新排序",
       "dragToReorderHierarchy": "拖曳以調整層級",
@@ -380,10 +400,10 @@
       "addSuccess_one": "已向 {{roleName}} 新增 {{count}} 位成員",
       "addSuccess_other": "已向 {{roleName}} 新增 {{count}} 位成員",
       "addTitle": "新增成員",
-      "description": "查看並管理已指派此角色的成員。",
-      "emptyAssigned": "尚未有成員被指派此角色。",
-      "emptySearch": "沒有符合搜尋的成員。",
-      "noEligible": "沒有可新增至此角色的成員。",
+      "description": "查看並管理已指派此角色的成員",
+      "emptyAssigned": "尚未有成員被指派此角色",
+      "emptySearch": "沒有符合搜尋的成員",
+      "noEligible": "沒有可新增至此角色的成員",
       "searchPlaceholder": "搜尋成員",
       "selectedCount": "已選 {{selected}}/{{max}}",
       "title": "角色成員"
@@ -408,15 +428,15 @@
           "label": "附加檔案"
         },
         "BanMembers": {
-          "description": "封鎖會將成員移出此空間，並在解除封鎖前阻止其重新加入。",
-          "label": "封鎖成員"
+          "description": "停權會將成員移出此空間，並在解除停權前阻止其重新加入",
+          "label": "停權成員"
         },
         "Connect": {
           "description": "允許成員連線語音頻道",
           "label": "連線"
         },
         "CreateExpressions": {
-          "description": "允許成員在此空間建立表情和貼圖。",
+          "description": "允許成員在此空間建立表情和貼圖",
           "label": "建立表情與貼圖"
         },
         "CreateInvites": {
@@ -440,7 +460,7 @@
           "label": "管理頻道"
         },
         "ManageExpressions": {
-          "description": "允許成員編輯或刪除此空間的表情和貼圖。",
+          "description": "允許成員編輯或刪除此空間的表情和貼圖",
           "label": "管理表情與貼圖"
         },
         "ManageMessages": {
@@ -504,7 +524,7 @@
         "voice": "語音頻道權限"
       },
       "jumpToCategory": "跳至分類…",
-      "searchPlaceholder": "搜尋權限..."
+      "searchPlaceholder": "搜尋權限…"
     },
     "saveFailed": "儲存角色失敗",
     "searchPlaceholder": "搜尋角色",
@@ -520,7 +540,7 @@
     "membersCount_one": "{{count}} 會員",
     "membersCount_other": "{{count}} 成員",
     "mutedStatus": "您已將此空間靜音",
-    "muteHelper": "除非提及您，否則將空間靜音可以防止未讀取徽章和通知聲音。",
+    "muteHelper": "除非提及您，否則將空間靜音可以防止未讀取徽章和通知聲音",
     "muteSpace": "靜音 {{spaceName}}",
     "notificationSettingsTitle": "通知設定",
     "onlineCount_one": "{{count}} 在線",
@@ -555,6 +575,20 @@
     "switchToFeed": "切換到動態",
     "switchToSpaces": "切換到空間"
   },
+  "spaceProfile": {
+    "changeNickname": "變更暱稱",
+    "changeNicknameTitle": "變更 {{name}} 的暱稱",
+    "description": "你在每個空間中的樣貌。會在該空間開啟個人資料編輯器；你沒有變更的內容都會沿用主要個人資料。",
+    "failed": "無法儲存你的空間個人資料",
+    "menuEdit": "編輯空間個人資料",
+    "nickname": "暱稱",
+    "nicknameChanged": "已變更 {{name}} 的暱稱",
+    "noSpaces": "加入一個空間即可設定空間個人資料",
+    "openInEditor": "編輯",
+    "resetNickname": "重設",
+    "save": "儲存",
+    "settingsTitle": "空間個人資料"
+  },
   "theme": {
     "clear": "使用個人主題",
     "createCustom": "打造空間主題",
@@ -563,5 +597,18 @@
     "spaceThemes": "這個空間"
   },
   "title": "空間設定",
-  "titleShort": "空間設定"
+  "titleShort": "空間設定",
+  "vanity": {
+    "copyLink": "複製自訂連結",
+    "description": "選擇一個永不過期的短連結。可使用 3–32 個字母、數字或連字號。",
+    "inactive": "由於你的空間目前無法使用自訂連結，此連結暫時無效。該代碼仍為你保留。",
+    "joins": "加入人數：{{total}}",
+    "landingAutomatic": "自動",
+    "landingChannel": "到達頻道",
+    "landingHint": "如果所有人都能看到該頻道，新成員會進入這裡。",
+    "remove": "移除",
+    "save": "儲存",
+    "title": "自訂連結",
+    "updated": "自訂連結已更新"
+  }
 }

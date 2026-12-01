@@ -1,4 +1,12 @@
 {
+  "announce": {
+    "bookmarkRemoved": "Segnalibro rimosso",
+    "bookmarked": "Messaggio aggiunto ai segnalibri",
+    "deleted": "Messaggio eliminato",
+    "pinned": "Messaggio fissato",
+    "replyingTo": "Risposta a {{name}}",
+    "unpinned": "Messaggio non più fissato"
+  },
   "a11y": {
     "embedImage": "Incorpora immagine",
     "embedTitle": "Incorpora titolo",
@@ -9,6 +17,8 @@
   },
   "actions": {
     "addReaction": "Aggiungi reazione",
+    "bookmark": "Aggiungi ai segnalibri",
+    "copyMessageLink": "Copia link del messaggio",
     "copyText": "Copia testo",
     "delete": "Elimina",
     "deleteMessage": "Elimina messaggio",
@@ -16,11 +26,20 @@
     "editMessage": "Modifica messaggio",
     "pinMessage": "Fissa messaggio",
     "reactWith": "Reagisci con {{emoji}}",
+    "remindMe": "Ricordamelo",
+    "removeBookmark": "Rimuovi dai segnalibri",
+    "removeReminder": "Rimuovi promemoria",
     "reply": "Rispondi",
     "reportMessage": "Segnala messaggio",
     "unpinMessage": "Rimuovi messaggio fissato"
   },
   "blocked": "Bloccato",
+  "blockedMessages": {
+    "count_one": "{{count}} messaggio bloccato",
+    "count_other": "{{count}} messaggi bloccati",
+    "hide": "Nascondi",
+    "show": "Mostra"
+  },
   "call": {
     "accept": "Accetta",
     "active": "Chiamata attiva",
@@ -34,11 +53,15 @@
     "join": "Unisciti alla chiamata",
     "missed": "Chiamata persa",
     "missedFrom": "Hai perso una chiamata da {{name}}",
-    "soloTimeout": "Non puoi restare così a lungo in questo canale — la banda larga non cresce sugli alberi.",
+    "soloTimeout": "Non puoi restare così a lungo in questo canale — la banda larga non cresce sugli alberi",
     "start": "Avvia chiamata",
     "startHint": "Avvia chiamata — Maiusc+clic per unirti senza squillo"
   },
   "cannotMessagePerson": "Non puoi inviare messaggi a questa persona",
+  "codeBlock": {
+    "copied": "Copiato!",
+    "copy": "Copia codice"
+  },
   "composer": {
     "addAttachment": "Aggiungi allegato",
     "attachFiles": "Allega file",
@@ -57,29 +80,41 @@
     "openExpressionPicker": "Apri il selettore di espressioni",
     "openGifPicker": "Apri il selettore GIF",
     "openStickerPicker": "Apri il selettore di adesivi",
+    "openTimestampPicker": "Apri selettore di data e ora",
     "placeholder": {
       "blocked": "Non puoi inviare messaggi a questa persona perché l'hai bloccata",
       "channel": "Messaggio #{{channel}}",
-      "channelFallback": "Messaggio #in questo canale",
+      "channelFallback": "Messaggio in questo canale",
       "dm": "Messaggio {{name}}",
       "dmFallback": "Messaggio in questa conversazione",
       "edit": "Modifica messaggio",
       "groupFallback": "Invia un messaggio al gruppo",
-      "noPermission": "Non sei autorizzato a inviare messaggi in questo canale."
+      "noPermission": "Non sei autorizzato a inviare messaggi in questo canale"
     },
     "remove": "Rimuovi",
     "removeAttachment": "Rimuovi l'allegato",
     "removeSticker": "Rimuovere l'adesivo",
-    "stickerPicker": "Selettore di adesivi"
+    "stickerPicker": "Selettore di adesivi",
+    "timestamp": {
+      "countdown": "Conto alla rovescia",
+      "date": "Data",
+      "dateTime": "Data e ora",
+      "insert": "Inserisci",
+      "showsAs": "Appare come",
+      "time": "Ora"
+    },
+    "timestampPicker": "Selettore di data e ora"
   },
   "contextMenu": {
     "acceptFriendRequest": "Accetta la richiesta di amicizia",
     "addFriend": "Aggiungi amico",
-    "banMember": "Divieto {{username}}",
+    "banMember": "Banna {{username}}",
     "block": "Blocca",
     "cancelFriendRequest": "Annulla richiesta di amicizia",
     "channelSettings": "Impostazioni del canale",
     "closeDm": "Chiudi DM",
+    "copyLink": "Copia link",
+    "copyProfileLink": "Copia link del profilo",
     "createCategory": "Crea categoria",
     "createChannel": "Crea canale",
     "createRole": "Crea ruolo",
@@ -92,9 +127,11 @@
     "editChannel": "Modifica canale",
     "editGroup": "Modifica gruppo",
     "editProfile": "Modifica profilo",
+    "inviteSendFailed": "Impossibile inviare l'invito",
+    "inviteSent": "Invito inviato a {{displayName}}",
     "inviteToChannel": "Invito al canale",
     "inviteToSpace": "Invita nello spazio",
-    "kickMember": "Calcia {{username}}",
+    "kickMember": "Espelli {{username}}",
     "leaveGroup": "Lascia il gruppo",
     "leaveSpace": "Lascia lo spazio",
     "manageGroup": "Gestisci gruppo",
@@ -113,6 +150,7 @@
     "muteUntilTurnBackOn": "Finché non lo riattivo",
     "noRolesAssigned": "Nessun ruolo assegnato",
     "noRolesToAssign": "Nessun ruolo da assegnare",
+    "noSpacesToInvite": "Nessuno spazio in cui invitare",
     "notificationAll": "Tutti i messaggi",
     "notificationFrequency": "Frequenza",
     "notificationGeneral": "Generale",
@@ -143,8 +181,8 @@
   },
   "deletedUser": "Utente eliminato",
   "dm": {
-    "addFriendsHint_one": "Puoi aggiungere {{count}} più amici.",
-    "addFriendsHint_other": "Puoi aggiungere {{count}} altri amici.",
+    "addFriendsHint_one": "Puoi aggiungere {{count}} più amici",
+    "addFriendsHint_other": "Puoi aggiungere {{count}} altri amici",
     "createFailed": "Impossibile creare DM",
     "createGroupA11y": "Crea DM di gruppo",
     "createGroupMessage": "Crea messaggio di gruppo",
@@ -158,7 +196,7 @@
     "selected": "Selezionato",
     "title": "Messaggi diretti"
   },
-  "downloading": "Download in corso...",
+  "downloading": "Download in corso…",
   "edit": {
     "banner": "Modifica del messaggio",
     "cancelA11y": "Annulla modifica",
@@ -167,7 +205,7 @@
   "empty": {
     "channel": {
       "noHistory": "Non hai le autorizzazioni per leggere la cronologia dei messaggi",
-      "start": "Questo è l'inizio del canale #{{channel}}.",
+      "start": "Questo è l'inizio del canale #{{channel}}",
       "welcome": "Benvenuto su #{{channel}}!"
     },
     "dm": {
@@ -176,7 +214,7 @@
     }
   },
   "expressionPreview": {
-    "defaultEmoji": "Questa è un'emoji predefinita. Puoi usarlo ovunque su Mutualzz",
+    "defaultEmoji": "Questa è un'emoji predefinita. Puoi usarlo ovunque su Mutualzz.",
     "emojiFromSpace": "Questa emoji proviene da uno spazio",
     "emojiFromSpaceBelong": "Questa emoji proviene da uno degli spazi a cui appartieni",
     "emojiFromUser": "Questa emoji proviene da un utente",
@@ -204,10 +242,10 @@
     "comments": {
       "close": "Chiudi commenti",
       "hideReplies": "Nascondi risposte",
-      "loading": "Caricamento commenti...",
+      "loading": "Caricamento commenti…",
       "loadingMore": "Caricamento…",
       "loadMore": "Carica altri commenti",
-      "placeholder": "Scrivi un commento...",
+      "placeholder": "Scrivi un commento…",
       "reply": "Rispondi",
       "replyFallback": "commento",
       "replyPlaceholder": "Rispondi a {{name}}…",
@@ -233,15 +271,15 @@
     "embed": {
       "attachments_one": "Allegato {{count}}",
       "attachments_other": "Allegati {{count}}",
-      "loadingPost": "Caricamento messaggio..."
+      "loadingPost": "Caricamento messaggio…"
     },
     "empty": {
       "comments": "Nessun commento ancora",
       "posts": "Nessun post ancora",
-      "postUnavailable": "Questo post non esiste o non è più disponibile.",
-      "saved": "Nessun post ancora salvato.",
-      "scheduled": "Non hai post programmati.",
-      "shareTargets": "Non hai ancora conversazioni o amici con cui condividere."
+      "postUnavailable": "Questo post non esiste o non è più disponibile",
+      "saved": "Nessun post ancora salvato",
+      "scheduled": "Non hai post programmati",
+      "shareTargets": "Non hai ancora conversazioni o amici con cui condividere"
     },
     "header": {
       "createPost": "Crea posta",
@@ -288,7 +326,7 @@
     "title": "Foraggio"
   },
   "friends": {
-    "addDescription": "Puoi aggiungere amici con il loro nome utente Mutualzz.",
+    "addDescription": "Puoi aggiungere amici con il loro nome utente Mutualzz",
     "addTitle": "Aggiungi amico",
     "allCount_one": "Tutti - {{count}}",
     "allCount_other": "Tutti - {{count}}",
@@ -297,11 +335,11 @@
     "blockedBeforeRequest": "Hai bloccato questo utente. Sbloccali prima di inviare una richiesta.",
     "copied": "Copiato",
     "copy": "Copia",
-    "creatingLink": "Creazione del collegamento amico in corso...",
+    "creatingLink": "Creazione del collegamento amico in corso…",
     "emptyAll": "Non hai amici. Fare clic sul pulsante \"Aggiungi amico\" per inviare richieste di amicizia.",
     "emptyOnline": "Nessuno dei tuoi amici è online. Fare clic sul pulsante \"Aggiungi amico\" per inviare richieste di amicizia.",
     "emptyPending": "Non ci sono richieste di amicizia in sospeso. Fare clic sul pulsante \"Aggiungi amico\" per inviare richieste di amicizia.",
-    "emptyYet": "Nessun amico ancora.",
+    "emptyYet": "Nessun amico ancora",
     "friendLinkDescription": "Condividi questo collegamento per consentire alle persone di inviarti una richiesta di amicizia. Vedranno un pulsante Aggiungi amico nella chat.",
     "friendLinkTitle": "Il tuo collegamento amico",
     "friendsSectionCount": "Amici — {{value}}",
@@ -333,7 +371,7 @@
     "delete": "Elimina gruppo",
     "deleteFailed": "Impossibile eliminare il gruppo",
     "edit": "Modifica gruppo",
-    "groupFullCount": "Questo gruppo è pieno ({{current}}/{{max}}).",
+    "groupFullCount": "Questo gruppo è pieno ({{current}}/{{max}})",
     "leave": "Lascia il gruppo",
     "leaveFailed": "Impossibile abbandonare il gruppo",
     "manage": {
@@ -354,7 +392,7 @@
     "maxRecipients": "I DM di gruppo non possono superare i 9 destinatari (10 compreso te)",
     "membersCount": "Membri - {{value}}",
     "namePlaceholder": "per esempio. Serata di giochi",
-    "noFriendsToAdd": "Nessun amico da aggiungere.",
+    "noFriendsToAdd": "Nessun amico da aggiungere",
     "removeMemberFailed": "Impossibile rimuovere il membro",
     "saveFailed": "Impossibile salvare il gruppo",
     "spotsRemaining_one": "{{count}} posto rimanente",
@@ -378,22 +416,37 @@
   },
   "home": "Home",
   "loading": "Caricamento…",
-  "loadingChannel": "Caricamento canale...",
-  "loadingMembersEllipsis": "Caricamento membri...",
+  "loadingChannel": "Caricamento canale…",
+  "loadingMembersEllipsis": "Caricamento membri…",
   "mentions": {
+    "channelNoAccess": "Nessun accesso",
+    "channels": "Canali",
+    "channelsMatching": "Canali corrispondenti a \"{{query}}\"",
     "members": "Membri",
     "membersMatching": "Membri corrispondenti a \"{{query}}\"",
     "notifyEveryone": "Avvisa tutti coloro che hanno l'autorizzazione per visualizzare questo canale",
     "notifyHere": "Avvisa tutti gli utenti online che dispongono dell'autorizzazione per visualizzare questo canale",
     "notifyRole": "Avvisa gli utenti con questo ruolo che dispongono dell'autorizzazione per visualizzare questo canale",
-    "role": "Ruolo"
+    "post": "Post",
+    "postBy": "Post di {{name}}",
+    "role": "Ruolo",
+    "unknownRole": "Ruolo sconosciuto"
   },
   "message": {
+    "deleteFailed": "Impossibile eliminare il messaggio: {{error}}",
     "edited": "(modificato)",
+    "jumpFailed": "Impossibile trovare il messaggio",
+    "reactedBy": "{{emoji}} reazione di {{names}}",
+    "reactedByMore_one": "{{emoji}} reazione di {{names}} e {{count}} altro",
+    "reactedByMore_other": "{{emoji}} reazione di {{names}} e altri {{count}}",
+    "reactionFailed": "Impossibile aggiornare la reazione: {{error}}",
     "scrollToLatestA11y": "Scorri fino agli ultimi messaggi"
   },
+  "messageList": {
+    "label": "Messaggi in {{name}}"
+  },
   "messageTooLong": "Il messaggio non può superare i 2000 caratteri",
-  "noMembersToShow": "Nessun membro da mostrare.",
+  "noMembersToShow": "Nessun membro da mostrare",
   "offline": "Non in linea",
   "online": "In linea",
   "owner": "Proprietario",
@@ -414,7 +467,7 @@
     "emptyStickers": "Nessun adesivo ancora. Caricane alcuni nelle impostazioni Utente o Spazio.",
     "favorites": "Preferiti",
     "gifA11y": "GIF",
-    "loadingMore": "Caricamento altro...",
+    "loadingMore": "Caricamento altro…",
     "noGifsFor": "Nessun GIFs trovato per \"{{query}}\"",
     "noResults": "Nessun risultato",
     "recent": "Recenti",
@@ -438,9 +491,9 @@
     "yourStickers": "I tuoi adesivi"
   },
   "pins": {
-    "count_one": "{{count}} messaggio fissato in questo canale.",
-    "count_other": "{{count}} messaggi fissati in questo canale.",
-    "empty": "Nessun messaggio fissato in questo canale.",
+    "count_one": "{{count}} messaggio fissato in questo canale",
+    "count_other": "{{count}} messaggi fissati in questo canale",
+    "empty": "Nessun messaggio fissato in questo canale",
     "index": "{{current}} di {{total}}",
     "jump": "Vai",
     "next": "Messaggio fissato successivo",
@@ -448,12 +501,58 @@
     "previous": "Messaggio fissato precedente"
   },
   "privateSpace": "Spazio privato",
+  "reminders": {
+    "custom": "Personalizzato…",
+    "customInvalid": "Scegli un orario tra almeno un minuto ed entro un anno",
+    "customTitle": "Ricordamelo il…",
+    "presets": {
+      "1h": "Tra 1 ora",
+      "1w": "Tra 1 settimana",
+      "20m": "Tra 20 minuti",
+      "3h": "Tra 3 ore",
+      "tomorrow": "Domani"
+    },
+    "set": "Imposta promemoria"
+  },
   "reply": {
     "banner": "Rispondendo a {{name}}",
+    "blockedMessage": "Messaggio bloccato",
     "replyPreviewMissing": "Impossibile trovare il messaggio di risposta"
   },
   "report": {
     "thisMessage": "questo messaggio"
+  },
+  "scheduledMessages": {
+    "attachmentCount_other": "{{count}} allegati",
+    "attachmentCount_one": "{{count}} allegato",
+    "cancel": "Annulla",
+    "cancelScheduling": "Annulla programmazione",
+    "channelNotice_other": "Hai {{count}} messaggi programmati in questo canale",
+    "channelNotice_one": "Hai {{count}} messaggio programmato in questo canale",
+    "dayAt": "{{day}} alle {{time}}",
+    "editText": "Modifica testo",
+    "editTitle": "Modifica messaggio programmato",
+    "empty": "Ancora niente di programmato",
+    "failed": "Invio non riuscito: {{reason}}",
+    "menuTitle": "Programma messaggio",
+    "messages": "Messaggi",
+    "pickDateTime": "Scegli data e ora",
+    "pickTitle": "Programma messaggio",
+    "plusMenu": "Altre opzioni",
+    "posts": "Post",
+    "reschedule": "Riprogramma",
+    "rescheduleTitle": "Riprogramma messaggio",
+    "retry": "Riprova ora",
+    "save": "Salva",
+    "schedule": "Programma",
+    "scheduledToast": "Messaggio programmato per {{time}}",
+    "schedulingBanner": "Programmazione del messaggio per {{time}}",
+    "sendNow": "Invia ora",
+    "sending": "Invio…",
+    "sendsAt": "Invio {{time}}",
+    "setTime": "Imposta orario",
+    "tomorrowAt": "Domani alle {{time}}",
+    "uploadFile": "Carica un file"
   },
   "search": {
     "activeAfter": "Dopo {{date}}",
@@ -463,7 +562,7 @@
     "activeInChannel": "In #{{channel}}",
     "activeMentionsUser": "Menziona @{{user}}",
     "close": "Chiudi ricerca",
-    "empty": "Nessun messaggio trovato.",
+    "empty": "Nessun messaggio trovato",
     "filterAfter": "Dopo (AAAA-MM-GG)",
     "filterBefore": "Prima di (AAAA-MM-GG)",
     "filterDates": "Data",
@@ -484,8 +583,8 @@
       "sticker": "Adesivo",
       "video": "Video"
     },
-    "hint": "Digita almeno 2 caratteri per cercare in questo spazio.",
-    "hintConversation": "Digita almeno 2 caratteri per cercare in questa conversazione.",
+    "hint": "Digita almeno 2 caratteri per cercare in questo spazio",
+    "hintConversation": "Digita almeno 2 caratteri per cercare in questa conversazione",
     "hintConversationFilters": "Digita parole chiave o usa filtri come from:me has:link",
     "hintFilters": "Digita parole chiave o usa filtri come from:me has:link",
     "noText": "Allegato o embed",
@@ -513,16 +612,16 @@
   "system": {
     "dismissMessage": "Ignora messaggio",
     "ephemeralOnlyYou": "Solo tu puoi vederlo •",
-    "pinnedMessage": "{{name}} ha fissato un messaggio in questo canale."
+    "pinnedMessage": "{{name}} ha fissato un messaggio in questo canale"
   },
   "toast": {
     "onlyMentioned": "Sei stato menzionato solo in questo messaggio",
     "openChannel": "Canale aperto"
   },
   "typing": {
-    "many": "{{name1}}, {{name2}} e altri stanno digitando...",
-    "one": "{{name}} sta scrivendo...",
-    "two": "{{name1}} e {{name2}} stanno scrivendo..."
+    "many": "{{name1}}, {{name2}} e altri stanno digitando…",
+    "one": "{{name}} sta scrivendo…",
+    "two": "{{name1}} e {{name2}} stanno scrivendo…"
   },
   "unknown": "Sconosciuto",
   "unknownError": "Errore sconosciuto",
@@ -532,7 +631,7 @@
     "channelOccupied": "Canale occupato per {{time}}",
     "connection": {
       "connected": "Connesso alla vocale",
-      "connecting": "Connessione alla vocale...",
+      "connecting": "Connessione alla vocale…",
       "disconnect": "Disconnetti",
       "disconnectA11y": "Disconnettersi dalla voce",
       "failed": "Connessione non riuscita",
@@ -582,6 +681,8 @@
     },
     "elapsedInChannel": "In voce per {{time}}",
     "errors": {
+      "cameraFailed": "Impossibile avviare la fotocamera",
+      "channelFull": "Questo canale vocale è pieno",
       "closed": "Connessione vocale chiusa",
       "credentialsMissing": "Le credenziali del server vocale non sono state fornite",
       "differentDevice": "Connesso da un dispositivo diverso",
@@ -592,6 +693,7 @@
       "movedChannel": "Spostato su un altro canale vocale",
       "notConfigured": "Il server vocale non è configurato",
       "timedOut": "Connessione vocale scaduta",
+      "tooManyVideos": "Troppe videocamere o condivisioni schermo in questo canale",
       "unableToJoin": "Impossibile unirsi al canale vocale",
       "watchStreamFailed": "Impossibile unirsi alla condivisione schermo"
     },
@@ -607,7 +709,7 @@
       "spaceMuteToggle": "Spazio silenzioso",
       "title": "Moderazione vocale"
     },
-    "noOneConnectedYet": "Nessuno è ancora connesso.",
+    "noOneConnectedYet": "Nessuno è ancora connesso",
     "noOneInVoice": "Nessuno è attualmente in voce",
     "openChat": "Apri chat",
     "participant": {
@@ -616,22 +718,22 @@
       "speaking": "A proposito di",
       "you": "(Voi)"
     },
-    "peopleInVoice_one": "La persona {{count}} è in voce.",
-    "peopleInVoice_other": "Le persone {{count}} sono in voce.",
+    "peopleInVoice_one": "La persona {{count}} è in voce",
+    "peopleInVoice_other": "Le persone {{count}} sono in voce",
     "screenLabel": "Lo schermo dell'{{name}}",
     "screenShare": {
       "applicationWindow_one": "Finestra dell'applicazione ({{count}})",
       "applicationWindow_other": "Finestra dell'applicazione ({{count}})",
-      "browserPickerHint": "Il tuo browser ti chiederà quale schermata o finestra condividere quando fai clic su Vai in diretta.",
-      "devBuildHint": "Build di sviluppo: concedi la registrazione dello schermo a {{appName}} (spesso Electron) nelle Impostazioni di sistema macOS.",
+      "browserPickerHint": "Il tuo browser ti chiederà quale schermata o finestra condividere quando fai clic su Vai in diretta",
+      "devBuildHint": "Build di sviluppo: concedi la registrazione dello schermo a {{appName}} (spesso Electron) nelle Impostazioni di sistema macOS",
       "entireScreen_one": "Schermo intero ({{count}})",
       "entireScreen_other": "Schermo intero ({{count}})",
       "goLive": "Vai in diretta",
-      "noScreens": "Nessuna schermata disponibile.",
-      "noWindows": "Nessuna finestra disponibile.",
+      "noScreens": "Nessuna schermata disponibile",
+      "noWindows": "Nessuna finestra disponibile",
       "openSystemSettings": "Apri Impostazioni di sistema",
-      "permissionDevHint": "In fase di sviluppo questo è solitamente elencato come Electron.",
-      "permissionHint": "Abilita la registrazione dello schermo per {{appName}} nelle Impostazioni di sistema.",
+      "permissionDevHint": "In fase di sviluppo questo è solitamente elencato come Electron",
+      "permissionHint": "Abilita la registrazione dello schermo per {{appName}} nelle Impostazioni di sistema",
       "quality": {
         "1080p30": "1080p 30fps",
         "1080p60": "1080p 60fps",
@@ -647,17 +749,27 @@
     },
     "sharingScreen": "{{name}} sta condividendo il proprio schermo",
     "spaceModerated": {
-      "deafenedBody": "Questo canale ha permessi speciali. Per ascoltarlo, avrai bisogno di qualcuno, come un moderatore dello spazio o un amministratore, che ti renda sordo",
+      "deafenedBody": "Questo canale ha permessi speciali. Per ascoltarlo, avrai bisogno di qualcuno, come un moderatore dello spazio o un amministratore, che ti renda sordo.",
       "deafenedTitle": "Spazio assordato",
       "dismiss": "Va bene!",
       "dismissMobile": "Ho capito",
-      "mutedBody": "Questo canale ha permessi speciali. Per parlare, avrai bisogno di qualcuno, come un moderatore dello spazio o un amministratore, che riattivi l'audio",
+      "mutedBody": "Questo canale ha permessi speciali. Per parlare, avrai bisogno di qualcuno, come un moderatore dello spazio o un amministratore, che riattivi l'audio.",
       "mutedTitle": "Spazio disattivato"
     },
-    "startingScreenShare": "Avvio della condivisione dello schermo...",
+    "startingScreenShare": "Avvio della condivisione dello schermo…",
     "stopWatching": "Smetti di guardare",
     "title": "Voce",
-    "watchStream": "Guarda lo stream"
+    "watchStream": "Guarda lo stream",
+    "stage": {
+      "enlarge": "Ingrandisci",
+      "backToGrid": "Torna alla griglia",
+      "fullScreen": "Schermo intero",
+      "exitFullScreen": "Esci da schermo intero",
+      "hideOthers": "Nascondi gli altri",
+      "showOthers": "Mostra gli altri",
+      "returnToCall": "Torna alla chiamata",
+      "hidePlayer": "Nascondi lettore"
+    }
   },
   "you": "Tu"
 }

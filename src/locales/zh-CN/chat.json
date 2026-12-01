@@ -1,4 +1,12 @@
 {
+  "announce": {
+    "bookmarkRemoved": "书签已移除",
+    "bookmarked": "已将消息加入书签",
+    "deleted": "消息已删除",
+    "pinned": "消息已置顶",
+    "replyingTo": "正在回复 {{name}}",
+    "unpinned": "已取消置顶消息"
+  },
   "a11y": {
     "embedImage": "嵌入图片",
     "embedTitle": "嵌入标题",
@@ -9,6 +17,8 @@
   },
   "actions": {
     "addReaction": "添加反应",
+    "bookmark": "加入书签",
+    "copyMessageLink": "复制消息链接",
     "copyText": "复制文本",
     "delete": "删除",
     "deleteMessage": "删除消息",
@@ -16,11 +26,20 @@
     "editMessage": "编辑消息",
     "pinMessage": "置顶消息",
     "reactWith": "用 {{emoji}} 反应",
+    "remindMe": "提醒我",
+    "removeBookmark": "移除书签",
+    "removeReminder": "移除提醒",
     "reply": "回复",
     "reportMessage": "举报消息",
     "unpinMessage": "取消置顶"
   },
   "blocked": "已屏蔽",
+  "blockedMessages": {
+    "count_one": "{{count}} 条已屏蔽的消息",
+    "count_other": "{{count}} 条已屏蔽的消息",
+    "hide": "隐藏",
+    "show": "显示"
+  },
   "call": {
     "accept": "接受",
     "active": "通话活跃",
@@ -34,11 +53,15 @@
     "join": "加入通话",
     "missed": "未接来电",
     "missedFrom": "您错过了 {{name}} 打来的电话",
-    "soloTimeout": "你不能在这个频道停留那么久——带宽不会在树上增长。",
+    "soloTimeout": "你不能在这个频道停留那么久——带宽不会在树上增长",
     "start": "开始通话",
     "startHint": "开始通话 — 按住 Shift 键并单击即可加入，无需响铃"
   },
   "cannotMessagePerson": "你无法向此人发送消息",
+  "codeBlock": {
+    "copied": "已复制！",
+    "copy": "复制代码"
+  },
   "composer": {
     "addAttachment": "添加附件",
     "attachFiles": "附加文件",
@@ -57,6 +80,7 @@
     "openExpressionPicker": "打开表情选择器",
     "openGifPicker": "打开 GIF 选择器",
     "openStickerPicker": "打开贴纸选择器",
+    "openTimestampPicker": "打开时间戳选择器",
     "placeholder": {
       "blocked": "你无法向此人发送消息，因为你已屏蔽对方",
       "channel": "发送消息到 #{{channel}}",
@@ -65,12 +89,21 @@
       "dmFallback": "在此对话中发消息",
       "edit": "编辑消息",
       "groupFallback": "给群组发消息",
-      "noPermission": "你无权在此频道发送消息。"
+      "noPermission": "你无权在此频道发送消息"
     },
     "remove": "移除",
     "removeAttachment": "移除附件",
     "removeSticker": "移除贴纸",
-    "stickerPicker": "贴纸选择器"
+    "stickerPicker": "贴纸选择器",
+    "timestamp": {
+      "countdown": "倒计时",
+      "date": "日期",
+      "dateTime": "日期和时间",
+      "insert": "插入",
+      "showsAs": "显示为",
+      "time": "时间"
+    },
+    "timestampPicker": "时间戳选择器"
   },
   "contextMenu": {
     "acceptFriendRequest": "接受好友请求",
@@ -80,6 +113,8 @@
     "cancelFriendRequest": "取消好友请求",
     "channelSettings": "频道设置",
     "closeDm": "关闭私信",
+    "copyLink": "复制链接",
+    "copyProfileLink": "复制个人资料链接",
     "createCategory": "创建分类",
     "createChannel": "创建频道",
     "createRole": "创建角色",
@@ -92,6 +127,8 @@
     "editChannel": "编辑频道",
     "editGroup": "编辑群组",
     "editProfile": "编辑资料",
+    "inviteSendFailed": "无法发送邀请",
+    "inviteSent": "已向 {{displayName}} 发送邀请",
     "inviteToChannel": "邀请到频道",
     "inviteToSpace": "邀请到空间",
     "kickMember": "踢出 {{username}}",
@@ -109,10 +146,11 @@
     "muteDuration8h": "8小时",
     "muteNotifications": "静音通知",
     "muteSpace": "静音空间",
-    "muteSpaceForDuration": "静音一段时间...",
+    "muteSpaceForDuration": "静音一段时间…",
     "muteUntilTurnBackOn": "直到我重新打开它",
     "noRolesAssigned": "未分配角色",
     "noRolesToAssign": "没有可分配的角色",
+    "noSpacesToInvite": "没有可邀请加入的空间",
     "notificationAll": "所有消息",
     "notificationFrequency": "频率",
     "notificationGeneral": "一般的",
@@ -143,8 +181,8 @@
   },
   "deletedUser": "已删除的用户",
   "dm": {
-    "addFriendsHint_one": "还可以再添加 {{count}} 位好友。",
-    "addFriendsHint_other": "还可以再添加 {{count}} 位好友。",
+    "addFriendsHint_one": "还可以再添加 {{count}} 位好友",
+    "addFriendsHint_other": "还可以再添加 {{count}} 位好友",
     "createFailed": "创建私信失败",
     "createGroupA11y": "创建群组私信",
     "createGroupMessage": "创建群组消息",
@@ -158,7 +196,7 @@
     "selected": "已选",
     "title": "私信"
   },
-  "downloading": "下载中...",
+  "downloading": "下载中…",
   "edit": {
     "banner": "正在编辑消息",
     "cancelA11y": "取消编辑",
@@ -167,7 +205,7 @@
   "empty": {
     "channel": {
       "noHistory": "你没有权限阅读消息历史",
-      "start": "这是 #{{channel}} 频道的开始。",
+      "start": "这是 #{{channel}} 频道的开始",
       "welcome": "欢迎来到 #{{channel}}！"
     },
     "dm": {
@@ -176,7 +214,7 @@
     }
   },
   "expressionPreview": {
-    "defaultEmoji": "这是默认表情。可在 Mutualzz 任意位置使用",
+    "defaultEmoji": "这是默认表情。可在 Mutualzz 任意位置使用。",
     "emojiFromSpace": "此表情来自空间",
     "emojiFromSpaceBelong": "此表情来自你所属的某个空间",
     "emojiFromUser": "此表情来自用户",
@@ -205,7 +243,7 @@
       "close": "关闭评论",
       "hideReplies": "隐藏回复",
       "loading": "正在加载评论…",
-      "loadingMore": "加载更多...",
+      "loadingMore": "加载更多…",
       "loadMore": "加载更多评论",
       "placeholder": "写评论…",
       "reply": "回复",
@@ -236,12 +274,12 @@
       "loadingPost": "正在加载帖子…"
     },
     "empty": {
-      "comments": "尚无评论。",
-      "posts": "尚无帖子。",
-      "postUnavailable": "此帖子不存在或已不可用。",
-      "saved": "尚无已保存的帖子。",
-      "scheduled": "你没有已排程的帖子。",
-      "shareTargets": "你还没有任何可分享的对话或好友。"
+      "comments": "尚无评论",
+      "posts": "尚无帖子",
+      "postUnavailable": "此帖子不存在或已不可用",
+      "saved": "尚无已保存的帖子",
+      "scheduled": "你没有已排程的帖子",
+      "shareTargets": "你还没有任何可分享的对话或好友"
     },
     "header": {
       "createPost": "发帖",
@@ -288,7 +326,7 @@
     "title": "动态"
   },
   "friends": {
-    "addDescription": "你可以用 Mutualzz 用户名添加好友。",
+    "addDescription": "你可以用 Mutualzz 用户名添加好友",
     "addTitle": "添加好友",
     "allCount_one": "全部 — {{count}}",
     "allCount_other": "全部 — {{count}}",
@@ -297,11 +335,11 @@
     "blockedBeforeRequest": "你已屏蔽此用户。请先取消屏蔽再发送请求。",
     "copied": "已复制",
     "copy": "复制",
-    "creatingLink": "正在创建你的好友链接...",
+    "creatingLink": "正在创建你的好友链接…",
     "emptyAll": "你还没有好友。点击「添加好友」发送好友请求。",
     "emptyOnline": "没有好友在线。点击「添加好友」发送好友请求。",
     "emptyPending": "没有待处理的好友请求。点击「添加好友」发送好友请求。",
-    "emptyYet": "尚无好友。",
+    "emptyYet": "尚无好友",
     "friendLinkDescription": "分享此链接，让他人向你发送好友请求。他们会在聊天中看到「添加好友」按钮。",
     "friendLinkTitle": "你的好友链接",
     "friendsSectionCount": "好友 — {{value}}",
@@ -333,7 +371,7 @@
     "delete": "删除群组",
     "deleteFailed": "删除群组失败",
     "edit": "编辑群组",
-    "groupFullCount": "此群组已满（{{current}}/{{max}}）。",
+    "groupFullCount": "此群组已满（{{current}}/{{max}}）",
     "leave": "离开群组",
     "leaveFailed": "离开群组失败",
     "manage": {
@@ -354,7 +392,7 @@
     "maxRecipients": "群组私信不能超过 9 名收件人（含你共 10 人）",
     "membersCount": "成员 — {{value}}",
     "namePlaceholder": "例如：游戏之夜",
-    "noFriendsToAdd": "没有可添加的好友。",
+    "noFriendsToAdd": "没有可添加的好友",
     "removeMemberFailed": "移除成员失败",
     "saveFailed": "保存群组失败",
     "spotsRemaining_one": "剩余 {{count}} 个名额",
@@ -378,22 +416,37 @@
   },
   "home": "首页",
   "loading": "加载中…",
-  "loadingChannel": "正在加载频道...",
-  "loadingMembersEllipsis": "正在加载成员...",
+  "loadingChannel": "正在加载频道…",
+  "loadingMembersEllipsis": "正在加载成员…",
   "mentions": {
+    "channelNoAccess": "无访问权限",
+    "channels": "频道",
+    "channelsMatching": "匹配「{{query}}」的频道",
     "members": "成员",
     "membersMatching": "匹配「{{query}}」的成员",
     "notifyEveryone": "通知所有有权查看此频道的人",
     "notifyHere": "通知所有在线且有权查看此频道的人",
     "notifyRole": "通知拥有此角色且有权查看此频道的用户",
-    "role": "角色"
+    "post": "帖子",
+    "postBy": "{{name}} 的帖子",
+    "role": "角色",
+    "unknownRole": "未知角色"
   },
   "message": {
+    "deleteFailed": "删除消息失败：{{error}}",
     "edited": "（已编辑）",
+    "jumpFailed": "找不到该消息",
+    "reactedBy": "{{names}} 回应了 {{emoji}}",
+    "reactedByMore_one": "{{names}} 和另外 {{count}} 人回应了 {{emoji}}",
+    "reactedByMore_other": "{{names}} 和另外 {{count}} 人回应了 {{emoji}}",
+    "reactionFailed": "更新反应失败：{{error}}",
     "scrollToLatestA11y": "滚动到最新消息"
   },
+  "messageList": {
+    "label": "{{name}} 中的消息"
+  },
   "messageTooLong": "消息不能超过 2000 个字符",
-  "noMembersToShow": "没有可显示的成员。",
+  "noMembersToShow": "没有可显示的成员",
   "offline": "离线",
   "online": "在线",
   "owner": "所有者",
@@ -438,9 +491,9 @@
     "yourStickers": "你的贴纸"
   },
   "pins": {
-    "count_one": "此频道有 {{count}} 条置顶消息。",
-    "count_other": "此频道有 {{count}} 条置顶消息。",
-    "empty": "此频道中没有固定消息。",
+    "count_one": "此频道有 {{count}} 条置顶消息",
+    "count_other": "此频道有 {{count}} 条置顶消息",
+    "empty": "此频道中没有固定消息",
     "index": "{{current}} / {{total}}",
     "jump": "跳转",
     "next": "下一条置顶消息",
@@ -448,12 +501,58 @@
     "previous": "上一条置顶消息"
   },
   "privateSpace": "私密空间",
+  "reminders": {
+    "custom": "自定义…",
+    "customInvalid": "请选择一分钟后到一年内的时间",
+    "customTitle": "提醒时间…",
+    "presets": {
+      "1h": "1 小时后",
+      "1w": "1 周后",
+      "20m": "20 分钟后",
+      "3h": "3 小时后",
+      "tomorrow": "明天"
+    },
+    "set": "设置提醒"
+  },
   "reply": {
     "banner": "回复 {{name}}",
+    "blockedMessage": "已屏蔽的消息",
     "replyPreviewMissing": "找不到被回复的消息"
   },
   "report": {
     "thisMessage": "此消息"
+  },
+  "scheduledMessages": {
+    "attachmentCount_other": "{{count}} 个附件",
+    "attachmentCount_one": "{{count}} 个附件",
+    "cancel": "取消",
+    "cancelScheduling": "取消排程",
+    "channelNotice_other": "你在此频道有 {{count}} 条排程消息",
+    "channelNotice_one": "你在此频道有 {{count}} 条排程消息",
+    "dayAt": "{{day}} {{time}}",
+    "editText": "编辑文本",
+    "editTitle": "编辑排程消息",
+    "empty": "还没有排程内容",
+    "failed": "无法发送：{{reason}}",
+    "menuTitle": "排程消息",
+    "messages": "消息",
+    "pickDateTime": "选择日期和时间",
+    "pickTitle": "排程消息",
+    "plusMenu": "更多选项",
+    "posts": "帖子",
+    "reschedule": "重新排程",
+    "rescheduleTitle": "重新排程消息",
+    "retry": "立即重试",
+    "save": "保存",
+    "schedule": "排程",
+    "scheduledToast": "消息已排程于 {{time}} 发送",
+    "schedulingBanner": "消息将于 {{time}} 发送",
+    "sendNow": "立即发送",
+    "sending": "正在发送…",
+    "sendsAt": "{{time}} 发送",
+    "setTime": "设置时间",
+    "tomorrowAt": "明天 {{time}}",
+    "uploadFile": "上传文件"
   },
   "search": {
     "activeAfter": "晚于 {{date}}",
@@ -463,7 +562,7 @@
     "activeInChannel": "在 #{{channel}}",
     "activeMentionsUser": "提及 @{{user}}",
     "close": "关闭搜索",
-    "empty": "未找到消息。",
+    "empty": "未找到消息",
     "filterAfter": "晚于 (YYYY-MM-DD)",
     "filterBefore": "早于 (YYYY-MM-DD)",
     "filterDates": "日期",
@@ -484,8 +583,8 @@
       "sticker": "贴纸",
       "video": "视频"
     },
-    "hint": "输入至少 2 个字符以在此空间内搜索。",
-    "hintConversation": "输入至少 2 个字符以搜索此对话。",
+    "hint": "输入至少 2 个字符以在此空间内搜索",
+    "hintConversation": "输入至少 2 个字符以搜索此对话",
     "hintConversationFilters": "输入关键词或使用 from:me has:link 等筛选",
     "hintFilters": "输入关键词或使用 from:me has:link 等筛选",
     "noText": "附件或嵌入内容",
@@ -513,16 +612,16 @@
   "system": {
     "dismissMessage": "关闭消息",
     "ephemeralOnlyYou": "仅你可见 •",
-    "pinnedMessage": "{{name}} 在此频道置顶了一条消息。"
+    "pinnedMessage": "{{name}} 在此频道置顶了一条消息"
   },
   "toast": {
     "onlyMentioned": "你仅在此消息中被提及",
     "openChannel": "打开频道"
   },
   "typing": {
-    "many": "{{name1}}、{{name2}} 和其他人正在输入...",
-    "one": "{{name}} 正在输入...",
-    "two": "{{name1}} 和 {{name2}} 正在输入..."
+    "many": "{{name1}}、{{name2}} 和其他人正在输入…",
+    "one": "{{name}} 正在输入…",
+    "two": "{{name1}} 和 {{name2}} 正在输入…"
   },
   "unknown": "未知",
   "unknownError": "未知错误",
@@ -532,7 +631,7 @@
     "channelOccupied": "{{time}} 占用的通道",
     "connection": {
       "connected": "已连接语音",
-      "connecting": "正在连接语音...",
+      "connecting": "正在连接语音…",
       "disconnect": "断开连接",
       "disconnectA11y": "断开语音连接",
       "failed": "连接失败",
@@ -582,6 +681,8 @@
     },
     "elapsedInChannel": "为 {{time}} 发声",
     "errors": {
+      "cameraFailed": "无法启动摄像头",
+      "channelFull": "此语音频道已满",
       "closed": "语音连接已关闭",
       "credentialsMissing": "未提供语音服务器凭据",
       "differentDevice": "已从其他设备连接",
@@ -592,6 +693,7 @@
       "movedChannel": "已移至其他语音频道",
       "notConfigured": "语音服务器未配置",
       "timedOut": "语音连接超时",
+      "tooManyVideos": "此频道中的摄像头或屏幕共享过多",
       "unableToJoin": "无法加入语音频道",
       "watchStreamFailed": "无法加入屏幕共享"
     },
@@ -607,7 +709,7 @@
       "spaceMuteToggle": "空间静音",
       "title": "语音审核"
     },
-    "noOneConnectedYet": "尚无人连接。",
+    "noOneConnectedYet": "尚无人连接",
     "noOneInVoice": "目前无人在语音中",
     "openChat": "打开聊天",
     "participant": {
@@ -616,22 +718,22 @@
       "speaking": "正在说话",
       "you": "（你）"
     },
-    "peopleInVoice_one": "{{count}} 人在语音中。",
-    "peopleInVoice_other": "{{count}} 人在语音中。",
+    "peopleInVoice_one": "{{count}} 人在语音中",
+    "peopleInVoice_other": "{{count}} 人在语音中",
     "screenLabel": "{{name}} 的屏幕",
     "screenShare": {
       "applicationWindow_one": "应用窗口（{{count}}）",
       "applicationWindow_other": "应用窗口（{{count}}）",
-      "browserPickerHint": "点击「开始直播」时，浏览器会询问要共享哪个屏幕或窗口。",
-      "devBuildHint": "开发版：请在 macOS 系统设置中为 {{appName}}（通常为 Electron）授予屏幕录制权限。",
+      "browserPickerHint": "点击「开始直播」时，浏览器会询问要共享哪个屏幕或窗口",
+      "devBuildHint": "开发版：请在 macOS 系统设置中为 {{appName}}（通常为 Electron）授予屏幕录制权限",
       "entireScreen_one": "整个屏幕（{{count}}）",
       "entireScreen_other": "整个屏幕（{{count}}）",
       "goLive": "开始直播",
-      "noScreens": "没有可用屏幕。",
-      "noWindows": "没有可用窗口。",
+      "noScreens": "没有可用屏幕",
+      "noWindows": "没有可用窗口",
       "openSystemSettings": "打开系统设置",
-      "permissionDevHint": "开发环境下通常显示为 Electron。",
-      "permissionHint": "请在系统设置中为 {{appName}} 启用屏幕录制。",
+      "permissionDevHint": "开发环境下通常显示为 Electron",
+      "permissionHint": "请在系统设置中为 {{appName}} 启用屏幕录制",
       "quality": {
         "1080p30": "1080p 30帧",
         "1080p60": "1080p 60帧",
@@ -647,17 +749,27 @@
     },
     "sharingScreen": "{{name}} 正在共享屏幕",
     "spaceModerated": {
-      "deafenedBody": "此频道有特殊权限。要在其中收听，需要空间版主或管理员取消你的闭麦听",
+      "deafenedBody": "此频道有特殊权限。要在其中收听，需要空间版主或管理员取消你的闭麦听。",
       "deafenedTitle": "空间闭麦听",
       "dismiss": "好的！",
       "dismissMobile": "知道了",
-      "mutedBody": "此频道有特殊权限。要在其中发言，需要空间版主或管理员取消你的静音",
+      "mutedBody": "此频道有特殊权限。要在其中发言，需要空间版主或管理员取消你的静音。",
       "mutedTitle": "空间静音"
     },
-    "startingScreenShare": "正在开始屏幕共享...",
+    "startingScreenShare": "正在开始屏幕共享…",
     "stopWatching": "停止观看",
     "title": "语音",
-    "watchStream": "观看直播"
+    "watchStream": "观看直播",
+    "stage": {
+      "enlarge": "放大",
+      "backToGrid": "返回网格",
+      "fullScreen": "全屏",
+      "exitFullScreen": "退出全屏",
+      "hideOthers": "隐藏其他人",
+      "showOthers": "显示其他人",
+      "returnToCall": "返回通话",
+      "hidePlayer": "隐藏播放器"
+    }
   },
   "you": "你"
 }

@@ -42,8 +42,31 @@
     "showLess": "顯示較少"
   },
   "add": "新增",
+  "announce": {
+    "deafened": "已拒聽",
+    "muted": "已靜音",
+    "noUnread": "沒有未讀頻道",
+    "undeafened": "已取消拒聽",
+    "unmuted": "已取消靜音"
+  },
   "apply": "套用",
   "back": "返回",
+  "badges": {
+    "Artist": "藝術家",
+    "BugHunter": "抓蟲高手",
+    "CommunityHelper": "社群幫手",
+    "Creator": "創作者",
+    "Developer": "開發者",
+    "EarlySupporter": "早期支持者",
+    "Employee": "Mutualzz 員工",
+    "Founder": "創辦人",
+    "Staff": "Mutualzz 工作人員",
+    "Tester": "測試員",
+    "label": "徽章",
+    "more_one": "還有 {{count}} 個徽章",
+    "more_other": "還有 {{count}} 個徽章",
+    "showLess": "收合徽章"
+  },
   "calendar": {
     "lastDay": "[昨天] A h:mm",
     "lastWeek": "[上週] dddd A h:mm",
@@ -63,8 +86,8 @@
   "crash": {
     "bodyDesktop": "Mutualzz 遇到意外錯誤。重新載入應用程式後再試。",
     "bodyMobile": "Mutualzz 遇到意外錯誤。請完全關閉應用程式後重新開啟。",
-    "hintAndroid": "開啟最近使用的應用程式總覽，然後滑走 Mutualzz 直到應用程式關閉。",
-    "hintIos": "從螢幕底部向上滑動開啟應用程式切換器，然後滑走 Mutualzz。",
+    "hintAndroid": "開啟最近使用的應用程式總覽，然後滑走 Mutualzz 直到應用程式關閉",
+    "hintIos": "從螢幕底部向上滑動開啟應用程式切換器，然後滑走 Mutualzz",
     "orPressShortcut": "或按 {{shortcut}}",
     "title": "出了點問題"
   },
@@ -79,12 +102,27 @@
     "heading": "自訂狀態",
     "label": "狀態",
     "pickEmoji": "選擇表情符號",
-    "placeholder": "輸入你的狀態...",
+    "placeholder": "輸入你的狀態…",
     "removeEmoji": "移除表情符號",
-    "setPlaceholder": "設定自訂狀態...",
-    "setShort": "設定自訂狀態...",
+    "setPlaceholder": "設定自訂狀態…",
+    "setShort": "設定自訂狀態…",
+    "syncLyrics": "聽歌時將歌詞顯示為我的狀態",
     "title": "設定狀態",
     "whatsOnYourMind": "在想什麼？"
+  },
+  "datePicker": {
+    "chooseDate": "選擇日期",
+    "chooseTime": "選擇時間",
+    "dayPeriod": "上午/下午",
+    "done": "完成",
+    "hours": "時",
+    "minutes": "分",
+    "nextMonth": "下個月",
+    "nextYear": "下一年",
+    "nextYears": "後 12 年",
+    "previousMonth": "上個月",
+    "previousYear": "上一年",
+    "previousYears": "前 12 年"
   },
   "decline": "拒絕",
   "delete": "刪除",
@@ -112,6 +150,7 @@
   "errors": {
     "requestFailed": "請求失敗",
     "requestFailedWithStatus": "請求失敗 ({{status}})",
+    "sessionExpired": "你的工作階段已過期。請重新登入。",
     "unknown": "未知錯誤"
   },
   "externalLink": {
@@ -128,7 +167,7 @@
   "finish": "完成",
   "gotIt": "知道了",
   "language": {
-    "description": "選擇 Mutualzz 使用的語言。",
+    "description": "選擇 Mutualzz 使用的語言",
     "systemDefault": "裝置語言",
     "title": "語言"
   },
@@ -175,24 +214,101 @@
   },
   "notifications": {
     "acceptedFriend": "{{name}} 接受了你的好友請求",
+    "bookmarkCount": "{{count}} / {{max}} 個書籤",
+    "bookmarks": "書籤",
+    "clearAllMentions": "清除所有提及",
+    "directMessage": "私人訊息",
+    "dismiss": "略過",
+    "earlier": "較早",
+    "emptyBookmarksDescription": "在訊息上按右鍵並選擇<bold>加入書籤</bold>。只有你看得到你的書籤。",
+    "emptyBookmarksTitle": "儲存訊息以便稍後查看",
+    "emptyForYouDescription": "好友邀請、提醒和排程訊息的動態會顯示在這裡",
+    "emptyForYouTitle": "目前沒有新動態",
+    "emptyMentionsDescription": "有人提及你或你的某個角色時，會顯示在這裡",
+    "emptyMentionsTitle": "沒有新提及",
+    "emptyRemindersDescription": "在訊息上按右鍵並選擇<bold>提醒我</bold>。時間到了我們會把它帶回這裡。",
+    "emptyRemindersTitle": "稍後再回來看",
+    "emptyScheduledDescription": "寫好訊息後，點擊<bold>+</bold>並選擇<bold>排程訊息</bold>來決定傳送時間",
+    "emptyScheduledTitle": "在對的時間傳送",
+    "emptyUnreadsDescription": "來自私人訊息和群組聊天的新訊息會顯示在這裡",
+    "emptyUnreadsTitle": "你已經全部看完了！",
+    "filterEveryone": "包含 @everyone 提及",
+    "filterRoles": "包含角色提及",
+    "filterThisSpace": "僅限來自 {{space}}",
+    "filterTitle": "篩選",
+    "forYou": "給你的",
+    "friendRequests": "好友邀請",
     "groupDmChannel": "群組私人訊息頻道",
+    "inbox": "收件匣",
+    "loadBookmarksFailed": "無法載入書籤",
+    "loadMore": "載入更多",
+    "loadRemindersFailed": "無法載入提醒",
+    "loading": "正在載入…",
     "markAllAsRead": "全部標為已讀",
+    "markReminderDone": "標記為完成",
     "mentions": "提及",
     "messagePlaceholder": "訊息",
     "messagesChannel": "訊息",
+    "noBookmarks": "還沒有書籤。將滑鼠移到訊息上並點擊書籤圖示，即可儲存到這裡。",
     "noMentions": "沒有新提及",
     "noMessagesYet": "尚無訊息",
     "noUnreads": "沒有未讀訊息",
     "recentlyAccepted": "最近接受",
+    "reminderAt": "{{time}} 提醒你",
+    "reminderCount": "{{count}} / {{max}} 個提醒",
+    "reminderDue": "提醒：你想回頭查看的訊息時間到了。開啟收件匣查看。",
+    "reminderDueNow": "已到期",
+    "reminderEntry": "提醒：{{location}} 中的一則訊息時間到了",
+    "reminders": "提醒",
+    "removeBookmark": "移除書籤",
+    "removeMention": "從提及中移除",
     "reply": "回覆",
     "requests": "請求",
+    "scheduled": "排程",
+    "scheduledFailed": "一則排程訊息無法傳送：{{reason}}",
+    "scheduledFailedEntry": "你在 {{location}} 的排程訊息無法傳送：{{reason}}",
+    "scheduledSentEntry": "你在 {{location}} 的排程訊息已傳送",
     "send": "傳送",
     "sentAttachment": "傳送了附件",
+    "spaceFlagGranted": "Mutualzz 工作人員為 {{space}} 授予了 {{flag}} 標記",
+    "spaceFlagRevoked": "Mutualzz 工作人員撤銷了 {{space}} 的 {{flag}} 標記",
+    "spacePartnerRejected": "{{space}} 的合作申請已被拒絕",
+    "spaceVanityChanged": "Mutualzz 工作人員將 {{space}} 的自訂連結變更為 /invite/{{code}}",
+    "spaceVanityRemoved": "Mutualzz 工作人員移除了 {{space}} 的自訂連結",
+    "today": "今天",
+    "unreadMentions_one": "{{count}} 則未讀提及",
+    "unreadMentions_other": "{{count}} 則未讀提及",
     "unreads": "未讀",
     "youWereMentioned": "有人提到了你"
   },
   "open": "開啟",
   "proceed": "繼續",
+  "quickSwitcher": {
+    "empty": "找不到結果",
+    "findOrStart": "尋找或開始對話",
+    "groupDm": "群組私人訊息",
+    "hints": {
+      "channels": "頻道",
+      "navigate": "瀏覽",
+      "open": "開啟",
+      "people": "使用者"
+    },
+    "label": "搜尋使用者、頻道和私人訊息",
+    "mutualSpaces_one": "{{count}} 個共同空間",
+    "mutualSpaces_other": "{{count}} 個共同空間",
+    "placeholder": "你想去哪裡？",
+    "relations": {
+      "friend": "好友",
+      "pending": "待處理的請求"
+    },
+    "sections": {
+      "friends": "好友",
+      "recent": "最近的對話",
+      "results": "結果",
+      "unread": "未讀頻道"
+    },
+    "unknown": "未知"
+  },
   "redo": "重做",
   "reload": "重新載入應用程式",
   "remove": "移除",
@@ -211,7 +327,7 @@
       "spam": "垃圾訊息"
     },
     "submit": "提交檢舉",
-    "submitting": "提交中...",
+    "submitting": "提交中…",
     "success": "檢舉已提交。感謝你協助維護安全。",
     "title": "檢舉 {{label}}"
   },
@@ -224,7 +340,7 @@
     "placeholder": "選擇一個選項"
   },
   "seo": {
-    "defaultDescription": "與志同道合的人建立聯繫。目前正在積極開發中",
+    "defaultDescription": "與志同道合的人建立聯繫。目前正在積極開發中。",
     "defaultTitle": "Mutualzz（搶先體驗）"
   },
   "status": {
@@ -248,8 +364,8 @@
       "feature": "功能建議",
       "other": "其他"
     },
-    "contactEmailGuest": "傳送電子郵件至 {{email}}。",
-    "contactEmailLoggedIn": "傳送電子郵件至 {{email}}，或從此頁面提交支援工單。",
+    "contactEmailGuest": "傳送電子郵件至 {{email}}",
+    "contactEmailLoggedIn": "傳送電子郵件至 {{email}}，或從此頁面提交支援工單",
     "contactSupport": "聯絡支援",
     "contactUs": "聯絡我們",
     "createFailed": "建立工單失敗",
@@ -257,15 +373,15 @@
     "faq": "常見問題",
     "faqItems": {
       "appeal": {
-        "a": "如果你收到了封鎖郵件，請使用其中的申訴連結。工作人員會審核你的申訴。",
-        "q": "如何申訴封鎖？"
+        "a": "如果你收到了停權郵件，請使用其中的申訴連結。工作人員會審核你的申訴。",
+        "q": "如何申訴停權？"
       },
       "block": {
         "a": "開啟其個人檔案並選擇「封鎖」。之後可在設定中取消封鎖。",
         "q": "如何封鎖某人？"
       },
       "delete": {
-        "a": "前往 設定 → 我的帳戶 → 刪除帳戶。",
+        "a": "前往 設定 → 我的帳戶 → 刪除帳戶",
         "q": "如何刪除帳戶？"
       },
       "report": {
@@ -273,11 +389,11 @@
         "q": "如何檢舉使用者或內容？"
       }
     },
-    "loading": "載入中...",
-    "loadingTickets": "正在載入工單...",
+    "loading": "載入中…",
+    "loadingTickets": "正在載入工單…",
     "loadMore": "載入更多",
     "loginToContact": "登入以聯絡支援",
-    "mobileIntro": "在 mutualzz.com/support 瀏覽說明，或在下方聯絡我們。",
+    "mobileIntro": "在 mutualzz.com/support 瀏覽說明，或在下方聯絡我們",
     "myTickets": "我的工單",
     "newTicket": "新建工單",
     "noTickets": "尚無工單",
@@ -287,8 +403,8 @@
     "privacyPolicy": "隱私權政策",
     "quickLinkItems": {
       "appeals": {
-        "hint": "使用封鎖郵件中的申訴連結",
-        "label": "封鎖申訴"
+        "hint": "使用停權郵件中的申訴連結",
+        "label": "停權申訴"
       },
       "delete": {
         "hint": "設定 → 我的帳戶 → 刪除帳戶",
@@ -306,10 +422,13 @@
     "subjectPlaceholder": "主旨",
     "submitTicket": "提交工單",
     "termsOfService": "服務條款",
-    "ticketClosed": "此工單已關閉。",
+    "ticketClosed": "此工單已關閉",
     "ticketClosedHint": "此工單已關閉。如仍需協助，請新建工單。",
     "updatedAt": "更新於 {{date}}",
     "writeReply": "撰寫回覆"
+  },
+  "tray": {
+    "quit": "結束"
   },
   "undo": "復原",
   "updater": {
@@ -318,10 +437,10 @@
     "etaHoursMinutes": "剩餘 {{hours}}h {{minutes}}m",
     "etaMinutesSeconds": "剩下 {{minutes}}m {{seconds}}s",
     "etaSeconds": "剩下 {{seconds}} 秒",
-    "installing": "正在安裝更新...",
+    "installing": "正在安裝更新…",
     "installUpdate": "安裝更新",
     "pleaseWait": "正在更新…請稍候",
-    "restarting": "正在重新啟動...",
+    "restarting": "正在重新啟動…",
     "restartToUpdate": "重啟即可更新",
     "updateReady": "更新 {{version}} 準備就緒"
   },
