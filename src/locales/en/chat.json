@@ -745,6 +745,7 @@
       "shareAudioDescription": "Transmit sound from the shared screen or window",
       "streamQuality": "Stream Quality",
       "streamSettings": "Stream Settings",
+      "systemPickerHint": "Your system will ask which screen or window to share when you click Go Live",
       "title": "Share Your Screen"
     },
     "sharingScreen": "{{name}} is sharing their screen",
