@@ -276,6 +276,7 @@
     "username": "ユーザー名"
   },
   "discordImport": {
+    "alreadyImported": "{{server}} は {{date}} にこのスペースへインポート済みです。もう一度インポートすると2つ目のコピーが追加されます。",
     "authorizeHint": "Discord でサーバーを選び、Mutualzz ボットを追加するよう求められます。インポートが終わるとボットは退出します。",
     "channels": "チャンネル",
     "chooseDifferentServer": "別のサーバーを選ぶ",
@@ -285,15 +286,19 @@
     "emojis": "絵文字",
     "expressionCount": "絵文字・スタンプ {{selected}}/{{max}}",
     "expressionLimit": "スペースに入れられる絵文字とスタンプは {{max}} 個までです。続けるには {{over}} 個の選択を外してください。",
+    "expressionLimitExisting": "このスペースにはあと {{max}} 個の絵文字とスタンプを追加できます。続けるには {{over}} 個の選択を外してください。",
     "expressionsSkipped_one": "{{count}} 個の絵文字またはスタンプをダウンロードできませんでした",
     "expressionsSkipped_other": "{{count}} 個の絵文字またはスタンプをダウンロードできませんでした",
     "failed": "インポートに失敗しました",
     "import": "インポート",
     "importAnother": "別のサーバーをインポート",
     "importFromDiscord": "Discord からインポート",
+    "importIntoSpaceHint": "選択した項目を {{name}} に追加します。スペースにすでにあるものは変更されません。",
     "importStep": "インポート",
     "importStepHint": "この構成で新しいスペースを作成します。名前はあとから変更できます。",
     "importSummary": "チャンネル {{channels}} 個、ロール {{roles}} 個、絵文字・スタンプ {{expressions}} 個をインポートします",
+    "importTarget": "インポート先",
+    "importedIntoSpace": "スペースに追加しました。",
     "intro": "Discord サーバーからチャネル レイアウト、役割、絵文字をインポートします。メッセージ履歴はインポートされません。",
     "inviteReady": "空間が生まれました。招待コード: {{code}}。",
     "nothingSelected": "インポートする項目を1つ以上選んでください",
@@ -319,12 +324,14 @@
       "emojis": "絵文字とスタンプをダウンロード中",
       "fetching": "Discord からサーバーを読み込み中",
       "finishing": "仕上げ中",
+      "preparingSpace": "スペースを準備中",
       "roles": "ロールを作成中",
       "space": "スペースを作成中"
     },
     "stickers": "スタンプ",
     "successTitle": "{{name}} の準備ができました",
-    "tapToToggle": "タップして含めるかスキップするかを切り替え"
+    "tapToToggle": "タップして含めるかスキップするかを切り替え",
+    "targetNewSpace": "新しいスペース"
   },
   "expressions": {
     "animatedEmojis": "アニメーション絵文字",

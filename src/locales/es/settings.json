@@ -276,6 +276,7 @@
     "username": "Nombre de usuario"
   },
   "discordImport": {
+    "alreadyImported": "Ya importaste {{server}} a este espacio el {{date}}. Importarlo de nuevo añade una segunda copia.",
     "authorizeHint": "Discord te pedirá que elijas un servidor y añadas el bot de Mutualzz. El bot se va cuando termina la importación.",
     "channels": "Canales",
     "chooseDifferentServer": "Elegir otro servidor",
@@ -285,15 +286,19 @@
     "emojis": "Emojis",
     "expressionCount": "{{selected}}/{{max}} emojis y stickers",
     "expressionLimit": "Los espacios admiten {{max}} emojis y stickers. Deselecciona {{over}} para continuar.",
+    "expressionLimitExisting": "A este espacio le caben {{max}} emojis y stickers más. Deselecciona {{over}} para continuar.",
     "expressionsSkipped_one": "No se pudo descargar {{count}} emoji o sticker",
     "expressionsSkipped_other": "No se pudieron descargar {{count}} emojis o stickers",
     "failed": "Falló la importación",
     "import": "Importar",
     "importAnother": "Importar otro servidor",
     "importFromDiscord": "Importar desde Discord",
+    "importIntoSpaceHint": "Añade lo que seleccionaste a {{name}}. No se cambia nada de lo que ya hay en el espacio.",
     "importStep": "Importar",
     "importStepHint": "Crea un espacio nuevo con esta estructura. Puedes cambiarle el nombre más tarde.",
     "importSummary": "Importando {{channels}} canales, {{roles}} roles y {{expressions}} emojis y stickers",
+    "importTarget": "Importar a",
+    "importedIntoSpace": "Añadido a tu espacio.",
     "intro": "Importa la estructura de canales, roles y emojis de un servidor de Discord. El historial de mensajes no se importa.",
     "inviteReady": "Espacio creado. Código de invitación: {{code}}.",
     "nothingSelected": "Selecciona al menos una cosa para importar",
@@ -319,12 +324,14 @@
       "emojis": "Descargando emojis y stickers",
       "fetching": "Leyendo el servidor desde Discord",
       "finishing": "Terminando",
+      "preparingSpace": "Preparando el espacio",
       "roles": "Creando roles",
       "space": "Creando espacio"
     },
     "stickers": "Stickers",
     "successTitle": "{{name}} está listo",
-    "tapToToggle": "Toca los elementos para incluirlos u omitirlos"
+    "tapToToggle": "Toca los elementos para incluirlos u omitirlos",
+    "targetNewSpace": "Nuevo espacio"
   },
   "expressions": {
     "animatedEmojis": "Emojis animados",

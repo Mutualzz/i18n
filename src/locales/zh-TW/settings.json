@@ -276,6 +276,7 @@
     "username": "使用者名稱"
   },
   "discordImport": {
+    "alreadyImported": "你已於 {{date}} 將 {{server}} 匯入到此空間。再次匯入會新增第二份副本。",
     "authorizeHint": "Discord 會請你選擇一個伺服器並加入 Mutualzz 機器人。匯入完成後機器人會自動離開。",
     "channels": "頻道",
     "chooseDifferentServer": "選擇其他伺服器",
@@ -285,15 +286,19 @@
     "emojis": "表情符號",
     "expressionCount": "{{selected}}/{{max}} 個表情符號和貼圖",
     "expressionLimit": "空間最多可容納 {{max}} 個表情符號和貼圖。請取消選取 {{over}} 個以繼續。",
+    "expressionLimitExisting": "此空間還能容納 {{max}} 個表情符號和貼圖。請取消選取 {{over}} 個以繼續。",
     "expressionsSkipped_one": "{{count}} 個表情符號或貼圖無法下載",
     "expressionsSkipped_other": "{{count}} 個表情符號或貼圖無法下載",
     "failed": "匯入失敗",
     "import": "進口",
     "importAnother": "匯入其他伺服器",
     "importFromDiscord": "從 Discord 匯入",
+    "importIntoSpaceHint": "將所選內容新增到 {{name}}。空間中已有的內容不會被更改。",
     "importStep": "匯入",
     "importStepHint": "將以此佈局建立新空間。之後可以重新命名。",
     "importSummary": "正在匯入 {{channels}} 個頻道、{{roles}} 個角色和 {{expressions}} 個表情符號和貼圖",
+    "importTarget": "匯入到",
+    "importedIntoSpace": "已新增到你的空間。",
     "intro": "從 Discord 伺服器匯入頻道佈局、角色和表情符號。訊息歷史記錄未匯入。",
     "inviteReady": "空間被創造。邀請碼：{{code}}。",
     "nothingSelected": "請至少選取一項要匯入的內容",
@@ -319,12 +324,14 @@
       "emojis": "正在下載表情符號和貼圖",
       "fetching": "正在從 Discord 讀取伺服器",
       "finishing": "即將完成",
+      "preparingSpace": "正在準備空間",
       "roles": "正在建立角色",
       "space": "正在建立空間"
     },
     "stickers": "貼圖",
     "successTitle": "{{name}} 已準備就緒",
-    "tapToToggle": "輕觸項目以包含或略過"
+    "tapToToggle": "輕觸項目以包含或略過",
+    "targetNewSpace": "新空間"
   },
   "expressions": {
     "animatedEmojis": "動態表情符號",

@@ -276,6 +276,7 @@
     "username": "用户名"
   },
   "discordImport": {
+    "alreadyImported": "你已于 {{date}} 将 {{server}} 导入到此空间。再次导入会添加第二份副本。",
     "authorizeHint": "Discord 会让你选择一个服务器并添加 Mutualzz 机器人。导入完成后机器人会自动退出。",
     "channels": "频道",
     "chooseDifferentServer": "选择其他服务器",
@@ -285,15 +286,19 @@
     "emojis": "表情符号",
     "expressionCount": "{{selected}}/{{max}} 个表情符号和贴纸",
     "expressionLimit": "空间最多可容纳 {{max}} 个表情符号和贴纸。请取消选择 {{over}} 个以继续。",
+    "expressionLimitExisting": "此空间还能容纳 {{max}} 个表情符号和贴纸。请取消选择 {{over}} 个以继续。",
     "expressionsSkipped_one": "{{count}} 个表情符号或贴纸无法下载",
     "expressionsSkipped_other": "{{count}} 个表情符号或贴纸无法下载",
     "failed": "导入失败",
     "import": "进口",
     "importAnother": "导入另一个服务器",
     "importFromDiscord": "从 Discord 导入",
+    "importIntoSpaceHint": "将所选内容添加到 {{name}}。空间中已有的内容不会被更改。",
     "importStep": "导入",
     "importStepHint": "将使用此布局创建新空间。之后可以重命名。",
     "importSummary": "正在导入 {{channels}} 个频道、{{roles}} 个角色和 {{expressions}} 个表情符号和贴纸",
+    "importTarget": "导入到",
+    "importedIntoSpace": "已添加到你的空间。",
     "intro": "从 Discord 服务器导入频道布局、角色和表情符号。消息历史记录未导入。",
     "inviteReady": "空间被创造。邀请码：{{code}}。",
     "nothingSelected": "请至少选择一项内容导入",
@@ -319,12 +324,14 @@
       "emojis": "正在下载表情符号和贴纸",
       "fetching": "正在从 Discord 读取服务器",
       "finishing": "即将完成",
+      "preparingSpace": "正在准备空间",
       "roles": "正在创建角色",
       "space": "正在创建空间"
     },
     "stickers": "贴纸",
     "successTitle": "{{name}} 已就绪",
-    "tapToToggle": "轻触项目以包括或跳过"
+    "tapToToggle": "轻触项目以包括或跳过",
+    "targetNewSpace": "新空间"
   },
   "expressions": {
     "animatedEmojis": "动态表情",

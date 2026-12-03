@@ -331,12 +331,19 @@
       "emojis": "تنزيل الرموز التعبيرية والملصقات",
       "fetching": "قراءة الخادم من Discord",
       "finishing": "اللمسات الأخيرة",
+      "preparingSpace": "تجهيز المساحة",
       "roles": "إنشاء الأدوار",
       "space": "إنشاء المساحة"
     },
     "stickers": "الملصقات",
     "successTitle": "{{name}} جاهزة",
-    "tapToToggle": "اضغط على العناصر لتضمينها أو تخطيها"
+    "tapToToggle": "اضغط على العناصر لتضمينها أو تخطيها",
+    "importTarget": "الاستيراد إلى",
+    "targetNewSpace": "مساحة جديدة",
+    "importIntoSpaceHint": "يضيف ما حددته إلى {{name}}. لن يتغير أي شيء موجود في المساحة.",
+    "alreadyImported": "لقد استوردت {{server}} إلى هذه المساحة بتاريخ {{date}}. الاستيراد مرة أخرى يضيف نسخة ثانية.",
+    "expressionLimitExisting": "تتسع هذه المساحة لـ {{max}} من الرموز التعبيرية والملصقات الإضافية. ألغِ تحديد {{over}} للمتابعة.",
+    "importedIntoSpace": "تمت الإضافة إلى مساحتك."
   },
   "expressions": {
     "animatedEmojis": "رموز تعبيرية متحركة",

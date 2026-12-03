@@ -276,6 +276,7 @@
     "username": "Benutzername"
   },
   "discordImport": {
+    "alreadyImported": "Du hast {{server}} am {{date}} bereits in diesen Space importiert. Ein erneuter Import fügt eine zweite Kopie hinzu.",
     "authorizeHint": "Discord fordert dich auf, einen Server zu wählen und den Mutualzz-Bot hinzuzufügen. Der Bot verlässt den Server, sobald der Import abgeschlossen ist.",
     "channels": "Kanäle",
     "chooseDifferentServer": "Anderen Server wählen",
@@ -285,15 +286,19 @@
     "emojis": "Emojis",
     "expressionCount": "{{selected}}/{{max}} Emojis & Sticker",
     "expressionLimit": "Spaces können {{max}} Emojis und Sticker enthalten. Wähle {{over}} ab, um fortzufahren.",
+    "expressionLimitExisting": "In diesem Space ist noch Platz für {{max}} Emojis und Sticker. Wähle {{over}} ab, um fortzufahren.",
     "expressionsSkipped_one": "{{count}} Emoji oder Sticker konnte nicht heruntergeladen werden",
     "expressionsSkipped_other": "{{count}} Emojis oder Sticker konnten nicht heruntergeladen werden",
     "failed": "Import fehlgeschlagen",
     "import": "Importieren",
     "importAnother": "Weiteren Server importieren",
     "importFromDiscord": "Aus Discord importieren",
+    "importIntoSpaceHint": "Fügt deine Auswahl zu {{name}} hinzu. Bereits Vorhandenes im Space bleibt unverändert.",
     "importStep": "Importieren",
     "importStepHint": "Erstellt einen neuen Space mit diesem Aufbau. Du kannst ihn später umbenennen.",
     "importSummary": "{{channels}} Kanäle, {{roles}} Rollen und {{expressions}} Emojis & Sticker werden importiert",
+    "importTarget": "Importieren in",
+    "importedIntoSpace": "Zu deinem Space hinzugefügt.",
     "intro": "Importiere Kanalstruktur, Rollen und Emojis von einem Discord-Server. Der Nachrichtenverlauf wird nicht importiert.",
     "inviteReady": "Space erstellt. Einladungscode: {{code}}.",
     "nothingSelected": "Wähle mindestens eine Sache zum Importieren aus",
@@ -319,12 +324,14 @@
       "emojis": "Emojis & Sticker werden heruntergeladen",
       "fetching": "Server wird von Discord gelesen",
       "finishing": "Wird abgeschlossen",
+      "preparingSpace": "Space wird vorbereitet",
       "roles": "Rollen werden erstellt",
       "space": "Space wird erstellt"
     },
     "stickers": "Sticker",
     "successTitle": "{{name}} ist bereit",
-    "tapToToggle": "Tippe auf Einträge, um sie ein- oder auszuschließen"
+    "tapToToggle": "Tippe auf Einträge, um sie ein- oder auszuschließen",
+    "targetNewSpace": "Neuer Space"
   },
   "expressions": {
     "animatedEmojis": "Animierte Emojis",

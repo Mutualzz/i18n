@@ -276,6 +276,7 @@
     "username": "Username"
   },
   "discordImport": {
+    "alreadyImported": "You already imported {{server}} into this space on {{date}}. Importing again adds a second copy.",
     "authorizeHint": "Discord will ask you to pick a server and add the Mutualzz bot. The bot leaves once the import finishes.",
     "channels": "Channels",
     "chooseDifferentServer": "Choose a Different Server",
@@ -285,15 +286,19 @@
     "emojis": "Emojis",
     "expressionCount": "{{selected}}/{{max}} Emojis & Stickers",
     "expressionLimit": "Spaces can hold {{max}} emojis and stickers. Deselect {{over}} to continue.",
+    "expressionLimitExisting": "This space has room for {{max}} more emojis and stickers. Deselect {{over}} to continue.",
     "expressionsSkipped_one": "{{count}} emoji or sticker couldn't be downloaded",
     "expressionsSkipped_other": "{{count}} emojis or stickers couldn't be downloaded",
     "failed": "Import Failed",
     "import": "Import",
     "importAnother": "Import Another Server",
     "importFromDiscord": "Import from Discord",
+    "importIntoSpaceHint": "Adds what you selected to {{name}}. Nothing already in the space is changed.",
     "importStep": "Import",
     "importStepHint": "Creates a new space with this layout. You can rename it later.",
     "importSummary": "Importing {{channels}} channels, {{roles}} roles and {{expressions}} emojis & stickers",
+    "importTarget": "Import Into",
+    "importedIntoSpace": "Added to your space.",
     "intro": "Import the channel layout, permissions, roles, emojis, stickers and server icon from a Discord server. Message history is not imported.",
     "inviteReady": "Space created. Invite code: {{code}}.",
     "nothingSelected": "Select at Least One Thing to Import",
@@ -319,12 +324,14 @@
       "emojis": "Downloading Emojis & Stickers",
       "fetching": "Reading Server from Discord",
       "finishing": "Finishing Up",
+      "preparingSpace": "Preparing Space",
       "roles": "Creating Roles",
       "space": "Creating Space"
     },
     "stickers": "Stickers",
     "successTitle": "{{name}} Is Ready",
-    "tapToToggle": "Tap items to include or skip them"
+    "tapToToggle": "Tap items to include or skip them",
+    "targetNewSpace": "New Space"
   },
   "expressions": {
     "animatedEmojis": "Animated Emojis",

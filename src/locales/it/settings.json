@@ -276,6 +276,7 @@
     "username": "Nome utente"
   },
   "discordImport": {
+    "alreadyImported": "Hai già importato {{server}} in questo spazio il {{date}}. Importarlo di nuovo aggiunge una seconda copia.",
     "authorizeHint": "Discord ti chiederà di scegliere un server e aggiungere il bot Mutualzz. Il bot esce al termine dell'importazione.",
     "channels": "Canali",
     "chooseDifferentServer": "Scegli un altro server",
@@ -285,15 +286,19 @@
     "emojis": "Emoji",
     "expressionCount": "{{selected}}/{{max}} emoji e adesivi",
     "expressionLimit": "Uno spazio può contenere {{max}} emoji e adesivi. Deselezionane {{over}} per continuare.",
+    "expressionLimitExisting": "Questo spazio può contenere ancora {{max}} emoji e adesivi. Deselezionane {{over}} per continuare.",
     "expressionsSkipped_one": "Impossibile scaricare {{count}} emoji o adesivo",
     "expressionsSkipped_other": "Impossibile scaricare {{count}} emoji o adesivi",
     "failed": "Importazione non riuscita",
     "import": "Importare",
     "importAnother": "Importa un altro server",
     "importFromDiscord": "Importa da Discord",
+    "importIntoSpaceHint": "Aggiunge ciò che hai selezionato a {{name}}. Nulla di ciò che è già nello spazio viene modificato.",
     "importStep": "Importa",
     "importStepHint": "Crea un nuovo spazio con questa struttura. Potrai rinominarlo in seguito.",
     "importSummary": "Importazione di {{channels}} canali, {{roles}} ruoli e {{expressions}} emoji e adesivi",
+    "importTarget": "Importa in",
+    "importedIntoSpace": "Aggiunto al tuo spazio.",
     "intro": "Importa layout, ruoli ed emoji del canale da un server Discord. La cronologia dei messaggi non viene importata.",
     "inviteReady": "Spazio creato. Codice invito: {{code}}.",
     "nothingSelected": "Seleziona almeno un elemento da importare",
@@ -319,12 +324,14 @@
       "emojis": "Download di emoji e adesivi",
       "fetching": "Lettura del server da Discord",
       "finishing": "Ultimi ritocchi",
+      "preparingSpace": "Preparazione dello spazio",
       "roles": "Creazione dei ruoli",
       "space": "Creazione dello spazio"
     },
     "stickers": "Adesivi",
     "successTitle": "{{name}} è pronto",
-    "tapToToggle": "Tocca gli elementi per includerli o saltarli"
+    "tapToToggle": "Tocca gli elementi per includerli o saltarli",
+    "targetNewSpace": "Nuovo spazio"
   },
   "expressions": {
     "animatedEmojis": "Emoji animate",

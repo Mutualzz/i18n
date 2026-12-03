@@ -276,6 +276,7 @@
     "username": "Kullanıcı adı"
   },
   "discordImport": {
+    "alreadyImported": "{{server}} sunucusunu {{date}} tarihinde bu alana zaten içe aktardın. Tekrar içe aktarmak ikinci bir kopya ekler.",
     "authorizeHint": "Discord senden bir sunucu seçmeni ve Mutualzz botunu eklemeni isteyecek. Bot, içe aktarma bitince ayrılır.",
     "channels": "Kanallar",
     "chooseDifferentServer": "Başka bir sunucu seç",
@@ -285,15 +286,19 @@
     "emojis": "Emojiler",
     "expressionCount": "{{selected}}/{{max}} emoji ve çıkartma",
     "expressionLimit": "Alanlar en fazla {{max}} emoji ve çıkartma tutabilir. Devam etmek için {{over}} tanesinin seçimini kaldır.",
+    "expressionLimitExisting": "Bu alanda {{max}} emoji ve çıkartmalık daha yer var. Devam etmek için {{over}} tanesinin seçimini kaldır.",
     "expressionsSkipped_one": "{{count}} emoji veya çıkartma indirilemedi",
     "expressionsSkipped_other": "{{count}} emoji veya çıkartma indirilemedi",
     "failed": "İçe aktarma başarısız oldu",
     "import": "İçe aktarmak",
     "importAnother": "Başka bir sunucu içe aktar",
     "importFromDiscord": "Discord'dan içe aktar",
+    "importIntoSpaceHint": "Seçtiklerini {{name}} alanına ekler. Alanda zaten olan hiçbir şey değişmez.",
     "importStep": "İçe aktar",
     "importStepHint": "Bu düzenle yeni bir alan oluşturur. Adını daha sonra değiştirebilirsin.",
     "importSummary": "{{channels}} kanal, {{roles}} rol ve {{expressions}} emoji ve çıkartma içe aktarılıyor",
+    "importTarget": "İçe aktarılacak yer",
+    "importedIntoSpace": "Alanına eklendi.",
     "intro": "Bir Discord sunucusundan kanal düzenini, rolleri ve emojileri içe aktarın. Mesaj geçmişi içe aktarılmaz.",
     "inviteReady": "Uzay oluşturuldu. Davet kodu: {{code}}.",
     "nothingSelected": "İçe aktarmak için en az bir şey seç",
@@ -319,12 +324,14 @@
       "emojis": "Emojiler ve çıkartmalar indiriliyor",
       "fetching": "Sunucu Discord'dan okunuyor",
       "finishing": "Son dokunuşlar yapılıyor",
+      "preparingSpace": "Alan hazırlanıyor",
       "roles": "Roller oluşturuluyor",
       "space": "Alan oluşturuluyor"
     },
     "stickers": "Çıkartmalar",
     "successTitle": "{{name}} hazır",
-    "tapToToggle": "Dahil etmek veya atlamak için öğelere dokun"
+    "tapToToggle": "Dahil etmek veya atlamak için öğelere dokun",
+    "targetNewSpace": "Yeni alan"
   },
   "expressions": {
     "animatedEmojis": "Animasyonlu Emojiler",

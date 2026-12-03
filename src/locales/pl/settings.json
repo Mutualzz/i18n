@@ -325,12 +325,19 @@
       "emojis": "Pobieranie emoji i naklejek",
       "fetching": "Odczytywanie serwera z Discord",
       "finishing": "Kończenie",
+      "preparingSpace": "Przygotowywanie przestrzeni",
       "roles": "Tworzenie ról",
       "space": "Tworzenie przestrzeni"
     },
     "stickers": "Naklejki",
     "successTitle": "{{name}} jest gotowe",
-    "tapToToggle": "Stuknij elementy, aby je uwzględnić lub pominąć"
+    "tapToToggle": "Stuknij elementy, aby je uwzględnić lub pominąć",
+    "importTarget": "Importuj do",
+    "targetNewSpace": "Nowa przestrzeń",
+    "importIntoSpaceHint": "Dodaje wybrane elementy do {{name}}. Nic, co już jest w przestrzeni, nie zostanie zmienione.",
+    "alreadyImported": "{{server}} został już zaimportowany do tej przestrzeni {{date}}. Ponowny import doda drugą kopię.",
+    "expressionLimitExisting": "W tej przestrzeni zmieści się jeszcze {{max}} emoji i naklejek. Odznacz {{over}}, aby kontynuować.",
+    "importedIntoSpace": "Dodano do twojej przestrzeni."
   },
   "expressions": {
     "animatedEmojis": "Animowane emotikony",

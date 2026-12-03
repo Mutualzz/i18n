@@ -276,6 +276,7 @@
     "username": "Gebruikersnaam"
   },
   "discordImport": {
+    "alreadyImported": "Je hebt {{server}} op {{date}} al in deze ruimte geïmporteerd. Opnieuw importeren voegt een tweede kopie toe.",
     "authorizeHint": "Discord vraagt je een server te kiezen en de Mutualzz-bot toe te voegen. De bot vertrekt zodra de import klaar is.",
     "channels": "Kanalen",
     "chooseDifferentServer": "Andere server kiezen",
@@ -285,15 +286,19 @@
     "emojis": "Emoji's",
     "expressionCount": "{{selected}}/{{max}} emoji's & stickers",
     "expressionLimit": "Ruimtes kunnen {{max}} emoji's en stickers bevatten. Deselecteer er {{over}} om door te gaan.",
+    "expressionLimitExisting": "Deze ruimte heeft nog plek voor {{max}} emoji's en stickers. Deselecteer er {{over}} om door te gaan.",
     "expressionsSkipped_one": "{{count}} emoji of sticker kon niet worden gedownload",
     "expressionsSkipped_other": "{{count}} emoji's of stickers konden niet worden gedownload",
     "failed": "Import mislukt",
     "import": "Importeren",
     "importAnother": "Nog een server importeren",
     "importFromDiscord": "Importeren uit Discord",
+    "importIntoSpaceHint": "Voegt je selectie toe aan {{name}}. Wat al in de ruimte staat, blijft ongewijzigd.",
     "importStep": "Importeren",
     "importStepHint": "Maakt een nieuwe ruimte met deze indeling. Je kunt de naam later wijzigen.",
     "importSummary": "{{channels}} kanalen, {{roles}} rollen en {{expressions}} emoji's & stickers worden geïmporteerd",
+    "importTarget": "Importeren naar",
+    "importedIntoSpace": "Toegevoegd aan je ruimte.",
     "intro": "Importeer kanaalindeling, rollen en emoji van een Discord-server. Berichtgeschiedenis wordt niet geïmporteerd.",
     "inviteReady": "Ruimte aangemaakt. Uitnodigingscode: {{code}}.",
     "nothingSelected": "Selecteer minstens één ding om te importeren",
@@ -319,12 +324,14 @@
       "emojis": "Emoji's & stickers downloaden",
       "fetching": "Server uitlezen vanuit Discord",
       "finishing": "Afronden",
+      "preparingSpace": "Ruimte voorbereiden",
       "roles": "Rollen aanmaken",
       "space": "Ruimte aanmaken"
     },
     "stickers": "Stickers",
     "successTitle": "{{name}} is klaar",
-    "tapToToggle": "Tik op items om ze mee te nemen of over te slaan"
+    "tapToToggle": "Tik op items om ze mee te nemen of over te slaan",
+    "targetNewSpace": "Nieuwe ruimte"
   },
   "expressions": {
     "animatedEmojis": "Geanimeerde emoji's",

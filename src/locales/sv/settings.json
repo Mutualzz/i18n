@@ -276,6 +276,7 @@
     "username": "Användarnamn"
   },
   "discordImport": {
+    "alreadyImported": "Du har redan importerat {{server}} till det här Space den {{date}}. En ny import lägger till en andra kopia.",
     "authorizeHint": "Discord ber dig välja en server och lägga till Mutualzz-boten. Boten lämnar när importen är klar.",
     "channels": "Kanaler",
     "chooseDifferentServer": "Välj en annan server",
@@ -285,15 +286,19 @@
     "emojis": "Emoji",
     "expressionCount": "{{selected}}/{{max}} emoji och klistermärken",
     "expressionLimit": "Utrymmen kan rymma {{max}} emoji och klistermärken. Avmarkera {{over}} för att fortsätta.",
+    "expressionLimitExisting": "Det här Space har plats för {{max}} emoji och klistermärken till. Avmarkera {{over}} för att fortsätta.",
     "expressionsSkipped_one": "{{count}} emoji eller klistermärke kunde inte laddas ner",
     "expressionsSkipped_other": "{{count}} emoji eller klistermärken kunde inte laddas ner",
     "failed": "Importen misslyckades",
     "import": "Importera",
     "importAnother": "Importera en annan server",
     "importFromDiscord": "Importera från Discord",
+    "importIntoSpaceHint": "Lägger till det du valt i {{name}}. Inget som redan finns i Space ändras.",
     "importStep": "Importera",
     "importStepHint": "Skapar ett nytt utrymme med den här layouten. Du kan byta namn på det senare.",
     "importSummary": "Importerar {{channels}} kanaler, {{roles}} roller och {{expressions}} emoji och klistermärken",
+    "importTarget": "Importera till",
+    "importedIntoSpace": "Tillagt i ditt Space.",
     "intro": "Importera kanalstruktur, roller och emoji från en Discord-server. Meddelandehistorik importeras inte.",
     "inviteReady": "Space skapad. Inbjudningskod: {{code}}.",
     "nothingSelected": "Välj minst en sak att importera",
@@ -319,12 +324,14 @@
       "emojis": "Laddar ner emoji och klistermärken",
       "fetching": "Läser servern från Discord",
       "finishing": "Slutför",
+      "preparingSpace": "Förbereder Space",
       "roles": "Skapar roller",
       "space": "Skapar utrymme"
     },
     "stickers": "Klistermärken",
     "successTitle": "{{name}} är klart",
-    "tapToToggle": "Tryck på objekt för att ta med eller hoppa över dem"
+    "tapToToggle": "Tryck på objekt för att ta med eller hoppa över dem",
+    "targetNewSpace": "Nytt Space"
   },
   "expressions": {
     "animatedEmojis": "Animerade emojis",
