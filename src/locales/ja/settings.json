@@ -210,6 +210,8 @@
     "launchAtLoginDescription": "コンピューターにサインインすると Mutualzz が自動的に起動します",
     "newRuntime": "新しいMutualzzを使う（ベータ）",
     "newRuntimeDescription": "作り直したMutualzzアプリを試せます。いつでも元に戻せます。",
+    "versionClassic": "Mutualzz {{version}} · クラシック",
+    "versionNew": "Mutualzz {{version}} · 新しいMutualzz（ベータ）",
     "newRuntimeConfirmTitle": "新しいMutualzzに切り替えますか？",
     "newRuntimeConfirmBody": "Mutualzzが終了し、新しいバージョンで再び起動します。設定は引き継がれ、設定画面からいつでも元に戻せます。",
     "newRuntimeConfirm": "切り替える",

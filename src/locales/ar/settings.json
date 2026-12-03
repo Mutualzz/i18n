@@ -210,6 +210,8 @@
     "launchAtLoginDescription": "ابدأ تشغيل Mutualzz تلقائيًا عند تسجيل الدخول إلى جهاز الكمبيوتر الخاص بك",
     "newRuntime": "استخدام Mutualzz الجديد (تجريبي)",
     "newRuntimeDescription": "جرّب تطبيق Mutualzz المُعاد بناؤه. يمكنك العودة في أي وقت.",
+    "versionClassic": "Mutualzz {{version}} · الكلاسيكي",
+    "versionNew": "Mutualzz {{version}} · Mutualzz الجديد (تجريبي)",
     "newRuntimeConfirmTitle": "هل تريد التبديل إلى Mutualzz الجديد؟",
     "newRuntimeConfirmBody": "سيُغلق Mutualzz ثم يُفتح من جديد بالإصدار الجديد. ستنتقل إعداداتك معك، ويمكنك العودة في أي وقت من الإعدادات.",
     "newRuntimeConfirm": "تبديل",

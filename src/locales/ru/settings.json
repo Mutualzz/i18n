@@ -210,6 +210,8 @@
     "launchAtLoginDescription": "Запускать Mutualzz автоматически при входе в систему",
     "newRuntime": "Использовать новый Mutualzz (бета)",
     "newRuntimeDescription": "Попробуйте переработанное приложение Mutualzz. Вернуться можно в любой момент.",
+    "versionClassic": "Mutualzz {{version}} · Классический",
+    "versionNew": "Mutualzz {{version}} · Новый Mutualzz (бета)",
     "newRuntimeConfirmTitle": "Перейти на новый Mutualzz?",
     "newRuntimeConfirmBody": "Mutualzz закроется и снова откроется в новой версии. Ваши настройки сохранятся, а вернуться можно в любой момент в настройках.",
     "newRuntimeConfirm": "Перейти",

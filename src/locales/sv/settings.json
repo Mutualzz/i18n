@@ -210,6 +210,8 @@
     "launchAtLoginDescription": "Starta Mutualzz automatiskt när du loggar in på din dator",
     "newRuntime": "Använd nya Mutualzz (beta)",
     "newRuntimeDescription": "Testa den ombyggda Mutualzz-appen. Du kan byta tillbaka när du vill.",
+    "versionClassic": "Mutualzz {{version}} · Klassisk",
+    "versionNew": "Mutualzz {{version}} · Nya Mutualzz (beta)",
     "newRuntimeConfirmTitle": "Byta till nya Mutualzz?",
     "newRuntimeConfirmBody": "Mutualzz stängs och öppnas igen i den nya versionen. Dina inställningar följer med och du kan byta tillbaka när du vill i Inställningar.",
     "newRuntimeConfirm": "Byt",

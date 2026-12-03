@@ -210,6 +210,8 @@
     "launchAtLoginDescription": "Start Mutualzz automatisch wanneer je je aanmeldt op je computer",
     "newRuntime": "De nieuwe Mutualzz gebruiken (bèta)",
     "newRuntimeDescription": "Probeer de opnieuw gebouwde Mutualzz-app. Je kunt altijd terugschakelen.",
+    "versionClassic": "Mutualzz {{version}} · Klassiek",
+    "versionNew": "Mutualzz {{version}} · Nieuwe Mutualzz (bèta)",
     "newRuntimeConfirmTitle": "Overschakelen naar de nieuwe Mutualzz?",
     "newRuntimeConfirmBody": "Mutualzz wordt gesloten en opent opnieuw als de nieuwe versie. Je instellingen gaan mee en je kunt altijd terugschakelen via Instellingen.",
     "newRuntimeConfirm": "Overschakelen",

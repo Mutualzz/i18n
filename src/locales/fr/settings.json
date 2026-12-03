@@ -210,6 +210,8 @@
     "launchAtLoginDescription": "Démarrez Mutualzz automatiquement lorsque vous vous connectez à votre ordinateur",
     "newRuntime": "Utiliser le nouveau Mutualzz (bêta)",
     "newRuntimeDescription": "Essayez l'application Mutualzz reconstruite. Vous pouvez revenir en arrière à tout moment.",
+    "versionClassic": "Mutualzz {{version}} · Classique",
+    "versionNew": "Mutualzz {{version}} · Nouveau Mutualzz (bêta)",
     "newRuntimeConfirmTitle": "Passer au nouveau Mutualzz ?",
     "newRuntimeConfirmBody": "Mutualzz va se fermer et se rouvrir dans la nouvelle version. Vos paramètres sont conservés et vous pouvez revenir en arrière à tout moment dans les Paramètres.",
     "newRuntimeConfirm": "Changer",

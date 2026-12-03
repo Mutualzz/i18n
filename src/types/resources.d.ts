@@ -1595,7 +1595,9 @@ export default interface Resources {
       "shareMusicActivityDescription": "Show what you're listening to on supported music players",
       "shareRpcPresence": "Share Connected App Activity",
       "shareRpcPresenceDescription": "Show detailed status from games and apps connected to Mutualzz on desktop",
-      "title": "Desktop"
+      "title": "Desktop",
+      "versionClassic": "Mutualzz {{version}} · Classic",
+      "versionNew": "Mutualzz {{version}} · New Mutualzz (Beta)"
     },
     "developmentBuild": "DEVELOPMENT BUILD",
     "disclaimer": "Disclaimer",

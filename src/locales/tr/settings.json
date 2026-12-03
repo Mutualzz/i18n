@@ -210,6 +210,8 @@
     "launchAtLoginDescription": "Bilgisayarınızda oturum açtığınızda Mutualzz otomatik olarak başlatılır",
     "newRuntime": "Yeni Mutualzz'ı kullan (beta)",
     "newRuntimeDescription": "Yeniden yapılan Mutualzz uygulamasını deneyin. İstediğiniz zaman geri dönebilirsiniz.",
+    "versionClassic": "Mutualzz {{version}} · Klasik",
+    "versionNew": "Mutualzz {{version}} · Yeni Mutualzz (beta)",
     "newRuntimeConfirmTitle": "Yeni Mutualzz'a geçilsin mi?",
     "newRuntimeConfirmBody": "Mutualzz kapanıp yeni sürümle yeniden açılacak. Ayarlarınız korunur ve istediğiniz zaman Ayarlar'dan geri dönebilirsiniz.",
     "newRuntimeConfirm": "Geç",

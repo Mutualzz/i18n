@@ -210,6 +210,8 @@
     "launchAtLoginDescription": "登录计算机时自动启动 Mutualzz",
     "newRuntime": "使用新版 Mutualzz（测试版）",
     "newRuntimeDescription": "试用重新打造的 Mutualzz 应用。你可以随时切换回来。",
+    "versionClassic": "Mutualzz {{version}} · 经典版",
+    "versionNew": "Mutualzz {{version}} · 新版 Mutualzz（测试版）",
     "newRuntimeConfirmTitle": "切换到新版 Mutualzz？",
     "newRuntimeConfirmBody": "Mutualzz 将关闭并以新版本重新打开。你的设置会一并保留，并且可以随时在设置中切换回来。",
     "newRuntimeConfirm": "切换",

@@ -210,6 +210,8 @@
     "launchAtLoginDescription": "Start Mutualzz automatically when you sign in to your computer",
     "newRuntime": "Use the New Mutualzz (Beta)",
     "newRuntimeDescription": "Try the rebuilt Mutualzz app. You can switch back anytime.",
+    "versionClassic": "Mutualzz {{version}} · Classic",
+    "versionNew": "Mutualzz {{version}} · New Mutualzz (Beta)",
     "newRuntimeConfirmTitle": "Switch to the New Mutualzz?",
     "newRuntimeConfirmBody": "Mutualzz will close and reopen as the new version. Your settings come with you, and you can switch back anytime in Settings.",
     "newRuntimeConfirm": "Switch",
