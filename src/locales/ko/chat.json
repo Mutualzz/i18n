@@ -408,6 +408,8 @@
       "hide": "멤버 목록 숨기기",
       "show": "멤버 목록 표시"
     },
+    "openChannelList": "채널 목록 열기",
+    "openMessages": "메시지 열기",
     "pins": "고정된 메시지",
     "search": "메시지 검색",
     "voice": {

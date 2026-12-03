@@ -408,6 +408,8 @@
       "hide": "Üye Listesini Gizle",
       "show": "Üye Listesini Göster"
     },
+    "openChannelList": "Kanal Listesini Aç",
+    "openMessages": "Mesajları Aç",
     "pins": "Sabitlenmiş mesajlar",
     "search": "Mesajlarda ara",
     "voice": {

@@ -408,6 +408,8 @@
       "hide": "Masquer la liste des membres",
       "show": "Afficher la liste des membres"
     },
+    "openChannelList": "Ouvrir la liste des salons",
+    "openMessages": "Ouvrir les messages",
     "pins": "Messages épinglés",
     "search": "Rechercher des messages",
     "voice": {

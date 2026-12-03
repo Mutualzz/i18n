@@ -408,6 +408,8 @@
       "hide": "Ledenlijst verbergen",
       "show": "Ledenlijst tonen"
     },
+    "openChannelList": "Kanaallijst openen",
+    "openMessages": "Berichten openen",
     "pins": "Vastgepinde berichten",
     "search": "Berichten zoeken",
     "voice": {

@@ -408,6 +408,8 @@
       "hide": "Hide Member List",
       "show": "Show Member List"
     },
+    "openChannelList": "Open Channel List",
+    "openMessages": "Open Messages",
     "pins": "Pinned Messages",
     "search": "Search Messages",
     "voice": {

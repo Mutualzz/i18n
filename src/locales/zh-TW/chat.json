@@ -408,6 +408,8 @@
       "hide": "隱藏成員列表",
       "show": "顯示成員列表"
     },
+    "openChannelList": "開啟頻道列表",
+    "openMessages": "開啟訊息",
     "pins": "釘選的訊息",
     "search": "搜尋訊息",
     "voice": {

@@ -408,6 +408,8 @@
       "hide": "Ocultar lista de membros",
       "show": "Mostrar lista de membros"
     },
+    "openChannelList": "Abrir lista de canais",
+    "openMessages": "Abrir mensagens",
     "pins": "Mensagens fixadas",
     "search": "Buscar mensagens",
     "voice": {

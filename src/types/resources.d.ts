@@ -533,6 +533,8 @@ export default interface Resources {
         "hide": "Hide Member List",
         "show": "Show Member List"
       },
+      "openChannelList": "Open Channel List",
+      "openMessages": "Open Messages",
       "pins": "Pinned Messages",
       "search": "Search Messages",
       "voice": {
@@ -860,6 +862,7 @@ export default interface Resources {
         "shareAudioDescription": "Transmit sound from the shared screen or window",
         "streamQuality": "Stream Quality",
         "streamSettings": "Stream Settings",
+        "systemPickerHint": "Your system will ask which screen or window to share when you click Go Live",
         "title": "Share Your Screen"
       },
       "sharingScreen": "{{name}} is sharing their screen",
@@ -978,6 +981,7 @@ export default interface Resources {
       "hintAndroid": "Open your recent apps overview, then swipe Mutualzz away until the app closes",
       "hintIos": "Swipe up from the bottom of the screen to open the app switcher, then swipe Mutualzz away",
       "orPressShortcut": "Or Press {{shortcut}}",
+      "switchToClassic": "Switch Back to Classic Mutualzz",
       "title": "Something Went Wrong"
     },
     "create": "Create",
@@ -1559,9 +1563,19 @@ export default interface Resources {
     "desktop": {
       "badgeColor": "Unread Badge Color",
       "badgeColorDescription": "Color used for the dock or taskbar unread notification badge",
+      "classicRuntimeConfirmBody": "Mutualzz will close and reopen as classic Mutualzz. Your settings come with you, and you can switch again anytime in Settings.",
+      "classicRuntimeConfirmTitle": "Switch Back to Classic Mutualzz?",
+      "classicRuntimeFailed": "Couldn't switch back to classic Mutualzz",
       "launchAtLogin": "Launch at Login",
       "launchAtLoginDescription": "Start Mutualzz automatically when you sign in to your computer",
       "musicAppsSelected": "{{selected}} of {{total}} Players",
+      "newRuntime": "Use the New Mutualzz (Beta)",
+      "newRuntimeConfirm": "Switch",
+      "newRuntimeConfirmBody": "Mutualzz will close and reopen as the new version. Your settings come with you, and you can switch back anytime in Settings.",
+      "newRuntimeConfirmTitle": "Switch to the New Mutualzz?",
+      "newRuntimeDescription": "Try the rebuilt Mutualzz app. You can switch back anytime.",
+      "newRuntimeFailed": "Couldn't switch to the new Mutualzz",
+      "newRuntimeUnsaved": "Save or discard your unsaved changes, then try again.",
       "screenShareIncludeAudio": "Share System Audio",
       "screenShareIncludeAudioDescription": "Include computer audio when sharing your screen",
       "screenShareQuality": "Screen Share Quality",
@@ -3999,13 +4013,15 @@ export default interface Resources {
       "deleted": "Changelog Deleted",
       "description": "Publish What's New popups for users who update to a target app version",
       "desktop": "Desktop {{version}}",
+      "desktopRust": "New Desktop {{version}}",
+      "desktopRustVersion": "New Desktop Version",
       "desktopVersion": "Desktop Version",
       "developerRequired": "Only developers can manage changelogs",
       "empty": "No Changelogs Yet",
       "errors": {
         "delete": "Failed to Delete Changelog",
         "publish": "Failed to Publish Changelog",
-        "versionRequired": "Provide a desktop and/or mobile version"
+        "versionRequired": "Provide at least one version"
       },
       "imageUrlLabel": "Image URL (Optional)",
       "imageUrlPlaceholder": "https://…",

@@ -408,6 +408,8 @@
       "hide": "Dölj medlemslista",
       "show": "Visa medlemslista"
     },
+    "openChannelList": "Öppna kanallistan",
+    "openMessages": "Öppna meddelanden",
     "pins": "Fästa meddelanden",
     "search": "Sök meddelanden",
     "voice": {

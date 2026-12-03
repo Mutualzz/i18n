@@ -408,6 +408,8 @@
       "hide": "Mitgliederliste ausblenden",
       "show": "Mitgliederliste anzeigen"
     },
+    "openChannelList": "Kanalliste öffnen",
+    "openMessages": "Nachrichten öffnen",
     "pins": "Angeheftete Nachrichten",
     "search": "Nachrichten suchen",
     "voice": {
