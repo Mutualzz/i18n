@@ -84,12 +84,14 @@
     "description": "Publiez des pop-ups Nouveautés pour les utilisateurs qui mettent à jour vers une version cible de l'app",
     "desktop": "Bureau {{version}}",
     "desktopVersion": "Version bureau",
+    "desktopRust": "Nouveau bureau {{version}}",
+    "desktopRustVersion": "Version du nouveau bureau",
     "developerRequired": "Seuls les développeurs peuvent gérer les journaux des modifications",
     "empty": "Aucun journal des modifications pour l'instant",
     "errors": {
       "delete": "Échec de la suppression du journal des modifications",
       "publish": "Échec de la publication du journal des modifications",
-      "versionRequired": "Indiquez une version bureau et/ou mobile"
+      "versionRequired": "Indique au moins une version"
     },
     "imageUrlLabel": "URL de l'image (facultatif)",
     "imageUrlPlaceholder": "https://…",

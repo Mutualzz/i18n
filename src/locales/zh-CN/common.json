@@ -89,6 +89,7 @@
     "hintAndroid": "打开最近使用的应用概览，然后滑走 Mutualzz 直到应用关闭",
     "hintIos": "从屏幕底部向上滑动打开应用切换器，然后滑走 Mutualzz",
     "orPressShortcut": "或按 {{shortcut}}",
+    "switchToClassic": "切换回经典版 Mutualzz",
     "title": "出了点问题"
   },
   "create": "创建",

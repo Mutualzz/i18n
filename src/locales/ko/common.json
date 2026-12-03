@@ -89,6 +89,7 @@
     "hintAndroid": "최근 앱 개요를 연 다음 Mutualzz를 쓸어올려 앱이 닫힐 때까지 닫으세요",
     "hintIos": "화면 하단에서 위로 쓸어올려 앱 전환기를 연 다음 Mutualzz를 쓸어올려 닫으세요",
     "orPressShortcut": "또는 {{shortcut}}을(를) 누르세요",
+    "switchToClassic": "클래식 Mutualzz로 돌아가기",
     "title": "문제가 발생했습니다"
   },
   "create": "만들기",

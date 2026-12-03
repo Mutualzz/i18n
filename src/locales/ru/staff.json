@@ -84,12 +84,14 @@
     "description": "Публиковать всплывающие окна What's New для пользователей, обновившихся до целевой версии приложения",
     "desktop": "Компьютер {{version}}",
     "desktopVersion": "Версия для компьютера",
+    "desktopRust": "Новый десктоп {{version}}",
+    "desktopRustVersion": "Версия нового десктопа",
     "developerRequired": "Только разработчики могут управлять списками изменений",
     "empty": "Пока нет журналов изменений",
     "errors": {
       "delete": "Не удалось удалить запись в журнале изменений",
       "publish": "Не удалось опубликовать запись в журнале изменений",
-      "versionRequired": "Укажите версию для desktop и/или mobile"
+      "versionRequired": "Укажите хотя бы одну версию"
     },
     "imageUrlLabel": "URL изображения (необязательно)",
     "imageUrlPlaceholder": "https://…",

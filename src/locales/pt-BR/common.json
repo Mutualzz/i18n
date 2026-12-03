@@ -89,6 +89,7 @@
     "hintAndroid": "Abra a visão geral de apps recentes e deslize o Mutualzz até o app fechar",
     "hintIos": "Deslize para cima a partir da parte inferior da tela para abrir o seletor de apps e depois deslize o Mutualzz para fechar",
     "orPressShortcut": "Ou pressione {{shortcut}}",
+    "switchToClassic": "Voltar para o Mutualzz clássico",
     "title": "Algo deu errado"
   },
   "create": "Criar",

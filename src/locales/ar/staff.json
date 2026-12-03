@@ -84,12 +84,14 @@
     "description": "انشر النوافذ المنبثقة الجديدة للمستخدمين الذين يقومون بالتحديث إلى إصدار التطبيق المستهدف",
     "desktop": "سطح المكتب {{version}}",
     "desktopVersion": "نسخة سطح المكتب",
+    "desktopRust": "سطح المكتب الجديد {{version}}",
+    "desktopRustVersion": "إصدار سطح المكتب الجديد",
     "developerRequired": "يمكن للمطورين فقط إدارة سجلات التغيير",
     "empty": "لا توجد سجلات التغيير حتى الآن",
     "errors": {
       "delete": "فشل في حذف سجل التغيير",
       "publish": "فشل في نشر سجل التغيير",
-      "versionRequired": "توفير إصدار سطح المكتب و/أو الهاتف المحمول"
+      "versionRequired": "أدخل إصدارًا واحدًا على الأقل"
     },
     "imageUrlLabel": "عنوان URL للصورة (اختياري)",
     "imageUrlPlaceholder": "https://…",

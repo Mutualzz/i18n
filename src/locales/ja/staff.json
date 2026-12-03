@@ -84,12 +84,14 @@
     "description": "対象のアプリ バージョンに更新するユーザー向けに新機能ポップアップを公開します",
     "desktop": "デスクトップ {{version}}",
     "desktopVersion": "デスクトップ版",
+    "desktopRust": "新デスクトップ {{version}}",
+    "desktopRustVersion": "新デスクトップ版",
     "developerRequired": "開発者のみが変更ログを管理できる",
     "empty": "変更ログはまだありません",
     "errors": {
       "delete": "変更ログの削除に失敗しました",
       "publish": "変更ログの公開に失敗しました",
-      "versionRequired": "デスクトップ版やモバイル版を提供する"
+      "versionRequired": "少なくとも1つのバージョンを入力してください"
     },
     "imageUrlLabel": "画像の URL (オプション)",
     "imageUrlPlaceholder": "https://…",

@@ -89,6 +89,7 @@
     "hintAndroid": "Apri la panoramica delle app recenti, quindi scorri Mutualzz fino alla chiusura dell'app",
     "hintIos": "Scorri verso l'alto dalla parte inferiore dello schermo per aprire il commutatore di app, quindi scorri Mutualzz lontano",
     "orPressShortcut": "Oppure premi {{shortcut}}",
+    "switchToClassic": "Torna a Mutualzz classico",
     "title": "Qualcosa è andato storto"
   },
   "create": "Crea",

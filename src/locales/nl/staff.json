@@ -84,12 +84,14 @@
     "description": "Publiceer 'Wat is nieuw'-pop-ups voor gebruikers die updaten naar een specifieke app-versie",
     "desktop": "Desktop {{version}}",
     "desktopVersion": "Desktopversie",
+    "desktopRust": "Nieuwe desktop {{version}}",
+    "desktopRustVersion": "Nieuwe desktopversie",
     "developerRequired": "Alleen ontwikkelaars kunnen changelogs beheren",
     "empty": "Nog geen changelogs",
     "errors": {
       "delete": "Changelog verwijderen mislukt",
       "publish": "Changelog publiceren mislukt",
-      "versionRequired": "Geef een desktop- en/of mobiele versie op"
+      "versionRequired": "Geef minstens één versie op"
     },
     "imageUrlLabel": "Afbeeldings-URL (optioneel)",
     "imageUrlPlaceholder": "https://…",

@@ -84,12 +84,14 @@
     "description": "Publique pop-ups de novidades para usuários que atualizam para uma versão do aplicativo de destino",
     "desktop": "Desktop {{version}}",
     "desktopVersion": "Versão desktop",
+    "desktopRust": "Novo desktop {{version}}",
+    "desktopRustVersion": "Versão do novo desktop",
     "developerRequired": "Apenas desenvolvedores podem gerenciar registros de alterações",
     "empty": "Nenhum registro de alterações ainda",
     "errors": {
       "delete": "Falha ao excluir o registro de alterações",
       "publish": "Falha ao publicar o registro de alterações",
-      "versionRequired": "Informe uma versão desktop e/ou mobile"
+      "versionRequired": "Informe pelo menos uma versão"
     },
     "imageUrlLabel": "URL da imagem (opcional)",
     "imageUrlPlaceholder": "https://…",

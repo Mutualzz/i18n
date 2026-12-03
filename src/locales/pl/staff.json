@@ -84,12 +84,14 @@
     "description": "Publikuj wyskakujące okna What's New dla użytkowników aktualizujących do docelowej wersji aplikacji",
     "desktop": "Pulpit {{version}}",
     "desktopVersion": "Wersja na pulpit",
+    "desktopRust": "Nowy desktop {{version}}",
+    "desktopRustVersion": "Wersja nowego desktopu",
     "developerRequired": "Tylko deweloperzy mogą zarządzać changelogami",
     "empty": "Brak wpisów w dzienniku zmian",
     "errors": {
       "delete": "Nie udało się usunąć wpisu w dzienniku zmian",
       "publish": "Nie udało się opublikować wpisu w dzienniku zmian",
-      "versionRequired": "Podaj wersję desktopową i/lub mobilną"
+      "versionRequired": "Podaj co najmniej jedną wersję"
     },
     "imageUrlLabel": "URL obrazu (opcjonalnie)",
     "imageUrlPlaceholder": "https://…",

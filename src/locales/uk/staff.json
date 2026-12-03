@@ -84,12 +84,14 @@
     "description": "Публікувати спливаючі вікна What's New для користувачів, які оновилися до цільової версії застосунку",
     "desktop": "Комп’ютер {{version}}",
     "desktopVersion": "Версія для комп’ютера",
+    "desktopRust": "Новий десктоп {{version}}",
+    "desktopRustVersion": "Версія нового десктопа",
     "developerRequired": "Лише розробники можуть керувати списками змін",
     "empty": "Журналів змін ще немає",
     "errors": {
       "delete": "Не вдалося видалити запис у журналі змін",
       "publish": "Не вдалося опублікувати запис у журналі змін",
-      "versionRequired": "Вкажіть версію для desktop та/або mobile"
+      "versionRequired": "Вкажіть принаймні одну версію"
     },
     "imageUrlLabel": "URL зображення (необов’язково)",
     "imageUrlPlaceholder": "https://…",

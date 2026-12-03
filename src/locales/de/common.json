@@ -89,6 +89,7 @@
     "hintAndroid": "Öffne die Übersicht der letzten Apps und wische Mutualzz weg, bis die App geschlossen ist",
     "hintIos": "Wische vom unteren Bildschirmrand nach oben, um den App-Umschalter zu öffnen, und wische Mutualzz dann weg",
     "orPressShortcut": "Oder drücke {{shortcut}}",
+    "switchToClassic": "Zum klassischen Mutualzz zurückwechseln",
     "title": "Etwas ist schiefgelaufen"
   },
   "create": "Erstellen",

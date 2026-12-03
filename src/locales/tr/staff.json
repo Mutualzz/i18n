@@ -84,12 +84,14 @@
     "description": "Hedef uygulama sürümüne güncelleme yapan kullanıcılar için Yenilikler açılır pencereleri yayınlayın",
     "desktop": "Masaüstü {{version}}",
     "desktopVersion": "Masaüstü sürümü",
+    "desktopRust": "Yeni masaüstü {{version}}",
+    "desktopRustVersion": "Yeni masaüstü sürümü",
     "developerRequired": "Değişiklik günlüklerini yalnızca geliştiriciler yönetebilir",
     "empty": "Henüz değişiklik günlüğü yok",
     "errors": {
       "delete": "Değişiklik günlüğü silinemedi",
       "publish": "Değişiklik günlüğü yayınlanamadı",
-      "versionRequired": "Bir masaüstü ve/veya mobil sürüm sağlayın"
+      "versionRequired": "En az bir sürüm girin"
     },
     "imageUrlLabel": "Resim URL'si (isteğe bağlı)",
     "imageUrlPlaceholder": "https://…",

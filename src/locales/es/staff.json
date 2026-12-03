@@ -84,12 +84,14 @@
     "description": "Publica ventanas emergentes de Novedades para usuarios que actualicen a una versión objetivo de la app",
     "desktop": "Escritorio {{version}}",
     "desktopVersion": "Versión de escritorio",
+    "desktopRust": "Escritorio nuevo {{version}}",
+    "desktopRustVersion": "Versión del escritorio nuevo",
     "developerRequired": "Solo los desarrolladores pueden gestionar los registros de cambios",
     "empty": "Aún no hay registros de cambios",
     "errors": {
       "delete": "No se pudo eliminar el registro de cambios",
       "publish": "No se pudo publicar el registro de cambios",
-      "versionRequired": "Proporciona una versión de escritorio y/o móvil"
+      "versionRequired": "Indica al menos una versión"
     },
     "imageUrlLabel": "URL de imagen (opcional)",
     "imageUrlPlaceholder": "https://…",

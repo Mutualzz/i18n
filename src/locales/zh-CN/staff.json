@@ -84,12 +84,14 @@
     "description": "为更新到目标应用程序版本的用户发布新增功能弹出窗口",
     "desktop": "桌面{{version}}",
     "desktopVersion": "桌面版",
+    "desktopRust": "新版桌面端 {{version}}",
+    "desktopRustVersion": "新版桌面端版本",
     "developerRequired": "只有开发人员可以管理变更日志",
     "empty": "还没有变更日志",
     "errors": {
       "delete": "无法删除变更日志",
       "publish": "未能发布变更日志",
-      "versionRequired": "提供桌面和/或移动版本"
+      "versionRequired": "请至少填写一个版本"
     },
     "imageUrlLabel": "图片网址（可选）",
     "imageUrlPlaceholder": "https://…",

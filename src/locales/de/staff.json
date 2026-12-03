@@ -84,12 +84,14 @@
     "description": "Veröffentliche „Was ist neu“-Popups für Nutzer, die auf eine bestimmte App-Version aktualisieren",
     "desktop": "Desktop {{version}}",
     "desktopVersion": "Desktop-Version",
+    "desktopRust": "Neuer Desktop {{version}}",
+    "desktopRustVersion": "Neue Desktop-Version",
     "developerRequired": "Nur Entwickler können Änderungsprotokolle verwalten",
     "empty": "Noch keine Änderungsprotokolle",
     "errors": {
       "delete": "Änderungsprotokoll konnte nicht gelöscht werden",
       "publish": "Änderungsprotokoll konnte nicht veröffentlicht werden",
-      "versionRequired": "Gib eine Desktop- und/oder Mobilversion an"
+      "versionRequired": "Gib mindestens eine Version an"
     },
     "imageUrlLabel": "Bild-URL (optional)",
     "imageUrlPlaceholder": "https://…",

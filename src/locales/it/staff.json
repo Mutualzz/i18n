@@ -84,12 +84,14 @@
     "description": "Pubblica popup Novità per gli utenti che aggiornano a una versione target dell'app",
     "desktop": "Desktop {{version}}",
     "desktopVersion": "Versione desktop",
+    "desktopRust": "Nuovo desktop {{version}}",
+    "desktopRustVersion": "Versione nuovo desktop",
     "developerRequired": "Solo gli sviluppatori possono gestire i changelog",
     "empty": "Nessun changelog ancora",
     "errors": {
       "delete": "Impossibile eliminare il changelog",
       "publish": "Impossibile pubblicare il changelog",
-      "versionRequired": "Fornisci una versione desktop e/o mobile"
+      "versionRequired": "Indica almeno una versione"
     },
     "imageUrlLabel": "URL immagine (facoltativo)",
     "imageUrlPlaceholder": "https://…",

@@ -84,12 +84,14 @@
     "description": "Publicera popup-fönster med Nyheter för användare som uppdaterar till en viss appversion",
     "desktop": "Skrivbord {{version}}",
     "desktopVersion": "Desktopversion",
+    "desktopRust": "Ny dator {{version}}",
+    "desktopRustVersion": "Version för ny dator",
     "developerRequired": "Endast utvecklare kan hantera ändringsloggar",
     "empty": "Inga ändringsloggar än",
     "errors": {
       "delete": "Det gick inte att ta bort ändringsloggen",
       "publish": "Det gick inte att publicera ändringsloggen",
-      "versionRequired": "Ange en desktop- och/eller mobilversion"
+      "versionRequired": "Ange minst en version"
     },
     "imageUrlLabel": "Bild-URL (valfritt)",
     "imageUrlPlaceholder": "https://…",

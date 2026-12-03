@@ -89,6 +89,7 @@
     "hintAndroid": "Ouvrez l'aperçu des applications récentes, puis balayez Mutualzz jusqu'à la fermeture de l'app",
     "hintIos": "Balayez vers le haut depuis le bas de l'écran pour ouvrir le sélecteur d'apps, puis balayez Mutualzz pour la fermer",
     "orPressShortcut": "Ou appuyez sur {{shortcut}}",
+    "switchToClassic": "Revenir au Mutualzz classique",
     "title": "Une erreur s'est produite"
   },
   "create": "Créer",

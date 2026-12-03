@@ -89,6 +89,7 @@
     "hintAndroid": "Open je recente apps-overzicht en veeg Mutualzz weg totdat de app sluit",
     "hintIos": "Veeg omhoog vanaf de onderkant van het scherm om de app-switcher te openen en veeg vervolgens Mutualzz weg",
     "orPressShortcut": "Of druk op {{shortcut}}",
+    "switchToClassic": "Terug naar klassiek Mutualzz",
     "title": "Er is iets misgegaan"
   },
   "create": "Creëren",

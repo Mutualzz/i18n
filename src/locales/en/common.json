@@ -89,6 +89,7 @@
     "hintAndroid": "Open your recent apps overview, then swipe Mutualzz away until the app closes",
     "hintIos": "Swipe up from the bottom of the screen to open the app switcher, then swipe Mutualzz away",
     "orPressShortcut": "Or Press {{shortcut}}",
+    "switchToClassic": "Switch Back to Classic Mutualzz",
     "title": "Something Went Wrong"
   },
   "create": "Create",

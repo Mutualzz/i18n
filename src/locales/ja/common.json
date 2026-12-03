@@ -89,6 +89,7 @@
     "hintAndroid": "最近使ったアプリの一覧を開き、Mutualzzをスワイプしてアプリを閉じてください",
     "hintIos": "画面下から上にスワイプしてアプリスイッチャーを開き、Mutualzzをスワイプして閉じてください",
     "orPressShortcut": "または {{shortcut}} を押してください",
+    "switchToClassic": "クラシック版のMutualzzに戻す",
     "title": "問題が発生しました"
   },
   "create": "作成",

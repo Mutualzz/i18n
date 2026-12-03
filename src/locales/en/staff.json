@@ -84,12 +84,14 @@
     "description": "Publish What's New popups for users who update to a target app version",
     "desktop": "Desktop {{version}}",
     "desktopVersion": "Desktop Version",
+    "desktopRust": "New Desktop {{version}}",
+    "desktopRustVersion": "New Desktop Version",
     "developerRequired": "Only developers can manage changelogs",
     "empty": "No Changelogs Yet",
     "errors": {
       "delete": "Failed to Delete Changelog",
       "publish": "Failed to Publish Changelog",
-      "versionRequired": "Provide a desktop and/or mobile version"
+      "versionRequired": "Provide at least one version"
     },
     "imageUrlLabel": "Image URL (Optional)",
     "imageUrlPlaceholder": "https://…",

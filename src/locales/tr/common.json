@@ -89,6 +89,7 @@
     "hintAndroid": "Son uygulamalar özetini aç, ardından uygulama kapanana kadar Mutualzz'ı kaydır",
     "hintIos": "Uygulama değiştiriciyi açmak için ekranın altından yukarı kaydır, ardından Mutualzz'ı kaydırarak kapat",
     "orPressShortcut": "Veya {{shortcut}} tuşuna bas",
+    "switchToClassic": "Klasik Mutualzz'a Geri Dön",
     "title": "Bir şeyler ters gitti"
   },
   "create": "Oluştur",

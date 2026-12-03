@@ -89,6 +89,7 @@
     "hintAndroid": "Öppna översikten över senaste appar och svep bort Mutualzz tills appen stängs",
     "hintIos": "Svep uppåt från skärmens nederkant för att öppna appväxlaren, svep sedan bort Mutualzz",
     "orPressShortcut": "Eller tryck {{shortcut}}",
+    "switchToClassic": "Byt tillbaka till klassiska Mutualzz",
     "title": "Något gick fel"
   },
   "create": "Skapa",

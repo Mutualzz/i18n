@@ -91,6 +91,7 @@
     "hintAndroid": "Otwórz przegląd ostatnich aplikacji, a następnie przesuń Mutualzz, aż aplikacja się zamknie",
     "hintIos": "Przesuń palcem w górę od dołu ekranu, aby otworzyć przełącznik aplikacji, a następnie przesuń Mutualzz w bok",
     "orPressShortcut": "Lub naciśnij {{shortcut}}",
+    "switchToClassic": "Wróć do klasycznego Mutualzz",
     "title": "Coś poszło nie tak"
   },
   "create": "Tworzyć",

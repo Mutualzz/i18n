@@ -93,6 +93,7 @@
     "hintAndroid": "افتح نظرة عامة على التطبيقات الأخيرة، ثم اسحب Mutualzz بعيدًا حتى يُغلق التطبيق",
     "hintIos": "اسحب لأعلى من أسفل الشاشة لفتح مبدّل التطبيقات، ثم اسحب Mutualzz بعيدًا",
     "orPressShortcut": "أو اضغط {{shortcut}}",
+    "switchToClassic": "العودة إلى Mutualzz الكلاسيكي",
     "title": "حدث خطأ ما"
   },
   "create": "إنشاء",
