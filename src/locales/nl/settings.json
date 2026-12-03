@@ -234,7 +234,16 @@
     "musicAppsSelected": "{{selected}} van {{total}} spelers",
     "selectAll": "Alles selecteren",
     "selectNone": "Niets selecteren",
-    "title": "Bureaublad"
+    "title": "Bureaublad",
+    "linuxLibrariesTitle": "Systeempakketten installeren?",
+    "linuxLibrariesBody": "De nieuwe Mutualzz heeft een paar systeempakketten nodig. Nu installeren?",
+    "linuxLibrariesInstall": "Installeren",
+    "linuxLibrariesCancelled": "De installatie is geannuleerd.",
+    "linuxLibrariesFailed": "De pakketten konden niet worden geïnstalleerd.",
+    "linuxLibrariesManualTitle": "Systeempakketten installeren",
+    "linuxLibrariesManualCommand": "Voer deze opdracht uit in een terminal en zet de nieuwe Mutualzz daarna weer aan.",
+    "linuxLibrariesManualList": "Mutualzz kan deze niet op je systeem installeren. Installeer ze met de softwaretools van je systeem en zet de nieuwe Mutualzz daarna weer aan.",
+    "linuxLibrariesCopied": "Gekopieerd"
   },
   "developmentBuild": "ONTWIKKELING BOUW",
   "discord": {

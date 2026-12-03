@@ -234,7 +234,16 @@
     "musicAppsSelected": "{{selected}} av {{total}} spelare",
     "selectAll": "Markera alla",
     "selectNone": "Avmarkera alla",
-    "title": "Skrivbord"
+    "title": "Skrivbord",
+    "linuxLibrariesTitle": "Installera systempaket?",
+    "linuxLibrariesBody": "Nya Mutualzz behöver några systempaket. Installera dem nu?",
+    "linuxLibrariesInstall": "Installera",
+    "linuxLibrariesCancelled": "Installationen avbröts.",
+    "linuxLibrariesFailed": "Paketen kunde inte installeras.",
+    "linuxLibrariesManualTitle": "Installera systempaket",
+    "linuxLibrariesManualCommand": "Kör det här kommandot i en terminal och slå sedan på nya Mutualzz igen.",
+    "linuxLibrariesManualList": "Mutualzz kan inte installera dem på ditt system. Installera dem med systemets programverktyg och slå sedan på nya Mutualzz igen.",
+    "linuxLibrariesCopied": "Kopierat"
   },
   "developmentBuild": "UTVECKLINGSVERSION",
   "discord": {

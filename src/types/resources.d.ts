@@ -536,10 +536,7 @@ export default interface Resources {
       "openChannelList": "Open Channel List",
       "openMessages": "Open Messages",
       "pins": "Pinned Messages",
-      "search": "Search Messages",
-      "voice": {
-        "closeChatA11y": "Close Chat"
-      }
+      "search": "Search Messages"
     },
     "home": "Home",
     "loading": "Loading…",
@@ -835,8 +832,7 @@ export default interface Resources {
       "participant": {
         "serverDeafened": "Server Deafened",
         "serverMuted": "Server Muted",
-        "speaking": "Speaking",
-        "you": "(You)"
+        "speaking": "Speaking"
       },
       "peopleInVoice": "{{count}} Person Is in Voice" | "{{count}} People Are in Voice",
       "screenLabel": "{{name}}'s Screen",
@@ -870,7 +866,6 @@ export default interface Resources {
         "deafenedBody": "This channel has special permissions. To listen in it, you'll need someone, like a space moderator or admin, to undeafen you.",
         "deafenedTitle": "Space Deafened",
         "dismiss": "Alrighty!",
-        "dismissMobile": "Got It",
         "mutedBody": "This channel has special permissions. To speak in it, you'll need someone, like a space moderator or admin, to unmute you.",
         "mutedTitle": "Space Muted"
       },
@@ -1568,6 +1563,15 @@ export default interface Resources {
       "classicRuntimeFailed": "Couldn't switch back to classic Mutualzz",
       "launchAtLogin": "Launch at Login",
       "launchAtLoginDescription": "Start Mutualzz automatically when you sign in to your computer",
+      "linuxLibrariesBody": "The new Mutualzz needs a few system packages. Install them now?",
+      "linuxLibrariesCancelled": "The installation was cancelled.",
+      "linuxLibrariesCopied": "Copied",
+      "linuxLibrariesFailed": "The packages couldn't be installed.",
+      "linuxLibrariesInstall": "Install",
+      "linuxLibrariesManualCommand": "Run this command in a terminal, then turn on the new Mutualzz again.",
+      "linuxLibrariesManualList": "Mutualzz can't install these on your system. Install them with your system's software tools, then turn on the new Mutualzz again.",
+      "linuxLibrariesManualTitle": "Install System Packages",
+      "linuxLibrariesTitle": "Install System Packages?",
       "musicAppsSelected": "{{selected}} of {{total}} Players",
       "newRuntime": "Use the New Mutualzz (Beta)",
       "newRuntimeConfirm": "Switch",

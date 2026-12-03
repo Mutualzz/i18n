@@ -234,7 +234,16 @@
     "musicAppsSelected": "{{total}} oynatıcıdan {{selected}} tanesi",
     "selectAll": "Tümünü seç",
     "selectNone": "Hiçbirini seçme",
-    "title": "Masaüstü"
+    "title": "Masaüstü",
+    "linuxLibrariesTitle": "Sistem paketleri yüklensin mi?",
+    "linuxLibrariesBody": "Yeni Mutualzz birkaç sistem paketine ihtiyaç duyuyor. Şimdi yüklensin mi?",
+    "linuxLibrariesInstall": "Yükle",
+    "linuxLibrariesCancelled": "Yükleme iptal edildi.",
+    "linuxLibrariesFailed": "Paketler yüklenemedi.",
+    "linuxLibrariesManualTitle": "Sistem paketlerini yükle",
+    "linuxLibrariesManualCommand": "Bu komutu bir terminalde çalıştırın, ardından yeni Mutualzz'ı tekrar açın.",
+    "linuxLibrariesManualList": "Mutualzz bunları sisteminize yükleyemiyor. Sisteminizin yazılım araçlarıyla yükleyin, ardından yeni Mutualzz'ı tekrar açın.",
+    "linuxLibrariesCopied": "Kopyalandı"
   },
   "developmentBuild": "GELİŞTİRME SÜRÜMÜ",
   "discord": {

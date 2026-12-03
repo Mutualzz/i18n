@@ -234,7 +234,16 @@
     "musicAppsSelected": "{{selected}} z {{total}} odtwarzaczy",
     "selectAll": "Zaznacz wszystko",
     "selectNone": "Odznacz wszystko",
-    "title": "Pulpit"
+    "title": "Pulpit",
+    "linuxLibrariesTitle": "Zainstalować pakiety systemowe?",
+    "linuxLibrariesBody": "Nowy Mutualzz potrzebuje kilku pakietów systemowych. Zainstalować je teraz?",
+    "linuxLibrariesInstall": "Zainstaluj",
+    "linuxLibrariesCancelled": "Instalacja została anulowana.",
+    "linuxLibrariesFailed": "Nie udało się zainstalować pakietów.",
+    "linuxLibrariesManualTitle": "Zainstaluj pakiety systemowe",
+    "linuxLibrariesManualCommand": "Uruchom to polecenie w terminalu, a potem ponownie włącz nowy Mutualzz.",
+    "linuxLibrariesManualList": "Mutualzz nie może ich zainstalować w twoim systemie. Zainstaluj je za pomocą narzędzi do oprogramowania w swoim systemie, a potem ponownie włącz nowy Mutualzz.",
+    "linuxLibrariesCopied": "Skopiowano"
   },
   "developmentBuild": "BUDOWA ROZWOJU",
   "discord": {

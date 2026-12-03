@@ -234,7 +234,16 @@
     "musicAppsSelected": "플레이어 {{total}}개 중 {{selected}}개",
     "selectAll": "모두 선택",
     "selectNone": "모두 선택 해제",
-    "title": "데스크탑"
+    "title": "데스크탑",
+    "linuxLibrariesTitle": "시스템 패키지를 설치할까요?",
+    "linuxLibrariesBody": "새 Mutualzz에는 몇 가지 시스템 패키지가 필요해요. 지금 설치할까요?",
+    "linuxLibrariesInstall": "설치",
+    "linuxLibrariesCancelled": "설치가 취소되었어요.",
+    "linuxLibrariesFailed": "패키지를 설치하지 못했어요.",
+    "linuxLibrariesManualTitle": "시스템 패키지 설치",
+    "linuxLibrariesManualCommand": "터미널에서 이 명령을 실행한 다음 새 Mutualzz를 다시 켜 주세요.",
+    "linuxLibrariesManualList": "Mutualzz가 이 시스템에 설치할 수 없어요. 시스템의 소프트웨어 도구로 설치한 다음 새 Mutualzz를 다시 켜 주세요.",
+    "linuxLibrariesCopied": "복사됨"
   },
   "developmentBuild": "개발 빌드",
   "discord": {

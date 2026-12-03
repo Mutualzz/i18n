@@ -234,7 +234,16 @@
     "musicAppsSelected": "{{selected}} من {{total}} مشغلات",
     "selectAll": "تحديد الكل",
     "selectNone": "إلغاء تحديد الكل",
-    "title": "[ترجمة المصطلح: Desktop]"
+    "title": "[ترجمة المصطلح: Desktop]",
+    "linuxLibrariesTitle": "تثبيت حزم النظام؟",
+    "linuxLibrariesBody": "يحتاج Mutualzz الجديد إلى بعض حزم النظام. هل تريد تثبيتها الآن؟",
+    "linuxLibrariesInstall": "تثبيت",
+    "linuxLibrariesCancelled": "تم إلغاء التثبيت.",
+    "linuxLibrariesFailed": "تعذر تثبيت الحزم.",
+    "linuxLibrariesManualTitle": "ثبّت حزم النظام",
+    "linuxLibrariesManualCommand": "شغّل هذا الأمر في الطرفية، ثم فعّل Mutualzz الجديد مرة أخرى.",
+    "linuxLibrariesManualList": "لا يستطيع Mutualzz تثبيتها على نظامك. ثبّتها باستخدام أدوات البرامج في نظامك، ثم فعّل Mutualzz الجديد مرة أخرى.",
+    "linuxLibrariesCopied": "تم النسخ"
   },
   "developmentBuild": "إصدار تطوير",
   "discord": {

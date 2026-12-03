@@ -234,7 +234,16 @@
     "musicAppsSelected": "{{selected}} из {{total}} плееров",
     "selectAll": "Выбрать все",
     "selectNone": "Снять выбор",
-    "title": "Компьютер"
+    "title": "Компьютер",
+    "linuxLibrariesTitle": "Установить системные пакеты?",
+    "linuxLibrariesBody": "Новому Mutualzz нужно несколько системных пакетов. Установить их сейчас?",
+    "linuxLibrariesInstall": "Установить",
+    "linuxLibrariesCancelled": "Установка отменена.",
+    "linuxLibrariesFailed": "Не удалось установить пакеты.",
+    "linuxLibrariesManualTitle": "Установите системные пакеты",
+    "linuxLibrariesManualCommand": "Выполните эту команду в терминале, затем снова включите новый Mutualzz.",
+    "linuxLibrariesManualList": "Mutualzz не может установить их в вашей системе. Установите их с помощью средств установки программ вашей системы, затем снова включите новый Mutualzz.",
+    "linuxLibrariesCopied": "Скопировано"
   },
   "developmentBuild": "СБОРКА ДЛЯ РАЗРАБОТКИ",
   "discord": {

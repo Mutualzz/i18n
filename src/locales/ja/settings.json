@@ -234,7 +234,16 @@
     "musicAppsSelected": "{{total}} 個中 {{selected}} 個のプレーヤー",
     "selectAll": "すべて選択",
     "selectNone": "選択を解除",
-    "title": "デスクトップ"
+    "title": "デスクトップ",
+    "linuxLibrariesTitle": "システムパッケージをインストールしますか？",
+    "linuxLibrariesBody": "新しい Mutualzz にはいくつかのシステムパッケージが必要です。今すぐインストールしますか？",
+    "linuxLibrariesInstall": "インストール",
+    "linuxLibrariesCancelled": "インストールはキャンセルされました。",
+    "linuxLibrariesFailed": "パッケージをインストールできませんでした。",
+    "linuxLibrariesManualTitle": "システムパッケージをインストール",
+    "linuxLibrariesManualCommand": "ターミナルでこのコマンドを実行してから、新しい Mutualzz をもう一度オンにしてください。",
+    "linuxLibrariesManualList": "お使いのシステムでは Mutualzz がこれらをインストールできません。システムのソフトウェアツールでインストールしてから、新しい Mutualzz をもう一度オンにしてください。",
+    "linuxLibrariesCopied": "コピーしました"
   },
   "developmentBuild": "開発ビルド",
   "discord": {

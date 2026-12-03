@@ -234,7 +234,16 @@
     "musicAppsSelected": "{{selected}} of {{total}} Players",
     "selectAll": "Select All",
     "selectNone": "Select None",
-    "title": "Desktop"
+    "title": "Desktop",
+    "linuxLibrariesTitle": "Install System Packages?",
+    "linuxLibrariesBody": "The new Mutualzz needs a few system packages. Install them now?",
+    "linuxLibrariesInstall": "Install",
+    "linuxLibrariesCancelled": "The installation was cancelled.",
+    "linuxLibrariesFailed": "The packages couldn't be installed.",
+    "linuxLibrariesManualTitle": "Install System Packages",
+    "linuxLibrariesManualCommand": "Run this command in a terminal, then turn on the new Mutualzz again.",
+    "linuxLibrariesManualList": "Mutualzz can't install these on your system. Install them with your system's software tools, then turn on the new Mutualzz again.",
+    "linuxLibrariesCopied": "Copied"
   },
   "developmentBuild": "DEVELOPMENT BUILD",
   "discord": {

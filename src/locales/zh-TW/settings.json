@@ -234,7 +234,16 @@
     "musicAppsSelected": "已選 {{selected}}/{{total}} 個播放器",
     "selectAll": "全選",
     "selectNone": "全部取消選取",
-    "title": "桌面"
+    "title": "桌面",
+    "linuxLibrariesTitle": "安裝系統套件？",
+    "linuxLibrariesBody": "新版 Mutualzz 需要一些系統套件。現在安裝嗎？",
+    "linuxLibrariesInstall": "安裝",
+    "linuxLibrariesCancelled": "已取消安裝。",
+    "linuxLibrariesFailed": "無法安裝這些套件。",
+    "linuxLibrariesManualTitle": "安裝系統套件",
+    "linuxLibrariesManualCommand": "請在終端機中執行此指令，然後重新開啟新版 Mutualzz。",
+    "linuxLibrariesManualList": "Mutualzz 無法在你的系統上安裝這些套件。請使用系統的軟體工具安裝，然後重新開啟新版 Mutualzz。",
+    "linuxLibrariesCopied": "已複製"
   },
   "developmentBuild": "開發版本",
   "discord": {
