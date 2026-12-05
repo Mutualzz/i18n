@@ -2,12 +2,10 @@
   "a11y": {
     "allowPermission": "Allow {{label}}",
     "closeModal": "Close Modal",
-    "closeProfile": "Close Profile",
     "createChannelInCategory": "Create Channel in Category",
     "decrement": "Decrement",
     "deleteExpression": "Delete :{{name}}:",
     "deleteInvite": "Delete Invite",
-    "deleteNamed": "Delete {{name}}",
     "denyPermission": "Deny {{label}}",
     "editWidgetHint": "Opens the widget editor. Long press to rearrange widgets.",
     "expandWidget": "Expand {{type}} Widget",
@@ -24,7 +22,6 @@
     "randomColorHint": "Picks a random color",
     "rangeSliderHint": "Range slider. Adjust by dragging.",
     "removeColorStop": "Remove Color Stop",
-    "removeMemberFromRole": "Remove {{member}} from {{role}}",
     "reorder": "Reorder",
     "sent": "Sent",
     "settings": "Settings",
@@ -75,6 +72,13 @@
     "sameElse": "MM/DD/YYYY h:mm A"
   },
   "cancel": "Cancel",
+  "changelog": {
+    "platforms": {
+      "desktop": "Desktop {{version}}",
+      "desktopRust": "New Desktop {{version}}",
+      "mobile": "Mobile {{version}}"
+    }
+  },
   "clear": "Clear",
   "close": "Close",
   "connection": {
@@ -100,16 +104,12 @@
     "chooseEmoji": "Choose Status Emoji",
     "clearA11y": "Clear Custom Status",
     "editA11y": "Edit Custom Status",
-    "heading": "Custom Status",
     "label": "Status",
     "pickEmoji": "Pick an Emoji",
     "placeholder": "Enter Your Status…",
-    "removeEmoji": "Remove Emoji",
     "setPlaceholder": "Set Custom Status…",
-    "setShort": "Set a Custom Status…",
     "syncLyrics": "Show Song Lyrics as My Status While Listening",
-    "title": "Set Your Status",
-    "whatsOnYourMind": "What's on Your Mind?"
+    "title": "Set Your Status"
   },
   "datePicker": {
     "chooseDate": "Choose Date",
@@ -187,6 +187,7 @@
       "shadow": "Shadow",
       "shimmer": "Shimmer"
     },
+    "formatting": "Formatting",
     "italic": "Italic",
     "spoiler": "Spoiler",
     "strikethrough": "Strikethrough",
@@ -201,6 +202,7 @@
   },
   "media": {
     "download": "Download",
+    "downloadFailed": "Couldn't download the file",
     "pause": "Pause",
     "play": "Play",
     "volume": "Volume"
@@ -276,6 +278,7 @@
     "spacePartnerRejected": "Your partner application for {{space}} was declined",
     "spaceVanityChanged": "Mutualzz staff changed the vanity URL of {{space}} to /invite/{{code}}",
     "spaceVanityRemoved": "Mutualzz staff removed the vanity URL of {{space}}",
+    "themeFontRemoved": "{{font}} is no longer available, so {{theme}} now uses the default font",
     "today": "Today",
     "unreadMentions_one": "{{count}} Unread Mention",
     "unreadMentions_other": "{{count}} Unread Mentions",
@@ -318,6 +321,7 @@
     "description": "Reports are reviewed by staff. Choose the reason that best fits.",
     "detailsPlaceholder": "Add More Detail (Optional)",
     "reasons": {
+      "copyright": "Copyright or License Violation",
       "harassment": "Harassment or Abuse",
       "hate_speech": "Hate Speech",
       "impersonation": "Impersonation",
@@ -333,7 +337,6 @@
     "title": "Report {{label}}"
   },
   "reset": "Reset",
-  "restore": "Restore",
   "retry": "Retry",
   "save": "Save",
   "saveChanges": "Save Changes",
@@ -354,8 +357,7 @@
     "invisible": "Invisible",
     "invisibleDescription": "Appear Offline",
     "offline": "Offline",
-    "online": "Online",
-    "saveCustom": "Save Custom Status"
+    "online": "Online"
   },
   "support": {
     "categories": {
@@ -466,6 +468,9 @@
   },
   "uploadCustomFont": "Upload Custom Font",
   "whatsNew": {
+    "missed_one": "You Missed {{count}} More Update",
+    "missed_other": "You Missed {{count}} More Updates",
+    "seeAll": "See All Updates",
     "title": "What's New"
   }
 }

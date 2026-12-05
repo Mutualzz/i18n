@@ -2,12 +2,10 @@
   "a11y": {
     "allowPermission": "Zezwól na {{label}}",
     "closeModal": "Zamknij moduł",
-    "closeProfile": "Zamknij profil",
     "createChannelInCategory": "Utwórz kanał w kategorii",
     "decrement": "Zmniejszenie",
     "deleteExpression": "Usuń :{{name}}:",
     "deleteInvite": "Usuń zaproszenie",
-    "deleteNamed": "Usuń {{name}}",
     "denyPermission": "Odrzuć {{label}}",
     "editWidgetHint": "Otwiera edytor widżetów. Naciśnij długo, aby zmienić kolejność widżetów.",
     "expandWidget": "Rozwiń widżet {{type}}",
@@ -24,7 +22,6 @@
     "randomColorHint": "Wybiera losowy kolor",
     "rangeSliderHint": "Suwak zakresu. Dostosuj, przeciągając.",
     "removeColorStop": "Usuń blokadę koloru",
-    "removeMemberFromRole": "Usuń {{member}} z {{role}}",
     "reorder": "Zmień kolejność",
     "sent": "Wysłano",
     "settings": "Ustawienia",
@@ -77,6 +74,13 @@
     "sameElse": "DD.MM.YYYY HH:mm"
   },
   "cancel": "Anuluj",
+  "changelog": {
+    "platforms": {
+      "desktop": "Pulpit {{version}}",
+      "desktopRust": "Nowy desktop {{version}}",
+      "mobile": "Mobilny {{version}}"
+    }
+  },
   "clear": "Wyczyść",
   "close": "Zamknij",
   "connection": {
@@ -102,16 +106,12 @@
     "chooseEmoji": "Wybierz emoji stanu",
     "clearA11y": "Wyczyść status niestandardowy",
     "editA11y": "Edytuj status niestandardowy",
-    "heading": "Stan niestandardowy",
     "label": "Status",
     "pickEmoji": "Wybierz emoji",
     "placeholder": "Podaj swój status…",
-    "removeEmoji": "Usuń emoji",
     "setPlaceholder": "Ustaw status niestandardowy…",
-    "setShort": "Ustaw niestandardowy status…",
     "syncLyrics": "Pokazuj tekst piosenki jako mój status podczas słuchania",
-    "title": "Ustaw swój status",
-    "whatsOnYourMind": "Co masz na myśli?"
+    "title": "Ustaw swój status"
   },
   "datePicker": {
     "chooseDate": "Wybierz datę",
@@ -284,10 +284,11 @@
     "spacePartnerRejected": "Twoje zgłoszenie partnerskie dla {{space}} zostało odrzucone",
     "spaceVanityChanged": "Zespół Mutualzz zmienił własny adres URL przestrzeni {{space}} na /invite/{{code}}",
     "spaceVanityRemoved": "Zespół Mutualzz usunął własny adres URL przestrzeni {{space}}",
+    "themeFontRemoved": "{{font}} nie jest już dostępna, więc {{theme}} używa teraz domyślnej czcionki",
     "today": "Dzisiaj",
-    "unreadMentions_one": "{{count}} nieprzeczytana wzmianka",
     "unreadMentions_few": "{{count}} nieprzeczytane wzmianki",
     "unreadMentions_many": "{{count}} nieprzeczytanych wzmianek",
+    "unreadMentions_one": "{{count}} nieprzeczytana wzmianka",
     "unreadMentions_other": "{{count}} nieprzeczytanej wzmianki",
     "unreads": "Nieprzeczytane",
     "youWereMentioned": "Wspomniano o Tobie"
@@ -330,6 +331,7 @@
     "description": "Raporty są przeglądane przez pracowników. Wybierz powód, który najlepiej pasuje.",
     "detailsPlaceholder": "Dodaj więcej szczegółów (opcjonalnie)",
     "reasons": {
+      "copyright": "Naruszenie praw autorskich lub licencji",
       "harassment": "Nękanie lub nadużycia",
       "hate_speech": "Mowa nienawiści",
       "impersonation": "Podszywanie się",
@@ -345,7 +347,6 @@
     "title": "Zgłoś {{label}}"
   },
   "reset": "Resetuj",
-  "restore": "Przywrócić",
   "retry": "Spróbuj ponownie",
   "save": "Zapisz",
   "saveChanges": "Zapisz zmiany",
@@ -366,8 +367,7 @@
     "invisible": "Niewidoczny",
     "invisibleDescription": "Pojawiaj się offline",
     "offline": "Offline",
-    "online": "Online",
-    "saveCustom": "Zapisz status niestandardowy"
+    "online": "Online"
   },
   "support": {
     "categories": {
@@ -465,6 +465,11 @@
   },
   "uploadCustomFont": "Prześlij niestandardową czcionkę",
   "whatsNew": {
+    "missed_few": "Ominęły Cię jeszcze {{count}} aktualizacje",
+    "missed_many": "Ominęło Cię jeszcze {{count}} aktualizacji",
+    "missed_one": "Ominęła Cię jeszcze {{count}} aktualizacja",
+    "missed_other": "Ominęło Cię jeszcze {{count}} aktualizacji",
+    "seeAll": "Zobacz wszystkie aktualizacje",
     "title": "Co nowego"
   }
 }

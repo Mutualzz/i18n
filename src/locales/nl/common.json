@@ -2,12 +2,10 @@
   "a11y": {
     "allowPermission": "{{label}} toestaan",
     "closeModal": "Sluit modaal",
-    "closeProfile": "Sluit profiel",
     "createChannelInCategory": "Kanaal in categorie maken",
     "decrement": "Verlagen",
     "deleteExpression": "Verwijder :{{name}}:",
     "deleteInvite": "Uitnodiging verwijderen",
-    "deleteNamed": "{{name}} verwijderen",
     "denyPermission": "{{label}} weigeren",
     "editWidgetHint": "Opent de widget-editor. Druk lang om widgets opnieuw te rangschikken.",
     "expandWidget": "Vouw de {{type}}-widget uit",
@@ -24,7 +22,6 @@
     "randomColorHint": "Kiest een willekeurige kleur",
     "rangeSliderHint": "Bereikschuifregelaar. Aanpassen door te slepen.",
     "removeColorStop": "Kleurstop verwijderen",
-    "removeMemberFromRole": "Verwijder {{member}} uit {{role}}",
     "reorder": "Opnieuw ordenen",
     "sent": "Verstuurd",
     "settings": "Instellingen",
@@ -75,6 +72,13 @@
     "sameElse": "DD-MM-YYYY HH:mm"
   },
   "cancel": "Annuleren",
+  "changelog": {
+    "platforms": {
+      "desktop": "Desktop {{version}}",
+      "desktopRust": "Nieuwe desktop {{version}}",
+      "mobile": "Mobiel {{version}}"
+    }
+  },
   "clear": "Wissen",
   "close": "Sluiten",
   "connection": {
@@ -100,16 +104,12 @@
     "chooseEmoji": "Kies status-emoji",
     "clearA11y": "Aangepaste status wissen",
     "editA11y": "Aangepaste status bewerken",
-    "heading": "Aangepaste status",
     "label": "Status",
     "pickEmoji": "Kies een emoji",
     "placeholder": "Voer uw status in…",
-    "removeEmoji": "Emoji verwijderen",
     "setPlaceholder": "Aangepaste status instellen…",
-    "setShort": "Een aangepaste status instellen…",
     "syncLyrics": "Songteksten als mijn status tonen tijdens het luisteren",
-    "title": "Stel uw status in",
-    "whatsOnYourMind": "Waar denk je aan?"
+    "title": "Stel uw status in"
   },
   "datePicker": {
     "chooseDate": "Datum kiezen",
@@ -276,6 +276,7 @@
     "spacePartnerRejected": "Je partneraanvraag voor {{space}} is afgewezen",
     "spaceVanityChanged": "Het Mutualzz-team heeft de aangepaste URL van {{space}} gewijzigd in /invite/{{code}}",
     "spaceVanityRemoved": "Het Mutualzz-team heeft de aangepaste URL van {{space}} verwijderd",
+    "themeFontRemoved": "{{font}} is niet meer beschikbaar, dus {{theme}} gebruikt nu het standaardlettertype",
     "today": "Vandaag",
     "unreadMentions_one": "{{count}} ongelezen vermelding",
     "unreadMentions_other": "{{count}} ongelezen vermeldingen",
@@ -318,6 +319,7 @@
     "description": "De meldingen worden beoordeeld door het personeel. Kies de reden die het beste past.",
     "detailsPlaceholder": "Voeg meer details toe (optioneel)",
     "reasons": {
+      "copyright": "Schending van auteursrecht of licentie",
       "harassment": "Intimidatie of misbruik",
       "hate_speech": "Haatzaaien",
       "impersonation": "Impersonatie",
@@ -333,7 +335,6 @@
     "title": "Rapporteer {{label}}"
   },
   "reset": "Resetten",
-  "restore": "Herstellen",
   "retry": "Opnieuw",
   "save": "Opslaan",
   "saveChanges": "Wijzigingen opslaan",
@@ -354,8 +355,7 @@
     "invisible": "Onzichtbaar",
     "invisibleDescription": "Offline verschijnen",
     "offline": "Offline",
-    "online": "Online",
-    "saveCustom": "Aangepaste status opslaan"
+    "online": "Online"
   },
   "support": {
     "categories": {
@@ -453,6 +453,9 @@
   },
   "uploadCustomFont": "Upload een aangepast lettertype",
   "whatsNew": {
+    "missed_one": "Je hebt nog {{count}} update gemist",
+    "missed_other": "Je hebt nog {{count}} updates gemist",
+    "seeAll": "Alle updates bekijken",
     "title": "Wat is nieuw"
   }
 }

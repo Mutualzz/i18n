@@ -2,12 +2,10 @@
   "a11y": {
     "allowPermission": "{{label}} iznini ver",
     "closeModal": "Pencereyi kapat",
-    "closeProfile": "Profili kapat",
     "createChannelInCategory": "Kategoride kanal oluştur",
     "decrement": "Azalt",
     "deleteExpression": ":{{name}}: sil",
     "deleteInvite": "Daveti sil",
-    "deleteNamed": "{{name}} öğesini sil",
     "denyPermission": "{{label}} iznini reddet",
     "editWidgetHint": "Widget düzenleyicisini açar. Widget'ları yeniden düzenlemek için basılı tut.",
     "expandWidget": "{{type}} widget'ını genişlet",
@@ -24,7 +22,6 @@
     "randomColorHint": "Rastgele bir renk seçer",
     "rangeSliderHint": "Aralık kaydırıcısı. Sürükleyerek ayarla.",
     "removeColorStop": "Renk durağını kaldır",
-    "removeMemberFromRole": "{{member}} kullanıcısını {{role}} rolünden kaldır",
     "reorder": "Yeniden sırala",
     "sent": "Gönderildi",
     "settings": "Ayarlar",
@@ -75,6 +72,13 @@
     "sameElse": "DD.MM.YYYY HH:mm"
   },
   "cancel": "İptal",
+  "changelog": {
+    "platforms": {
+      "desktop": "Masaüstü {{version}}",
+      "desktopRust": "Yeni masaüstü {{version}}",
+      "mobile": "Mobil {{version}}"
+    }
+  },
   "clear": "Temizle",
   "close": "Kapat",
   "connection": {
@@ -100,16 +104,12 @@
     "chooseEmoji": "Durum emojisi seç",
     "clearA11y": "Özel durumu temizle",
     "editA11y": "Özel durumu düzenle",
-    "heading": "Özel durum",
     "label": "Durum",
     "pickEmoji": "Bir emoji seç",
     "placeholder": "Durumunu gir…",
-    "removeEmoji": "Emojiyi kaldır",
     "setPlaceholder": "Özel durum ayarla…",
-    "setShort": "Özel durum ayarla…",
     "syncLyrics": "Dinlerken şarkı sözlerini durumum olarak göster",
-    "title": "Durumunu ayarla",
-    "whatsOnYourMind": "Aklından neler geçiyor?"
+    "title": "Durumunu ayarla"
   },
   "datePicker": {
     "chooseDate": "Tarih seç",
@@ -276,6 +276,7 @@
     "spacePartnerRejected": "{{space}} için iş ortaklığı başvurun reddedildi",
     "spaceVanityChanged": "Mutualzz ekibi {{space}} alanının özel URL'sini /invite/{{code}} olarak değiştirdi",
     "spaceVanityRemoved": "Mutualzz ekibi {{space}} alanının özel URL'sini kaldırdı",
+    "themeFontRemoved": "{{font}} artık kullanılamıyor, bu yüzden {{theme}} artık varsayılan yazı tipini kullanıyor",
     "today": "Bugün",
     "unreadMentions_one": "{{count}} okunmamış bahsetme",
     "unreadMentions_other": "{{count}} okunmamış bahsetme",
@@ -318,6 +319,7 @@
     "description": "Bildirimler ekip tarafından incelenir. En uygun nedeni seç.",
     "detailsPlaceholder": "Daha fazla ayrıntı ekle (isteğe bağlı)",
     "reasons": {
+      "copyright": "Telif hakkı veya lisans ihlali",
       "harassment": "Taciz veya kötüye kullanım",
       "hate_speech": "Nefret söylemi",
       "impersonation": "Kimliğe bürünme",
@@ -333,7 +335,6 @@
     "title": "{{label}} bildir"
   },
   "reset": "Sıfırla",
-  "restore": "Geri yükle",
   "retry": "Yeniden dene",
   "save": "Kaydet",
   "saveChanges": "Değişiklikleri kaydet",
@@ -354,8 +355,7 @@
     "invisible": "Görünmez",
     "invisibleDescription": "Çevrimdışı görün",
     "offline": "Çevrimdışı",
-    "online": "Çevrimiçi",
-    "saveCustom": "Özel durumu kaydet"
+    "online": "Çevrimiçi"
   },
   "support": {
     "categories": {
@@ -453,6 +453,9 @@
   },
   "uploadCustomFont": "Özel yazı tipi yükle",
   "whatsNew": {
+    "missed_one": "{{count}} güncellemeyi daha kaçırdın",
+    "missed_other": "{{count}} güncellemeyi daha kaçırdın",
+    "seeAll": "Tüm güncellemeleri gör",
     "title": "Ne var ne yok"
   }
 }

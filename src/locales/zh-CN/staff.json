@@ -79,8 +79,11 @@
   "changelogs": {
     "bodyLabel": "正文（降价）",
     "bodyPlaceholder": "描述一下变化……",
+    "chooseImage": "选择图片",
     "delete": "删除",
+    "deleteConfirm": "删除“{{title}}”？尚未看到的用户将不会再收到，指向它的链接也会失效。",
     "deleted": "更新日志已删除",
+    "deleteTitle": "删除更新日志",
     "description": "为更新到目标应用程序版本的用户发布新增功能弹出窗口",
     "desktop": "桌面{{version}}",
     "desktopVersion": "桌面版",
@@ -93,14 +96,17 @@
       "publish": "未能发布变更日志",
       "versionRequired": "请至少填写一个版本"
     },
+    "imageLabel": "头图（可选）",
     "imageUrlLabel": "图片网址（可选）",
     "imageUrlPlaceholder": "https://…",
     "mobile": "手机{{version}}",
     "mobileVersion": "手机版",
+    "new": "新建更新日志",
     "preview": "预览",
     "publish": "发布",
     "published": "发布成功",
     "publishing": "出版…",
+    "removeImage": "移除",
     "title": "变更日志",
     "titleLabel": "标题",
     "titlePlaceholder": "此版本中有哪些新内容",
@@ -153,6 +159,7 @@
     "anyType": "任意类型",
     "backToReports": "返回举报列表",
     "content": {
+      "byAuthor": "作者：{{author}}",
       "dmContext": "私信上下文",
       "dmContextHint": "出于隐私考虑，仅显示有限的相邻消息",
       "membersOwnedBy_one": "{{count}} 名成员 · 所有者 {{owner}}",
@@ -189,9 +196,11 @@
     },
     "targetTypes": {
       "comment": "评论",
+      "font": "字体",
       "message": "消息",
       "post": "帖子",
       "space": "空间",
+      "theme": "主题",
       "user": "用户"
     },
     "toasts": {

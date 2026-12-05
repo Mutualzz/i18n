@@ -18,6 +18,7 @@
   "actions": {
     "addReaction": "Tepki ekle",
     "bookmark": "Yer imlerine ekle",
+    "copy": "Kopyala",
     "copyMessageLink": "Mesaj Bağlantısını Kopyala",
     "copyText": "Metni Kopyala",
     "delete": "Sil",
@@ -46,12 +47,10 @@
     "button": "Arama",
     "calling": "Arıyorum…",
     "decline": "Reddetmek",
-    "ended": "Arama sona erdi",
     "endedLasted": "Çağrı sona erdi — {{duration}} sürdü",
     "inCall": "Görüşmede",
     "incoming": "Incoming call",
     "join": "Çağrıya Katılın",
-    "missed": "Cevapsız çağrı",
     "missedFrom": "{{name}} adlı kişiden gelen bir çağrıyı kaçırdınız",
     "soloTimeout": "Bu kanalda o kadar uzun süre kalamazsınız; bant genişliği ağaçlarda büyümez",
     "start": "Aramayı Başlat",
@@ -111,7 +110,6 @@
     "banMember": "{{username}} adlı kişiyi yasakla",
     "block": "Engelle",
     "cancelFriendRequest": "Arkadaşlık İsteğini İptal Et",
-    "channelSettings": "Kanal ayarları",
     "closeDm": "DM'yi Kapat",
     "copyLink": "Bağlantıyı Kopyala",
     "copyProfileLink": "Profil Bağlantısını Kopyala",
@@ -137,8 +135,8 @@
     "manageGroup": "Grubu Yönet",
     "markAsRead": "Okundu olarak işaretle",
     "message": "Mesaj",
-    "moveDown": "Aşağı taşı",
-    "moveUp": "Yukarı taşı",
+    "moderation": "Moderasyon",
+    "moveToVoice": "Taşı…",
     "muteChannel": "Kanalın sesini kapat",
     "muteDuration1h": "1 saat boyunca",
     "muteDuration1w": "1 hafta boyunca",
@@ -146,7 +144,6 @@
     "muteDuration8h": "8 saat boyunca",
     "muteNotifications": "Bildirimleri yoksay",
     "muteSpace": "Alanı sessize al",
-    "muteSpaceForDuration": "Bir süre sessize alın…",
     "muteUntilTurnBackOn": "Ben onu tekrar açana kadar",
     "noRolesAssigned": "Atanmış rol yok",
     "noRolesToAssign": "Atanacak rol yok",
@@ -161,11 +158,13 @@
     "openInStaffPanel": "Personel Panelinde Aç",
     "removeFriend": "Arkadaşı Kaldır",
     "removeFromGroup": "Gruptan Kaldır",
+    "reorderChannels": "Kanalları Yeniden Sırala",
     "reportAccount": "bu hesap",
     "reportSpace": "Alanı Bildir",
     "reportSpaceLabel": "bu alan",
     "reportUser": "Kullanıcıyı Bildir",
     "roles": "Roller",
+    "stream": "Yayın",
     "suppressEveryone": "@Herkesi bastır",
     "suppressRoles": "@rolden bahsetmeyi bastır",
     "unblock": "Engeli Kaldır",
@@ -184,7 +183,6 @@
     "addFriendsHint_one": "{{count}} arkadaş daha ekleyebilirsin",
     "addFriendsHint_other": "{{count}} arkadaş daha ekleyebilirsin",
     "createFailed": "DM oluşturulamadı",
-    "createGroupA11y": "Grup DM oluştur",
     "createGroupMessage": "Grup Mesajı Oluştur",
     "createMessage": "Mesaj Oluştur",
     "createTitle": "Yeni Mesaj",
@@ -193,7 +191,6 @@
     "newMessage": "Yeni Mesaj",
     "rotate90": "90° döndür",
     "searchPeople": "Kişi ara",
-    "selected": "Seçildi",
     "title": "Direkt Mesajlar"
   },
   "downloading": "İndiriliyor…",
@@ -233,10 +230,12 @@
     "actions": {
       "deleteComment": "Yorumu sil",
       "deletePost": "Gönderiyi sil",
+      "like": "Beğen",
       "openPost": "Gönderiyi aç",
       "reportComment": "Yorumu bildir",
       "reportPost": "Gönderiyi bildir",
       "savePost": "Gönderiyi kaydet",
+      "unlike": "Beğenmekten vazgeç",
       "unsavePost": "Gönderiyi kayıttan çıkar"
     },
     "comments": {
@@ -268,6 +267,8 @@
       "schedulePost": "Gönderiyi zamanla",
       "viewScheduled": "Zamanlanmış gönderileri görüntüle"
     },
+    "deleteCommentConfirm": "Bu yorumu silmek istediğinden emin misin? Bu işlem geri alınamaz.",
+    "deletePostConfirm": "Bu gönderiyi silmek istediğinden emin misin? Bu işlem geri alınamaz.",
     "embed": {
       "attachments_one": "{{count}} ek",
       "attachments_other": "{{count}} ek",
@@ -283,9 +284,7 @@
     },
     "header": {
       "createPost": "Gönderi oluştur",
-      "createPostSheetTitle": "Gönderi oluştur",
-      "customizeProfile": "Profili özelleştir",
-      "myProfile": "Profilim"
+      "createPostSheetTitle": "Gönderi oluştur"
     },
     "media": {
       "goToMediaA11y": "{{index}} numaralı medyaya git",
@@ -317,12 +316,6 @@
       "saves": "Kayıtlar",
       "switchMode": "{{mode}} moduna geç"
     },
-    "tabs": {
-      "forYou": "Senin İçin",
-      "friends": "Arkadaşlar",
-      "saved": "Kaydedilenler",
-      "scheduled": "Zamanlanmış"
-    },
     "title": "Akış"
   },
   "friends": {
@@ -332,7 +325,6 @@
     "allCount_other": "Tümü - {{count}}",
     "alreadyFriends": "Zaten arkadaşsınız",
     "alreadySent": "İstek zaten gönderildi",
-    "blockedBeforeRequest": "Bu kullanıcıyı engelledin. İstek göndermeden önce engeli kaldır.",
     "copied": "Kopyalandı",
     "copy": "Kopyala",
     "creatingLink": "Arkadaşlık bağlantın oluşturuluyor…",
@@ -366,35 +358,26 @@
     "usernamePlaceholder": "Kullanıcı adı gir"
   },
   "groupDm": {
-    "addRecipientFailed": "Alıcı eklenemedi",
     "conversationOptionsA11y": "Konuşma seçenekleri",
     "delete": "Grubu Sil",
-    "deleteFailed": "Grup silinemedi",
     "edit": "Grubu Düzenle",
     "groupFullCount": "Bu grup dolu ({{current}}/{{max}})",
     "leave": "Gruptan Ayrıl",
-    "leaveFailed": "Gruptan ayrılınamadı",
     "manage": {
       "changeIcon": "Simgeyi değiştir",
-      "deleteGroup": "Grubu sil",
       "groupName": "Grup adı",
       "icon": "Simge",
-      "leaveGroup": "Gruptan ayrıl",
       "members": "Üyeler",
       "remove": "Kaldır",
       "removeIcon": "Simgeyi kaldır",
-      "removing": "Kaldırılıyor…",
       "round": "Yuvarlak",
       "saveChanges": "Değişiklikleri kaydet",
-      "title": "Grubu Yönet",
-      "you": "(sen)"
+      "title": "Grubu Yönet"
     },
     "maxRecipients": "Grup DM'ler 9 alıcıyı aşamaz (sen dahil 10)",
     "membersCount": "Üyeler - {{value}}",
     "namePlaceholder": "örn. Oyun Gecesi",
     "noFriendsToAdd": "Eklenecek arkadaş yok",
-    "removeMemberFailed": "Üye kaldırılamadı",
-    "saveFailed": "Grup kaydedilemedi",
     "spotsRemaining_one": "{{count}} yer kaldı",
     "spotsRemaining_other": "{{count}} yer kaldı",
     "title": "Grup DM"
@@ -411,16 +394,14 @@
     "openChannelList": "Kanal Listesini Aç",
     "openMessages": "Mesajları Aç",
     "pins": "Sabitlenmiş mesajlar",
-    "search": "Mesajlarda ara",
-    "voice": {
-      "closeChatA11y": "Sohbeti kapat"
-    }
+    "search": "Mesajlarda ara"
   },
   "home": "Ana Sayfa",
   "loading": "Yükleniyor…",
   "loadingChannel": "Kanal yükleniyor…",
   "loadingMembersEllipsis": "Üyeler yükleniyor…",
   "mentions": {
+    "changelog": "Değişiklik günlüğü",
     "channelNoAccess": "Erişim Yok",
     "channels": "Kanallar",
     "channelsMatching": "\"{{query}}\" ile eşleşen kanallar",
@@ -435,6 +416,7 @@
     "unknownRole": "Bilinmeyen Rol"
   },
   "message": {
+    "deleteConfirm": "Bu mesajı silmek istediğinden emin misin? Bu işlem geri alınamaz.",
     "deleteFailed": "Mesaj silinemedi: {{error}}",
     "edited": "(düzenlendi)",
     "jumpFailed": "Bu mesaj bulunamadı",
@@ -554,7 +536,9 @@
     "sendsAt": "Gönderim: {{time}}",
     "setTime": "Saati ayarla",
     "tomorrowAt": "Yarın {{time}}",
-    "uploadFile": "Dosya yükle"
+    "uploadFile": "Dosya yükle",
+    "uploadPhotos": "Fotoğraflar ve videolar",
+    "uploadFiles": "Dosyalar"
   },
   "search": {
     "activeAfter": "{{date}} sonra",
@@ -644,6 +628,7 @@
     },
     "controls": {
       "audioInMinecraft": "Minecraft aracılığıyla bağlanıyorsunuz — mikrofon ve hoparlörler oyun içindedir",
+      "cameraOptions": "Kamera seçenekleri",
       "connectedViaMinecraft": "Minecraft aracılığıyla bağlanıldı",
       "deafen": "Sağırlaştır",
       "deafened": "Sağırlaştırıldı",
@@ -653,11 +638,11 @@
       "holdToTalkA11y": "Konuşmak için basılı tut",
       "live": "CANLI",
       "mute": "Sustur",
-      "muted": "Susturuldu",
       "muteStream": "Yayını Sustur",
       "muteStreamAudio": "Yayın sesini sustur",
       "muteUser": "Kullanıcıyı Sustur",
       "muteUserLocally": "Bu kullanıcıyı yerel olarak sustur",
+      "muted": "Susturuldu",
       "noiseSuppression": "Gürültü Bastırma",
       "noiseSuppressionA11y": "Gürültü bastırma",
       "noiseSuppressionApplying": "Başvuruluyor…",
@@ -670,6 +655,7 @@
       "spaceMuted": "Alan Susturuldu",
       "stopSharing": "Paylaşımı durdur",
       "streamVolume": "Yayın Sesi",
+      "switchCamera": "Kamerayı değiştir",
       "talking": "Konuşuyor…",
       "undeafen": "Sağırlaştırmayı Kaldır",
       "unmute": "Susturmayı Aç",
@@ -717,8 +703,7 @@
     "participant": {
       "serverDeafened": "Sunucu tarafından sağırlaştırıldı",
       "serverMuted": "Sunucu tarafından susturuldu",
-      "speaking": "Konuşuyor",
-      "you": "(Sen)"
+      "speaking": "Konuşuyor"
     },
     "peopleInVoice_one": "{{count}} kişi seste",
     "peopleInVoice_other": "{{count}} kişi seste",
@@ -754,7 +739,6 @@
       "deafenedBody": "Bu kanalın özel izinleri var. Burada dinlemek için bir alan moderatörü veya yöneticisinin sağırlaştırmanı kaldırması gerekir.",
       "deafenedTitle": "Alan Sağırlaştırıldı",
       "dismiss": "Tamam!",
-      "dismissMobile": "Anladım",
       "mutedBody": "Bu kanalın özel izinleri var. Burada konuşmak için bir alan moderatörü veya yöneticisinin susturmanı kaldırması gerekir.",
       "mutedTitle": "Alan Susturuldu"
     },

@@ -13,7 +13,6 @@
     "changeEmail": "Zmień adres e-mail",
     "changePassword": "Zmień hasło",
     "changePasswordSuccess": "Twoje hasło zostało pomyślnie zmienione",
-    "changeUsername": "Zmień nazwę użytkownika",
     "changingUsername": "Zmiana nazwy użytkownika",
     "code": "Kod",
     "confirm": "Potwierdzać",
@@ -38,7 +37,6 @@
     "logoutOtherSessions": "Wyloguj się wszędzie indziej",
     "logoutOtherSessionsConfirm": "To wyloguje Cię ze wszystkich innych urządzeń. Kontynuować?",
     "newEmail": "Nowy adres e-mail",
-    "newEmailShort": "Nowy e-mail",
     "newPassword": "Nowe hasło",
     "newUsername": "Nowa nazwa użytkownika",
     "noSessions": "Nie znaleziono aktywnych sesji",
@@ -58,12 +56,11 @@
     "unverified": "(Niesprawdzony)",
     "username": "Nazwa użytkownika",
     "verificationCode": "Kod weryfikacyjny",
-    "verify": "Zweryfikować",
-    "verifyEmail": "Zweryfikuj adres e-mail"
+    "verify": "Zweryfikować"
   },
   "appearance": {
     "adaptWithCurrentTheme": "Dostosuj do bieżącego motywu",
-    "colorThemes": "Motywy kolorów",
+    "browseThemes": "Przeglądaj motywy",
     "convertEmoticons": "Zamieniaj emotikony na emoji",
     "convertEmoticonsDescription": "Automatycznie zamieniaj emotikony tekstowe, takie jak :), na emoji",
     "createCustomTheme": "Utwórz niestandardowy motyw",
@@ -75,7 +72,7 @@
     "noDescription": "Brak opisu",
     "normal": "Normalna",
     "preferEmbossed": "Preferuj styl wytłaczany",
-    "preferEmbossedShort": "Preferuj wytłaczane",
+    "savedThemes": "Zapisane motywy",
     "spellcheck": "Sprawdzanie pisowni",
     "spellcheckDescription": "Podkreśl błędnie napisane słowa i pokaż sugestie w menu wyświetlanym po kliknięciu prawym przyciskiem myszy",
     "startupMode": "Tryb uruchamiania",
@@ -90,7 +87,6 @@
     "uiDensityDefault": "Domyślny",
     "uiDensityDescription": "Dostosuj odstępy w panelach bocznych, ustawieniach i nawigacji",
     "uiDensitySpacious": "Przestronny",
-    "uiDensityTitle": "Gęstość interfejsu",
     "yourIcons": "Twoje ikony",
     "yourThemes": "Twoje motywy"
   },
@@ -352,8 +348,6 @@
     "image": "Obraz",
     "name": "Nazwa",
     "nameEmpty": "Nazwa wyrażenia nie może być pusta",
-    "namePlaceholderEmoji": "my_emoji",
-    "namePlaceholderSticker": "my_sticker",
     "noEmojis": "Nie utworzono jeszcze żadnych emoji",
     "noStickers": "Nie utworzono jeszcze żadnych naklejek",
     "slotsAvailable_one": "Dostępne gniazdo {{count}}",
@@ -368,32 +362,69 @@
     "upload": "Prześlij",
     "uploadEmoji": "Prześlij emotikony",
     "uploadEmojiTitle": "Prześlij emotikony",
-    "uploadFailedEmoji": "Nie udało się przesłać emoji",
-    "uploadFailedSticker": "Nie udało się przesłać naklejki",
     "uploading": "Przesyłanie…",
     "uploadSticker": "Prześlij naklejkę",
-    "uploadStickerTitle": "Prześlij naklejkę",
-    "useAs": "Użyj jako :{{name}}:"
+    "uploadStickerTitle": "Prześlij naklejkę"
   },
   "fonts": {
+    "actionFailed": "Nie udało się wykonać akcji na czcionce",
+    "browse": "Przeglądaj czcionki",
     "customFont": "Niestandardowa czcionka",
     "defaultOption": "Domyślny ({{family}})",
+    "delete": "Usuń czcionkę",
+    "deleteDescription": "Usunąć {{name}}? Profile i motywy, które jej używają, przełączą się na domyślną czcionkę.",
     "label": "Czcionka",
+    "licenses": {
+      "unknown": "Nieznana licencja",
+      "ofl": "SIL Open Font License",
+      "apache": "Apache License 2.0",
+      "ufl": "Ubuntu Font License",
+      "cc0": "Domena publiczna (CC0)",
+      "owned": "Stworzyłem tę czcionkę lub mam do niej prawa"
+    },
     "loadFromProvider": "Załaduj z Google / Bunny Fonts",
     "noFonts": "Brak czcionek do pokazania",
     "noMatch": "Żadna czcionka katalogowa nie pasuje do „{{query}}”",
     "pangram": "Szybki brązowy lis przeskakuje leniwego psa",
     "preview": "Zapowiedź",
+    "private": "Prywatna",
+    "public": "Publiczna",
+    "publish": {
+      "title": "Opublikuj {{name}}",
+      "description": "Opublikowane czcionki pojawiają się w bibliotece czcionek społeczności, gdzie każdy może je zapisać i używać.",
+      "detected": "Ten plik czcionki zawiera licencję {{license}}, więc można ją udostępnić.",
+      "notDetected": "Ten plik czcionki nie podaje licencji. Wybierz licencję, na której jest udostępniana.",
+      "licensePlaceholder": "Wybierz licencję",
+      "confirmRights": "Mam prawo udostępnić tę czcionkę",
+      "success": "Czcionka opublikowana",
+      "failed": "Nie udało się opublikować czcionki",
+      "action": "Opublikuj"
+    },
+    "publishAction": "Opublikuj w społeczności",
+    "removed": "Usunięta przez zespół",
     "resetToDefault": "Przywróć ustawienia domyślne",
+    "restricted": "Licencja tej czcionki nie pozwala na udostępnianie",
+    "save": "Zapisz czcionkę",
+    "savedLabel": "Zapisana",
+    "searchCommunity": "Szukaj czcionek społeczności…",
     "searchPlaceholder": "Wyszukaj czcionki lub wpisz nazwę Google Font…",
     "searchPlaceholderShort": "Wyszukaj czcionki",
+    "sections": {
+      "own": "Twoje czcionki",
+      "saved": "Zapisane czcionki",
+      "community": "Społeczność",
+      "catalog": "Katalog"
+    },
     "signInToUpload": "Zaloguj się, aby przesłać niestandardową czcionkę",
+    "unpublish": "Usuń ze społeczności",
+    "unsave": "Usuń z zapisanych",
+    "uploadFailed": "Nie udało się przesłać czcionki",
+    "uploadHint": "TTF, OTF, WOFF lub WOFF2, do 5 MB. Ładuje się na żądanie, gdy przeglądany jest Twój motyw lub profil.",
     "uploaded": "Przesłana czcionka",
     "uploadedNamed": "Przesłano · {{name}}",
     "uploadedSuccess": "Czcionka przesłana",
-    "uploadFailed": "Nie udało się przesłać czcionki",
-    "uploadHint": "TTF, OTF, WOFF lub WOFF2, do 5 MB. Ładuje się na żądanie, gdy przeglądany jest Twój motyw lub profil.",
-    "useQuoted": "Użyj „{{name}}”"
+    "useQuoted": "Użyj „{{name}}”",
+    "uses": "Zapisania: {{count}}"
   },
   "helpAndSupport": "Pomoc i wsparcie",
   "keybinds": {
@@ -469,6 +500,9 @@
     "resetDmChannelListWidth": "Resetuj szerokość listy DM",
     "resetDmChannelListWidthAction": "Resetuj",
     "resetDmChannelListWidthDescription": "Przywróć listę wiadomości bezpośrednich do domyślnej szerokości",
+    "resetFeedSidebarWidth": "Resetuj szerokość paska bocznego kanału",
+    "resetFeedSidebarWidthAction": "Resetuj",
+    "resetFeedSidebarWidthDescription": "Przywróć domyślną szerokość paska bocznego kanału",
     "resetSpaceOrder": "Resetuj kolejność przestrzeni",
     "resetSpaceOrderAction": "Resetuj",
     "resetSpaceOrderDescription": "Przywróć listę przestrzeni do domyślnej kolejności",
@@ -551,7 +585,7 @@
     "inventoryCancelEditWithLater_few": "Anuluj (+{{count}} późniejsze)",
     "inventoryCancelEditWithLater_many": "Anuluj (+{{count}} późniejszych)",
     "inventoryCancelEditWithLater_other": "Anuluj (+{{count}} późniejszej)",
-    "inventoryDelete": "Usuń zapisany ekwipunek",
+    "inventoryDelete": "Usuń zapisaną kopię",
     "inventoryDeleteConfirm": "Kliknij ponownie, aby usunąć",
     "inventoryDeleteConfirmTap": "Stuknij ponownie, aby usunąć",
     "inventoryEditAmount": "Ustaw {{slot}} na {{amount}}",
@@ -803,7 +837,6 @@
     "shareMusicActivity": "Udostępniaj aktywność muzyczną",
     "shareMusicActivityDescription": "Pokazuj, czego słuchasz w obsługiwanych aplikacjach muzycznych",
     "presenceDescriptionMobile": "Wykrywanie bezczynności na pulpicie automatycznie oznacza Cię jako bezczynnego po braku aktywności. Na urządzeniu mobilnym użyj selektora statusu, aby ustawić Online, Bezczynność, Nie przeszkadzać lub Niewidoczny – łącznie z określonymi czasami trwania.",
-    "presenceTitle": "Obecność",
     "pushDescriptionDesktop": "Powiadomienia push są dostarczane do aplikacji mobilnej, gdy jesteś bezczynny lub offline. Te ustawienia są synchronizowane na wszystkich Twoich urządzeniach.",
     "pushDescriptionMobile": "Wysyłane na Twój telefon, gdy jesteś bezczynny lub offline. Czaty prywatne obsługują szybką odpowiedź z obszaru powiadomień.",
     "pushTitle": "Powiadomienia push",
@@ -835,6 +868,12 @@
     "exploreFeed": "Przeglądaj kanał",
     "finishLater": "Dokończ później",
     "next": "Dalej",
+    "profileNudge": {
+      "customize": "Dostosuj profil",
+      "description": "Dodaj bloki, motyw profilu, tło lub muzykę, aby inni widzieli coś więcej niż Twoje imię.",
+      "notNow": "Nie teraz",
+      "title": "Spraw, by profil był Twój"
+    },
     "progress": "Krok {{current}} z {{total}}",
     "runAgain": "Konfiguracja konta",
     "runAgainAction": "Uruchom ponownie",
@@ -936,7 +975,6 @@
         "draftsPlaceholder_few": "Przeciągi {{count}}",
         "draftsPlaceholder_many": "Przeciągi {{count}}",
         "draftsPlaceholder_other": "Przeciągi {{count}}",
-        "drawAvatarTitle": "Narysuj awatara",
         "drawBeforeSaving": "Narysuj coś przed zapisaniem",
         "drawDraftsDescription": "Wybierz zapisany szkic lub kontynuuj edycję poniżej",
         "drawDraftsTitle": "Narysuj szkice",
@@ -975,7 +1013,6 @@
     "avatarRemoved": "Awatar usunięty",
     "avatarStudio": "Studio Avatara",
     "avatarStudioDescriptionDesktop": "Otwórz pełny edytor, aby przesyłać, rysować i przeglądać — lub szybko przejdź poniżej",
-    "avatarStudioDescriptionMobile": "Prześlij nowy awatar lub szybko przejdź poniżej",
     "blocks": {
       "activity": "Aktywność",
       "addLink": "Dodaj link",
@@ -1022,7 +1059,6 @@
       "noLinksYet": "Nie ma jeszcze żadnych linków",
       "noMutualSpaces": "Żadnych wzajemnych przestrzeni",
       "noRecentActivity": "Brak ostatniej aktywności",
-      "noResults": "Brak wyników",
       "noRolesToShow": "Brak ról do pokazania",
       "notFriendsYet": "Jeszcze nie przyjaciele",
       "nowPlaying": "Teraz odtwarzane",
@@ -1055,7 +1091,6 @@
     "currentAvatar": "Aktualny awatar",
     "currentAvatarDescription": "Wyświetl podgląd bieżącego awatara przed przełączeniem na inny plik lub ustawienie wstępne",
     "customizeProfile": "Dostosuj profil",
-    "displayNameDescription": "Zaktualizuj sposób wyświetlania Twojego imienia i nazwiska w Mutualzz",
     "done": "Gotowe",
     "draw": {
       "background": "Tło",
@@ -1142,7 +1177,6 @@
     },
     "failedRemoveAvatar": "Nie udało się usunąć awatara",
     "failedRestoreAvatar": "Nie udało się przywrócić awatara",
-    "failedUpdateDisplayName": "Nie udało się zaktualizować nazwy wyświetlanej",
     "failedUpdateAvatar": "Nie udało się zaktualizować awatara",
     "failedUploadAvatar": "Nie udało się przesłać awatara",
     "gallery": {
@@ -1490,7 +1524,6 @@
         "reset": "Resetuj obrót",
         "title": "Obrót: {{value}}°"
       },
-      "searchFailed": "Wyszukiwanie nie powiodło się",
       "selectedBlock": "Wybrany blok",
       "size": {
         "height": "Wysokość ({{value}}%)",
@@ -1602,7 +1635,6 @@
     "quickEdit": "Szybka edycja",
     "remove": "Usuń",
     "removeCurrentAvatar": "Usuń bieżący awatar",
-    "saveChanges": "Zapisz zmiany",
     "saving": "Zapisywanie…",
     "seo": {
       "configuredDescription": "Zobacz spersonalizowany profil {{name}} w Mutualzz",
@@ -1695,6 +1727,8 @@
   "textAndChat": {
     "chatFontScale": "Rozmiar czcionki czatu",
     "chatFontScaleDescription": "Skaluj rozmiar tekstu wiadomości na kanałach i w DM",
+    "confirmDeletes": "Ostrzeżenie przed usunięciem",
+    "confirmDeletesDescription": "Pytaj przed usunięciem wiadomości, posta lub komentarza. Przytrzymaj Shift podczas usuwania, aby to pominąć.",
     "displayTitle": "Wyświetlanie",
     "gifAutoplay": "Autoodtwarzanie GIF",
     "gifAutoplayDescription": "Automatycznie odtwarzaj animowane GIF-y, gdy pojawią się na czacie",
@@ -1718,22 +1752,27 @@
     "timestampAbsolute": "Bezwzględny",
     "timestampFormat": "Format znacznika czasu",
     "timestampFormatDescription": "Sposób wyświetlania znaczników czasu wiadomości",
-    "timestampRelative": "Względny",
-    "title": "Wiadomości"
+    "timestampRelative": "Względny"
   },
   "themeCreator": {
     "actions": {
       "deleteDraft": "Usuń wersję roboczą",
       "deleteTheme": "Usuń motyw",
+      "inUse": "W użyciu",
       "publish": "Publikować",
+      "publishCommunity": "Opublikuj w społeczności",
+      "remix": "Remiksuj",
       "reset": "Resetuj",
+      "save": "Zapisz motyw",
       "saveDraft": "Zapisz wersję roboczą",
-      "saveDraftLower": "Zapisz wersję roboczą",
+      "unpublishCommunity": "Usuń ze społeczności",
+      "unsave": "Usuń z zapisanych",
       "update": "Aktualizacja",
       "updateDraft": "Zaktualizuj wersję roboczą",
-      "updateDraftLower": "Zaktualizuj wersję roboczą"
+      "use": "Użyj motywu"
     },
     "contrast": {
+      "adaptiveLow": "Wygenerowany {{textColor}} jest trudny do odczytania: {{ratio}}:1, celuj w {{target}}:1",
       "background": "tle",
       "low": "Trudne do odczytania na {{surface}}: {{ratio}}:1, celuj w {{target}}:1",
       "surface": "powierzchniach"
@@ -1776,31 +1815,24 @@
       "backgroundDescription": "Kolor tła aplikacji",
       "backgroundImage": "Obraz tła",
       "backgroundImageDescription": "Opcjonalna tapeta wyświetlana za interfejsem. Kolor nadal działa jako zapasowy.",
-      "backgroundShort": "Tło",
       "baseColor": "Kolor bazowy",
       "baseColorDescription": "Podstawowy kolor aplikacji",
       "baseText": "Podstawowy kolor tekstu",
-      "baseTextShort": "Tekst bazowy",
       "black": "Kolor czarny",
       "blackDescription": "Kolor tekstu i ikon na jasnym tle",
-      "blackShort": "Czarny",
       "chooseBackgroundImage": "Wybierz obraz",
       "danger": "Niebezpieczny kolor",
       "dangerDescription": "Zwykle używany do wskazania błędów i awarii w aplikacji",
-      "dangerShort": "Niebezpieczeństwo",
       "info": "Kolor informacyjny",
       "infoDescription": "Zwykle używane do wskazania dodatkowych informacji",
-      "infoShort": "Informacje",
       "mutedText": "Wyciszony kolor tekstu",
       "mutedTextDescription": "Używane w przypadku wyciszonych tekstów",
       "mutedTextShort": "Wyciszony tekst",
       "neutral": "Neutralny kolor",
       "neutralDescription": "Zwykle używany do wskazania stanu neutralnego lub nieaktywnego",
-      "neutralShort": "Neutralny",
       "primary": "Kolor podstawowy",
       "primaryDescription": "Zwykle używane do wskazania głównego działania lub ważnych elementów",
       "primaryIconsHint": "Ikony generowane automatycznie pochodzą z tego koloru",
-      "primaryShort": "Podstawowy",
       "primaryText": "Podstawowy kolor tekstu",
       "primaryTextDescription": "Podstawowy kolor tekstów",
       "primaryTextHint": "Zwykle biały jest używany na ciemnym tle, czarny na jasnym tle",
@@ -1811,42 +1843,27 @@
       "secondaryTextShort": "Tekst wtórny",
       "success": "Kolor sukcesu",
       "successDescription": "Zwykle używane do wskazania udanego lub pozytywnego działania",
-      "successShort": "Sukces",
       "surface": "Kolor powierzchni",
       "surfaceDescription": "Ten kolor jest stosowany do kart, arkuszy i menu",
       "surfaceEmbossedHint": "Jeśli wolisz styl tłoczony, polecam modyfikację tego koloru",
       "surfaceInfo": "automatycznie dostosowuje się do niektórych elementów interfejsu użytkownika",
-      "surfaceShort": "Powierzchnia",
       "warning": "Kolor ostrzegawczy",
       "warningDescription": "Zwykle używany, aby wskazać ostrożność i wymaga uwagi użytkownika",
-      "warningShort": "Ostrzeżenie",
       "white": "Kolor biały",
-      "whiteDescription": "Kolor tekstu i ikon na ciemnym tle",
-      "whiteShort": "Biały"
+      "whiteDescription": "Kolor tekstu i ikon na ciemnym tle"
     },
     "details": {
-      "adaptiveTheme": "Motyw adaptacyjny",
-      "adaptiveThemeDescription": "Automatyczne pobieranie kolorów powierzchni i tekstu z palety podstawowej",
-      "description": "Opis",
-      "descriptionPlaceholder": "Opcjonalny opis",
       "namePlaceholder": "Mój temat",
       "themeDescription": "Opis motywu",
       "themeDescriptionHint": "Krótki opis Twojego motywu",
       "themeName": "Nazwa motywu",
-      "themeNameDescription": "Unikalna nazwa Twojego motywu",
-      "themeNameShort": "Nazwa motywu"
-    },
-    "errors": {
-      "deleteFailed": "Nie udało się usunąć motywu",
-      "publishFailed": "Nie udało się opublikować motywu",
-      "updateFailed": "Nie udało się zaktualizować motywu"
+      "themeNameDescription": "Unikalna nazwa Twojego motywu"
     },
     "filters": {
-      "adaptive": "Adaptacyjny",
       "dark": "Ciemny",
       "gradient": "Gradient",
       "light": "Światło",
-      "normal": "Normalna"
+      "normal": "Zwykły"
     },
     "headers": {
       "adaptiveSuffix": "Adaptacyjny",
@@ -1855,6 +1872,7 @@
       "themeSummary": "Motyw {{type}} {{style}}{{adaptive}}"
     },
     "library": {
+      "actionFailed": "Działanie na motywie nie powiodło się",
       "builtIn": "Wbudowane",
       "collections": {
         "arcane": "Tajemne",
@@ -1866,8 +1884,18 @@
         "ocean": "Ocean",
         "romance": "Romantyczne"
       },
+      "community": "Społeczność",
       "drafts": "Wersje robocze",
+      "fontsTab": "Czcionki",
+      "loadMore": "Wczytaj więcej",
+      "new": "Nowe",
+      "popular": "Popularne",
+      "published": "Opublikowano w społeczności",
+      "remixed": "Remiks dodany do Twoich motywów",
+      "removed": "Usunięty przez zespół",
       "spaceThemes": "Motywy przestrzeni",
+      "themesTab": "Motywy",
+      "unpublished": "Usunięto ze społeczności",
       "yourThemes": "Twoje motywy"
     },
     "loadedTypes": {
@@ -1877,11 +1905,7 @@
     },
     "manage": {
       "all": "Wszyscy",
-      "filters": "Filtry",
-      "loadThemes": "Załaduj motywy",
-      "noThemesAvailable": "Brak dostępnych motywów",
-      "pickTheme": "Wybierz motyw",
-      "source": "Źródło"
+      "loadThemes": "Załaduj motywy"
     },
     "mock": {
       "categories": {
@@ -1934,26 +1958,8 @@
       "typography": "Typografia",
       "wallpaper": "Tapeta"
     },
-    "preview": {
-      "banner": "Aktualnie przeglądam motyw",
-      "bannerNamed": "Aktualnie przeglądam motyw: {{name}}",
-      "preview": "Zapowiedź",
-      "stop": "Zatrzymaj podgląd",
-      "stopButton": "Zatrzymywać się",
-      "stopShort": "Zatrzymaj podgląd"
-    },
-    "sections": {
-      "base": "Opierać",
-      "semantic": "Semantyczny",
-      "typography": "Typografia"
-    },
     "sidebar": {
       "adaptColorsAutomatically": "Automatycznie dostosowuj kolory"
-    },
-    "tabs": {
-      "colors": "Zabarwienie",
-      "details": "Bliższe dane",
-      "manage": "Zarządzać"
     },
     "themeStyles": {
       "gradient": "Gradient",
@@ -2016,7 +2022,11 @@
     "noiseSuppressionDescriptionMobile": "Używaj wbudowanego tłumienia hałasu urządzenia na mikrofonie",
     "noiseSuppressionOff": "Tłumienie szumów wyłączone",
     "noiseSuppressionOn": "Tłumienie szumów włączone",
-    "noMicrophones": "Nie wykryto mikrofonów",
+    "noiseSuppressionQuality": "Jakość tłumienia szumów",
+    "noiseSuppressionQualityDescription": "Wysoka usuwa więcej szumów, ale bardziej obciąża procesor komputera. Jeśli komputer nie nadąża, ustawienie samo wraca do standardowej",
+    "noiseSuppressionQualityStandard": "Standardowa",
+    "noiseSuppressionQualityHigh": "Wysoka (większe użycie CPU)",
+    "noiseSuppressionQualityFallback": "Na razie przełączono na standardową, ponieważ komputer nie nadążał z wysoką",
     "noSpeakers": "Nie wykryto głośników",
     "perUserVolume": "Wolumen na użytkownika",
     "perUserVolumeDescription": "Będąc na kanale głosowym, użyj suwaka głośności na każdym uczestniku, aby dostosować głośność jego dźwięku. Te ustawienia są zapisywane na tym urządzeniu.",
@@ -2047,5 +2057,12 @@
     "voiceActivityDescription": "Mikrofon transmituje tylko wtedy, gdy mówisz. Dostosuj czułość, jeśli wykrywanie głosu wydaje się zbyt czułe lub niewystarczająco czułe.",
     "voiceActivitySection": "Aktywność głosowa",
     "voiceActivityShort": "Aktywność głosowa"
+  },
+  "whatsNew": {
+    "description": "Aktualizacje dla Twojej wersji aplikacji, od najnowszych",
+    "loading": "Wczytywanie aktualizacji…",
+    "empty": "Brak aktualizacji",
+    "loadMore": "Wczytaj starsze aktualizacje",
+    "new": "Nowe"
   }
 }

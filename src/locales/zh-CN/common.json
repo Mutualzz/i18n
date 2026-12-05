@@ -2,12 +2,10 @@
   "a11y": {
     "allowPermission": "允许 {{label}}",
     "closeModal": "关闭弹窗",
-    "closeProfile": "关闭个人资料",
     "createChannelInCategory": "在分类中创建频道",
     "decrement": "减少",
     "deleteExpression": "删除 :{{name}}:",
     "deleteInvite": "删除邀请",
-    "deleteNamed": "删除 {{name}}",
     "denyPermission": "拒绝 {{label}}",
     "editWidgetHint": "打开小组件编辑器。长按可重新排列小组件。",
     "expandWidget": "展开 {{type}} 小组件",
@@ -24,7 +22,6 @@
     "randomColorHint": "选择随机颜色",
     "rangeSliderHint": "范围滑块。拖动以调整。",
     "removeColorStop": "移除色标",
-    "removeMemberFromRole": "将 {{member}} 从 {{role}} 移除",
     "reorder": "重新排序",
     "sent": "已发送",
     "settings": "设置",
@@ -75,6 +72,13 @@
     "sameElse": "YYYY/MM/DD A h:mm"
   },
   "cancel": "取消",
+  "changelog": {
+    "platforms": {
+      "desktop": "桌面{{version}}",
+      "desktopRust": "新版桌面端 {{version}}",
+      "mobile": "手机{{version}}"
+    }
+  },
   "clear": "清除",
   "close": "关闭",
   "connection": {
@@ -100,16 +104,12 @@
     "chooseEmoji": "选择状态表情",
     "clearA11y": "清除自定义状态",
     "editA11y": "编辑自定义状态",
-    "heading": "自定义状态",
     "label": "状态",
     "pickEmoji": "选择表情",
     "placeholder": "输入你的状态…",
-    "removeEmoji": "移除表情",
     "setPlaceholder": "设置自定义状态…",
-    "setShort": "设置自定义状态…",
     "syncLyrics": "听歌时将歌词显示为我的状态",
-    "title": "设置状态",
-    "whatsOnYourMind": "在想什么？"
+    "title": "设置状态"
   },
   "datePicker": {
     "chooseDate": "选择日期",
@@ -276,6 +276,7 @@
     "spacePartnerRejected": "{{space}} 的合作申请已被拒绝",
     "spaceVanityChanged": "Mutualzz 工作人员将 {{space}} 的自定义链接更改为 /invite/{{code}}",
     "spaceVanityRemoved": "Mutualzz 工作人员移除了 {{space}} 的自定义链接",
+    "themeFontRemoved": "{{font}} 已不可用，因此 {{theme}} 现在使用默认字体",
     "today": "今天",
     "unreadMentions_one": "{{count}} 条未读提及",
     "unreadMentions_other": "{{count}} 条未读提及",
@@ -318,6 +319,7 @@
     "description": "举报由工作人员审核。请选择最符合的原因。",
     "detailsPlaceholder": "补充更多详情（可选）",
     "reasons": {
+      "copyright": "侵犯版权或违反许可",
       "harassment": "骚扰或虐待",
       "hate_speech": "仇恨言论",
       "impersonation": "冒充他人",
@@ -333,7 +335,6 @@
     "title": "举报 {{label}}"
   },
   "reset": "重置",
-  "restore": "恢复",
   "retry": "重试",
   "save": "保存",
   "saveChanges": "保存更改",
@@ -354,8 +355,7 @@
     "invisible": "隐身",
     "invisibleDescription": "显示为离线",
     "offline": "离线",
-    "online": "在线",
-    "saveCustom": "保存自定义状态"
+    "online": "在线"
   },
   "support": {
     "categories": {
@@ -453,6 +453,9 @@
   },
   "uploadCustomFont": "上传自定义字体",
   "whatsNew": {
+    "missed_one": "你还错过了 {{count}} 条更新",
+    "missed_other": "你还错过了 {{count}} 条更新",
+    "seeAll": "查看所有更新",
     "title": "什么是新的"
   }
 }

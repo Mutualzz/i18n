@@ -13,7 +13,6 @@
     "changeEmail": "Changer l'e-mail",
     "changePassword": "Changer le mot de passe",
     "changePasswordSuccess": "Votre mot de passe a été modifié avec succès",
-    "changeUsername": "Changer le nom d'utilisateur",
     "changingUsername": "Modification du nom d'utilisateur",
     "code": "Code",
     "confirm": "Confirmer",
@@ -38,7 +37,6 @@
     "logoutOtherSessions": "Déconnectez-vous partout ailleurs",
     "logoutOtherSessionsConfirm": "Cela vous déconnectera sur tous les autres appareils. Continuer?",
     "newEmail": "Nouvelle adresse e-mail",
-    "newEmailShort": "Nouvel e-mail",
     "newPassword": "Nouveau mot de passe",
     "newUsername": "Nouveau nom d'utilisateur",
     "noSessions": "Aucune session active trouvée",
@@ -58,12 +56,11 @@
     "unverified": "(Non vérifié)",
     "username": "Nom d'utilisateur",
     "verificationCode": "Code de vérification",
-    "verify": "Vérifier",
-    "verifyEmail": "Vérifier l'e-mail"
+    "verify": "Vérifier"
   },
   "appearance": {
     "adaptWithCurrentTheme": "Adapter au thème actuel",
-    "colorThemes": "Thèmes de couleurs",
+    "browseThemes": "Parcourir les thèmes",
     "convertEmoticons": "Convertir des émoticônes en emoji",
     "convertEmoticonsDescription": "Transformez automatiquement les émoticônes de texte comme :) en emoji",
     "createCustomTheme": "Créer un thème personnalisé",
@@ -75,7 +72,7 @@
     "noDescription": "Aucune description",
     "normal": "Normale",
     "preferEmbossed": "Préférer le style en relief",
-    "preferEmbossedShort": "Préférer le relief",
+    "savedThemes": "Thèmes enregistrés",
     "spellcheck": "Vérification orthographique",
     "spellcheckDescription": "Souligne les mots mal orthographiés et affiche des suggestions dans le menu contextuel",
     "startupMode": "Mode de démarrage",
@@ -90,7 +87,6 @@
     "uiDensityDefault": "Défaut",
     "uiDensityDescription": "Ajustez l'espacement dans les barres latérales, les paramètres et la navigation",
     "uiDensitySpacious": "Spacieux",
-    "uiDensityTitle": "Densité de l'interface utilisateur",
     "yourIcons": "Vos icônes",
     "yourThemes": "Vos thèmes"
   },
@@ -346,8 +342,6 @@
     "image": "Image",
     "name": "Nom",
     "nameEmpty": "Le nom de l'expression ne peut pas être vide",
-    "namePlaceholderEmoji": "mon_emoji",
-    "namePlaceholderSticker": "mon_sticker",
     "noEmojis": "Aucun émoji créé pour le moment",
     "noStickers": "Aucun sticker créé pour le moment",
     "slotsAvailable_one": "{{count}} emplacement disponible",
@@ -360,32 +354,69 @@
     "upload": "Importer",
     "uploadEmoji": "Importer un émoji",
     "uploadEmojiTitle": "Importer un émoji",
-    "uploadFailedEmoji": "Échec de l'importation de l'émoji",
-    "uploadFailedSticker": "Échec de l'importation du sticker",
     "uploading": "Importation…",
     "uploadSticker": "Importer un sticker",
-    "uploadStickerTitle": "Importer un sticker",
-    "useAs": "Utiliser comme :{{name}}:"
+    "uploadStickerTitle": "Importer un sticker"
   },
   "fonts": {
+    "actionFailed": "L'action sur la police a échoué",
+    "browse": "Parcourir les polices",
     "customFont": "Police personnalisée",
     "defaultOption": "Par défaut ({{family}})",
+    "delete": "Supprimer la police",
+    "deleteDescription": "Supprimer {{name}} ? Les profils et thèmes qui l'utilisent passeront à la police par défaut.",
     "label": "Police",
+    "licenses": {
+      "unknown": "Licence inconnue",
+      "ofl": "SIL Open Font License",
+      "apache": "Apache License 2.0",
+      "ufl": "Ubuntu Font License",
+      "cc0": "Domaine public (CC0)",
+      "owned": "J'ai créé cette police ou j'en détiens les droits"
+    },
     "loadFromProvider": "Charger depuis Google / Bunny Fonts",
     "noFonts": "Aucune police à afficher",
     "noMatch": "Aucune police du catalogue ne correspond à « {{query}} »",
     "pangram": "Portez ce vieux whisky au juge blond qui fume",
     "preview": "Aperçu",
+    "private": "Privée",
+    "public": "Publique",
+    "publish": {
+      "title": "Publier {{name}}",
+      "description": "Les polices publiées apparaissent dans la bibliothèque de polices de la communauté, où tout le monde peut les enregistrer et les utiliser.",
+      "detected": "Ce fichier de police contient la {{license}}, il peut donc être partagé.",
+      "notDetected": "Ce fichier de police n'indique pas sa licence. Choisissez la licence sous laquelle il est publié.",
+      "licensePlaceholder": "Choisir une licence",
+      "confirmRights": "J'ai le droit de partager cette police",
+      "success": "Police publiée",
+      "failed": "Impossible de publier la police",
+      "action": "Publier"
+    },
+    "publishAction": "Publier dans la communauté",
+    "removed": "Retirée par l'équipe",
     "resetToDefault": "Réinitialiser par défaut",
+    "restricted": "La licence de cette police n'autorise pas le partage",
+    "save": "Enregistrer la police",
+    "savedLabel": "Enregistrée",
+    "searchCommunity": "Rechercher des polices de la communauté…",
     "searchPlaceholder": "Rechercher des polices ou saisir un nom Google Font…",
     "searchPlaceholderShort": "Rechercher des polices",
+    "sections": {
+      "own": "Vos polices",
+      "saved": "Polices enregistrées",
+      "community": "Communauté",
+      "catalog": "Catalogue"
+    },
     "signInToUpload": "Connectez-vous pour téléverser une police personnalisée",
+    "unpublish": "Retirer de la communauté",
+    "unsave": "Retirer des enregistrées",
+    "uploadFailed": "Échec du téléversement de la police",
+    "uploadHint": "TTF, OTF, WOFF ou WOFF2, jusqu'à 5 Mo. Chargée à la demande lorsque votre thème ou profil est consulté.",
     "uploaded": "Police téléversée",
     "uploadedNamed": "Téléversée · {{name}}",
     "uploadedSuccess": "Police téléversée",
-    "uploadFailed": "Échec du téléversement de la police",
-    "uploadHint": "TTF, OTF, WOFF ou WOFF2, jusqu'à 5 Mo. Chargée à la demande lorsque votre thème ou profil est consulté.",
-    "useQuoted": "Utiliser « {{name}} »"
+    "useQuoted": "Utiliser « {{name}} »",
+    "uses": "Enregistrée : {{count}}"
   },
   "helpAndSupport": "Aide et assistance",
   "keybinds": {
@@ -461,6 +492,9 @@
     "resetDmChannelListWidth": "Réinitialiser la largeur de la liste DM",
     "resetDmChannelListWidthAction": "Réinitialiser",
     "resetDmChannelListWidthDescription": "Restaurer la liste de messages directs à sa largeur par défaut",
+    "resetFeedSidebarWidth": "Réinitialiser la largeur de la barre latérale du fil",
+    "resetFeedSidebarWidthAction": "Réinitialiser",
+    "resetFeedSidebarWidthDescription": "Rétablir la largeur par défaut de la barre latérale du fil",
     "resetSpaceOrder": "Réinitialiser l'ordre des espaces",
     "resetSpaceOrderAction": "Réinitialiser",
     "resetSpaceOrderDescription": "Restaurez votre liste d'espaces dans l'ordre par défaut",
@@ -541,9 +575,9 @@
     "inventoryCancelEdit": "Annuler",
     "inventoryCancelEditWithLater_one": "Annuler (+{{count}} suivante)",
     "inventoryCancelEditWithLater_other": "Annuler (+{{count}} suivantes)",
-    "inventoryDelete": "Supprimer l'inventaire enregistré",
-    "inventoryDeleteConfirm": "Cliquez à nouveau pour supprimer",
-    "inventoryDeleteConfirmTap": "Touchez à nouveau pour supprimer",
+    "inventoryDelete": "Retirer la copie enregistrée",
+    "inventoryDeleteConfirm": "Cliquez à nouveau pour retirer",
+    "inventoryDeleteConfirmTap": "Touchez à nouveau pour retirer",
     "inventoryEditAmount": "Mettre {{slot}} à {{amount}}",
     "inventoryEditGive": "Donner {{amount}}× {{item}} dans {{slot}}",
     "inventoryEditOffline": "Le joueur est hors ligne. Les modifications seront appliquées à sa prochaine connexion à ce serveur.",
@@ -779,7 +813,6 @@
     "shareMusicActivity": "Partager l'activité musicale",
     "shareMusicActivityDescription": "Montrez ce que vous écoutez dans les applications de musique compatibles",
     "presenceDescriptionMobile": "La détection d'inactivité sur le bureau vous marque automatiquement comme inactif après une période sans activité. Sur mobile, utilisez le sélecteur de statut pour choisir En ligne, Inactif, Ne pas déranger ou Invisible — y compris avec des durées temporisées.",
-    "presenceTitle": "Présence",
     "pushDescriptionDesktop": "Les notifications push sont envoyées à l'application mobile lorsque vous êtes inactif ou hors ligne. Ces paramètres se synchronisent sur tous vos appareils.",
     "pushDescriptionMobile": "Envoyées sur votre téléphone lorsque vous êtes inactif ou hors ligne. Les messages privés prennent en charge la réponse rapide depuis le panneau de notifications.",
     "pushTitle": "Notifications push",
@@ -811,6 +844,12 @@
     "exploreFeed": "Explorer le flux",
     "finishLater": "Terminer plus tard",
     "next": "Suivant",
+    "profileNudge": {
+      "customize": "Personnaliser le profil",
+      "description": "Ajoutez des blocs, un thème de profil, un fond ou de la musique pour qu'on voie plus que votre nom.",
+      "notNow": "Pas maintenant",
+      "title": "Personnalisez votre profil"
+    },
     "progress": "Étape {{current}} sur {{total}}",
     "runAgain": "Configuration du compte",
     "runAgainAction": "Recommencer",
@@ -908,7 +947,6 @@
         "deleteSelectedAvatar": "Supprimer l'avatar sélectionné",
         "draftsPlaceholder_one": "{{count}} brouillon",
         "draftsPlaceholder_other": "{{count}} brouillons",
-        "drawAvatarTitle": "Dessiner un avatar",
         "drawBeforeSaving": "Dessinez quelque chose avant d'enregistrer",
         "drawDraftsDescription": "Reprenez une esquisse enregistrée ou continuez à en modifier une ci-dessous",
         "drawDraftsTitle": "Brouillons de dessin",
@@ -947,7 +985,6 @@
     "avatarRemoved": "Avatar supprimé",
     "avatarStudio": "Studio d'avatar",
     "avatarStudioDescriptionDesktop": "Ouvrez l'éditeur complet pour importer, dessiner et prévisualiser — ou accédez rapidement ci-dessous",
-    "avatarStudioDescriptionMobile": "Importez un nouvel avatar ou accédez rapidement ci-dessous",
     "blocks": {
       "activity": "Activité",
       "addLink": "Ajouter un lien",
@@ -990,7 +1027,6 @@
       "noLinksYet": "Aucun lien pour le moment",
       "noMutualSpaces": "Aucun espace en commun",
       "noRecentActivity": "Aucune activité récente",
-      "noResults": "Aucun résultat",
       "noRolesToShow": "Aucun rôle à afficher",
       "notFriendsYet": "Pas encore amis",
       "nowPlaying": "En cours de lecture",
@@ -1023,7 +1059,6 @@
     "currentAvatar": "Avatar actuel",
     "currentAvatarDescription": "Prévisualisez votre avatar actuel avant de passer à un autre import ou préréglage",
     "customizeProfile": "Personnaliser le profil",
-    "displayNameDescription": "Modifiez l'affichage de votre nom sur Mutualzz",
     "done": "Terminé",
     "draw": {
       "background": "Arrière-plan",
@@ -1108,7 +1143,6 @@
     },
     "failedRemoveAvatar": "Échec de la suppression de l'avatar",
     "failedRestoreAvatar": "Échec de la restauration de l'avatar",
-    "failedUpdateDisplayName": "Échec de la mise à jour du nom d'affichage",
     "failedUpdateAvatar": "Impossible de mettre à jour l’avatar",
     "failedUploadAvatar": "Échec de l'importation de l'avatar",
     "gallery": {
@@ -1448,7 +1482,6 @@
         "reset": "Réinitialiser la rotation",
         "title": "Rotation : {{value}}°"
       },
-      "searchFailed": "Échec de la recherche",
       "selectedBlock": "Bloc sélectionné",
       "size": {
         "height": "Hauteur ({{value}}%)",
@@ -1554,7 +1587,6 @@
     "quickEdit": "Modification rapide",
     "remove": "Supprimer",
     "removeCurrentAvatar": "Supprimer l'avatar actuel",
-    "saveChanges": "Enregistrer les modifications",
     "saving": "Enregistrement…",
     "seo": {
       "configuredDescription": "Consultez le profil personnalisé de {{name}} sur Mutualzz",
@@ -1635,6 +1667,8 @@
   "textAndChat": {
     "chatFontScale": "Taille de la police du chat",
     "chatFontScaleDescription": "Ajuster la taille du texte des messages dans les canaux et les DM",
+    "confirmDeletes": "Avertissement de confirmation de suppression",
+    "confirmDeletesDescription": "Demander avant de supprimer un message, une publication ou un commentaire. Maintenez Maj enfoncée pendant la suppression pour l'ignorer.",
     "displayTitle": "Affichage",
     "gifAutoplay": "GIF à lecture automatique",
     "gifAutoplayDescription": "Lire automatiquement les GIF animés lorsqu'ils apparaissent dans le chat",
@@ -1658,22 +1692,27 @@
     "timestampAbsolute": "Absolu",
     "timestampFormat": "Format d'horodatage",
     "timestampFormatDescription": "Comment les horodatages des messages sont affichés",
-    "timestampRelative": "Relatif",
-    "title": "Messages"
+    "timestampRelative": "Relatif"
   },
   "themeCreator": {
     "actions": {
       "deleteDraft": "Supprimer le brouillon",
       "deleteTheme": "Supprimer le thème",
+      "inUse": "Utilisé",
       "publish": "Publier",
+      "publishCommunity": "Publier dans la communauté",
+      "remix": "Remixer",
       "reset": "Réinitialiser",
+      "save": "Enregistrer le thème",
       "saveDraft": "Enregistrer le brouillon",
-      "saveDraftLower": "Enregistrer le brouillon",
+      "unpublishCommunity": "Retirer de la communauté",
+      "unsave": "Retirer des enregistrés",
       "update": "Mettre à jour",
       "updateDraft": "Mettre à jour le brouillon",
-      "updateDraftLower": "Mettre à jour le brouillon"
+      "use": "Utiliser le thème"
     },
     "contrast": {
+      "adaptiveLow": "Le {{textColor}} généré est difficile à lire : {{ratio}}:1, visez {{target}}:1",
       "background": "l'arrière-plan",
       "low": "Difficile à lire sur {{surface}} : {{ratio}}:1, visez {{target}}:1",
       "surface": "les surfaces"
@@ -1716,31 +1755,24 @@
       "backgroundDescription": "La couleur d'arrière-plan de l'application",
       "backgroundImage": "Image d'arrière-plan",
       "backgroundImageDescription": "Fond d'écran facultatif affiché derrière l'interface utilisateur. La couleur s’applique toujours comme solution de repli.",
-      "backgroundShort": "Arrière-plan",
       "baseColor": "Couleur de base",
       "baseColorDescription": "La couleur de base de l'application",
       "baseText": "Couleur du texte de base",
-      "baseTextShort": "Texte de base",
       "black": "Couleur noire",
       "blackDescription": "La couleur à utiliser pour le texte et les icônes sur un fond clair",
-      "blackShort": "Noir",
       "chooseBackgroundImage": "Choisir une image",
       "danger": "Couleur de danger",
       "dangerDescription": "Généralement utilisée pour indiquer les erreurs et les échecs dans l'application",
-      "dangerShort": "Danger",
       "info": "Couleur d'information",
       "infoDescription": "Généralement utilisée pour indiquer des informations supplémentaires",
-      "infoShort": "Informations",
       "mutedText": "Couleur du texte atténué",
       "mutedTextDescription": "Utilisée pour les textes atténués",
       "mutedTextShort": "Texte atténué",
       "neutral": "Couleur neutre",
       "neutralDescription": "Généralement utilisée pour indiquer un état neutre ou inactif",
-      "neutralShort": "Neutre",
       "primary": "Couleur primaire",
       "primaryDescription": "Généralement utilisée pour indiquer l'action principale ou les éléments importants",
       "primaryIconsHint": "Les icônes générées automatiquement dérivent de cette couleur",
-      "primaryShort": "Primaire",
       "primaryText": "Couleur du texte principal",
       "primaryTextDescription": "La couleur de base pour les textes",
       "primaryTextHint": "En général, un ton blanchâtre est utilisé sur les fonds sombres, et un ton noirâtre sur les fonds clairs",
@@ -1751,42 +1783,27 @@
       "secondaryTextShort": "Texte secondaire",
       "success": "Couleur de succès",
       "successDescription": "Généralement utilisée pour indiquer une action réussie ou positive",
-      "successShort": "Succès",
       "surface": "Couleur de surface",
       "surfaceDescription": "Cette couleur s'applique aux cartes, feuilles et menus",
       "surfaceEmbossedHint": "Si vous préférez utiliser le style en relief, je recommande de modifier cette couleur",
       "surfaceInfo": "elle s'adapte automatiquement à certains éléments de l'interface",
-      "surfaceShort": "Surface",
       "warning": "Couleur d'avertissement",
       "warningDescription": "Généralement utilisée pour indiquer une mise en garde et nécessite l'attention de l'utilisateur",
-      "warningShort": "Avertissement",
       "white": "Couleur blanche",
-      "whiteDescription": "La couleur à utiliser pour le texte et les icônes sur un fond sombre",
-      "whiteShort": "Blanc"
+      "whiteDescription": "La couleur à utiliser pour le texte et les icônes sur un fond sombre"
     },
     "details": {
-      "adaptiveTheme": "Thème adaptatif",
-      "adaptiveThemeDescription": "Dérive automatiquement les couleurs de surface et de texte à partir d'une palette de base",
-      "description": "Description",
-      "descriptionPlaceholder": "Description facultative",
       "namePlaceholder": "Mon thème",
       "themeDescription": "Description du thème",
       "themeDescriptionHint": "Une brève description de votre thème",
       "themeName": "Nom du thème",
-      "themeNameDescription": "Un nom unique pour votre thème",
-      "themeNameShort": "Nom du thème"
-    },
-    "errors": {
-      "deleteFailed": "Échec de la suppression du thème",
-      "publishFailed": "Échec de la publication du thème",
-      "updateFailed": "Échec de la mise à jour du thème"
+      "themeNameDescription": "Un nom unique pour votre thème"
     },
     "filters": {
-      "adaptive": "Adaptatif",
       "dark": "Sombre",
       "gradient": "Dégradé",
       "light": "Clair",
-      "normal": "Normale"
+      "normal": "Normal"
     },
     "headers": {
       "adaptiveSuffix": " adaptatif ",
@@ -1795,6 +1812,7 @@
       "themeSummary": "Thème {{type}} {{style}}{{adaptive}}"
     },
     "library": {
+      "actionFailed": "Échec de l'action sur le thème",
       "builtIn": "Intégrés",
       "collections": {
         "arcane": "Arcanes",
@@ -1806,8 +1824,18 @@
         "ocean": "Océan",
         "romance": "Romance"
       },
+      "community": "Communauté",
       "drafts": "Brouillons",
+      "fontsTab": "Polices",
+      "loadMore": "Charger plus",
+      "new": "Nouveaux",
+      "popular": "Populaires",
+      "published": "Publié dans la communauté",
+      "remixed": "Remix ajouté à vos thèmes",
+      "removed": "Retiré par l'équipe",
       "spaceThemes": "Thèmes d'espace",
+      "themesTab": "Thèmes",
+      "unpublished": "Retiré de la communauté",
       "yourThemes": "Vos thèmes"
     },
     "loadedTypes": {
@@ -1817,11 +1845,7 @@
     },
     "manage": {
       "all": "Tous",
-      "filters": "Filtres",
-      "loadThemes": "Charger les thèmes",
-      "noThemesAvailable": "Aucun thème disponible",
-      "pickTheme": "Choisir un thème",
-      "source": "Source"
+      "loadThemes": "Charger les thèmes"
     },
     "mock": {
       "categories": {
@@ -1874,26 +1898,8 @@
       "typography": "Typographie",
       "wallpaper": "Fond d'écran"
     },
-    "preview": {
-      "banner": "Prévisualisation d'un thème en cours",
-      "bannerNamed": "Prévisualisation d'un thème en cours : {{name}}",
-      "preview": "Prévisualiser",
-      "stop": "Arrêter la prévisualisation",
-      "stopButton": "Arrêter",
-      "stopShort": "Arrêter la prévisualisation"
-    },
-    "sections": {
-      "base": "Base",
-      "semantic": "Sémantique",
-      "typography": "Typographie"
-    },
     "sidebar": {
       "adaptColorsAutomatically": "Adapter les couleurs automatiquement"
-    },
-    "tabs": {
-      "colors": "Couleurs",
-      "details": "Détails",
-      "manage": "Gérer"
     },
     "themeStyles": {
       "gradient": "Dégradé",
@@ -1956,7 +1962,11 @@
     "noiseSuppressionDescriptionMobile": "Utilisez la suppression du bruit intégrée à votre appareil sur votre microphone",
     "noiseSuppressionOff": "Suppression du bruit désactivée",
     "noiseSuppressionOn": "Suppression du bruit activée",
-    "noMicrophones": "Aucun microphone détecté",
+    "noiseSuppressionQuality": "Qualité de la suppression du bruit",
+    "noiseSuppressionQualityDescription": "Élevée supprime davantage de bruit, mais sollicite plus le processeur de votre ordinateur. Si votre ordinateur ne suit pas, elle repasse automatiquement en Standard",
+    "noiseSuppressionQualityStandard": "Standard",
+    "noiseSuppressionQualityHigh": "Élevée (utilise plus de CPU)",
+    "noiseSuppressionQualityFallback": "Repassé en Standard pour l'instant, car votre ordinateur ne suivait pas en Élevée",
     "noSpeakers": "Aucun haut-parleur détecté",
     "perUserVolume": "Volume par utilisateur",
     "perUserVolumeDescription": "Dans un salon vocal, utilisez le curseur de volume de chaque participant pour régler son volume pour vous. Ces paramètres sont enregistrés sur cet appareil.",
@@ -1987,5 +1997,12 @@
     "voiceActivityDescription": "Votre microphone ne transmet que lorsque vous parlez. Ajustez la sensibilité si la détection de la voix est trop sensible ou pas assez.",
     "voiceActivitySection": "Détection de la voix",
     "voiceActivityShort": "Détection de la voix"
+  },
+  "whatsNew": {
+    "description": "Les nouveautés de ta version de l'app, les plus récentes en premier",
+    "loading": "Chargement des nouveautés…",
+    "empty": "Aucune nouveauté pour l'instant",
+    "loadMore": "Charger les nouveautés précédentes",
+    "new": "Nouveau"
   }
 }

@@ -7,7 +7,6 @@
     "addMembersCount_other": "Dodaj ({{count}})",
     "ban": "Zbanuj",
     "clearPermissions": "Wyczyść uprawnienia",
-    "createInvite": "Utwórz zaproszenie",
     "createInviteLink": "Utwórz link z zaproszeniem",
     "createRole": "Utwórz rolę",
     "creating": "Tworzenie…",
@@ -19,7 +18,6 @@
     "leaveSpace": "Opuść przestrzeń",
     "markAllAsRead": "Oznacz wszystko jako przeczytane",
     "revokeBan": "Cofnij zakaz",
-    "unbanMember": "Odblokuj członka",
     "unbanning": "Odbanowanie…",
     "working": "Przetwarzanie…"
   },
@@ -32,18 +30,13 @@
     "bannedAt": "Zakazany o godz",
     "bannedBy": "Zakazany przez",
     "description": "Przeglądaj i zarządzaj listą zbanowanych użytkowników w tym obszarze. W tej chwili blokada dotyczy konta, w przyszłości będziemy wprowadzać blokady IP.",
-    "descriptionShort": "Przeglądaj i zarządzaj zablokowanymi użytkownikami w tym obszarze",
     "empty": "Nikt jeszcze nie został zbanowany",
     "noReason": "Nie podano powodu",
     "reason": "Powód",
     "searchPlaceholder": "Wyszukaj zakazy według identyfikatora użytkownika, nazwy użytkownika lub nazwy wyświetlanej",
-    "searchPlaceholderShort": "Szukaj według nazwy użytkownika lub identyfikatora użytkownika",
-    "title": "Lista zakazów kosmicznych",
-    "unbanSuccess": "Pomyślnie odblokowano {{name}}",
-    "unbanTitle": "Odbanować {{name}}?"
+    "unbanSuccess": "Pomyślnie odblokowano {{name}}"
   },
   "channels": {
-    "channelInvites": "Kanał zaprasza",
     "create": {
       "clear": "Wyczyść",
       "icon": "Ikona kanału",
@@ -66,7 +59,6 @@
       "submit": "Utwórz kategorię",
       "title": "Utwórz kategorię"
     },
-    "createInvite": "Utwórz zaproszenie",
     "createInviteLink": "Utwórz link z zaproszeniem",
     "delete": {
       "body": "Czy na pewno chcesz usunąć {{name}}? Tej akcji nie można cofnąć.",
@@ -80,13 +72,9 @@
       "confirm": "Usuń kategorię",
       "title": "Usunąć kategorię „{{name}}”?"
     },
-    "deleteChannelAction": "Usuń kanał",
     "empty": "Brak kanałów do zmiany kolejności",
     "failedMoveMember": "Nie udało się przenieść członka",
     "nameEmpty": "Nazwa kanału nie może być pusta",
-    "namePlaceholder": "Nazwa kanału",
-    "noCategory": "Brak kategorii",
-    "noChannelInvites": "Nie utworzono jeszcze żadnych zaproszeń na #{{channel}}",
     "noSpaceEmojis": "Nie ma jeszcze kosmicznych emoji",
     "overwrites": "Zastępuje",
     "pages": {
@@ -94,7 +82,6 @@
       "overview": "Przegląd",
       "permissions": "Uprawnienia"
     },
-    "permissionOverwrites": "Uprawnienia nadpisują",
     "permissions": {
       "addOverwrite": "Dodaj nadpisanie uprawnień",
       "flags": {
@@ -186,13 +173,10 @@
     "removeIcon": "Usuń ikonę",
     "reorderHint": "Przeciągnij kanały, aby zmienić ich kolejność. Umieść kanał bezpośrednio pod kategorią, aby dodać go do tej grupy. Przeciągnij nad kategorię, aby usunąć ją z grupy.",
     "restoreIcon": "Przywróć ikonę",
-    "saveOverwrite": "Zapisz nadpisz",
     "searchTargets": "Wyszukaj role lub członków…",
-    "selectOverwriteTarget": "Wybierz cel zastępowania, aby edytować uprawnienia specyficzne dla kanału",
     "settingsTitle": "Ustawienia kanału",
     "topic": "Temat kanału",
     "topicHint": "Wyświetlany wspierającym na górze kanału",
-    "topicPlaceholder": "Temat",
     "uploadEmoji": "Prześlij emotikony",
     "uploadSticker": "Prześlij naklejkę"
   },
@@ -331,7 +315,6 @@
     },
     "pages": {
       "bans": "Bany",
-      "channels": "Kanały",
       "expressions": "Wyrażenia",
       "invites": "Zaproszenia",
       "minecraftBridge": "Most Minecraft",
@@ -373,7 +356,6 @@
       "hoist": "Wyświetlaj członków roli oddzielnie od członków online",
       "mentionable": "Zezwalaj każdemu na @mention tę rolę",
       "mentionableHint": "Członkowie z uprawnieniem „Wspomnij o @everyone, @here i wszystkich rolach” mogą wspomnieć o tej roli niezależnie od tego ustawienia",
-      "mentionableHintShort": "Członkowie z uprawnieniem do wspominania wszystkich mogą nadal wspominać o tej roli",
       "roleColor": "Kolor roli",
       "roleName": "Nazwa roli"
     },
@@ -381,12 +363,10 @@
     "empty": "Dla tego pokoju nie utworzono jeszcze żadnych ról",
     "emptySearch": "Żadne role nie pasują do Twojego wyszukiwania",
     "everyoneSubtitle": "@everyone — dotyczy wszystkich członków przestrzeni",
-    "everyoneSuffix": " (@everyone)",
     "hierarchy": {
       "cantAssign": "Nie możesz przypisać ani usunąć tej roli",
       "cantEditRole": "Nie możesz edytować tej roli, ponieważ jest ona równa lub wyższa od Twojej najwyższej roli",
       "cantManageMember": "Nie masz uprawnień do zarządzania tym członkiem",
-      "cantManageMembers": "Nie możesz przypisywać ani usuwać członków z tej roli",
       "cantReorder": "Nie możesz zmienić kolejności ról na poziomie najwyższej lub wyższej roli",
       "dragToReorder": "Przeciągnij, aby zmienić kolejność",
       "dragToReorderHierarchy": "Przeciągnij, aby zmienić kolejność hierarchii",
@@ -409,14 +389,11 @@
       "addSuccess_few": "Dodano członków {{count}} do {{roleName}}",
       "addSuccess_many": "Dodano członków {{count}} do {{roleName}}",
       "addSuccess_other": "Dodano członków {{count}} do {{roleName}}",
-      "addTitle": "Dodaj członków",
-      "description": "Przeglądaj członków przypisanych do tej roli i zarządzaj nimi",
       "emptyAssigned": "Żadnemu członkowi nie przypisano tej roli",
       "emptySearch": "Żaden członek nie pasuje do Twojego wyszukiwania",
       "noEligible": "Brak członków, których można dodać do tej roli",
       "searchPlaceholder": "Wyszukaj członków",
-      "selectedCount": "Wybrano {{selected}}/{{max}}",
-      "title": "Członkowie roli"
+      "selectedCount": "Wybrano {{selected}}/{{max}}"
     },
     "membersColumn": "Członkowie",
     "permissions": {
@@ -551,26 +528,11 @@
     "membersCount_few": "{{count}} członków",
     "membersCount_many": "{{count}} członków",
     "membersCount_other": "{{count}} członków",
-    "mutedStatus": "Wyciszyłeś tę przestrzeń",
-    "muteHelper": "Wyciszenie przestrzeni blokuje odznaki nieprzeczytanych i dźwięki powiadomień, chyba że zostaniesz wspomniany",
-    "muteSpace": "Wycisz {{spaceName}}",
-    "notificationSettingsTitle": "Ustawienia powiadomień",
-    "onlineCount_one": "{{count}} online",
-    "onlineCount_few": "{{count}} online",
-    "onlineCount_many": "{{count}} online",
-    "onlineCount_other": "{{count}} online",
     "quickActions": {
       "invite": "Zaproś",
       "notifications": "Powiadomienia",
       "settings": "Ustawienia"
-    },
-    "serverNotificationSettings": "Ustawienia powiadomień serwera",
-    "serverSettingsTitle": "Ustawienia przestrzeni",
-    "settingsSection": "Ustawienia",
-    "spaceEmojis": "Emoji przestrzeni",
-    "suppressSettings": "Wycisz",
-    "unmuteSpace": "Wyłącz wyciszenie {{spaceName}}",
-    "userManagementSection": "Zarządzanie użytkownikami"
+    }
   },
   "sidebar": {
     "bridges": "Mosty",

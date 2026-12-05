@@ -18,6 +18,7 @@
   "actions": {
     "addReaction": "Reaktion hinzufügen",
     "bookmark": "Lesezeichen",
+    "copy": "Kopieren",
     "copyMessageLink": "Nachrichtenlink kopieren",
     "copyText": "Text kopieren",
     "delete": "Löschen",
@@ -46,12 +47,10 @@
     "button": "Anruf",
     "calling": "Anruf läuft…",
     "decline": "Ablehnen",
-    "ended": "Anruf beendet",
     "endedLasted": "Anruf beendet — Dauer: {{duration}}",
     "inCall": "Im Anruf",
     "incoming": "Incoming call",
     "join": "Anruf beitreten",
-    "missed": "Verpasster Anruf",
     "missedFrom": "Du hast einen Anruf von {{name}} verpasst",
     "soloTimeout": "So lange kannst du nicht in diesem Kanal bleiben — Bandbreite wächst nicht auf Bäumen",
     "start": "Anruf starten",
@@ -111,7 +110,6 @@
     "banMember": "{{username}} bannen",
     "block": "Blockieren",
     "cancelFriendRequest": "Freundschaftsanfrage abbrechen",
-    "channelSettings": "Kanaleinstellungen",
     "closeDm": "DM schließen",
     "copyLink": "Link kopieren",
     "copyProfileLink": "Profillink kopieren",
@@ -137,8 +135,8 @@
     "manageGroup": "Gruppe verwalten",
     "markAsRead": "Als gelesen markieren",
     "message": "Nachricht",
-    "moveDown": "Nach unten",
-    "moveUp": "Nach oben",
+    "moderation": "Moderation",
+    "moveToVoice": "Verschieben nach…",
     "muteChannel": "Kanal stummschalten",
     "muteDuration1h": "Für 1 Stunde",
     "muteDuration1w": "Für 1 Woche",
@@ -146,7 +144,6 @@
     "muteDuration8h": "Für 8 Stunden",
     "muteNotifications": "Benachrichtigungen stummschalten",
     "muteSpace": "Space stummschalten",
-    "muteSpaceForDuration": "Für eine Dauer stummschalten…",
     "muteUntilTurnBackOn": "Bis ich es wieder einschalte",
     "noRolesAssigned": "Keine Rollen zugewiesen",
     "noRolesToAssign": "Keine Rollen zum Zuweisen",
@@ -161,11 +158,13 @@
     "openInStaffPanel": "Im Staff-Panel öffnen",
     "removeFriend": "Freund entfernen",
     "removeFromGroup": "Aus Gruppe entfernen",
+    "reorderChannels": "Kanäle neu anordnen",
     "reportAccount": "dieses Konto",
     "reportSpace": "Space melden",
     "reportSpaceLabel": "diesen Space",
     "reportUser": "Benutzer melden",
     "roles": "Rollen",
+    "stream": "Stream",
     "suppressEveryone": "@everyone unterdrücken",
     "suppressRoles": "@Rollen-Erwähnungen unterdrücken",
     "unblock": "Entblockieren",
@@ -184,7 +183,6 @@
     "addFriendsHint_one": "Du kannst noch {{count}} Freund hinzufügen",
     "addFriendsHint_other": "Du kannst noch {{count}} Freunde hinzufügen",
     "createFailed": "DN konnte nicht erstellt werden",
-    "createGroupA11y": "Gruppen-DN erstellen",
     "createGroupMessage": "Gruppennachricht erstellen",
     "createMessage": "Nachricht erstellen",
     "createTitle": "Neue Nachricht",
@@ -193,7 +191,6 @@
     "newMessage": "Neue Nachricht",
     "rotate90": "Um 90° drehen",
     "searchPeople": "Personen suchen",
-    "selected": "Ausgewählt",
     "title": "Direktnachrichten"
   },
   "downloading": "Wird heruntergeladen…",
@@ -233,10 +230,12 @@
     "actions": {
       "deleteComment": "Kommentar löschen",
       "deletePost": "Beitrag löschen",
+      "like": "Gefällt mir",
       "openPost": "Beitrag öffnen",
       "reportComment": "Kommentar melden",
       "reportPost": "Beitrag melden",
       "savePost": "Beitrag speichern",
+      "unlike": "Gefällt mir nicht mehr",
       "unsavePost": "Speicherung aufheben"
     },
     "comments": {
@@ -268,6 +267,8 @@
       "schedulePost": "Beitrag planen",
       "viewScheduled": "Geplante Beiträge anzeigen"
     },
+    "deleteCommentConfirm": "Möchtest du diesen Kommentar wirklich löschen? Das kann nicht rückgängig gemacht werden.",
+    "deletePostConfirm": "Möchtest du diesen Beitrag wirklich löschen? Das kann nicht rückgängig gemacht werden.",
     "embed": {
       "attachments_one": "{{count}} Anhang",
       "attachments_other": "{{count}} Anhänge",
@@ -283,9 +284,7 @@
     },
     "header": {
       "createPost": "Beitrag erstellen",
-      "createPostSheetTitle": "Beitrag erstellen",
-      "customizeProfile": "Profil anpassen",
-      "myProfile": "Mein Profil"
+      "createPostSheetTitle": "Beitrag erstellen"
     },
     "media": {
       "goToMediaA11y": "Zu Medium {{index}} gehen",
@@ -317,12 +316,6 @@
       "saves": "Gespeichert",
       "switchMode": "Zu {{mode}} wechseln"
     },
-    "tabs": {
-      "forYou": "Für dich",
-      "friends": "Freunde",
-      "saved": "Gespeichert",
-      "scheduled": "Geplant"
-    },
     "title": "Feed"
   },
   "friends": {
@@ -332,7 +325,6 @@
     "allCount_other": "Alle - {{count}}",
     "alreadyFriends": "Bereits befreundet",
     "alreadySent": "Anfrage bereits gesendet",
-    "blockedBeforeRequest": "Du hast diesen Benutzer blockiert. Hebe die Blockierung auf, bevor du eine Anfrage sendest.",
     "copied": "Kopiert",
     "copy": "Kopieren",
     "creatingLink": "Dein Freundeslink wird erstellt…",
@@ -366,35 +358,26 @@
     "usernamePlaceholder": "Benutzernamen eingeben"
   },
   "groupDm": {
-    "addRecipientFailed": "Empfänger konnte nicht hinzugefügt werden",
     "conversationOptionsA11y": "Konversationsoptionen",
     "delete": "Gruppe löschen",
-    "deleteFailed": "Gruppe konnte nicht gelöscht werden",
     "edit": "Gruppe bearbeiten",
     "groupFullCount": "Diese Gruppe ist voll ({{current}}/{{max}})",
     "leave": "Gruppe verlassen",
-    "leaveFailed": "Gruppe konnte nicht verlassen werden",
     "manage": {
       "changeIcon": "Symbol ändern",
-      "deleteGroup": "Gruppe löschen",
       "groupName": "Gruppenname",
       "icon": "Symbol",
-      "leaveGroup": "Gruppe verlassen",
       "members": "Mitglieder",
       "remove": "Entfernen",
       "removeIcon": "Symbol entfernen",
-      "removing": "Wird entfernt…",
       "round": "Rund",
       "saveChanges": "Änderungen speichern",
-      "title": "Gruppe verwalten",
-      "you": "(du)"
+      "title": "Gruppe verwalten"
     },
     "maxRecipients": "Gruppen-DMs dürfen maximal 9 Empfänger haben (10 einschließlich dir)",
     "membersCount": "Mitglieder - {{value}}",
     "namePlaceholder": "z. B. Spieleabend",
     "noFriendsToAdd": "Keine Freunde zum Hinzufügen",
-    "removeMemberFailed": "Mitglied konnte nicht entfernt werden",
-    "saveFailed": "Gruppe konnte nicht gespeichert werden",
     "spotsRemaining_one": "{{count}} Platz übrig",
     "spotsRemaining_other": "{{count}} Plätze übrig",
     "title": "Gruppen-DM"
@@ -411,16 +394,14 @@
     "openChannelList": "Kanalliste öffnen",
     "openMessages": "Nachrichten öffnen",
     "pins": "Angeheftete Nachrichten",
-    "search": "Nachrichten suchen",
-    "voice": {
-      "closeChatA11y": "Chat schließen"
-    }
+    "search": "Nachrichten suchen"
   },
   "home": "Start",
   "loading": "Wird geladen…",
   "loadingChannel": "Kanal wird geladen…",
   "loadingMembersEllipsis": "Mitglieder werden geladen…",
   "mentions": {
+    "changelog": "Changelog",
     "channelNoAccess": "Kein Zugriff",
     "channels": "Kanäle",
     "channelsMatching": "Kanäle passend zu „{{query}}“",
@@ -435,6 +416,7 @@
     "unknownRole": "Unbekannte Rolle"
   },
   "message": {
+    "deleteConfirm": "Möchtest du diese Nachricht wirklich löschen? Das kann nicht rückgängig gemacht werden.",
     "deleteFailed": "Nachricht konnte nicht gelöscht werden: {{error}}",
     "edited": "(bearbeitet)",
     "jumpFailed": "Diese Nachricht wurde nicht gefunden",
@@ -554,7 +536,9 @@
     "sendsAt": "Wird {{time}} gesendet",
     "setTime": "Zeit festlegen",
     "tomorrowAt": "Morgen um {{time}}",
-    "uploadFile": "Datei hochladen"
+    "uploadFile": "Datei hochladen",
+    "uploadPhotos": "Fotos & Videos",
+    "uploadFiles": "Dateien"
   },
   "search": {
     "activeAfter": "Nach {{date}}",
@@ -644,6 +628,7 @@
     },
     "controls": {
       "audioInMinecraft": "Du bist über Minecraft verbunden — Mikrofon und Lautsprecher sind im Spiel",
+      "cameraOptions": "Kameraoptionen",
       "connectedViaMinecraft": "Über Minecraft verbunden",
       "deafen": "Taubschalten",
       "deafened": "Taubgeschaltet",
@@ -653,11 +638,11 @@
       "holdToTalkA11y": "Gedrückt halten zum Sprechen",
       "live": "LIVE",
       "mute": "Stummschalten",
-      "muted": "Stummgeschaltet",
       "muteStream": "Stream stummschalten",
       "muteStreamAudio": "Stream-Audio stummschalten",
       "muteUser": "Benutzer stummschalten",
       "muteUserLocally": "Diesen Benutzer lokal stummschalten",
+      "muted": "Stummgeschaltet",
       "noiseSuppression": "Rauschunterdrückung",
       "noiseSuppressionA11y": "Rauschunterdrückung",
       "noiseSuppressionApplying": "Wird angewendet…",
@@ -670,6 +655,7 @@
       "spaceMuted": "Im Space stummgeschaltet",
       "stopSharing": "Teilen beenden",
       "streamVolume": "Stream-Lautstärke",
+      "switchCamera": "Kamera wechseln",
       "talking": "Spricht…",
       "undeafen": "Taubschaltung aufheben",
       "unmute": "Stummschaltung aufheben",
@@ -717,8 +703,7 @@
     "participant": {
       "serverDeafened": "Vom Server taubgeschaltet",
       "serverMuted": "Vom Server stummgeschaltet",
-      "speaking": "Spricht",
-      "you": "(Du)"
+      "speaking": "Spricht"
     },
     "peopleInVoice_one": "{{count}} Person ist im Sprachkanal",
     "peopleInVoice_other": "{{count}} Personen sind im Sprachkanal",
@@ -754,7 +739,6 @@
       "deafenedBody": "Dieser Kanal hat besondere Berechtigungen. Um hier zuzuhören, muss jemand, wie ein Space-Moderator oder Admin, deine Taubschaltung aufheben.",
       "deafenedTitle": "Im Space taubgeschaltet",
       "dismiss": "Alles klar!",
-      "dismissMobile": "Verstanden",
       "mutedBody": "Dieser Kanal hat besondere Berechtigungen. Um hier zu sprechen, muss jemand, wie ein Space-Moderator oder Admin, deine Stummschaltung aufheben.",
       "mutedTitle": "Im Space stummgeschaltet"
     },

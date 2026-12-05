@@ -79,8 +79,11 @@
   "changelogs": {
     "bodyLabel": "Text (Markdown)",
     "bodyPlaceholder": "Beschreibe die Änderungen…",
+    "chooseImage": "Bild auswählen",
     "delete": "Löschen",
+    "deleteConfirm": "„{{title}}“ löschen? Nutzer, die es noch nicht gesehen haben, bekommen es nicht mehr, und Links darauf funktionieren nicht mehr.",
     "deleted": "Änderungsprotokoll gelöscht",
+    "deleteTitle": "Changelog löschen",
     "description": "Veröffentliche „Was ist neu“-Popups für Nutzer, die auf eine bestimmte App-Version aktualisieren",
     "desktop": "Desktop {{version}}",
     "desktopVersion": "Desktop-Version",
@@ -93,14 +96,17 @@
       "publish": "Änderungsprotokoll konnte nicht veröffentlicht werden",
       "versionRequired": "Gib mindestens eine Version an"
     },
+    "imageLabel": "Titelbild (optional)",
     "imageUrlLabel": "Bild-URL (optional)",
     "imageUrlPlaceholder": "https://…",
     "mobile": "Mobil {{version}}",
     "mobileVersion": "Mobile Version",
+    "new": "Neues Changelog",
     "preview": "Vorschau",
     "publish": "Veröffentlichen",
     "published": "Erfolgreich veröffentlicht",
     "publishing": "Wird veröffentlicht…",
+    "removeImage": "Entfernen",
     "title": "Änderungsprotokolle",
     "titleLabel": "Titel",
     "titlePlaceholder": "Was ist neu in dieser Version",
@@ -153,6 +159,7 @@
     "anyType": "Beliebiger Typ",
     "backToReports": "Zurück zu Meldungen",
     "content": {
+      "byAuthor": "Von {{author}}",
       "dmContext": "Direktnachrichten-Kontext",
       "dmContextHint": "Aus Datenschutzgründen werden nur begrenzte umliegende Nachrichten angezeigt",
       "membersOwnedBy_one": "{{count}} Mitglied · im Besitz von {{owner}}",
@@ -189,9 +196,11 @@
     },
     "targetTypes": {
       "comment": "Kommentar",
+      "font": "Schriftart",
       "message": "Nachricht",
       "post": "Beitrag",
       "space": "Space",
+      "theme": "Theme",
       "user": "Benutzer"
     },
     "toasts": {

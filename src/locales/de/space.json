@@ -5,7 +5,6 @@
     "addMembersCount_other": "Hinzufügen ({{count}})",
     "ban": "Bannen",
     "clearPermissions": "Berechtigungen löschen",
-    "createInvite": "Einladung erstellen",
     "createInviteLink": "Einladungslink erstellen",
     "createRole": "Rolle erstellen",
     "creating": "Wird erstellt…",
@@ -17,7 +16,6 @@
     "leaveSpace": "Space verlassen",
     "markAllAsRead": "Alle als gelesen markieren",
     "revokeBan": "Bann aufheben",
-    "unbanMember": "Mitglied entbannen",
     "unbanning": "Entbannen…",
     "working": "Wird bearbeitet…"
   },
@@ -30,18 +28,13 @@
     "bannedAt": "Gebannt am",
     "bannedBy": "Gebannt von",
     "description": "Zeige und verwalte die Liste der gebannten Nutzer in diesem Space. Derzeit basiert der Bann auf dem Konto; IP-Banns werden in Zukunft eingeführt.",
-    "descriptionShort": "Gebannte Nutzer in diesem Space anzeigen und verwalten",
     "empty": "Noch niemand wurde gebannt",
     "noReason": "Kein Grund angegeben",
     "reason": "Grund",
     "searchPlaceholder": "Banns nach Nutzer-ID, Benutzername oder Anzeigename suchen",
-    "searchPlaceholderShort": "Nach Benutzername oder Nutzer-ID suchen",
-    "title": "Space-Bannliste",
-    "unbanSuccess": "{{name}} erfolgreich entbannt",
-    "unbanTitle": "{{name}} entbannen?"
+    "unbanSuccess": "{{name}} erfolgreich entbannt"
   },
   "channels": {
-    "channelInvites": "Kanaleinladungen",
     "create": {
       "clear": "Löschen",
       "icon": "Kanalsymbol",
@@ -64,7 +57,6 @@
       "submit": "Kategorie erstellen",
       "title": "Kategorie erstellen"
     },
-    "createInvite": "Einladung erstellen",
     "createInviteLink": "Einladungslink erstellen",
     "delete": {
       "body": "Möchtest du {{name}} wirklich löschen? Diese Aktion kann nicht rückgängig gemacht werden.",
@@ -78,13 +70,9 @@
       "confirm": "Kategorie löschen",
       "title": "Kategorie „{{name}}“ löschen?"
     },
-    "deleteChannelAction": "Kanal löschen",
     "empty": "Keine Kanäle zum Neuordnen",
     "failedMoveMember": "Mitglied konnte nicht verschoben werden",
     "nameEmpty": "Kanalname darf nicht leer sein",
-    "namePlaceholder": "Kanalname",
-    "noCategory": "Keine Kategorie",
-    "noChannelInvites": "Für #{{channel}} wurden noch keine Einladungen erstellt",
     "noSpaceEmojis": "Noch keine Space-Emojis",
     "overwrites": "Überschreibungen",
     "pages": {
@@ -92,7 +80,6 @@
       "overview": "Übersicht",
       "permissions": "Berechtigungen"
     },
-    "permissionOverwrites": "Berechtigungsüberschreibungen",
     "permissions": {
       "addOverwrite": "Berechtigungsüberschreibung hinzufügen",
       "flags": {
@@ -184,13 +171,10 @@
     "removeIcon": "Symbol entfernen",
     "reorderHint": "Ziehe Kanäle, um sie neu anzuordnen. Platziere einen Kanal direkt unter einer Kategorie, um ihn dieser Gruppe hinzuzufügen. Ziehe ihn über eine Kategorie, um ihn aus der Gruppe zu entfernen.",
     "restoreIcon": "Symbol wiederherstellen",
-    "saveOverwrite": "Überschreibung speichern",
     "searchTargets": "Rollen oder Mitglieder suchen…",
-    "selectOverwriteTarget": "Wähle ein Überschreibungsziel aus, um kanalspezifische Berechtigungen zu bearbeiten",
     "settingsTitle": "Kanaleinstellungen",
     "topic": "Kanalthema",
     "topicHint": "Wird Mitgliedern oben im Kanal angezeigt",
-    "topicPlaceholder": "Thema",
     "uploadEmoji": "Emoji hochladen",
     "uploadSticker": "Sticker hochladen"
   },
@@ -327,7 +311,6 @@
     },
     "pages": {
       "bans": "Banns",
-      "channels": "Kanäle",
       "expressions": "Ausdrücke",
       "invites": "Einladungen",
       "minecraftBridge": "Minecraft-Bridge",
@@ -369,7 +352,6 @@
       "hoist": "Rollenmitglieder getrennt von Online-Mitgliedern anzeigen",
       "mentionable": "Allen erlauben, diese Rolle zu @erwähnen",
       "mentionableHint": "Mitglieder mit der Berechtigung „@everyone, @here und alle Rollen erwähnen“ können diese Rolle unabhängig von dieser Einstellung erwähnen",
-      "mentionableHintShort": "Mitglieder mit der Berechtigung zum Erwähnen aller können diese Rolle trotzdem erwähnen",
       "roleColor": "Rollenfarbe",
       "roleName": "Rollenname"
     },
@@ -377,12 +359,10 @@
     "empty": "Für diesen Space wurden noch keine Rollen erstellt",
     "emptySearch": "Keine Rollen entsprechen deiner Suche",
     "everyoneSubtitle": "@everyone - gilt für alle Space-Mitglieder",
-    "everyoneSuffix": " (@everyone)",
     "hierarchy": {
       "cantAssign": "Du kannst diese Rolle nicht zuweisen oder entfernen",
       "cantEditRole": "Du kannst diese Rolle nicht bearbeiten, weil sie auf oder über deiner höchsten Rolle liegt",
       "cantManageMember": "Du hast keine Berechtigung, dieses Mitglied zu verwalten",
-      "cantManageMembers": "Du kannst dieser Rolle keine Mitglieder zuweisen oder entfernen",
       "cantReorder": "Du kannst Rollen auf oder über deiner höchsten Rolle nicht neu anordnen",
       "dragToReorder": "Ziehen zum Neuordnen",
       "dragToReorderHierarchy": "Ziehen, um die Hierarchie neu anzuordnen",
@@ -399,14 +379,11 @@
       "addFailed": "Mitglieder konnten der Rolle nicht hinzugefügt werden",
       "addSuccess_one": "{{count}} Mitglied zu {{roleName}} hinzugefügt",
       "addSuccess_other": "{{count}} Mitglieder zu {{roleName}} hinzugefügt",
-      "addTitle": "Mitglieder hinzufügen",
-      "description": "Mitglieder anzeigen und verwalten, die dieser Rolle zugewiesen sind",
       "emptyAssigned": "Dieser Rolle wurden keine Mitglieder zugewiesen",
       "emptySearch": "Keine Mitglieder entsprechen deiner Suche",
       "noEligible": "Keine Mitglieder verfügbar, die dieser Rolle hinzugefügt werden können",
       "searchPlaceholder": "Mitglieder suchen",
-      "selectedCount": "{{selected}}/{{max}} ausgewählt",
-      "title": "Rollenmitglieder"
+      "selectedCount": "{{selected}}/{{max}} ausgewählt"
     },
     "membersColumn": "Mitglieder",
     "permissions": {
@@ -539,24 +516,11 @@
   "sheet": {
     "membersCount_one": "{{count}} Mitglied",
     "membersCount_other": "{{count}} Mitglieder",
-    "mutedStatus": "Du hast diesen Space stummgeschaltet",
-    "muteHelper": "Das Stummschalten eines Space verhindert Ungelesen-Abzeichen und Benachrichtigungstöne, außer du wirst erwähnt",
-    "muteSpace": "{{spaceName}} stummschalten",
-    "notificationSettingsTitle": "Benachrichtigungseinstellungen",
-    "onlineCount_one": "{{count}} online",
-    "onlineCount_other": "{{count}} online",
     "quickActions": {
       "invite": "Einladen",
       "notifications": "Benachrichtigungen",
       "settings": "Einstellungen"
-    },
-    "serverNotificationSettings": "Servereinstellungen für Benachrichtigungen",
-    "serverSettingsTitle": "Space-Einstellungen",
-    "settingsSection": "Einstellungen",
-    "spaceEmojis": "Space-Emoji",
-    "suppressSettings": "Unterdrücken",
-    "unmuteSpace": "Stummschaltung von {{spaceName}} aufheben",
-    "userManagementSection": "Nutzerverwaltung"
+    }
   },
   "sidebar": {
     "bridges": "Bridges",

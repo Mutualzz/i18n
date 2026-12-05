@@ -2,12 +2,10 @@
   "a11y": {
     "allowPermission": "Consenti {{label}}",
     "closeModal": "Chiudi modale",
-    "closeProfile": "Chiudi profilo",
     "createChannelInCategory": "Crea canale nella categoria",
     "decrement": "Decremento",
     "deleteExpression": "Elimina :{{name}}:",
     "deleteInvite": "Elimina invito",
-    "deleteNamed": "Elimina {{name}}",
     "denyPermission": "Nega {{label}}",
     "editWidgetHint": "Apre l'editor dei widget. Premi a lungo per riorganizzare i widget.",
     "expandWidget": "Espandi il widget {{type}}",
@@ -24,7 +22,6 @@
     "randomColorHint": "Scegli un colore casuale",
     "rangeSliderHint": "Dispositivo di scorrimento dell'intervallo. Regola trascinando.",
     "removeColorStop": "Rimuovere l'interruzione del colore",
-    "removeMemberFromRole": "Rimuovi {{member}} da {{role}}",
     "reorder": "Riordina",
     "sent": "Inviato",
     "settings": "Impostazioni",
@@ -75,6 +72,13 @@
     "sameElse": "DD/MM/YYYY HH:mm"
   },
   "cancel": "Annulla",
+  "changelog": {
+    "platforms": {
+      "desktop": "Desktop {{version}}",
+      "desktopRust": "Nuovo desktop {{version}}",
+      "mobile": "Mobile {{version}}"
+    }
+  },
   "clear": "Cancella",
   "close": "Chiudi",
   "connection": {
@@ -100,16 +104,12 @@
     "chooseEmoji": "Scegli l'emoji di stato",
     "clearA11y": "Cancella stato personalizzato",
     "editA11y": "Modifica stato personalizzato",
-    "heading": "Stato personalizzato",
     "label": "Stato",
     "pickEmoji": "Scegli un'emoji",
     "placeholder": "Inserisci il tuo stato…",
-    "removeEmoji": "Rimuovi le emoji",
     "setPlaceholder": "Imposta stato personalizzato…",
-    "setShort": "Imposta uno stato personalizzato…",
     "syncLyrics": "Mostra il testo della canzone come stato mentre ascolto",
-    "title": "Imposta il tuo stato",
-    "whatsOnYourMind": "Cos'hai in mente?"
+    "title": "Imposta il tuo stato"
   },
   "datePicker": {
     "chooseDate": "Scegli data",
@@ -276,6 +276,7 @@
     "spacePartnerRejected": "La tua candidatura di partnership per {{space}} è stata rifiutata",
     "spaceVanityChanged": "Lo staff di Mutualzz ha cambiato l'URL personalizzato di {{space}} in /invite/{{code}}",
     "spaceVanityRemoved": "Lo staff di Mutualzz ha rimosso l'URL personalizzato di {{space}}",
+    "themeFontRemoved": "{{font}} non è più disponibile, quindi {{theme}} ora usa il font predefinito",
     "today": "Oggi",
     "unreadMentions_one": "{{count}} menzione non letta",
     "unreadMentions_other": "{{count}} menzioni non lette",
@@ -319,6 +320,7 @@
     "description": "I rapporti vengono esaminati dal personale. Scegli il motivo che meglio si adatta.",
     "detailsPlaceholder": "Aggiungi ulteriori dettagli (facoltativo)",
     "reasons": {
+      "copyright": "Violazione di copyright o licenza",
       "harassment": "Molestie o abusi",
       "hate_speech": "Incitamento all'odio",
       "impersonation": "Impersonificazione",
@@ -334,7 +336,6 @@
     "title": "Segnala {{label}}"
   },
   "reset": "Reimposta",
-  "restore": "Ripristina",
   "retry": "Riprova",
   "save": "Salva",
   "saveChanges": "Salva modifiche",
@@ -355,8 +356,7 @@
     "invisible": "Invisibile",
     "invisibleDescription": "Appare offline",
     "offline": "Non in linea",
-    "online": "In linea",
-    "saveCustom": "Salva lo stato personalizzato"
+    "online": "In linea"
   },
   "support": {
     "categories": {
@@ -454,6 +454,9 @@
   },
   "uploadCustomFont": "Carica carattere personalizzato",
   "whatsNew": {
+    "missed_one": "Ti sei perso {{count}} altra novità",
+    "missed_other": "Ti sei perso altre {{count}} novità",
+    "seeAll": "Vedi tutte le novità",
     "title": "Novità"
   }
 }

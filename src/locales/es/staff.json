@@ -79,8 +79,11 @@
   "changelogs": {
     "bodyLabel": "Cuerpo (markdown)",
     "bodyPlaceholder": "Describe los cambios…",
+    "chooseImage": "Elegir imagen",
     "delete": "Eliminar",
+    "deleteConfirm": "¿Eliminar «{{title}}»? Quienes no lo hayan visto ya no lo recibirán y los enlaces dejarán de funcionar.",
     "deleted": "Registro de cambios eliminado",
+    "deleteTitle": "Eliminar registro de cambios",
     "description": "Publica ventanas emergentes de Novedades para usuarios que actualicen a una versión objetivo de la app",
     "desktop": "Escritorio {{version}}",
     "desktopVersion": "Versión de escritorio",
@@ -93,14 +96,17 @@
       "publish": "No se pudo publicar el registro de cambios",
       "versionRequired": "Indica al menos una versión"
     },
+    "imageLabel": "Imagen principal (opcional)",
     "imageUrlLabel": "URL de imagen (opcional)",
     "imageUrlPlaceholder": "https://…",
     "mobile": "Móvil {{version}}",
     "mobileVersion": "Versión móvil",
+    "new": "Nuevo registro de cambios",
     "preview": "Vista previa",
     "publish": "Publicar",
     "published": "Publicado correctamente",
     "publishing": "Publicando…",
+    "removeImage": "Quitar",
     "title": "Registros de cambios",
     "titleLabel": "Título",
     "titlePlaceholder": "Novedades de esta versión",
@@ -153,6 +159,7 @@
     "anyType": "Cualquier tipo",
     "backToReports": "Volver a reportes",
     "content": {
+      "byAuthor": "Por {{author}}",
       "dmContext": "Contexto del mensaje directo",
       "dmContextHint": "Se muestran mensajes cercanos limitados por privacidad",
       "membersOwnedBy_one": "{{count}} miembro · propiedad de {{owner}}",
@@ -189,9 +196,11 @@
     },
     "targetTypes": {
       "comment": "Comentario",
+      "font": "Fuente",
       "message": "Mensaje",
       "post": "Publicación",
       "space": "Espacio",
+      "theme": "Tema",
       "user": "Usuario"
     },
     "toasts": {

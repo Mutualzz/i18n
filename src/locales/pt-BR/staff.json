@@ -79,8 +79,11 @@
   "changelogs": {
     "bodyLabel": "Corpo (markdown)",
     "bodyPlaceholder": "Descreva as alterações…",
+    "chooseImage": "Escolher imagem",
     "delete": "Excluir",
+    "deleteConfirm": "Excluir \"{{title}}\"? Quem ainda não viu não vai mais recebê-lo, e os links para ele param de funcionar.",
     "deleted": "Registro de alterações excluído",
+    "deleteTitle": "Excluir changelog",
     "description": "Publique pop-ups de novidades para usuários que atualizam para uma versão do aplicativo de destino",
     "desktop": "Desktop {{version}}",
     "desktopVersion": "Versão desktop",
@@ -93,14 +96,17 @@
       "publish": "Falha ao publicar o registro de alterações",
       "versionRequired": "Informe pelo menos uma versão"
     },
+    "imageLabel": "Imagem principal (opcional)",
     "imageUrlLabel": "URL da imagem (opcional)",
     "imageUrlPlaceholder": "https://…",
     "mobile": "Mobile {{version}}",
     "mobileVersion": "Versão mobile",
+    "new": "Novo changelog",
     "preview": "Pré-visualização",
     "publish": "Publicar",
     "published": "Publicado com sucesso",
     "publishing": "Publicando…",
+    "removeImage": "Remover",
     "title": "Registros de alterações",
     "titleLabel": "Título",
     "titlePlaceholder": "O que há de novo nesta versão",
@@ -153,6 +159,7 @@
     "anyType": "Qualquer tipo",
     "backToReports": "Voltar às denúncias",
     "content": {
+      "byAuthor": "Por {{author}}",
       "dmContext": "Contexto da mensagem direta",
       "dmContextHint": "Mensagens próximas limitadas são mostradas por privacidade",
       "membersOwnedBy_one": "{{count}} membro · de {{owner}}",
@@ -189,9 +196,11 @@
     },
     "targetTypes": {
       "comment": "Comentário",
+      "font": "Fonte",
       "message": "Mensagem",
       "post": "Publicar",
       "space": "Espaço",
+      "theme": "Tema",
       "user": "Usuário"
     },
     "toasts": {

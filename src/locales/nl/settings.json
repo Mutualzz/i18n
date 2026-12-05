@@ -13,7 +13,6 @@
     "changeEmail": "Wijzig e-mailadres",
     "changePassword": "Wachtwoord wijzigen",
     "changePasswordSuccess": "Uw wachtwoord is succesvol gewijzigd",
-    "changeUsername": "Wijzig gebruikersnaam",
     "changingUsername": "Gebruikersnaam wijzigen",
     "code": "Code",
     "confirm": "Bevestigen",
@@ -38,7 +37,6 @@
     "logoutOtherSessions": "Overal elders afmelden",
     "logoutOtherSessionsConfirm": "Hierdoor word je afgemeld op alle andere apparaten. Doorgaan?",
     "newEmail": "Nieuw e-mailadres",
-    "newEmailShort": "Nieuwe e-mail",
     "newPassword": "Nieuw wachtwoord",
     "newUsername": "Nieuwe gebruikersnaam",
     "noSessions": "Geen actieve sessies gevonden",
@@ -58,12 +56,11 @@
     "unverified": "(Niet geverifieerd)",
     "username": "Gebruikersnaam",
     "verificationCode": "Verificatiecode",
-    "verify": "Verifiëren",
-    "verifyEmail": "E-mail verifiëren"
+    "verify": "Verifiëren"
   },
   "appearance": {
     "adaptWithCurrentTheme": "Aanpassen aan het huidige thema",
-    "colorThemes": "Kleurthema's",
+    "browseThemes": "Thema's bekijken",
     "convertEmoticons": "Emoticons omzetten naar emoji",
     "convertEmoticonsDescription": "Tekst-emoticons zoals :) automatisch omzetten in emoji",
     "createCustomTheme": "Maak een aangepast thema",
@@ -75,7 +72,7 @@
     "noDescription": "Geen beschrijving",
     "normal": "Normaal",
     "preferEmbossed": "Geef de voorkeur aan reliëfstijl",
-    "preferEmbossedShort": "Liever reliëf",
+    "savedThemes": "Opgeslagen thema's",
     "spellcheck": "Spellingcontrole",
     "spellcheckDescription": "Onderstreep verkeerd gespelde woorden en toon suggesties in het rechtermuisknopmenu",
     "startupMode": "Opstartmodus",
@@ -90,7 +87,6 @@
     "uiDensityDefault": "Standaard",
     "uiDensityDescription": "Pas de ruimte in zijbalken, instellingen en navigatie aan",
     "uiDensitySpacious": "Ruim",
-    "uiDensityTitle": "UI-dichtheid",
     "yourIcons": "Jouw iconen",
     "yourThemes": "Jouw thema's"
   },
@@ -346,8 +342,6 @@
     "image": "Afbeelding",
     "name": "Naam",
     "nameEmpty": "Expressienaam mag niet leeg zijn",
-    "namePlaceholderEmoji": "mijn_emoji",
-    "namePlaceholderSticker": "mijn_sticker",
     "noEmojis": "Er zijn nog geen emoji's gemaakt",
     "noStickers": "Er zijn nog geen stickers gemaakt",
     "slotsAvailable_one": "{{count}}-slot beschikbaar",
@@ -360,32 +354,69 @@
     "upload": "Uploaden",
     "uploadEmoji": "Emoji uploaden",
     "uploadEmojiTitle": "Emoji uploaden",
-    "uploadFailedEmoji": "Kan emoji niet uploaden",
-    "uploadFailedSticker": "Kan sticker niet uploaden",
     "uploading": "Uploaden…",
     "uploadSticker": "Sticker uploaden",
-    "uploadStickerTitle": "Sticker uploaden",
-    "useAs": "Gebruik als :{{name}}:"
+    "uploadStickerTitle": "Sticker uploaden"
   },
   "fonts": {
+    "actionFailed": "Lettertype-actie mislukt",
+    "browse": "Lettertypen bekijken",
     "customFont": "Aangepast lettertype",
     "defaultOption": "Standaard ({{family}})",
+    "delete": "Lettertype verwijderen",
+    "deleteDescription": "{{name}} verwijderen? Profielen en thema's die het gebruiken, schakelen over naar het standaardlettertype.",
     "label": "Lettertype",
+    "licenses": {
+      "unknown": "Onbekende licentie",
+      "ofl": "SIL Open Font License",
+      "apache": "Apache License 2.0",
+      "ufl": "Ubuntu Font License",
+      "cc0": "Publiek domein (CC0)",
+      "owned": "Ik heb dit lettertype gemaakt of bezit de rechten"
+    },
     "loadFromProvider": "Laden vanaf Google / Bunny Fonts",
     "noFonts": "Er zijn geen lettertypen om weer te geven",
     "noMatch": "Er komen geen cataloguslettertypen overeen met '{{query}}'",
     "pangram": "De snelle bruine vos springt over de luie hond heen",
     "preview": "Voorbeeld",
+    "private": "Privé",
+    "public": "Openbaar",
+    "publish": {
+      "title": "{{name}} publiceren",
+      "description": "Gepubliceerde lettertypen verschijnen in de lettertypebibliotheek van de community, waar iedereen ze kan opslaan en gebruiken.",
+      "detected": "Dit lettertypebestand bevat de {{license}}, dus het mag gedeeld worden.",
+      "notDetected": "Dit lettertypebestand vermeldt geen licentie. Kies de licentie waaronder het is uitgebracht.",
+      "licensePlaceholder": "Kies een licentie",
+      "confirmRights": "Ik heb het recht om dit lettertype te delen",
+      "success": "Lettertype gepubliceerd",
+      "failed": "Lettertype publiceren mislukt",
+      "action": "Publiceren"
+    },
+    "publishAction": "Publiceren in de community",
+    "removed": "Verwijderd door het team",
     "resetToDefault": "Terugzetten naar standaard",
+    "restricted": "De licentie van dit lettertype staat delen niet toe",
+    "save": "Lettertype opslaan",
+    "savedLabel": "Opgeslagen",
+    "searchCommunity": "Communitylettertypen zoeken…",
     "searchPlaceholder": "Zoek lettertypen of typ een Google Font-naam…",
     "searchPlaceholderShort": "Zoek lettertypen",
+    "sections": {
+      "own": "Jouw lettertypen",
+      "saved": "Opgeslagen lettertypen",
+      "community": "Community",
+      "catalog": "Catalogus"
+    },
     "signInToUpload": "Meld u aan om een ​​aangepast lettertype te uploaden",
+    "unpublish": "Verwijderen uit de community",
+    "unsave": "Verwijderen uit opgeslagen",
+    "uploadFailed": "Kan lettertype niet uploaden",
+    "uploadHint": "TTF, OTF, WOFF of WOFF2, maximaal 5 MB. Wordt op aanvraag geladen wanneer uw thema of profiel wordt bekeken.",
     "uploaded": "Lettertype geüpload",
     "uploadedNamed": "Geüpload · {{name}}",
     "uploadedSuccess": "Lettertype geüpload",
-    "uploadFailed": "Kan lettertype niet uploaden",
-    "uploadHint": "TTF, OTF, WOFF of WOFF2, maximaal 5 MB. Wordt op aanvraag geladen wanneer uw thema of profiel wordt bekeken.",
-    "useQuoted": "Gebruik \"{{name}}\""
+    "useQuoted": "Gebruik \"{{name}}\"",
+    "uses": "Opgeslagen: {{count}}"
   },
   "helpAndSupport": "Help en ondersteuning",
   "keybinds": {
@@ -461,6 +492,9 @@
     "resetDmChannelListWidth": "Breedte van DM-lijst resetten",
     "resetDmChannelListWidthAction": "Resetten",
     "resetDmChannelListWidthDescription": "Herstel de directe-berichtenlijst naar de standaardbreedte",
+    "resetFeedSidebarWidth": "Breedte feedzijbalk herstellen",
+    "resetFeedSidebarWidthAction": "Herstellen",
+    "resetFeedSidebarWidthDescription": "Zet de feedzijbalk terug naar de standaardbreedte",
     "resetSpaceOrder": "Volgorde van ruimtes resetten",
     "resetSpaceOrderAction": "Resetten",
     "resetSpaceOrderDescription": "Herstel je lijst met ruimtes naar de standaardvolgorde",
@@ -541,7 +575,7 @@
     "inventoryCancelEdit": "Annuleren",
     "inventoryCancelEditWithLater_one": "Annuleren (+{{count}} latere)",
     "inventoryCancelEditWithLater_other": "Annuleren (+{{count}} latere)",
-    "inventoryDelete": "Opgeslagen inventaris verwijderen",
+    "inventoryDelete": "Opgeslagen kopie verwijderen",
     "inventoryDeleteConfirm": "Klik nogmaals om te verwijderen",
     "inventoryDeleteConfirmTap": "Tik nogmaals om te verwijderen",
     "inventoryEditAmount": "{{slot}} op {{amount}} zetten",
@@ -777,7 +811,6 @@
     "shareMusicActivity": "Muziekactiviteit delen",
     "shareMusicActivityDescription": "Laat zien wat je luistert in ondersteunde muziek-apps",
     "presenceDescriptionMobile": "Inactieve detectie op het bureaublad markeert u automatisch als inactief na inactiviteit. Op mobiel kunt u uw statuskiezer gebruiken om Online, Inactief, Niet storen of Onzichtbaar in te stellen, inclusief getimede duur.",
-    "presenceTitle": "Aanwezigheid",
     "pushDescriptionDesktop": "Pushmeldingen worden naar de mobiele app gestuurd wanneer u inactief of offline bent. Deze instellingen worden op al uw apparaten gesynchroniseerd.",
     "pushDescriptionMobile": "Verzonden naar uw telefoon wanneer u inactief of offline bent. DM's ondersteunen snel antwoord vanuit het meldingenpaneel.",
     "pushTitle": "Pushmeldingen",
@@ -809,6 +842,12 @@
     "exploreFeed": "Feed verkennen",
     "finishLater": "Later afronden",
     "next": "Volgende",
+    "profileNudge": {
+      "customize": "Profiel aanpassen",
+      "description": "Voeg blokken, een profielthema, een achtergrond of muziek toe zodat mensen meer zien dan je naam.",
+      "notNow": "Niet nu",
+      "title": "Maak je profiel echt van jou"
+    },
     "progress": "Stap {{current}} van {{total}}",
     "runAgain": "Account instellen",
     "runAgainAction": "Opnieuw doorlopen",
@@ -906,7 +945,6 @@
         "deleteSelectedAvatar": "Geselecteerde avatar verwijderen",
         "draftsPlaceholder_one": "{{count}}-concept",
         "draftsPlaceholder_other": "{{count}}-concepten",
-        "drawAvatarTitle": "Teken avatar",
         "drawBeforeSaving": "Teken iets voordat u het opslaat",
         "drawDraftsDescription": "Pak een opgeslagen schets op of ga hieronder verder met het bewerken ervan",
         "drawDraftsTitle": "Teken concepten",
@@ -945,7 +983,6 @@
     "avatarRemoved": "Avatar verwijderd",
     "avatarStudio": "Avatar-studio",
     "avatarStudioDescriptionDesktop": "Open de volledige editor voor uploaden, tekenen en voorbeelden, of ga hieronder snel aan de slag",
-    "avatarStudioDescriptionMobile": "Upload een nieuwe avatar of spring hieronder snel in",
     "blocks": {
       "activity": "Activiteit",
       "addLink": "Koppeling toevoegen",
@@ -988,7 +1025,6 @@
       "noLinksYet": "Nog geen koppelingen",
       "noMutualSpaces": "Geen onderlinge ruimtes",
       "noRecentActivity": "Geen recente activiteit",
-      "noResults": "Geen resultaten",
       "noRolesToShow": "Er zijn geen rollen om te tonen",
       "notFriendsYet": "Nog geen vrienden",
       "nowPlaying": "Nu aan het afspelen",
@@ -1021,7 +1057,6 @@
     "currentAvatar": "Huidige avatar",
     "currentAvatarDescription": "Bekijk een voorbeeld van uw huidige avatar voordat u overschakelt naar een andere upload of voorinstelling",
     "customizeProfile": "Profiel aanpassen",
-    "displayNameDescription": "Update hoe uw naam wordt weergegeven in Mutualzz",
     "done": "Klaar",
     "draw": {
       "background": "Achtergrond",
@@ -1106,7 +1141,6 @@
     },
     "failedRemoveAvatar": "Kan avatar niet verwijderen",
     "failedRestoreAvatar": "Kan avatar niet herstellen",
-    "failedUpdateDisplayName": "Kan de weergavenaam niet updaten",
     "failedUpdateAvatar": "Avatar bijwerken mislukt",
     "failedUploadAvatar": "Kan avatar niet uploaden",
     "gallery": {
@@ -1446,7 +1480,6 @@
         "reset": "Rotatie resetten",
         "title": "Rotatie: {{value}}°"
       },
-      "searchFailed": "Zoeken mislukt",
       "selectedBlock": "Geselecteerd blok",
       "size": {
         "height": "Hoogte ({{value}}%)",
@@ -1552,7 +1585,6 @@
     "quickEdit": "Snelle bewerking",
     "remove": "Verwijderen",
     "removeCurrentAvatar": "Verwijder huidige avatar",
-    "saveChanges": "Wijzigingen opslaan",
     "saving": "Opslaan…",
     "seo": {
       "configuredDescription": "Bekijk het aangepaste profiel van {{name}} op Mutualzz",
@@ -1633,6 +1665,8 @@
   "textAndChat": {
     "chatFontScale": "Chatlettergrootte",
     "chatFontScaleDescription": "Berichttekstgrootte schalen in kanalen en DM's",
+    "confirmDeletes": "Waarschuwing bij verwijderen",
+    "confirmDeletesDescription": "Vraag om bevestiging voordat een bericht, post of reactie wordt verwijderd. Houd Shift ingedrukt tijdens het verwijderen om dit over te slaan.",
     "displayTitle": "Weergave",
     "gifAutoplay": "GIF's automatisch afspelen",
     "gifAutoplayDescription": "Geanimeerde GIF's automatisch afspelen wanneer ze in de chat verschijnen",
@@ -1656,22 +1690,27 @@
     "timestampAbsolute": "Absoluut",
     "timestampFormat": "Tijdstempelformaat",
     "timestampFormatDescription": "Hoe berichttijdstempels worden weergegeven",
-    "timestampRelative": "Relatief",
-    "title": "Berichten"
+    "timestampRelative": "Relatief"
   },
   "themeCreator": {
     "actions": {
       "deleteDraft": "Concept verwijderen",
       "deleteTheme": "Thema verwijderen",
+      "inUse": "In gebruik",
       "publish": "Publiceren",
+      "publishCommunity": "Publiceren in de community",
+      "remix": "Remixen",
       "reset": "Resetten",
+      "save": "Thema opslaan",
       "saveDraft": "Concept opslaan",
-      "saveDraftLower": "Concept opslaan",
+      "unpublishCommunity": "Verwijderen uit de community",
+      "unsave": "Verwijderen uit opgeslagen",
       "update": "Bijwerken",
       "updateDraft": "Concept bijwerken",
-      "updateDraftLower": "Concept bijwerken"
+      "use": "Thema gebruiken"
     },
     "contrast": {
+      "adaptiveLow": "Gegenereerde {{textColor}} is slecht leesbaar: {{ratio}}:1, streef naar {{target}}:1",
       "background": "de achtergrond",
       "low": "Slecht leesbaar op {{surface}}: {{ratio}}:1, streef naar {{target}}:1",
       "surface": "oppervlakken"
@@ -1714,31 +1753,24 @@
       "backgroundDescription": "De achtergrondkleur van de app",
       "backgroundImage": "Achtergrondafbeelding",
       "backgroundImageDescription": "Optionele achtergrondafbeelding die achter de UI wordt getoond. Kleur wordt nog steeds als terugval gebruikt.",
-      "backgroundShort": "Achtergrond",
       "baseColor": "Basiskleur",
       "baseColorDescription": "De basiskleur van de app",
       "baseText": "Basistekstkleur",
-      "baseTextShort": "Basistekst",
       "black": "Zwarte kleur",
       "blackDescription": "De kleur die moet worden gebruikt voor tekst en pictogrammen op een lichte achtergrond",
-      "blackShort": "Zwart",
       "chooseBackgroundImage": "Afbeelding kiezen",
       "danger": "Gevaar kleur",
       "dangerDescription": "Meestal gebruikt om fouten en storingen binnen de app aan te geven",
-      "dangerShort": "Gevaar",
       "info": "Info Kleur",
       "infoDescription": "Meestal gebruikt om aanvullende informatie aan te geven",
-      "infoShort": "Info",
       "mutedText": "Gedempte tekstkleur",
       "mutedTextDescription": "Gebruikt voor gedempte teksten",
       "mutedTextShort": "Gedempte tekst",
       "neutral": "Neutrale kleur",
       "neutralDescription": "Meestal gebruikt om een ​​neutrale of inactieve toestand aan te duiden",
-      "neutralShort": "Neutrale",
       "primary": "Primaire kleur",
       "primaryDescription": "Meestal gebruikt om de primaire actie of belangrijke elementen aan te duiden",
       "primaryIconsHint": "Automatisch gegenereerde pictogrammen zijn afgeleid van deze kleur",
-      "primaryShort": "Primair",
       "primaryText": "Primaire tekstkleur",
       "primaryTextDescription": "De basiskleur voor teksten",
       "primaryTextHint": "Meestal wordt witachtig gebruikt op donkere achtergronden, zwartachtig op lichte achtergronden",
@@ -1749,38 +1781,23 @@
       "secondaryTextShort": "Secundaire tekst",
       "success": "Succes kleur",
       "successDescription": "Meestal gebruikt om een ​​succesvolle of positieve actie aan te duiden",
-      "successShort": "Succes",
       "surface": "Oppervlaktekleur",
       "surfaceDescription": "Deze kleur wordt toegepast op kaarten, vellen en menu's",
       "surfaceEmbossedHint": "Als u liever een reliëfstijl gebruikt, raad ik u aan deze kleur aan te passen",
       "surfaceInfo": "het past zich automatisch aan bepaalde UI-elementen aan",
-      "surfaceShort": "Oppervlak",
       "warning": "Waarschuwingskleur",
       "warningDescription": "Meestal gebruikt om voorzichtigheid aan te geven en aandacht van de gebruiker vereist",
-      "warningShort": "Waarschuwing",
       "white": "Witte kleur",
-      "whiteDescription": "De kleur die moet worden gebruikt voor tekst en pictogrammen op een donkere achtergrond",
-      "whiteShort": "Wit"
+      "whiteDescription": "De kleur die moet worden gebruikt voor tekst en pictogrammen op een donkere achtergrond"
     },
     "details": {
-      "adaptiveTheme": "Adaptief thema",
-      "adaptiveThemeDescription": "Leid oppervlakte- en tekstkleuren automatisch af uit een basispalet",
-      "description": "Beschrijving",
-      "descriptionPlaceholder": "Optionele beschrijving",
       "namePlaceholder": "Mijn thema",
       "themeDescription": "Themabeschrijving",
       "themeDescriptionHint": "Een korte beschrijving van uw thema",
       "themeName": "Themanaam",
-      "themeNameDescription": "Een unieke naam voor uw thema",
-      "themeNameShort": "Thema naam"
-    },
-    "errors": {
-      "deleteFailed": "Kan thema niet verwijderen",
-      "publishFailed": "Kan het thema niet publiceren",
-      "updateFailed": "Kan het thema niet updaten"
+      "themeNameDescription": "Een unieke naam voor uw thema"
     },
     "filters": {
-      "adaptive": "Adaptief",
       "dark": "Donker",
       "gradient": "Verloop",
       "light": "Licht",
@@ -1793,6 +1810,7 @@
       "themeSummary": "{{type}} {{style}}{{adaptive}}-thema"
     },
     "library": {
+      "actionFailed": "Thema-actie mislukt",
       "builtIn": "Ingebouwd",
       "collections": {
         "arcane": "Mystiek",
@@ -1804,8 +1822,18 @@
         "ocean": "Oceaan",
         "romance": "Romantiek"
       },
+      "community": "Community",
       "drafts": "Concepten",
+      "fontsTab": "Lettertypen",
+      "loadMore": "Meer laden",
+      "new": "Nieuw",
+      "popular": "Populair",
+      "published": "Gepubliceerd in de community",
+      "remixed": "Remix toegevoegd aan je thema's",
+      "removed": "Verwijderd door het team",
       "spaceThemes": "Ruimtethema's",
+      "themesTab": "Thema's",
+      "unpublished": "Verwijderd uit de community",
       "yourThemes": "Jouw thema's"
     },
     "loadedTypes": {
@@ -1815,11 +1843,7 @@
     },
     "manage": {
       "all": "Alles",
-      "filters": "Filters",
-      "loadThemes": "Thema's laden",
-      "noThemesAvailable": "Geen thema's beschikbaar",
-      "pickTheme": "Kies een thema",
-      "source": "Bron"
+      "loadThemes": "Thema's laden"
     },
     "mock": {
       "categories": {
@@ -1872,26 +1896,8 @@
       "typography": "Typografie",
       "wallpaper": "Achtergrond"
     },
-    "preview": {
-      "banner": "Momenteel wordt een voorbeeld van een thema bekeken",
-      "bannerNamed": "Momenteel wordt een voorbeeld van een thema bekeken: {{name}}",
-      "preview": "Voorbeeld",
-      "stop": "Voorbeeld stoppen",
-      "stopButton": "Stoppen",
-      "stopShort": "Voorbeeld stoppen"
-    },
-    "sections": {
-      "base": "Baseren",
-      "semantic": "Semantisch",
-      "typography": "Typografie"
-    },
     "sidebar": {
       "adaptColorsAutomatically": "Kleuren automatisch aanpassen"
-    },
-    "tabs": {
-      "colors": "Kleuren",
-      "details": "Details",
-      "manage": "Beheren"
     },
     "themeStyles": {
       "gradient": "Verloop",
@@ -1954,7 +1960,11 @@
     "noiseSuppressionDescriptionMobile": "Gebruik de ingebouwde ruisonderdrukking van je apparaat voor je microfoon",
     "noiseSuppressionOff": "Ruisonderdrukking uit",
     "noiseSuppressionOn": "Ruisonderdrukking aan",
-    "noMicrophones": "Geen microfoons gedetecteerd",
+    "noiseSuppressionQuality": "Kwaliteit van ruisonderdrukking",
+    "noiseSuppressionQualityDescription": "Hoog verwijdert meer ruis, maar gebruikt meer van de processor van je computer. Als je computer het niet bijhoudt, schakelt het vanzelf terug naar Standaard",
+    "noiseSuppressionQualityStandard": "Standaard",
+    "noiseSuppressionQualityHigh": "Hoog (gebruikt meer CPU)",
+    "noiseSuppressionQualityFallback": "Voorlopig overgeschakeld naar Standaard omdat je computer Hoog niet bijhield",
     "noSpeakers": "Geen luidsprekers gedetecteerd",
     "perUserVolume": "Volume per gebruiker",
     "perUserVolumeDescription": "Terwijl u zich in een spraakkanaal bevindt, gebruikt u de volumeschuifregelaar op elke deelnemer om aan te passen hoe luid deze voor u klinken. Deze instellingen worden op dit apparaat opgeslagen.",
@@ -1985,5 +1995,12 @@
     "voiceActivityDescription": "Uw microfoon zendt alleen uit terwijl u spreekt. Pas de gevoeligheid aan als stemdetectie te gevoelig of niet gevoelig genoeg aanvoelt.",
     "voiceActivitySection": "Stemactiviteit",
     "voiceActivityShort": "Stemactiviteit"
+  },
+  "whatsNew": {
+    "description": "Updates voor jouw versie van de app, nieuwste eerst",
+    "loading": "Updates laden…",
+    "empty": "Nog geen updates",
+    "loadMore": "Oudere updates laden",
+    "new": "Nieuw"
   }
 }

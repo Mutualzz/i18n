@@ -5,7 +5,6 @@
     "addMembersCount_other": "新增（{{count}}）",
     "ban": "停權",
     "clearPermissions": "清除權限",
-    "createInvite": "建立邀請",
     "createInviteLink": "建立邀請連結",
     "createRole": "建立角色",
     "creating": "建立中…",
@@ -17,7 +16,6 @@
     "leaveSpace": "離開空間",
     "markAllAsRead": "全部標為已讀",
     "revokeBan": "撤銷停權",
-    "unbanMember": "解除成員停權",
     "unbanning": "正在解除停權…",
     "working": "處理中…"
   },
@@ -30,18 +28,13 @@
     "bannedAt": "停權時間",
     "bannedBy": "停權者",
     "description": "查看並管理此空間中被停權的使用者。目前停權基於帳戶，我們之後會引入 IP 停權。",
-    "descriptionShort": "查看並管理此空間中被停權的使用者",
     "empty": "尚未有人被停權",
     "noReason": "未提供原因",
     "reason": "原因",
     "searchPlaceholder": "依使用者 ID、使用者名稱或顯示名稱搜尋停權",
-    "searchPlaceholderShort": "依使用者名稱或使用者 ID 搜尋",
-    "title": "空間停權列表",
-    "unbanSuccess": "已成功解除停權 {{name}}",
-    "unbanTitle": "解除停權 {{name}}？"
+    "unbanSuccess": "已成功解除停權 {{name}}"
   },
   "channels": {
-    "channelInvites": "頻道邀請",
     "create": {
       "clear": "清除",
       "icon": "頻道圖示",
@@ -64,7 +57,6 @@
       "submit": "建立分類",
       "title": "建立分類"
     },
-    "createInvite": "建立邀請",
     "createInviteLink": "建立邀請連結",
     "delete": {
       "body": "確定要刪除 {{name}} 嗎？此操作無法復原。",
@@ -78,13 +70,9 @@
       "confirm": "刪除分類",
       "title": "刪除分類「{{name}}」？"
     },
-    "deleteChannelAction": "刪除頻道",
     "empty": "沒有可重新排序的頻道",
     "failedMoveMember": "移動成員失敗",
     "nameEmpty": "頻道名稱不能為空",
-    "namePlaceholder": "頻道名稱",
-    "noCategory": "無分類",
-    "noChannelInvites": "#{{channel}} 尚未建立任何邀請",
     "noSpaceEmojis": "尚無空間表情",
     "overwrites": "覆寫",
     "pages": {
@@ -92,7 +80,6 @@
       "overview": "概覽",
       "permissions": "權限"
     },
-    "permissionOverwrites": "權限覆寫",
     "permissions": {
       "addOverwrite": "新增權限覆寫",
       "flags": {
@@ -184,13 +171,10 @@
     "removeIcon": "移除圖示",
     "reorderHint": "拖曳頻道以重新排序。將頻道放在分類正下方可加入該分組。拖到分類上方可移出分組。",
     "restoreIcon": "還原圖示",
-    "saveOverwrite": "儲存覆寫",
     "searchTargets": "搜尋角色或成員…",
-    "selectOverwriteTarget": "選擇覆寫目標以編輯頻道專屬權限",
     "settingsTitle": "頻道設定",
     "topic": "頻道主題",
     "topicHint": "顯示在頻道頂部供成員查看",
-    "topicPlaceholder": "主題",
     "uploadEmoji": "上傳表情",
     "uploadSticker": "上傳貼圖"
   },
@@ -327,7 +311,6 @@
     },
     "pages": {
       "bans": "停權",
-      "channels": "頻道",
       "expressions": "表情與貼圖",
       "invites": "邀請",
       "minecraftBridge": "Minecraft 橋",
@@ -369,7 +352,6 @@
       "hoist": "將角色成員與線上成員分開顯示",
       "mentionable": "允許任何人 @提及此角色",
       "mentionableHint": "擁有「提及 @everyone、@here 和所有角色」權限的成員仍可提及此角色，不受此設定影響",
-      "mentionableHintShort": "擁有提及所有人權限的成員仍可提及此角色",
       "roleColor": "角色顏色",
       "roleName": "角色名稱"
     },
@@ -377,12 +359,10 @@
     "empty": "此空間尚未建立任何角色",
     "emptySearch": "沒有符合搜尋的角色",
     "everyoneSubtitle": "@everyone — 適用於所有空間成員",
-    "everyoneSuffix": "（@每個人）",
     "hierarchy": {
       "cantAssign": "你無法指派或移除此角色",
       "cantEditRole": "你無法編輯此角色，因為它等於或高於你的最高角色",
       "cantManageMember": "你沒有權限管理此成員",
-      "cantManageMembers": "你無法從此角色指派或移除成員",
       "cantReorder": "你無法重新排序等於或高於你最高角色的角色",
       "dragToReorder": "拖曳以重新排序",
       "dragToReorderHierarchy": "拖曳以調整層級",
@@ -399,14 +379,11 @@
       "addFailed": "向角色新增成員失敗",
       "addSuccess_one": "已向 {{roleName}} 新增 {{count}} 位成員",
       "addSuccess_other": "已向 {{roleName}} 新增 {{count}} 位成員",
-      "addTitle": "新增成員",
-      "description": "查看並管理已指派此角色的成員",
       "emptyAssigned": "尚未有成員被指派此角色",
       "emptySearch": "沒有符合搜尋的成員",
       "noEligible": "沒有可新增至此角色的成員",
       "searchPlaceholder": "搜尋成員",
-      "selectedCount": "已選 {{selected}}/{{max}}",
-      "title": "角色成員"
+      "selectedCount": "已選 {{selected}}/{{max}}"
     },
     "membersColumn": "成員",
     "permissions": {
@@ -539,24 +516,11 @@
   "sheet": {
     "membersCount_one": "{{count}} 會員",
     "membersCount_other": "{{count}} 成員",
-    "mutedStatus": "您已將此空間靜音",
-    "muteHelper": "除非提及您，否則將空間靜音可以防止未讀取徽章和通知聲音",
-    "muteSpace": "靜音 {{spaceName}}",
-    "notificationSettingsTitle": "通知設定",
-    "onlineCount_one": "{{count}} 在線",
-    "onlineCount_other": "{{count}} 在線",
     "quickActions": {
       "invite": "邀請",
       "notifications": "通知",
       "settings": "設定"
-    },
-    "serverNotificationSettings": "伺服器通知設定",
-    "serverSettingsTitle": "空間設定",
-    "settingsSection": "設定",
-    "spaceEmojis": "太空表情符號",
-    "suppressSettings": "壓制",
-    "unmuteSpace": "取消靜音 {{spaceName}}",
-    "userManagementSection": "使用者管理"
+    }
   },
   "sidebar": {
     "bridges": "橋樑",

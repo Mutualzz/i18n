@@ -79,8 +79,11 @@
   "changelogs": {
     "bodyLabel": "Inhoud (markdown)",
     "bodyPlaceholder": "Beschrijf de wijzigingen…",
+    "chooseImage": "Afbeelding kiezen",
     "delete": "Verwijderen",
+    "deleteConfirm": "\"{{title}}\" verwijderen? Gebruikers die hem nog niet hebben gezien krijgen hem niet meer, en links ernaar werken niet meer.",
     "deleted": "Changelog verwijderd",
+    "deleteTitle": "Changelog verwijderen",
     "description": "Publiceer 'Wat is nieuw'-pop-ups voor gebruikers die updaten naar een specifieke app-versie",
     "desktop": "Desktop {{version}}",
     "desktopVersion": "Desktopversie",
@@ -93,14 +96,17 @@
       "publish": "Changelog publiceren mislukt",
       "versionRequired": "Geef minstens één versie op"
     },
+    "imageLabel": "Hoofdafbeelding (optioneel)",
     "imageUrlLabel": "Afbeeldings-URL (optioneel)",
     "imageUrlPlaceholder": "https://…",
     "mobile": "Mobiel {{version}}",
     "mobileVersion": "Mobiele versie",
+    "new": "Nieuwe changelog",
     "preview": "Voorbeeld",
     "publish": "Publiceren",
     "published": "Succesvol gepubliceerd",
     "publishing": "Bezig met publiceren…",
+    "removeImage": "Verwijderen",
     "title": "Wijzigingslogboeken",
     "titleLabel": "Titel",
     "titlePlaceholder": "Wat is nieuw in deze release",
@@ -153,6 +159,7 @@
     "anyType": "Elk type",
     "backToReports": "Terug naar rapporten",
     "content": {
+      "byAuthor": "Door {{author}}",
       "dmContext": "Context van directe berichten",
       "dmContextHint": "Om privacyredenen worden er beperkte omringende berichten weergegeven",
       "membersOwnedBy_one": "{{count}}-lid · eigendom van {{owner}}",
@@ -189,9 +196,11 @@
     },
     "targetTypes": {
       "comment": "Opmerking",
+      "font": "Lettertype",
       "message": "Bericht",
       "post": "Plaatsen",
       "space": "Ruimte",
+      "theme": "Thema",
       "user": "Gebruiker"
     },
     "toasts": {

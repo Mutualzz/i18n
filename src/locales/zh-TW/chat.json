@@ -18,6 +18,7 @@
   "actions": {
     "addReaction": "新增反應",
     "bookmark": "加入書籤",
+    "copy": "複製",
     "copyMessageLink": "複製訊息連結",
     "copyText": "複製文字",
     "delete": "刪除",
@@ -46,12 +47,10 @@
     "button": "稱呼",
     "calling": "呼叫…",
     "decline": "衰退",
-    "ended": "通話結束",
     "endedLasted": "通話結束 — 持續 {{duration}}",
     "inCall": "通話中",
     "incoming": "Incoming call",
     "join": "加入通話",
-    "missed": "未接來電",
     "missedFrom": "您錯過了 {{name}} 打來的電話",
     "soloTimeout": "你不能在這個頻道停留那麼久——頻寬不會在樹上增長",
     "start": "開始通話",
@@ -111,7 +110,6 @@
     "banMember": "停權 {{username}}",
     "block": "封鎖",
     "cancelFriendRequest": "取消好友請求",
-    "channelSettings": "頻道設定",
     "closeDm": "關閉私人訊息",
     "copyLink": "複製連結",
     "copyProfileLink": "複製個人檔案連結",
@@ -137,8 +135,8 @@
     "manageGroup": "管理群組",
     "markAsRead": "標為已讀",
     "message": "傳訊息",
-    "moveDown": "下移",
-    "moveUp": "上移",
+    "moderation": "審核",
+    "moveToVoice": "移動到…",
     "muteChannel": "靜音通道",
     "muteDuration1h": "1小時",
     "muteDuration1w": "1週",
@@ -146,7 +144,6 @@
     "muteDuration8h": "8小時",
     "muteNotifications": "靜音通知",
     "muteSpace": "靜音空間",
-    "muteSpaceForDuration": "靜音一段時間…",
     "muteUntilTurnBackOn": "直到我重新打開它",
     "noRolesAssigned": "未指派角色",
     "noRolesToAssign": "沒有可指派的角色",
@@ -161,11 +158,13 @@
     "openInStaffPanel": "在員工面板中開啟",
     "removeFriend": "刪除好友",
     "removeFromGroup": "移出群組",
+    "reorderChannels": "重新排序頻道",
     "reportAccount": "此帳戶",
     "reportSpace": "檢舉空間",
     "reportSpaceLabel": "此空間",
     "reportUser": "檢舉使用者",
     "roles": "角色",
+    "stream": "直播",
     "suppressEveryone": "壓制@everyone",
     "suppressRoles": "禁止提及@role",
     "unblock": "取消封鎖",
@@ -184,7 +183,6 @@
     "addFriendsHint_one": "還可以再新增 {{count}} 位好友",
     "addFriendsHint_other": "還可以再新增 {{count}} 位好友",
     "createFailed": "建立私人訊息失敗",
-    "createGroupA11y": "建立群組私人訊息",
     "createGroupMessage": "建立群組訊息",
     "createMessage": "建立訊息",
     "createTitle": "新訊息",
@@ -193,7 +191,6 @@
     "newMessage": "新訊息",
     "rotate90": "旋轉 90°",
     "searchPeople": "搜尋使用者",
-    "selected": "已選",
     "title": "私人訊息"
   },
   "downloading": "下載中…",
@@ -233,10 +230,12 @@
     "actions": {
       "deleteComment": "刪除留言",
       "deletePost": "刪除貼文",
+      "like": "按讚",
       "openPost": "開啟貼文",
       "reportComment": "檢舉留言",
       "reportPost": "檢舉貼文",
       "savePost": "儲存貼文",
+      "unlike": "收回讚",
       "unsavePost": "取消儲存"
     },
     "comments": {
@@ -268,6 +267,8 @@
       "schedulePost": "排程發佈",
       "viewScheduled": "查看已排程貼文"
     },
+    "deleteCommentConfirm": "確定要刪除這則留言嗎？此操作無法復原。",
+    "deletePostConfirm": "確定要刪除這則動態嗎？此操作無法復原。",
     "embed": {
       "attachments_one": "{{count}} 個附件",
       "attachments_other": "{{count}} 個附件",
@@ -283,9 +284,7 @@
     },
     "header": {
       "createPost": "發佈貼文",
-      "createPostSheetTitle": "發佈貼文",
-      "customizeProfile": "自訂個人檔案",
-      "myProfile": "我的個人檔案"
+      "createPostSheetTitle": "發佈貼文"
     },
     "media": {
       "goToMediaA11y": "前往媒體 {{index}}",
@@ -317,12 +316,6 @@
       "saves": "收藏",
       "switchMode": "切換到 {{mode}}"
     },
-    "tabs": {
-      "forYou": "推薦",
-      "friends": "好友",
-      "saved": "已儲存",
-      "scheduled": "已排程"
-    },
     "title": "動態"
   },
   "friends": {
@@ -332,7 +325,6 @@
     "allCount_other": "全部 — {{count}}",
     "alreadyFriends": "已是好友",
     "alreadySent": "已傳送請求",
-    "blockedBeforeRequest": "你已封鎖此使用者。請先取消封鎖再傳送請求。",
     "copied": "已複製",
     "copy": "複製",
     "creatingLink": "正在建立你的好友連結…",
@@ -366,35 +358,26 @@
     "usernamePlaceholder": "輸入使用者名稱"
   },
   "groupDm": {
-    "addRecipientFailed": "新增收件人失敗",
     "conversationOptionsA11y": "對話選項",
     "delete": "刪除群組",
-    "deleteFailed": "刪除群組失敗",
     "edit": "編輯群組",
     "groupFullCount": "此群組已滿（{{current}}/{{max}}）",
     "leave": "離開群組",
-    "leaveFailed": "離開群組失敗",
     "manage": {
       "changeIcon": "變更圖示",
-      "deleteGroup": "刪除群組",
       "groupName": "群組名稱",
       "icon": "圖示",
-      "leaveGroup": "離開群組",
       "members": "成員",
       "remove": "移除",
       "removeIcon": "移除圖示",
-      "removing": "移除中…",
       "round": "圓形",
       "saveChanges": "儲存變更",
-      "title": "管理群組",
-      "you": "（你）"
+      "title": "管理群組"
     },
     "maxRecipients": "群組私人訊息不能超過 9 名收件人（含你共 10 人）",
     "membersCount": "成員 — {{value}}",
     "namePlaceholder": "例如：遊戲之夜",
     "noFriendsToAdd": "沒有可新增的好友",
-    "removeMemberFailed": "移除成員失敗",
-    "saveFailed": "儲存群組失敗",
     "spotsRemaining_one": "剩餘 {{count}} 個名額",
     "spotsRemaining_other": "剩餘 {{count}} 個名額",
     "title": "群組私人訊息"
@@ -411,16 +394,14 @@
     "openChannelList": "開啟頻道列表",
     "openMessages": "開啟訊息",
     "pins": "釘選的訊息",
-    "search": "搜尋訊息",
-    "voice": {
-      "closeChatA11y": "關閉聊天"
-    }
+    "search": "搜尋訊息"
   },
   "home": "首頁",
   "loading": "載入中…",
   "loadingChannel": "正在載入頻道…",
   "loadingMembersEllipsis": "正在載入成員…",
   "mentions": {
+    "changelog": "更新日誌",
     "channelNoAccess": "無存取權限",
     "channels": "頻道",
     "channelsMatching": "符合「{{query}}」的頻道",
@@ -435,6 +416,7 @@
     "unknownRole": "未知角色"
   },
   "message": {
+    "deleteConfirm": "確定要刪除這則訊息嗎？此操作無法復原。",
     "deleteFailed": "刪除訊息失敗：{{error}}",
     "edited": "（已編輯）",
     "jumpFailed": "找不到該訊息",
@@ -554,7 +536,9 @@
     "sendsAt": "{{time}} 傳送",
     "setTime": "設定時間",
     "tomorrowAt": "明天 {{time}}",
-    "uploadFile": "上傳檔案"
+    "uploadFile": "上傳檔案",
+    "uploadPhotos": "照片和影片",
+    "uploadFiles": "檔案"
   },
   "search": {
     "activeAfter": "晚於 {{date}}",
@@ -644,6 +628,7 @@
     },
     "controls": {
       "audioInMinecraft": "您已透過 Minecraft 連接 — 麥克風和揚聲器在遊戲中",
+      "cameraOptions": "攝影機選項",
       "connectedViaMinecraft": "透過 Minecraft 連接",
       "deafen": "拒聽",
       "deafened": "已拒聽",
@@ -653,11 +638,11 @@
       "holdToTalkA11y": "按住說話",
       "live": "直播中",
       "mute": "靜音",
-      "muted": "已靜音",
       "muteStream": "靜音直播",
       "muteStreamAudio": "靜音直播音訊",
       "muteUser": "靜音使用者",
       "muteUserLocally": "本機靜音此使用者",
+      "muted": "已靜音",
       "noiseSuppression": "噪音抑制",
       "noiseSuppressionA11y": "噪音抑制",
       "noiseSuppressionApplying": "正在申請…",
@@ -670,6 +655,7 @@
       "spaceMuted": "空間靜音",
       "stopSharing": "停止分享",
       "streamVolume": "直播音量",
+      "switchCamera": "切換攝影機",
       "talking": "說話中…",
       "undeafen": "取消拒聽",
       "unmute": "取消靜音",
@@ -717,8 +703,7 @@
     "participant": {
       "serverDeafened": "伺服器拒聽",
       "serverMuted": "伺服器靜音",
-      "speaking": "正在說話",
-      "you": "（你）"
+      "speaking": "正在說話"
     },
     "peopleInVoice_one": "{{count}} 人在語音中",
     "peopleInVoice_other": "{{count}} 人在語音中",
@@ -754,7 +739,6 @@
       "deafenedBody": "此頻道有特殊權限。要在其中收聽，需要空間版主或管理員取消你的拒聽。",
       "deafenedTitle": "空間拒聽",
       "dismiss": "好的！",
-      "dismissMobile": "知道了",
       "mutedBody": "此頻道有特殊權限。要在其中發言，需要空間版主或管理員取消你的靜音。",
       "mutedTitle": "空間靜音"
     },

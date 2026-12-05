@@ -79,8 +79,11 @@
   "changelogs": {
     "bodyLabel": "본문(마크다운)",
     "bodyPlaceholder": "변경사항을 설명하세요…",
+    "chooseImage": "이미지 선택",
     "delete": "삭제",
+    "deleteConfirm": "\"{{title}}\"을(를) 삭제할까요? 아직 보지 않은 사용자에게는 더 이상 표시되지 않고 링크도 작동하지 않아요.",
     "deleted": "변경 로그가 삭제되었습니다.",
+    "deleteTitle": "변경 사항 삭제",
     "description": "대상 앱 버전으로 업데이트하는 사용자를 위한 새로운 기능 팝업을 게시합니다",
     "desktop": "데스크탑 {{version}}",
     "desktopVersion": "데스크톱 버전",
@@ -93,14 +96,17 @@
       "publish": "변경 로그를 게시하지 못했습니다.",
       "versionRequired": "버전을 하나 이상 입력하세요"
     },
+    "imageLabel": "대표 이미지 (선택)",
     "imageUrlLabel": "이미지 URL(선택사항)",
     "imageUrlPlaceholder": "https://…",
     "mobile": "모바일 {{version}}",
     "mobileVersion": "모바일 버전",
+    "new": "새 변경 사항",
     "preview": "시사",
     "publish": "게시",
     "published": "성공적으로 게시되었습니다",
     "publishing": "출판…",
+    "removeImage": "제거",
     "title": "변경 로그",
     "titleLabel": "제목",
     "titlePlaceholder": "이번 릴리스의 새로운 기능",
@@ -153,6 +159,7 @@
     "anyType": "모든 유형",
     "backToReports": "신고 목록으로",
     "content": {
+      "byAuthor": "만든 사람: {{author}}",
       "dmContext": "다이렉트 메시지 맥락",
       "dmContextHint": "개인정보 보호를 위해 주변 메시지는 제한적으로 표시됩니다",
       "membersOwnedBy_one": "멤버 {{count}}명 · 소유자 {{owner}}",
@@ -189,9 +196,11 @@
     },
     "targetTypes": {
       "comment": "댓글",
+      "font": "글꼴",
       "message": "메시지",
       "post": "게시물",
       "space": "스페이스",
+      "theme": "테마",
       "user": "사용자"
     },
     "toasts": {

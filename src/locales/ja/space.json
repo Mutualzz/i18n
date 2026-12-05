@@ -5,7 +5,6 @@
     "addMembersCount_other": "追加 ({{count}})",
     "ban": "BAN",
     "clearPermissions": "権限をクリア",
-    "createInvite": "招待を作成",
     "createInviteLink": "招待リンクを作成",
     "createRole": "ロールを作成",
     "creating": "作成中…",
@@ -17,7 +16,6 @@
     "leaveSpace": "スペースを退出",
     "markAllAsRead": "すべて既読にする",
     "revokeBan": "BANを解除",
-    "unbanMember": "メンバーのBANを解除",
     "unbanning": "BAN解除中…",
     "working": "処理中…"
   },
@@ -30,18 +28,13 @@
     "bannedAt": "BAN日時",
     "bannedBy": "BANした人",
     "description": "このスペースでBANされたユーザーのリストを表示・管理します。現在のBANはアカウントベースです。将来的にIP BANを導入予定です。",
-    "descriptionShort": "このスペースでBANされたユーザーを表示・管理します",
     "empty": "まだ誰もBANされていません",
     "noReason": "理由は入力されていません",
     "reason": "理由",
     "searchPlaceholder": "ユーザーID、ユーザー名、表示名でBANを検索",
-    "searchPlaceholderShort": "ユーザー名またはユーザーIDで検索",
-    "title": "スペースBANリスト",
-    "unbanSuccess": "{{name}} のBANを解除しました",
-    "unbanTitle": "{{name}} のBANを解除しますか？"
+    "unbanSuccess": "{{name}} のBANを解除しました"
   },
   "channels": {
-    "channelInvites": "チャンネルの招待",
     "create": {
       "clear": "クリア",
       "icon": "チャンネルアイコン",
@@ -64,7 +57,6 @@
       "submit": "カテゴリを作成",
       "title": "カテゴリを作成"
     },
-    "createInvite": "招待を作成",
     "createInviteLink": "招待リンクを作成",
     "delete": {
       "body": "{{name}} を削除してもよろしいですか？この操作は取り消せません。",
@@ -78,13 +70,9 @@
       "confirm": "カテゴリを削除",
       "title": "カテゴリ「{{name}}」を削除しますか？"
     },
-    "deleteChannelAction": "チャンネルを削除",
     "empty": "並べ替えるチャンネルがありません",
     "failedMoveMember": "メンバーの移動に失敗しました",
     "nameEmpty": "チャンネル名を空にすることはできません",
-    "namePlaceholder": "チャンネル名",
-    "noCategory": "カテゴリなし",
-    "noChannelInvites": "#{{channel}} にはまだ招待が作成されていません",
     "noSpaceEmojis": "スペースの絵文字はまだありません",
     "overwrites": "上書き",
     "pages": {
@@ -92,7 +80,6 @@
       "overview": "概要",
       "permissions": "権限"
     },
-    "permissionOverwrites": "権限の上書き",
     "permissions": {
       "addOverwrite": "権限の上書きを追加",
       "flags": {
@@ -184,13 +171,10 @@
     "removeIcon": "アイコンを削除",
     "reorderHint": "チャンネルをドラッグして並べ替えます。カテゴリの直下にチャンネルを置くと、そのグループに追加されます。カテゴリの上にドラッグすると、グループから削除されます。",
     "restoreIcon": "アイコンを復元",
-    "saveOverwrite": "上書きを保存",
     "searchTargets": "ロールまたはメンバーを検索…",
-    "selectOverwriteTarget": "上書き対象を選択して、チャンネル固有の権限を編集します",
     "settingsTitle": "チャンネル設定",
     "topic": "チャンネルトピック",
     "topicHint": "チャンネル上部でメンバーに表示されます",
-    "topicPlaceholder": "トピック",
     "uploadEmoji": "絵文字をアップロード",
     "uploadSticker": "スタンプをアップロード"
   },
@@ -327,7 +311,6 @@
     },
     "pages": {
       "bans": "BAN",
-      "channels": "チャンネル",
       "expressions": "エクスプレッション",
       "invites": "招待",
       "minecraftBridge": "Minecraft ブリッジ",
@@ -369,7 +352,6 @@
       "hoist": "ロールメンバーをオンラインメンバーから分けて表示",
       "mentionable": "誰でもこのロールを @メンションできるようにする",
       "mentionableHint": "「@everyone、@here、すべてのロールをメンション」権限を持つメンバーは、この設定に関係なくこのロールをメンションできます",
-      "mentionableHintShort": "全員メンション権限を持つメンバーは、このロールをメンションできます",
       "roleColor": "ロールの色",
       "roleName": "ロール名"
     },
@@ -377,12 +359,10 @@
     "empty": "このスペースにはまだロールが作成されていません",
     "emptySearch": "検索に一致するロールがありません",
     "everyoneSubtitle": "@everyone - すべてのスペースメンバーに適用",
-    "everyoneSuffix": "（@みんな）",
     "hierarchy": {
       "cantAssign": "このロールを割り当てたり削除したりできません",
       "cantEditRole": "このロールは自分の最高ロールと同じかそれ以上にあるため、編集できません",
       "cantManageMember": "このメンバーを管理する権限がありません",
-      "cantManageMembers": "このロールのメンバーを割り当てたり削除したりできません",
       "cantReorder": "自分の最高ロールと同じかそれ以上のロールは並べ替えできません",
       "dragToReorder": "ドラッグして並べ替え",
       "dragToReorderHierarchy": "ドラッグして階層を並べ替え",
@@ -399,14 +379,11 @@
       "addFailed": "ロールへのメンバー追加に失敗しました",
       "addSuccess_one": "{{roleName}} に {{count}} 人のメンバーを追加しました",
       "addSuccess_other": "{{roleName}} に {{count}} 人のメンバーを追加しました",
-      "addTitle": "メンバーを追加",
-      "description": "このロールに割り当てられたメンバーを表示・管理します",
       "emptyAssigned": "このロールに割り当てられたメンバーはいません",
       "emptySearch": "検索に一致するメンバーがいません",
       "noEligible": "このロールに追加できるメンバーがいません",
       "searchPlaceholder": "メンバーを検索",
-      "selectedCount": "{{selected}}/{{max}} 選択中",
-      "title": "ロールメンバー"
+      "selectedCount": "{{selected}}/{{max}} 選択中"
     },
     "membersColumn": "メンバー",
     "permissions": {
@@ -539,24 +516,11 @@
   "sheet": {
     "membersCount_one": "{{count}} メンバー",
     "membersCount_other": "{{count}} メンバー",
-    "mutedStatus": "このスペースをミュートにしました",
-    "muteHelper": "スペースをミュートすると、メンションされない限り未読のバッジや通知音が鳴らなくなります",
-    "muteSpace": "{{spaceName}} をミュートします",
-    "notificationSettingsTitle": "通知設定",
-    "onlineCount_one": "{{count}} オンライン",
-    "onlineCount_other": "{{count}} オンライン",
     "quickActions": {
       "invite": "招待する",
       "notifications": "通知",
       "settings": "設定"
-    },
-    "serverNotificationSettings": "サーバー通知設定",
-    "serverSettingsTitle": "スペース設定",
-    "settingsSection": "設定",
-    "spaceEmojis": "スペース絵文字",
-    "suppressSettings": "抑制する",
-    "unmuteSpace": "{{spaceName}} のミュートを解除",
-    "userManagementSection": "ユーザー管理"
+    }
   },
   "sidebar": {
     "bridges": "ブリッジ",

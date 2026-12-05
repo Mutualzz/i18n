@@ -2,12 +2,10 @@
   "a11y": {
     "allowPermission": "Дозволити {{label}}",
     "closeModal": "Закрити вікно",
-    "closeProfile": "Закрити профіль",
     "createChannelInCategory": "Створити канал у категорії",
     "decrement": "Зменшити",
     "deleteExpression": "Видалити :{{name}}:",
     "deleteInvite": "Видалити запрошення",
-    "deleteNamed": "Видалити {{name}}",
     "denyPermission": "Заборонити {{label}}",
     "editWidgetHint": "Відкриває редактор віджетів. Утримуйте, щоб змінити порядок віджетів.",
     "expandWidget": "Розгорнути віджет {{type}}",
@@ -24,7 +22,6 @@
     "randomColorHint": "Обирає випадковий колір",
     "rangeSliderHint": "Повзунок діапазону. Налаштуйте перетягуванням.",
     "removeColorStop": "Прибрати точку кольору",
-    "removeMemberFromRole": "Прибрати {{member}} з {{role}}",
     "reorder": "Змінити порядок",
     "sent": "Надіслано",
     "settings": "Налаштування",
@@ -77,6 +74,13 @@
     "sameElse": "DD.MM.YYYY HH:mm"
   },
   "cancel": "Скасувати",
+  "changelog": {
+    "platforms": {
+      "desktop": "Комп’ютер {{version}}",
+      "desktopRust": "Новий десктоп {{version}}",
+      "mobile": "Мобільна {{version}}"
+    }
+  },
   "clear": "Очистити",
   "close": "Закрити",
   "connection": {
@@ -102,16 +106,12 @@
     "chooseEmoji": "Обрати емодзі статусу",
     "clearA11y": "Очистити власний статус",
     "editA11y": "Редагувати власний статус",
-    "heading": "Власний статус",
     "label": "Статус",
     "pickEmoji": "Обрати емодзі",
     "placeholder": "Введіть свій статус…",
-    "removeEmoji": "Прибрати емодзі",
     "setPlaceholder": "Встановити власний статус…",
-    "setShort": "Встановити власний статус…",
     "syncLyrics": "Показувати текст пісні в статусі під час прослуховування",
-    "title": "Встановити статус",
-    "whatsOnYourMind": "Про що ви думаєте?"
+    "title": "Встановити статус"
   },
   "datePicker": {
     "chooseDate": "Вибрати дату",
@@ -284,10 +284,11 @@
     "spacePartnerRejected": "Вашу партнерську заявку для {{space}} відхилено",
     "spaceVanityChanged": "Команда Mutualzz змінила персональний URL простору {{space}} на /invite/{{code}}",
     "spaceVanityRemoved": "Команда Mutualzz вилучила персональний URL простору {{space}}",
+    "themeFontRemoved": "Шрифт {{font}} більше недоступний, тому тема {{theme}} тепер використовує шрифт за замовчуванням",
     "today": "Сьогодні",
-    "unreadMentions_one": "{{count}} непрочитана згадка",
     "unreadMentions_few": "{{count}} непрочитані згадки",
     "unreadMentions_many": "{{count}} непрочитаних згадок",
+    "unreadMentions_one": "{{count}} непрочитана згадка",
     "unreadMentions_other": "{{count}} непрочитаної згадки",
     "unreads": "Непрочитані",
     "youWereMentioned": "Вас згадали"
@@ -330,6 +331,7 @@
     "description": "Скарги розглядає команда. Оберіть найвідповіднішу причину.",
     "detailsPlaceholder": "Додайте більше деталей (необов’язково)",
     "reasons": {
+      "copyright": "Порушення авторських прав або ліцензії",
       "harassment": "Переслідування або зловживання",
       "hate_speech": "Мова ненависті",
       "impersonation": "Видавання себе за іншого",
@@ -345,7 +347,6 @@
     "title": "Поскаржитися на {{label}}"
   },
   "reset": "Скинути",
-  "restore": "Відновити",
   "retry": "Повторити",
   "save": "Зберегти",
   "saveChanges": "Зберегти зміни",
@@ -366,8 +367,7 @@
     "invisible": "Невидимий",
     "invisibleDescription": "Виглядати офлайн",
     "offline": "Офлайн",
-    "online": "Онлайн",
-    "saveCustom": "Зберегти власний статус"
+    "online": "Онлайн"
   },
   "support": {
     "categories": {
@@ -465,6 +465,11 @@
   },
   "uploadCustomFont": "Завантажити власний шрифт",
   "whatsNew": {
+    "missed_few": "Ви пропустили ще {{count}} оновлення",
+    "missed_many": "Ви пропустили ще {{count}} оновлень",
+    "missed_one": "Ви пропустили ще {{count}} оновлення",
+    "missed_other": "Ви пропустили ще {{count}} оновлення",
+    "seeAll": "Усі оновлення",
     "title": "Що нового"
   }
 }

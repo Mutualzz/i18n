@@ -18,6 +18,7 @@
   "actions": {
     "addReaction": "Añadir reacción",
     "bookmark": "Guardar en marcadores",
+    "copy": "Copiar",
     "copyMessageLink": "Copiar enlace del mensaje",
     "copyText": "Copiar texto",
     "delete": "Eliminar",
@@ -46,12 +47,10 @@
     "button": "Llamada",
     "calling": "Llamando…",
     "decline": "Rechazar",
-    "ended": "Llamada finalizada",
     "endedLasted": "Llamada finalizada — duró {{duration}}",
     "inCall": "En llamada",
     "incoming": "Incoming call",
     "join": "Unirse a la llamada",
-    "missed": "Llamada perdida",
     "missedFrom": "Perdiste una llamada de {{name}}",
     "soloTimeout": "No puedes permanecer tanto tiempo en este canal — el ancho de banda no crece en los árboles",
     "start": "Iniciar llamada",
@@ -111,7 +110,6 @@
     "banMember": "Banear a {{username}}",
     "block": "Bloquear",
     "cancelFriendRequest": "Cancelar solicitud de amistad",
-    "channelSettings": "Configuración del canal",
     "closeDm": "Cerrar MD",
     "copyLink": "Copiar enlace",
     "copyProfileLink": "Copiar enlace del perfil",
@@ -137,8 +135,8 @@
     "manageGroup": "Gestionar grupo",
     "markAsRead": "Marcar como leído",
     "message": "Mensaje",
-    "moveDown": "Bajar",
-    "moveUp": "Subir",
+    "moderation": "Moderación",
+    "moveToVoice": "Mover a…",
     "muteChannel": "Silenciar canal",
     "muteDuration1h": "Durante 1 hora",
     "muteDuration1w": "Durante 1 semana",
@@ -146,7 +144,6 @@
     "muteDuration8h": "Durante 8 horas",
     "muteNotifications": "Silenciar notificaciones",
     "muteSpace": "Silenciar espacio",
-    "muteSpaceForDuration": "Silenciar por un tiempo…",
     "muteUntilTurnBackOn": "Hasta que lo reactive",
     "noRolesAssigned": "No hay roles asignados",
     "noRolesToAssign": "No hay roles para asignar",
@@ -161,11 +158,13 @@
     "openInStaffPanel": "Abrir en panel de staff",
     "removeFriend": "Eliminar amigo",
     "removeFromGroup": "Eliminar del grupo",
+    "reorderChannels": "Reordenar canales",
     "reportAccount": "esta cuenta",
     "reportSpace": "Reportar espacio",
     "reportSpaceLabel": "este espacio",
     "reportUser": "Reportar usuario",
     "roles": "Roles",
+    "stream": "Transmisión",
     "suppressEveryone": "Suprimir @everyone",
     "suppressRoles": "Suprimir menciones de @rol",
     "unblock": "Desbloquear",
@@ -184,7 +183,6 @@
     "addFriendsHint_one": "Puedes añadir {{count}} amigo más",
     "addFriendsHint_other": "Puedes añadir {{count}} amigos más",
     "createFailed": "No se pudo crear el MD",
-    "createGroupA11y": "Crear MD grupal",
     "createGroupMessage": "Crear mensaje grupal",
     "createMessage": "Crear mensaje",
     "createTitle": "Nuevo mensaje",
@@ -193,7 +191,6 @@
     "newMessage": "Nuevo mensaje",
     "rotate90": "Girar 90°",
     "searchPeople": "Buscar personas",
-    "selected": "Seleccionados",
     "title": "Mensajes directos"
   },
   "downloading": "Descargando…",
@@ -233,10 +230,12 @@
     "actions": {
       "deleteComment": "Eliminar comentario",
       "deletePost": "Eliminar publicación",
+      "like": "Me gusta",
       "openPost": "Abrir publicación",
       "reportComment": "Reportar comentario",
       "reportPost": "Reportar publicación",
       "savePost": "Guardar publicación",
+      "unlike": "Ya no me gusta",
       "unsavePost": "Quitar de guardados"
     },
     "comments": {
@@ -268,6 +267,8 @@
       "schedulePost": "Programar publicación",
       "viewScheduled": "Ver publicaciones programadas"
     },
+    "deleteCommentConfirm": "¿Seguro que quieres eliminar este comentario? No se puede deshacer.",
+    "deletePostConfirm": "¿Seguro que quieres eliminar esta publicación? No se puede deshacer.",
     "embed": {
       "attachments_one": "{{count}} adjunto",
       "attachments_other": "{{count}} adjuntos",
@@ -283,9 +284,7 @@
     },
     "header": {
       "createPost": "Crear publicación",
-      "createPostSheetTitle": "Crear publicación",
-      "customizeProfile": "Personalizar perfil",
-      "myProfile": "Mi perfil"
+      "createPostSheetTitle": "Crear publicación"
     },
     "media": {
       "goToMediaA11y": "Ir al medio {{index}}",
@@ -317,12 +316,6 @@
       "saves": "Guardados",
       "switchMode": "Cambiar a {{mode}}"
     },
-    "tabs": {
-      "forYou": "Para ti",
-      "friends": "Amigos",
-      "saved": "Guardados",
-      "scheduled": "Programados"
-    },
     "title": "Alimentar"
   },
   "friends": {
@@ -332,7 +325,6 @@
     "allCount_other": "Todos - {{count}}",
     "alreadyFriends": "Ya sois amigos",
     "alreadySent": "Solicitud ya enviada",
-    "blockedBeforeRequest": "Has bloqueado a este usuario. Desbloquéalo antes de enviar una solicitud.",
     "copied": "Copiado",
     "copy": "Copiar",
     "creatingLink": "Creando tu enlace de amigo…",
@@ -366,35 +358,26 @@
     "usernamePlaceholder": "Introduce el nombre de usuario"
   },
   "groupDm": {
-    "addRecipientFailed": "Error al añadir al destinatario",
     "conversationOptionsA11y": "Opciones de la conversación",
     "delete": "Eliminar grupo",
-    "deleteFailed": "Error al eliminar el grupo",
     "edit": "Editar grupo",
     "groupFullCount": "Este grupo está lleno ({{current}}/{{max}})",
     "leave": "Abandonar grupo",
-    "leaveFailed": "Error al abandonar el grupo",
     "manage": {
       "changeIcon": "Cambiar icono",
-      "deleteGroup": "Eliminar grupo",
       "groupName": "Nombre del grupo",
       "icon": "Icono",
-      "leaveGroup": "Abandonar grupo",
       "members": "Miembros",
       "remove": "Eliminar",
       "removeIcon": "Quitar icono",
-      "removing": "Eliminando…",
       "round": "Redondo",
       "saveChanges": "Guardar cambios",
-      "title": "Gestionar grupo",
-      "you": "(tú)"
+      "title": "Gestionar grupo"
     },
     "maxRecipients": "Los MD de grupo no pueden superar los 9 destinatarios (10 incluyéndote a ti)",
     "membersCount": "Miembros - {{value}}",
     "namePlaceholder": "p. ej. Noche de juegos",
     "noFriendsToAdd": "No hay amigos para añadir",
-    "removeMemberFailed": "Error al eliminar al miembro",
-    "saveFailed": "Error al guardar el grupo",
     "spotsRemaining_one": "{{count}} plaza restante",
     "spotsRemaining_other": "{{count}} plazas restantes",
     "title": "MD de grupo"
@@ -411,16 +394,14 @@
     "openChannelList": "Abrir lista de canales",
     "openMessages": "Abrir mensajes",
     "pins": "Mensajes fijados",
-    "search": "Buscar mensajes",
-    "voice": {
-      "closeChatA11y": "Cerrar chat"
-    }
+    "search": "Buscar mensajes"
   },
   "home": "Inicio",
   "loading": "Cargando…",
   "loadingChannel": "Cargando canal…",
   "loadingMembersEllipsis": "Cargando miembros…",
   "mentions": {
+    "changelog": "Novedades",
     "channelNoAccess": "Sin acceso",
     "channels": "Canales",
     "channelsMatching": "Canales que coinciden con \"{{query}}\"",
@@ -435,6 +416,7 @@
     "unknownRole": "Rol desconocido"
   },
   "message": {
+    "deleteConfirm": "¿Seguro que quieres eliminar este mensaje? No se puede deshacer.",
     "deleteFailed": "No se pudo eliminar el mensaje: {{error}}",
     "edited": "(editado)",
     "jumpFailed": "No se pudo encontrar ese mensaje",
@@ -554,7 +536,9 @@
     "sendsAt": "Se envía {{time}}",
     "setTime": "Fijar hora",
     "tomorrowAt": "Mañana a las {{time}}",
-    "uploadFile": "Subir un archivo"
+    "uploadFile": "Subir un archivo",
+    "uploadPhotos": "Fotos y videos",
+    "uploadFiles": "Archivos"
   },
   "search": {
     "activeAfter": "Después de {{date}}",
@@ -644,6 +628,7 @@
     },
     "controls": {
       "audioInMinecraft": "Estás conectado vía Minecraft — el micrófono y los altavoces están en el juego",
+      "cameraOptions": "Opciones de cámara",
       "connectedViaMinecraft": "Conectado vía Minecraft",
       "deafen": "Ensordecer",
       "deafened": "Ensordecido",
@@ -653,11 +638,11 @@
       "holdToTalkA11y": "Mantener para hablar",
       "live": "EN VIVO",
       "mute": "Silenciar",
-      "muted": "Silenciado",
       "muteStream": "Silenciar transmisión",
       "muteStreamAudio": "Silenciar audio de la transmisión",
       "muteUser": "Silenciar usuario",
       "muteUserLocally": "Silenciar este usuario localmente",
+      "muted": "Silenciado",
       "noiseSuppression": "Supresión de ruido",
       "noiseSuppressionA11y": "Supresión de ruido",
       "noiseSuppressionApplying": "Aplicando…",
@@ -670,6 +655,7 @@
       "spaceMuted": "Silenciado en el espacio",
       "stopSharing": "Dejar de compartir",
       "streamVolume": "Volumen de la transmisión",
+      "switchCamera": "Cambiar cámara",
       "talking": "Hablando…",
       "undeafen": "Quitar ensordecer",
       "unmute": "Activar micrófono",
@@ -717,8 +703,7 @@
     "participant": {
       "serverDeafened": "Ensordecido por el servidor",
       "serverMuted": "Silenciado por el servidor",
-      "speaking": "Hablando",
-      "you": "(Tú)"
+      "speaking": "Hablando"
     },
     "peopleInVoice_one": "{{count}} persona está en voz",
     "peopleInVoice_other": "{{count}} personas están en voz",
@@ -754,7 +739,6 @@
       "deafenedBody": "Este canal tiene permisos especiales. Para escuchar en él, necesitarás que alguien, como un moderador del espacio o un administrador, te quite el ensordecer.",
       "deafenedTitle": "Ensordecido en el espacio",
       "dismiss": "¡De acuerdo!",
-      "dismissMobile": "Entendido",
       "mutedBody": "Este canal tiene permisos especiales. Para hablar en él, necesitarás que alguien, como un moderador del espacio o un administrador, te quite el silencio.",
       "mutedTitle": "Silenciado en el espacio"
     },

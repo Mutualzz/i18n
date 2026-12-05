@@ -79,8 +79,11 @@
   "changelogs": {
     "bodyLabel": "Corpo (markdown)",
     "bodyPlaceholder": "Descrivi le modifiche…",
+    "chooseImage": "Scegli immagine",
     "delete": "Elimina",
+    "deleteConfirm": "Eliminare «{{title}}»? Chi non l'ha ancora visto non lo riceverà più e i link smetteranno di funzionare.",
     "deleted": "Changelog eliminato",
+    "deleteTitle": "Elimina changelog",
     "description": "Pubblica popup Novità per gli utenti che aggiornano a una versione target dell'app",
     "desktop": "Desktop {{version}}",
     "desktopVersion": "Versione desktop",
@@ -93,14 +96,17 @@
       "publish": "Impossibile pubblicare il changelog",
       "versionRequired": "Indica almeno una versione"
     },
+    "imageLabel": "Immagine principale (facoltativa)",
     "imageUrlLabel": "URL immagine (facoltativo)",
     "imageUrlPlaceholder": "https://…",
     "mobile": "Mobile {{version}}",
     "mobileVersion": "Versione mobile",
+    "new": "Nuovo changelog",
     "preview": "Anteprima",
     "publish": "Pubblica",
     "published": "Pubblicato con successo",
     "publishing": "Pubblicazione…",
+    "removeImage": "Rimuovi",
     "title": "Changelog",
     "titleLabel": "Titolo",
     "titlePlaceholder": "Novità di questa versione",
@@ -153,6 +159,7 @@
     "anyType": "Qualsiasi tipo",
     "backToReports": "Torniamo ai resoconti",
     "content": {
+      "byAuthor": "Di {{author}}",
       "dmContext": "Contesto del messaggio diretto",
       "dmContextHint": "I messaggi circostanti limitati vengono visualizzati per motivi di privacy",
       "membersOwnedBy_one": "Membro {{count}} · di proprietà di {{owner}}",
@@ -189,9 +196,11 @@
     },
     "targetTypes": {
       "comment": "Commento",
+      "font": "Font",
       "message": "Messaggio",
       "post": "Pubblica",
       "space": "Spazio",
+      "theme": "Tema",
       "user": "Utente"
     },
     "toasts": {

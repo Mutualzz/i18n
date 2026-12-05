@@ -2,12 +2,10 @@
   "a11y": {
     "allowPermission": "السماح بـ {{label}}",
     "closeModal": "إغلاق النافذة",
-    "closeProfile": "إغلاق الملف الشخصي",
     "createChannelInCategory": "إنشاء قناة في الفئة",
     "decrement": "إنقاص",
     "deleteExpression": "حذف :{{name}}:",
     "deleteInvite": "حذف الدعوة",
-    "deleteNamed": "حذف {{name}}",
     "denyPermission": "رفض {{label}}",
     "editWidgetHint": "يفتح محرر الودجات. اضغط مطولًا لإعادة ترتيب الودجات.",
     "expandWidget": "توسيع ودجة {{type}}",
@@ -24,7 +22,6 @@
     "randomColorHint": "يختار لونًا عشوائيًا",
     "rangeSliderHint": "شريط نطاق. اضبط بالسحب.",
     "removeColorStop": "إزالة نقطة اللون",
-    "removeMemberFromRole": "إزالة {{member}} من {{role}}",
     "reorder": "إعادة ترتيب",
     "sent": "تم الإرسال",
     "settings": "الإعدادات",
@@ -79,6 +76,13 @@
     "sameElse": "DD/MM/YYYY h:mm A"
   },
   "cancel": "إلغاء",
+  "changelog": {
+    "platforms": {
+      "desktop": "سطح المكتب {{version}}",
+      "desktopRust": "سطح المكتب الجديد {{version}}",
+      "mobile": "الجوال {{version}}"
+    }
+  },
   "clear": "مسح",
   "close": "إغلاق",
   "connection": {
@@ -104,16 +108,12 @@
     "chooseEmoji": "اختيار رمز حالة",
     "clearA11y": "مسح الحالة المخصصة",
     "editA11y": "تعديل الحالة المخصصة",
-    "heading": "حالة مخصصة",
     "label": "الحالة",
     "pickEmoji": "اختر رمزًا تعبيريًا",
     "placeholder": "أدخل حالتك…",
-    "removeEmoji": "إزالة الرمز",
     "setPlaceholder": "تعيين حالة مخصصة…",
-    "setShort": "تعيين حالة مخصصة…",
     "syncLyrics": "عرض كلمات الأغنية كحالتي أثناء الاستماع",
-    "title": "تعيين حالتك",
-    "whatsOnYourMind": "بماذا تفكر؟"
+    "title": "تعيين حالتك"
   },
   "datePicker": {
     "chooseDate": "اختر التاريخ",
@@ -292,13 +292,14 @@
     "spacePartnerRejected": "تم رفض طلب الشراكة الخاص بـ {{space}}",
     "spaceVanityChanged": "غيّر فريق Mutualzz الرابط المخصص لـ {{space}} إلى ‎/invite/{{code}}",
     "spaceVanityRemoved": "أزال فريق Mutualzz الرابط المخصص لـ {{space}}",
+    "themeFontRemoved": "لم يعد {{font}} متاحًا، لذا يستخدم {{theme}} الآن الخط الافتراضي",
     "today": "اليوم",
-    "unreadMentions_zero": "{{count}} إشارات غير مقروءة",
-    "unreadMentions_one": "{{count}} إشارة غير مقروءة",
-    "unreadMentions_two": "{{count}} إشارتان غير مقروءتين",
     "unreadMentions_few": "{{count}} إشارات غير مقروءة",
     "unreadMentions_many": "{{count}} إشارة غير مقروءة",
+    "unreadMentions_one": "{{count}} إشارة غير مقروءة",
     "unreadMentions_other": "{{count}} إشارة غير مقروءة",
+    "unreadMentions_two": "{{count}} إشارتان غير مقروءتين",
+    "unreadMentions_zero": "{{count}} إشارات غير مقروءة",
     "unreads": "غير مقروءة",
     "youWereMentioned": "تمت الإشارة إليك"
   },
@@ -342,6 +343,7 @@
     "description": "تراجع التقارير من قبل الفريق. اختر السبب الأنسب.",
     "detailsPlaceholder": "أضف مزيدًا من التفاصيل (اختياري)",
     "reasons": {
+      "copyright": "انتهاك حقوق النشر أو الترخيص",
       "harassment": "مضايقة أو إساءة",
       "hate_speech": "خطاب كراهية",
       "impersonation": "انتحال شخصية",
@@ -357,7 +359,6 @@
     "title": "الإبلاغ عن {{label}}"
   },
   "reset": "إعادة تعيين",
-  "restore": "استعادة",
   "retry": "إعادة المحاولة",
   "save": "حفظ",
   "saveChanges": "حفظ التغييرات",
@@ -378,8 +379,7 @@
     "invisible": "غير مرئي",
     "invisibleDescription": "الظهور دون اتصال",
     "offline": "غير متصل",
-    "online": "متصل",
-    "saveCustom": "حفظ الحالة المخصصة"
+    "online": "متصل"
   },
   "support": {
     "categories": {
@@ -477,6 +477,13 @@
   },
   "uploadCustomFont": "رفع خط مخصص",
   "whatsNew": {
+    "missed_few": "فاتك {{count}} تحديثات أخرى",
+    "missed_many": "فاتك {{count}} تحديثًا آخر",
+    "missed_one": "فاتك تحديث واحد آخر",
+    "missed_other": "فاتك {{count}} تحديث آخر",
+    "missed_two": "فاتك تحديثان آخران",
+    "missed_zero": "لم يفتك أي تحديث آخر",
+    "seeAll": "عرض كل التحديثات",
     "title": "ما هو الجديد"
   }
 }

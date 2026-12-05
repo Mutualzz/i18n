@@ -13,7 +13,6 @@
     "changeEmail": "E-postayı Değiştir",
     "changePassword": "Şifreyi Değiştir",
     "changePasswordSuccess": "Şifren başarıyla değiştirildi",
-    "changeUsername": "Kullanıcı Adını Değiştir",
     "changingUsername": "Kullanıcı adı değiştiriliyor",
     "code": "Kod",
     "confirm": "Onayla",
@@ -38,7 +37,6 @@
     "logoutOtherSessions": "Diğer her yerden çıkış yapın",
     "logoutOtherSessionsConfirm": "Bu, diğer tüm cihazlarda oturumunuzu kapatacaktır. Devam etmek?",
     "newEmail": "Yeni E-posta Adresi",
-    "newEmailShort": "Yeni e-posta",
     "newPassword": "Yeni Şifre",
     "newUsername": "Yeni kullanıcı adı",
     "noSessions": "Aktif oturum bulunamadı",
@@ -58,12 +56,11 @@
     "unverified": "(Doğrulanmadı)",
     "username": "Kullanıcı adı",
     "verificationCode": "Doğrulama kodu",
-    "verify": "Doğrula",
-    "verifyEmail": "E-postayı Doğrula"
+    "verify": "Doğrula"
   },
   "appearance": {
     "adaptWithCurrentTheme": "Mevcut temaya uyarla",
-    "colorThemes": "Renk Temaları",
+    "browseThemes": "Temalara Göz At",
     "convertEmoticons": "İfadeleri emojiye dönüştürün",
     "convertEmoticonsDescription": ":) gibi metin ifadelerini otomatik olarak emojiye dönüştürün",
     "createCustomTheme": "Özel Tema Oluştur",
@@ -75,7 +72,7 @@
     "noDescription": "Açıklama yok",
     "normal": "Normal",
     "preferEmbossed": "Kabartmalı Stili Tercih Et",
-    "preferEmbossedShort": "Kabartmalı tercih et",
+    "savedThemes": "Kaydedilen Temalar",
     "spellcheck": "Yazım denetimi",
     "spellcheckDescription": "Yanlış yazılan kelimelerin altını çiz ve sağ tık menüsünde öneriler göster",
     "startupMode": "Başlangıç ​​modu",
@@ -90,7 +87,6 @@
     "uiDensityDefault": "Varsayılan",
     "uiDensityDescription": "Kenar çubukları, ayarlar ve gezinme arasındaki boşluğu ayarlayın",
     "uiDensitySpacious": "Ferah",
-    "uiDensityTitle": "Kullanıcı arayüzü yoğunluğu",
     "yourIcons": "Simgelerin",
     "yourThemes": "Temaların"
   },
@@ -346,8 +342,6 @@
     "image": "Görsel",
     "name": "Ad",
     "nameEmpty": "İfade adı boş olamaz",
-    "namePlaceholderEmoji": "my_emoji",
-    "namePlaceholderSticker": "my_sticker",
     "noEmojis": "Henüz emoji oluşturulmadı",
     "noStickers": "Henüz çıkartma oluşturulmadı",
     "slotsAvailable_one": "{{count}} yuva kullanılabilir",
@@ -360,32 +354,69 @@
     "upload": "Yükle",
     "uploadEmoji": "Emoji Yükle",
     "uploadEmojiTitle": "Emoji yükle",
-    "uploadFailedEmoji": "Emoji yüklenemedi",
-    "uploadFailedSticker": "Çıkartma yüklenemedi",
     "uploading": "Yükleniyor…",
     "uploadSticker": "Çıkartma Yükle",
-    "uploadStickerTitle": "Çıkartma yükle",
-    "useAs": ":{{name}}: olarak kullan"
+    "uploadStickerTitle": "Çıkartma yükle"
   },
   "fonts": {
+    "actionFailed": "Yazı tipi işlemi başarısız oldu",
+    "browse": "Yazı Tiplerine Göz At",
     "customFont": "Özel yazı tipi",
     "defaultOption": "Varsayılan ({{family}})",
+    "delete": "Yazı tipini sil",
+    "deleteDescription": "{{name}} silinsin mi? Onu kullanan profiller ve temalar varsayılan yazı tipine geçecek.",
     "label": "Yazı tipi",
+    "licenses": {
+      "unknown": "Bilinmeyen lisans",
+      "ofl": "SIL Open Font License",
+      "apache": "Apache License 2.0",
+      "ufl": "Ubuntu Font License",
+      "cc0": "Kamu malı (CC0)",
+      "owned": "Bu yazı tipini ben yaptım veya haklarına sahibim"
+    },
     "loadFromProvider": "Google / Bunny Fonts’tan yükle",
     "noFonts": "Gösterilecek yazı tipi yok",
     "noMatch": "Katalogda \"{{query}}\" ile eşleşen yazı tipi yok",
     "pangram": "Pijamalı hasta yağız şoföre çabucak güvendi",
     "preview": "Önizleme",
+    "private": "Gizli",
+    "public": "Herkese açık",
+    "publish": {
+      "title": "{{name}} yayınla",
+      "description": "Yayınlanan yazı tipleri topluluk yazı tipi kitaplığında görünür; herkes onları kaydedip kullanabilir.",
+      "detected": "Bu yazı tipi dosyası {{license}} içeriyor, bu yüzden paylaşılabilir.",
+      "notDetected": "Bu yazı tipi dosyası lisansını belirtmiyor. Yayınlandığı lisansı seç.",
+      "licensePlaceholder": "Lisans seç",
+      "confirmRights": "Bu yazı tipini paylaşma hakkım var",
+      "success": "Yazı tipi yayınlandı",
+      "failed": "Yazı tipi yayınlanamadı",
+      "action": "Yayınla"
+    },
+    "publishAction": "Toplulukta yayınla",
+    "removed": "Ekip tarafından kaldırıldı",
     "resetToDefault": "Varsayılana sıfırla",
+    "restricted": "Bu yazı tipinin lisansı paylaşmaya izin vermiyor",
+    "save": "Yazı tipini kaydet",
+    "savedLabel": "Kaydedildi",
+    "searchCommunity": "Topluluk yazı tiplerinde ara…",
     "searchPlaceholder": "Yazı tipi ara veya bir Google Font adı yaz…",
     "searchPlaceholderShort": "Yazı tipi ara",
+    "sections": {
+      "own": "Yazı tiplerin",
+      "saved": "Kaydedilen yazı tipleri",
+      "community": "Topluluk",
+      "catalog": "Katalog"
+    },
     "signInToUpload": "Özel yazı tipi yüklemek için oturum aç",
+    "unpublish": "Topluluktan kaldır",
+    "unsave": "Kaydedilenlerden çıkar",
+    "uploadFailed": "Yazı tipi yüklenemedi",
+    "uploadHint": "TTF, OTF, WOFF veya WOFF2, en fazla 5 MB. Teman veya profilin görüntülendiğinde isteğe bağlı yüklenir.",
     "uploaded": "Yüklenen yazı tipi",
     "uploadedNamed": "Yüklendi · {{name}}",
     "uploadedSuccess": "Yazı tipi yüklendi",
-    "uploadFailed": "Yazı tipi yüklenemedi",
-    "uploadHint": "TTF, OTF, WOFF veya WOFF2, en fazla 5 MB. Teman veya profilin görüntülendiğinde isteğe bağlı yüklenir.",
-    "useQuoted": "\"{{name}}\" kullan"
+    "useQuoted": "\"{{name}}\" kullan",
+    "uses": "Kaydedilme: {{count}}"
   },
   "helpAndSupport": "Yardım ve Destek",
   "keybinds": {
@@ -461,6 +492,9 @@
     "resetDmChannelListWidth": "DM listesi genişliğini sıfırla",
     "resetDmChannelListWidthAction": "Sıfırla",
     "resetDmChannelListWidthDescription": "Doğrudan mesaj listesini varsayılan genişliğine geri yükleyin",
+    "resetFeedSidebarWidth": "Akış kenar çubuğu genişliğini sıfırla",
+    "resetFeedSidebarWidthAction": "Sıfırla",
+    "resetFeedSidebarWidthDescription": "Akış kenar çubuğunu varsayılan genişliğine döndür",
     "resetSpaceOrder": "Alan sırasını sıfırla",
     "resetSpaceOrderAction": "Sıfırla",
     "resetSpaceOrderDescription": "Alan listenizi varsayılan sıraya geri yükleyin",
@@ -541,9 +575,9 @@
     "inventoryCancelEdit": "İptal",
     "inventoryCancelEditWithLater_one": "İptal (+{{count}} sonraki)",
     "inventoryCancelEditWithLater_other": "İptal (+{{count}} sonraki)",
-    "inventoryDelete": "Kayıtlı envanteri sil",
-    "inventoryDeleteConfirm": "Silmek için tekrar tıkla",
-    "inventoryDeleteConfirmTap": "Silmek için tekrar dokun",
+    "inventoryDelete": "Kayıtlı kopyayı kaldır",
+    "inventoryDeleteConfirm": "Kaldırmak için tekrar tıklayın",
+    "inventoryDeleteConfirmTap": "Kaldırmak için tekrar dokunun",
     "inventoryEditAmount": "{{slot}}: miktarı {{amount}} yap",
     "inventoryEditGive": "{{slot}}: {{amount}}× {{item}} ver",
     "inventoryEditOffline": "Oyuncu çevrimdışı. Düzenlemeler bu sunucuya bir sonraki katılışında uygulanır.",
@@ -777,7 +811,6 @@
     "shareMusicActivity": "Müzik etkinliğini paylaş",
     "shareMusicActivityDescription": "Desteklenen müzik uygulamalarında ne dinlediğinizi gösterin",
     "presenceDescriptionMobile": "Masaüstünde boşta algılama, hareketsizlikten sonra seni otomatik olarak boşta işaretler. Mobilde durum seçicisini kullanarak Çevrimiçi, Boşta, Rahatsız Etme veya Görünmez ayarla — zamanlı süreler dahil.",
-    "presenceTitle": "Durum",
     "pushDescriptionDesktop": "Anlık bildirimler, boşta veya çevrimdışıyken mobil uygulamaya iletilir. Bu ayarlar cihazların arasında senkronize edilir.",
     "pushDescriptionMobile": "Boşta veya çevrimdışıyken telefonuna gönderilir. DM’ler bildirim gölgesinden hızlı yanıtı destekler.",
     "pushTitle": "Anlık bildirimler",
@@ -809,6 +842,12 @@
     "exploreFeed": "Feed'i keşfedin",
     "finishLater": "Sonra bitir",
     "next": "İleri",
+    "profileNudge": {
+      "customize": "Profili Özelleştir",
+      "description": "İnsanların adından fazlasını görmesi için blok, profil teması, arka plan veya müzik ekle.",
+      "notNow": "Şimdi Değil",
+      "title": "Profilini kendine göre yap"
+    },
     "progress": "Adım {{current}} / {{total}}",
     "runAgain": "Hesap kurulumu",
     "runAgainAction": "Tekrar başlat",
@@ -906,7 +945,6 @@
         "deleteSelectedAvatar": "Seçili avatarı sil",
         "draftsPlaceholder_one": "{{count}} taslak",
         "draftsPlaceholder_other": "{{count}} taslak",
-        "drawAvatarTitle": "Avatar çiz",
         "drawBeforeSaving": "Kaydetmeden önce bir şeyler çiz",
         "drawDraftsDescription": "Kayıtlı bir çizimi al veya aşağıdakilerden birini düzenlemeye devam et",
         "drawDraftsTitle": "Çizim taslakları",
@@ -945,7 +983,6 @@
     "avatarRemoved": "Avatar kaldırıldı",
     "avatarStudio": "Avatar stüdyosu",
     "avatarStudioDescriptionDesktop": "Yükleme, çizim ve önizlemeler için tam düzenleyiciyi aç — veya aşağıdan hızlıca başla",
-    "avatarStudioDescriptionMobile": "Yeni bir avatar yükle veya aşağıdan hızlıca başla",
     "blocks": {
       "activity": "Etkinlik",
       "addLink": "Bağlantı ekle",
@@ -988,7 +1025,6 @@
       "noLinksYet": "Henüz bağlantı yok",
       "noMutualSpaces": "Ortak alan yok",
       "noRecentActivity": "Yakın zamanda etkinlik yok",
-      "noResults": "Sonuç yok",
       "noRolesToShow": "Gösterilecek rol yok",
       "notFriendsYet": "Henüz arkadaş değilsiniz",
       "nowPlaying": "Şimdi çalıyor",
@@ -1021,7 +1057,6 @@
     "currentAvatar": "Mevcut avatar",
     "currentAvatarDescription": "Başka bir yüklemeye veya hazır ayara geçmeden önce mevcut avatarını önizle",
     "customizeProfile": "Profili Özelleştir",
-    "displayNameDescription": "Adının Mutualzz genelinde nasıl görüneceğini güncelle",
     "done": "Bitti",
     "draw": {
       "background": "Arka plan",
@@ -1106,7 +1141,6 @@
     },
     "failedRemoveAvatar": "Avatar kaldırılamadı",
     "failedRestoreAvatar": "Avatar geri yüklenemedi",
-    "failedUpdateDisplayName": "Görünen ad güncellenemedi",
     "failedUpdateAvatar": "Avatar güncellenemedi",
     "failedUploadAvatar": "Avatar yüklenemedi",
     "gallery": {
@@ -1446,7 +1480,6 @@
         "reset": "Döndürmeyi sıfırla",
         "title": "Döndürme: {{value}}°"
       },
-      "searchFailed": "Arama başarısız",
       "selectedBlock": "Seçili blok",
       "size": {
         "height": "Yükseklik ({{value}}%)",
@@ -1552,7 +1585,6 @@
     "quickEdit": "Hızlı düzenleme",
     "remove": "Kaldır",
     "removeCurrentAvatar": "Mevcut avatarı kaldır",
-    "saveChanges": "Değişiklikleri kaydet",
     "saving": "Kaydediliyor…",
     "seo": {
       "configuredDescription": "{{name}}'in özelleştirilmiş profilini Mutualzz'da görüntüleyin",
@@ -1633,6 +1665,8 @@
   "textAndChat": {
     "chatFontScale": "Sohbet yazı tipi boyutu",
     "chatFontScaleDescription": "Kanallarda ve DM'lerde mesaj metni boyutunu ölçeklendirin",
+    "confirmDeletes": "Silme onayı uyarısı",
+    "confirmDeletesDescription": "Bir mesajı, gönderiyi veya yorumu silmeden önce sor. Atlamak için silerken Shift tuşunu basılı tut.",
     "displayTitle": "Görünüm",
     "gifAutoplay": "Otomatik oynatılan GIF'ler",
     "gifAutoplayDescription": "Animasyonlu GIF'ler sohbette göründüklerinde otomatik olarak oynatılır",
@@ -1656,22 +1690,27 @@
     "timestampAbsolute": "Mutlak",
     "timestampFormat": "Zaman damgası biçimi",
     "timestampFormatDescription": "Mesaj zaman damgaları nasıl görüntülenir?",
-    "timestampRelative": "Akraba",
-    "title": "Mesajlar"
+    "timestampRelative": "Akraba"
   },
   "themeCreator": {
     "actions": {
       "deleteDraft": "Taslağı Sil",
       "deleteTheme": "Temayı Sil",
+      "inUse": "Kullanımda",
       "publish": "Yayınla",
+      "publishCommunity": "Toplulukta Yayınla",
+      "remix": "Remiksle",
       "reset": "Sıfırla",
+      "save": "Temayı Kaydet",
       "saveDraft": "Taslağı Kaydet",
-      "saveDraftLower": "Taslağı kaydet",
+      "unpublishCommunity": "Topluluktan Kaldır",
+      "unsave": "Kaydedilenlerden Kaldır",
       "update": "Güncelle",
       "updateDraft": "Taslağı Güncelle",
-      "updateDraftLower": "Taslağı güncelle"
+      "use": "Temayı Kullan"
     },
     "contrast": {
+      "adaptiveLow": "Oluşturulan {{textColor}} okunması zor: {{ratio}}:1, hedef {{target}}:1",
       "background": "arka plan",
       "low": "Okunması zor ({{surface}}): {{ratio}}:1, hedef {{target}}:1",
       "surface": "yüzeyler"
@@ -1714,31 +1753,24 @@
       "backgroundDescription": "Uygulamanın arka plan rengi",
       "backgroundImage": "Arka plan resmi",
       "backgroundImageDescription": "Kullanıcı arayüzünün arkasında gösterilen isteğe bağlı duvar kağıdı. Renk hala bir yedek olarak geçerlidir.",
-      "backgroundShort": "Arka plan",
       "baseColor": "Temel renk",
       "baseColorDescription": "Uygulamanın temel rengi",
       "baseText": "Temel Metin Rengi",
-      "baseTextShort": "Temel metin",
       "black": "Siyah Renk",
       "blackDescription": "Açık arka planda metin ve simgeler için kullanılacak renk",
-      "blackShort": "Siyah",
       "chooseBackgroundImage": "Resim seç",
       "danger": "Tehlike Rengi",
       "dangerDescription": "Genellikle uygulamadaki hataları ve başarısızlığı belirtmek için kullanılır",
-      "dangerShort": "Tehlike",
       "info": "Bilgi Rengi",
       "infoDescription": "Genellikle ek bilgiyi belirtmek için kullanılır",
-      "infoShort": "Bilgi",
       "mutedText": "Soluk Metin Rengi",
       "mutedTextDescription": "Soluk metinler için kullanılır",
       "mutedTextShort": "Soluk metin",
       "neutral": "Nötr Renk",
       "neutralDescription": "Genellikle nötr veya etkin olmayan bir durumu belirtmek için kullanılır",
-      "neutralShort": "Nötr",
       "primary": "Birincil Renk",
       "primaryDescription": "Genellikle birincil eylemi veya önemli öğeleri belirtmek için kullanılır",
       "primaryIconsHint": "Otomatik oluşturulan simgeler bu renkten türetilir",
-      "primaryShort": "Birincil",
       "primaryText": "Birincil Metin Rengi",
       "primaryTextDescription": "Metinler için temel renk",
       "primaryTextHint": "Genellikle koyu arka planlarda beyaza yakın, açık arka planlarda siyaha yakın kullanılır",
@@ -1749,38 +1781,23 @@
       "secondaryTextShort": "İkincil metin",
       "success": "Başarı Rengi",
       "successDescription": "Genellikle başarılı veya olumlu bir eylemi belirtmek için kullanılır",
-      "successShort": "Başarı",
       "surface": "Yüzey Rengi",
       "surfaceDescription": "Bu renk kartlara, sayfalara ve menülere uygulanır",
       "surfaceEmbossedHint": "Kabartmalı stili tercih ediyorsan bu rengi değiştirmeni öneririm",
       "surfaceInfo": "belirli arayüz öğelerine otomatik uyarlanır",
-      "surfaceShort": "Yüzey",
       "warning": "Uyarı Rengi",
       "warningDescription": "Genellikle dikkat gerektiren durumları belirtmek için kullanılır",
-      "warningShort": "Uyarı",
       "white": "Beyaz Renk",
-      "whiteDescription": "Koyu arka planda metin ve simgeler için kullanılacak renk",
-      "whiteShort": "Beyaz"
+      "whiteDescription": "Koyu arka planda metin ve simgeler için kullanılacak renk"
     },
     "details": {
-      "adaptiveTheme": "Uyarlanabilir tema",
-      "adaptiveThemeDescription": "Yüzey ve metin renklerini temel bir paletten otomatik türet",
-      "description": "Açıklama",
-      "descriptionPlaceholder": "İsteğe bağlı açıklama",
       "namePlaceholder": "Temam",
       "themeDescription": "Tema Açıklaması",
       "themeDescriptionHint": "Temanın kısa bir açıklaması",
       "themeName": "Tema Adı",
-      "themeNameDescription": "Teman için benzersiz bir ad",
-      "themeNameShort": "Tema adı"
-    },
-    "errors": {
-      "deleteFailed": "Tema silinemedi",
-      "publishFailed": "Tema yayınlanamadı",
-      "updateFailed": "Tema güncellenemedi"
+      "themeNameDescription": "Teman için benzersiz bir ad"
     },
     "filters": {
-      "adaptive": "Uyarlanabilir",
       "dark": "Koyu",
       "gradient": "Gradyan",
       "light": "Açık",
@@ -1793,6 +1810,7 @@
       "themeSummary": "{{type}} {{style}}{{adaptive}} Tema"
     },
     "library": {
+      "actionFailed": "Tema işlemi başarısız",
       "builtIn": "Yerleşik",
       "collections": {
         "arcane": "Gizemli",
@@ -1804,8 +1822,18 @@
         "ocean": "Okyanus",
         "romance": "Romantik"
       },
+      "community": "Topluluk",
       "drafts": "Taslaklar",
+      "fontsTab": "Yazı Tipleri",
+      "loadMore": "Daha Fazla Yükle",
+      "new": "Yeni",
+      "popular": "Popüler",
+      "published": "Toplulukta yayınlandı",
+      "remixed": "Remiks temalarına eklendi",
+      "removed": "Ekip tarafından kaldırıldı",
       "spaceThemes": "Alan temaları",
+      "themesTab": "Temalar",
+      "unpublished": "Topluluktan kaldırıldı",
       "yourThemes": "Temaların"
     },
     "loadedTypes": {
@@ -1815,11 +1843,7 @@
     },
     "manage": {
       "all": "Tümü",
-      "filters": "Filtreler",
-      "loadThemes": "Temaları Yükle",
-      "noThemesAvailable": "Kullanılabilir tema yok",
-      "pickTheme": "Bir tema seç",
-      "source": "Kaynak"
+      "loadThemes": "Temaları Yükle"
     },
     "mock": {
       "categories": {
@@ -1872,26 +1896,8 @@
       "typography": "Tipografi",
       "wallpaper": "Duvar kağıdı"
     },
-    "preview": {
-      "banner": "Şu anda bir tema önizleniyor",
-      "bannerNamed": "Şu anda bir tema önizleniyor: {{name}}",
-      "preview": "Önizleme",
-      "stop": "Önizlemeyi durdur",
-      "stopButton": "Durdur",
-      "stopShort": "Önizlemeyi Durdur"
-    },
-    "sections": {
-      "base": "Temel",
-      "semantic": "Anlamsal",
-      "typography": "Tipografi"
-    },
     "sidebar": {
       "adaptColorsAutomatically": "Renkleri Otomatik Uyarla"
-    },
-    "tabs": {
-      "colors": "Renkler",
-      "details": "Ayrıntılar",
-      "manage": "Yönet"
     },
     "themeStyles": {
       "gradient": "Gradyan",
@@ -1954,7 +1960,11 @@
     "noiseSuppressionDescriptionMobile": "Mikrofonunuzda cihazınızın yerleşik gürültü bastırma özelliğini kullanın",
     "noiseSuppressionOff": "Gürültü bastırma kapalı",
     "noiseSuppressionOn": "Gürültü bastırma açık",
-    "noMicrophones": "Mikrofon algılanmadı",
+    "noiseSuppressionQuality": "Gürültü bastırma kalitesi",
+    "noiseSuppressionQualityDescription": "Yüksek daha fazla gürültüyü giderir ancak bilgisayarınızın işlemcisini daha çok kullanır. Bilgisayarınız yetişemezse kendiliğinden Standart'a döner",
+    "noiseSuppressionQualityStandard": "Standart",
+    "noiseSuppressionQualityHigh": "Yüksek (daha fazla CPU kullanır)",
+    "noiseSuppressionQualityFallback": "Bilgisayarınız Yüksek'e yetişemediği için şimdilik Standart'a geçildi",
     "noSpeakers": "Hoparlör algılanmadı",
     "perUserVolume": "Kullanıcı başına ses",
     "perUserVolumeDescription": "Bir ses kanalındayken, her katılımcının senin için ne kadar yüksek duyulacağını ayarlamak üzere ses kaydırıcısını kullan. Bu ayarlar bu cihazda kaydedilir.",
@@ -1985,5 +1995,12 @@
     "voiceActivityDescription": "Mikrofonun yalnızca konuşurken iletir. Ses algılama çok hassas veya yeterince hassas değilse hassasiyeti ayarla.",
     "voiceActivitySection": "Ses etkinliği",
     "voiceActivityShort": "Ses etkinliği"
+  },
+  "whatsNew": {
+    "description": "Uygulama sürümün için güncellemeler, en yeniden eskiye",
+    "loading": "Güncellemeler yükleniyor…",
+    "empty": "Henüz güncelleme yok",
+    "loadMore": "Daha eski güncellemeleri yükle",
+    "new": "Yeni"
   }
 }

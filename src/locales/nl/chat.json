@@ -18,6 +18,7 @@
   "actions": {
     "addReaction": "Reactie toevoegen",
     "bookmark": "Bladwijzer",
+    "copy": "Kopiëren",
     "copyMessageLink": "Berichtlink kopiëren",
     "copyText": "Tekst kopiëren",
     "delete": "Verwijderen",
@@ -46,12 +47,10 @@
     "button": "Oproep",
     "calling": "Bellen…",
     "decline": "Weigeren",
-    "ended": "Oproep beëindigd",
     "endedLasted": "Oproep beëindigd — duur: {{duration}}",
     "inCall": "In gesprek",
     "incoming": "Incoming call",
     "join": "Deelnemen aan oproep",
-    "missed": "Gemiste oproep",
     "missedFrom": "Je hebt een oproep van {{name}} gemist",
     "soloTimeout": "Je kunt niet zo lang in dit kanaal blijven — bandbreedte groeit niet aan bomen",
     "start": "Oproep starten",
@@ -111,7 +110,6 @@
     "banMember": "Verbied {{username}}",
     "block": "Blokkeren",
     "cancelFriendRequest": "Vriendschapsverzoek annuleren",
-    "channelSettings": "Kanaalinstellingen",
     "closeDm": "Sluit DM",
     "copyLink": "Link kopiëren",
     "copyProfileLink": "Profiellink kopiëren",
@@ -137,8 +135,8 @@
     "manageGroup": "Groep beheren",
     "markAsRead": "Markeren als gelezen",
     "message": "Bericht",
-    "moveDown": "Ga naar beneden",
-    "moveUp": "Ga omhoog",
+    "moderation": "Moderatie",
+    "moveToVoice": "Verplaatsen naar…",
     "muteChannel": "Kanaal dempen",
     "muteDuration1h": "Voor 1 uur",
     "muteDuration1w": "Voor 1 week",
@@ -146,7 +144,6 @@
     "muteDuration8h": "Voor 8 uur",
     "muteNotifications": "Meldingen dempen",
     "muteSpace": "Ruimte dempen",
-    "muteSpaceForDuration": "Dempen voor een bepaalde duur…",
     "muteUntilTurnBackOn": "Totdat ik het weer inschakel",
     "noRolesAssigned": "Geen rollen toegewezen",
     "noRolesToAssign": "Er zijn geen rollen om toe te wijzen",
@@ -161,11 +158,13 @@
     "openInStaffPanel": "Openen in het personeelspaneel",
     "removeFriend": "Vriend verwijderen",
     "removeFromGroup": "Verwijderen uit groep",
+    "reorderChannels": "Kanalen herschikken",
     "reportAccount": "deze rekening",
     "reportSpace": "Rapportruimte",
     "reportSpaceLabel": "deze ruimte",
     "reportUser": "Gebruiker rapporteren",
     "roles": "Rollen",
+    "stream": "Stream",
     "suppressEveryone": "@everyone onderdrukken",
     "suppressRoles": "@rolvermeldingen onderdrukken",
     "unblock": "Deblokkeren",
@@ -184,7 +183,6 @@
     "addFriendsHint_one": "U kunt {{count}} meer vrienden toevoegen",
     "addFriendsHint_other": "U kunt {{count}} meer vrienden toevoegen",
     "createFailed": "Kan geen DM maken",
-    "createGroupA11y": "Groeps-DM maken",
     "createGroupMessage": "Groepsbericht maken",
     "createMessage": "Bericht maken",
     "createTitle": "Nieuw bericht",
@@ -193,7 +191,6 @@
     "newMessage": "Nieuw bericht",
     "rotate90": "Draai 90°",
     "searchPeople": "Zoek mensen",
-    "selected": "Gekozen",
     "title": "Privéberichten"
   },
   "downloading": "Downloaden…",
@@ -233,10 +230,12 @@
     "actions": {
       "deleteComment": "Reactie verwijderen",
       "deletePost": "Bericht verwijderen",
+      "like": "Leuk vinden",
       "openPost": "Bericht openen",
       "reportComment": "Reactie melden",
       "reportPost": "Bericht melden",
       "savePost": "Bericht opslaan",
+      "unlike": "Niet meer leuk vinden",
       "unsavePost": "Bericht niet opslaan"
     },
     "comments": {
@@ -268,6 +267,8 @@
       "schedulePost": "Bericht plannen",
       "viewScheduled": "Bekijk geplande berichten"
     },
+    "deleteCommentConfirm": "Weet je zeker dat je deze reactie wilt verwijderen? Dit kan niet ongedaan worden gemaakt.",
+    "deletePostConfirm": "Weet je zeker dat je dit bericht wilt verwijderen? Dit kan niet ongedaan worden gemaakt.",
     "embed": {
       "attachments_one": "{{count}}-bijlage",
       "attachments_other": "{{count}}-bijlagen",
@@ -283,9 +284,7 @@
     },
     "header": {
       "createPost": "Bericht maken",
-      "createPostSheetTitle": "Bericht maken",
-      "customizeProfile": "Profiel aanpassen",
-      "myProfile": "Mijn profiel"
+      "createPostSheetTitle": "Bericht maken"
     },
     "media": {
       "goToMediaA11y": "Ga naar media {{index}}",
@@ -317,12 +316,6 @@
       "saves": "Bespaart",
       "switchMode": "Schakel over naar {{mode}}"
     },
-    "tabs": {
-      "forYou": "Voor jou",
-      "friends": "Vrienden",
-      "saved": "Opgeslagen",
-      "scheduled": "Gepland"
-    },
     "title": "Feed"
   },
   "friends": {
@@ -332,7 +325,6 @@
     "allCount_other": "Alles - {{count}}",
     "alreadyFriends": "Al vrienden",
     "alreadySent": "Verzoek al verzonden",
-    "blockedBeforeRequest": "Je hebt deze gebruiker geblokkeerd. Deblokkeer ze voordat u een verzoek verzendt.",
     "copied": "Gekopieerd",
     "copy": "Kopiëren",
     "creatingLink": "Je vriendenlink maken…",
@@ -366,35 +358,26 @@
     "usernamePlaceholder": "Voer gebruikersnaam in"
   },
   "groupDm": {
-    "addRecipientFailed": "Kan ontvanger niet toevoegen",
     "conversationOptionsA11y": "Gesprek opties",
     "delete": "Groep verwijderen",
-    "deleteFailed": "Kan groep niet verwijderen",
     "edit": "Groep bewerken",
     "groupFullCount": "Deze groep is vol ({{current}}/{{max}})",
     "leave": "Groep verlaten",
-    "leaveFailed": "Kan de groep niet verlaten",
     "manage": {
       "changeIcon": "Pictogram wijzigen",
-      "deleteGroup": "Groep verwijderen",
       "groupName": "Groepsnaam",
       "icon": "Pictogram",
-      "leaveGroup": "Verlaat de groep",
       "members": "Leden",
       "remove": "Verwijderen",
       "removeIcon": "Pictogram verwijderen",
-      "removing": "Verwijderen…",
       "round": "Ronde",
       "saveChanges": "Wijzigingen opslaan",
-      "title": "Groep beheren",
-      "you": "(Jij)"
+      "title": "Groep beheren"
     },
     "maxRecipients": "Groeps-DM's mogen niet meer dan 9 ontvangers bevatten (10 inclusief u)",
     "membersCount": "Leden - {{value}}",
     "namePlaceholder": "bijv. Spelletjesavond",
     "noFriendsToAdd": "Geen vrienden om toe te voegen",
-    "removeMemberFailed": "Kan lid niet verwijderen",
-    "saveFailed": "Kan groep niet opslaan",
     "spotsRemaining_one": "{{count}}-plek resterend",
     "spotsRemaining_other": "{{count}}-plekken resterend",
     "title": "Groeps-DM"
@@ -411,16 +394,14 @@
     "openChannelList": "Kanaallijst openen",
     "openMessages": "Berichten openen",
     "pins": "Vastgepinde berichten",
-    "search": "Berichten zoeken",
-    "voice": {
-      "closeChatA11y": "Chat sluiten"
-    }
+    "search": "Berichten zoeken"
   },
   "home": "Home",
   "loading": "Laden…",
   "loadingChannel": "Kanaal laden…",
   "loadingMembersEllipsis": "Leden laden…",
   "mentions": {
+    "changelog": "Changelog",
     "channelNoAccess": "Geen toegang",
     "channels": "Kanalen",
     "channelsMatching": "Kanalen die overeenkomen met '{{query}}'",
@@ -435,6 +416,7 @@
     "unknownRole": "Onbekende rol"
   },
   "message": {
+    "deleteConfirm": "Weet je zeker dat je dit bericht wilt verwijderen? Dit kan niet ongedaan worden gemaakt.",
     "deleteFailed": "Kon bericht niet verwijderen: {{error}}",
     "edited": "(bewerkt)",
     "jumpFailed": "Kan dat bericht niet vinden",
@@ -554,7 +536,9 @@
     "sendsAt": "Wordt {{time}} verzonden",
     "setTime": "Tijd instellen",
     "tomorrowAt": "Morgen om {{time}}",
-    "uploadFile": "Bestand uploaden"
+    "uploadFile": "Bestand uploaden",
+    "uploadPhotos": "Foto's en video's",
+    "uploadFiles": "Bestanden"
   },
   "search": {
     "activeAfter": "Na {{date}}",
@@ -644,6 +628,7 @@
     },
     "controls": {
       "audioInMinecraft": "Je bent verbonden via Minecraft — microfoon en luidsprekers zijn in-game",
+      "cameraOptions": "Camera-opties",
       "connectedViaMinecraft": "Verbonden via Minecraft",
       "deafen": "Doof maken",
       "deafened": "Verdoofd",
@@ -653,11 +638,11 @@
       "holdToTalkA11y": "Houd ingedrukt om te praten",
       "live": "LIVE",
       "mute": "Dempen",
-      "muted": "Gedempt",
       "muteStream": "Stream dempen",
       "muteStreamAudio": "Streamaudio dempen",
       "muteUser": "Gebruiker dempen",
       "muteUserLocally": "Demp deze gebruiker lokaal",
+      "muted": "Gedempt",
       "noiseSuppression": "Ruisonderdrukking",
       "noiseSuppressionA11y": "Ruisonderdrukking",
       "noiseSuppressionApplying": "Bezig met toepassen…",
@@ -670,6 +655,7 @@
       "spaceMuted": "Ruimte gedempt",
       "stopSharing": "Stop met delen",
       "streamVolume": "Streamvolume",
+      "switchCamera": "Camera wisselen",
       "talking": "Praten…",
       "undeafen": "Doof maken opheffen",
       "unmute": "Dempen opheffen",
@@ -717,8 +703,7 @@
     "participant": {
       "serverDeafened": "Server verdoofd",
       "serverMuted": "Server gedempt",
-      "speaking": "Spreken",
-      "you": "(Jij)"
+      "speaking": "Spreken"
     },
     "peopleInVoice_one": "{{count}}-persoon is in stem",
     "peopleInVoice_other": "{{count}}-mensen zijn aan het woord",
@@ -754,7 +739,6 @@
       "deafenedBody": "Dit kanaal heeft speciale rechten. Om erin te luisteren, heb je iemand nodig, zoals een ruimtemoderator of beheerder, om je te ontluisteren.",
       "deafenedTitle": "Ruimte verdoofd",
       "dismiss": "Oké!",
-      "dismissMobile": "Begrepen",
       "mutedBody": "Dit kanaal heeft speciale rechten. Als u daarin wilt spreken, heeft u iemand nodig, zoals een ruimtemoderator of -beheerder, die het dempen opheft.",
       "mutedTitle": "Ruimte gedempt"
     },

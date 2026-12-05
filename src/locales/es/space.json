@@ -5,7 +5,6 @@
     "addMembersCount_other": "Añadir ({{count}})",
     "ban": "Banear",
     "clearPermissions": "Borrar permisos",
-    "createInvite": "Crear invitación",
     "createInviteLink": "Crear enlace de invitación",
     "createRole": "Crear rol",
     "creating": "Creando…",
@@ -17,7 +16,6 @@
     "leaveSpace": "Abandonar espacio",
     "markAllAsRead": "Marcar todo como leído",
     "revokeBan": "Revocar baneo",
-    "unbanMember": "Desbanear miembro",
     "unbanning": "Desbaneando…",
     "working": "Trabajando…"
   },
@@ -30,18 +28,13 @@
     "bannedAt": "Baneado el",
     "bannedBy": "Baneado por",
     "description": "Ver y administrar la lista de usuarios baneados en este espacio. Por ahora el baneo es por cuenta; introduciremos baneos por IP en el futuro.",
-    "descriptionShort": "Ver y administrar usuarios baneados en este espacio",
     "empty": "Nadie ha sido baneado aún",
     "noReason": "No se proporcionó motivo",
     "reason": "Motivo",
     "searchPlaceholder": "Buscar baneos por ID de usuario, nombre de usuario o nombre para mostrar",
-    "searchPlaceholderShort": "Buscar por nombre de usuario o ID de usuario",
-    "title": "Lista de baneos del espacio",
-    "unbanSuccess": "{{name}} desbaneado correctamente",
-    "unbanTitle": "¿Desbanear a {{name}}?"
+    "unbanSuccess": "{{name}} desbaneado correctamente"
   },
   "channels": {
-    "channelInvites": "Invitaciones del canal",
     "create": {
       "clear": "Borrar",
       "icon": "Icono del canal",
@@ -64,7 +57,6 @@
       "submit": "Crear categoría",
       "title": "Crear categoría"
     },
-    "createInvite": "Crear invitación",
     "createInviteLink": "Crear enlace de invitación",
     "delete": {
       "body": "¿Seguro que quieres eliminar {{name}}? Esta acción no se puede deshacer.",
@@ -78,13 +70,9 @@
       "confirm": "Eliminar categoría",
       "title": "¿Eliminar la categoría \"{{name}}\"?"
     },
-    "deleteChannelAction": "Eliminar canal",
     "empty": "No hay canales para reordenar",
     "failedMoveMember": "Error al mover al miembro",
     "nameEmpty": "El nombre del canal no puede estar vacío",
-    "namePlaceholder": "Nombre del canal",
-    "noCategory": "Sin categoría",
-    "noChannelInvites": "Aún no se han creado invitaciones para #{{channel}}",
     "noSpaceEmojis": "Aún no hay emojis del espacio",
     "overwrites": "Excepciones",
     "pages": {
@@ -92,7 +80,6 @@
       "overview": "General",
       "permissions": "Permisos"
     },
-    "permissionOverwrites": "Sobrescrituras de permisos",
     "permissions": {
       "addOverwrite": "Añadir sobrescritura de permisos",
       "flags": {
@@ -184,13 +171,10 @@
     "removeIcon": "Quitar icono",
     "reorderHint": "Arrastra los canales para reordenarlos. Coloca un canal directamente debajo de una categoría para agregarlo a ese grupo. Arrastra por encima de una categoría para quitarlo del grupo.",
     "restoreIcon": "Restaurar icono",
-    "saveOverwrite": "Guardar sobrescritura",
     "searchTargets": "Buscar roles o miembros…",
-    "selectOverwriteTarget": "Selecciona un destino de sobrescritura para editar los permisos específicos del canal",
     "settingsTitle": "Ajustes del canal",
     "topic": "Tema del canal",
     "topicHint": "Se muestra a los miembros en la parte superior del canal",
-    "topicPlaceholder": "Tema",
     "uploadEmoji": "Subir emoji",
     "uploadSticker": "Subir sticker"
   },
@@ -327,7 +311,6 @@
     },
     "pages": {
       "bans": "Baneos",
-      "channels": "Canales",
       "expressions": "Expresiones",
       "invites": "Invitaciones",
       "minecraftBridge": "Minecraft Puente",
@@ -369,7 +352,6 @@
       "hoist": "Mostrar los miembros del rol por separado de los miembros en línea",
       "mentionable": "Permitir que cualquiera @mencione este rol",
       "mentionableHint": "Los miembros con el permiso \"Mencionar @everyone, @here y todos los roles\" pueden mencionar este rol independientemente de esta configuración",
-      "mentionableHintShort": "Los miembros con el permiso de mencionar a todos aún pueden mencionar este rol",
       "roleColor": "Color del rol",
       "roleName": "Nombre del rol"
     },
@@ -377,12 +359,10 @@
     "empty": "Aún no se han creado roles para este espacio",
     "emptySearch": "Ningún rol coincide con tu búsqueda",
     "everyoneSubtitle": "@everyone - se aplica a todos los miembros del espacio",
-    "everyoneSuffix": " (@everyone)",
     "hierarchy": {
       "cantAssign": "No puedes asignar ni quitar este rol",
       "cantEditRole": "No puedes editar este rol porque está en o por encima de tu rol más alto",
       "cantManageMember": "No tienes permiso para administrar este miembro",
-      "cantManageMembers": "No puedes asignar ni quitar miembros de este rol",
       "cantReorder": "No puedes reordenar roles en o por encima de tu rol más alto",
       "dragToReorder": "Arrastra para reordenar",
       "dragToReorderHierarchy": "Arrastra para reordenar la jerarquía",
@@ -399,14 +379,11 @@
       "addFailed": "Error al agregar miembros al rol",
       "addSuccess_one": "Se agregó {{count}} miembro a {{roleName}}",
       "addSuccess_other": "Se agregaron {{count}} miembros a {{roleName}}",
-      "addTitle": "Agregar miembros",
-      "description": "Ver y administrar los miembros asignados a este rol",
       "emptyAssigned": "No se ha asignado este rol a ningún miembro",
       "emptySearch": "Ningún miembro coincide con tu búsqueda",
       "noEligible": "No hay miembros disponibles para agregar a este rol",
       "searchPlaceholder": "Buscar miembros",
-      "selectedCount": "{{selected}}/{{max}} seleccionados",
-      "title": "Miembros del rol"
+      "selectedCount": "{{selected}}/{{max}} seleccionados"
     },
     "membersColumn": "Miembros",
     "permissions": {
@@ -539,24 +516,11 @@
   "sheet": {
     "membersCount_one": "{{count}} miembro",
     "membersCount_other": "{{count}} miembros",
-    "mutedStatus": "Has silenciado este espacio",
-    "muteHelper": "Silenciar un espacio evita insignias de no leídos y sonidos de notificación a menos que te mencionen",
-    "muteSpace": "Silenciar {{spaceName}}",
-    "notificationSettingsTitle": "Configuración de notificaciones",
-    "onlineCount_one": "{{count}} en línea",
-    "onlineCount_other": "{{count}} en línea",
     "quickActions": {
       "invite": "Invitar",
       "notifications": "Notificaciones",
       "settings": "Configuración"
-    },
-    "serverNotificationSettings": "Configuración de notificaciones del servidor",
-    "serverSettingsTitle": "Configuración del espacio",
-    "settingsSection": "Configuración",
-    "spaceEmojis": "Emoji del espacio",
-    "suppressSettings": "Suprimir",
-    "unmuteSpace": "Dejar de silenciar {{spaceName}}",
-    "userManagementSection": "Gestión de usuarios"
+    }
   },
   "sidebar": {
     "bridges": "Puentes",

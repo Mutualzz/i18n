@@ -5,7 +5,6 @@
     "addMembersCount_other": "Aggiungi ({{count}})",
     "ban": "Banna",
     "clearPermissions": "Cancella autorizzazioni",
-    "createInvite": "Crea invito",
     "createInviteLink": "Crea collegamento di invito",
     "createRole": "Crea ruolo",
     "creating": "Creazione…",
@@ -17,7 +16,6 @@
     "leaveSpace": "Lascia lo spazio",
     "markAllAsRead": "Segna tutto come letto",
     "revokeBan": "Revoca ban",
-    "unbanMember": "Membro sbloccato",
     "unbanning": "Sblocco…",
     "working": "Elaborazione…"
   },
@@ -30,18 +28,13 @@
     "bannedAt": "Bannato il",
     "bannedBy": "Bandito da",
     "description": "Visualizza e gestisci l'elenco degli utenti bannati in questo spazio. Al momento i ban sono basati sull'account. In futuro introdurremo i ban per IP.",
-    "descriptionShort": "Visualizza e gestisci gli utenti esclusi in questo spazio",
     "empty": "Nessuno è stato ancora bannato",
     "noReason": "Nessun motivo fornito",
     "reason": "Motivo",
     "searchPlaceholder": "Cerca ban per ID utente, nome utente o nome visualizzato",
-    "searchPlaceholderShort": "Cerca per nome utente o ID utente",
-    "title": "Elenco dei ban dello spazio",
-    "unbanSuccess": "{{name}} sbloccato con successo",
-    "unbanTitle": "Sbloccare {{name}}?"
+    "unbanSuccess": "{{name}} sbloccato con successo"
   },
   "channels": {
-    "channelInvites": "Inviti al canale",
     "create": {
       "clear": "Cancella",
       "icon": "Icona del canale",
@@ -64,7 +57,6 @@
       "submit": "Crea categoria",
       "title": "Crea categoria"
     },
-    "createInvite": "Crea invito",
     "createInviteLink": "Crea collegamento di invito",
     "delete": {
       "body": "Sei sicuro di voler eliminare {{name}}? Questa azione non può essere annullata.",
@@ -78,13 +70,9 @@
       "confirm": "Elimina categoria",
       "title": "Eliminare la categoria \"{{name}}\"?"
     },
-    "deleteChannelAction": "Elimina canale",
     "empty": "Nessun canale da riordinare",
     "failedMoveMember": "Impossibile spostare il membro",
     "nameEmpty": "Il nome del canale non può essere vuoto",
-    "namePlaceholder": "Nome del canale",
-    "noCategory": "Nessuna categoria",
-    "noChannelInvites": "Nessun invito è stato ancora creato per #{{channel}}",
     "noSpaceEmojis": "Nessun emoji spaziale ancora",
     "overwrites": "Sovrascrive",
     "pages": {
@@ -92,7 +80,6 @@
       "overview": "Panoramica",
       "permissions": "Permessi"
     },
-    "permissionOverwrites": "L'autorizzazione viene sovrascritta",
     "permissions": {
       "addOverwrite": "Aggiungi sovrascrittura autorizzazione",
       "flags": {
@@ -184,13 +171,10 @@
     "removeIcon": "Rimuovi icona",
     "reorderHint": "Trascina i canali per riordinarli. Posiziona un canale direttamente sotto una categoria per aggiungerlo a quel gruppo. Trascina sopra una categoria per rimuoverla dal gruppo.",
     "restoreIcon": "Ripristina icona",
-    "saveOverwrite": "Salva sovrascrivi",
     "searchTargets": "Cerca ruoli o membri…",
-    "selectOverwriteTarget": "Seleziona una destinazione di sovrascrittura per modificare le autorizzazioni specifiche del canale",
     "settingsTitle": "Impostazioni del canale",
     "topic": "Argomento del canale",
     "topicHint": "Mostrato ai membri nella parte superiore del canale",
-    "topicPlaceholder": "Argomento",
     "uploadEmoji": "Carica emoji",
     "uploadSticker": "Carica adesivo"
   },
@@ -327,7 +311,6 @@
     },
     "pages": {
       "bans": "Ban",
-      "channels": "Canali",
       "expressions": "Espressioni",
       "invites": "Inviti",
       "minecraftBridge": "Minecraft Ponte",
@@ -369,7 +352,6 @@
       "hoist": "Visualizza i membri del ruolo separatamente dai membri online",
       "mentionable": "Consenti a chiunque di @mention questo ruolo",
       "mentionableHint": "I membri con l'autorizzazione \"Menziona @everyone, @here e tutti i ruoli\" possono menzionare questo ruolo indipendentemente da questa impostazione",
-      "mentionableHintShort": "I membri con l'autorizzazione Menziona tutti possono comunque menzionare questo ruolo",
       "roleColor": "Colore del ruolo",
       "roleName": "Nome del ruolo"
     },
@@ -377,12 +359,10 @@
     "empty": "Nessun ruolo è stato ancora creato per questo spazio",
     "emptySearch": "Nessun ruolo corrisponde alla tua ricerca",
     "everyoneSubtitle": "@everyone: si applica a tutti i membri dello spazio",
-    "everyoneSuffix": " (@everyone)",
     "hierarchy": {
       "cantAssign": "Non puoi assegnare o rimuovere questo ruolo",
       "cantEditRole": "Non puoi modificare questo ruolo perché è pari o superiore al tuo ruolo più alto",
       "cantManageMember": "Non hai l'autorizzazione per gestire questo membro",
-      "cantManageMembers": "Non puoi assegnare o rimuovere membri da questo ruolo",
       "cantReorder": "Non puoi riordinare i ruoli pari o superiori al tuo ruolo più alto",
       "dragToReorder": "Trascina per riordinare",
       "dragToReorderHierarchy": "Trascina per riordinare la gerarchia",
@@ -399,14 +379,11 @@
       "addFailed": "Impossibile aggiungere membri al ruolo",
       "addSuccess_one": "Aggiunto membro {{count}} a {{roleName}}",
       "addSuccess_other": "Aggiunti membri {{count}} a {{roleName}}",
-      "addTitle": "Aggiungi membri",
-      "description": "Visualizza e gestisci i membri assegnati a questo ruolo",
       "emptyAssigned": "A nessun membro è stato assegnato questo ruolo",
       "emptySearch": "Nessun membro corrisponde alla tua ricerca",
       "noEligible": "Nessun membro disponibile da aggiungere a questo ruolo",
       "searchPlaceholder": "Cerca membri",
-      "selectedCount": "{{selected}}/{{max}} selezionato",
-      "title": "Membri del ruolo"
+      "selectedCount": "{{selected}}/{{max}} selezionato"
     },
     "membersColumn": "Membri",
     "permissions": {
@@ -539,24 +516,11 @@
   "sheet": {
     "membersCount_one": "{{count}} membro",
     "membersCount_other": "{{count}} membri",
-    "mutedStatus": "Hai silenziato questo spazio",
-    "muteHelper": "Silenziare uno spazio impedisce badge non letti e suoni di notifica, a meno che non vieni menzionato",
-    "muteSpace": "Silenzia {{spaceName}}",
-    "notificationSettingsTitle": "Impostazioni notifiche",
-    "onlineCount_one": "{{count}} online",
-    "onlineCount_other": "{{count}} online",
     "quickActions": {
       "invite": "Invita",
       "notifications": "Notifiche",
       "settings": "Impostazioni"
-    },
-    "serverNotificationSettings": "Impostazioni notifiche server",
-    "serverSettingsTitle": "Impostazioni spazio",
-    "settingsSection": "Impostazioni",
-    "spaceEmojis": "Emoji dello spazio",
-    "suppressSettings": "Sopprimi",
-    "unmuteSpace": "Riattiva audio {{spaceName}}",
-    "userManagementSection": "Gestione utenti"
+    }
   },
   "sidebar": {
     "bridges": "Ponti",

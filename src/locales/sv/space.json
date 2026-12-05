@@ -5,7 +5,6 @@
     "addMembersCount_other": "Lägg till ({{count}})",
     "ban": "Bannlys",
     "clearPermissions": "Rensa behörigheter",
-    "createInvite": "Skapa inbjudan",
     "createInviteLink": "Skapa inbjudningslänk",
     "createRole": "Skapa roll",
     "creating": "Skapar…",
@@ -17,7 +16,6 @@
     "leaveSpace": "Lämna utrymme",
     "markAllAsRead": "Markera alla som lästa",
     "revokeBan": "Återkalla bannlysning",
-    "unbanMember": "Häv bannlysning",
     "unbanning": "Häver bannlysning…",
     "working": "Arbetar…"
   },
@@ -30,18 +28,13 @@
     "bannedAt": "Bannlyst den",
     "bannedBy": "Bannlyst av",
     "description": "Visa och hantera listan över bannlysta användare i detta utrymme. Just nu är bannlysningen kontbaserad; vi kommer att införa IP-bannlysningar i framtiden.",
-    "descriptionShort": "Visa och hantera bannlysta användare i detta utrymme",
     "empty": "Ingen har bannlysts ännu",
     "noReason": "Ingen anledning angiven",
     "reason": "Anledning",
     "searchPlaceholder": "Sök bannlysningar efter användar-ID, användarnamn eller visningsnamn",
-    "searchPlaceholderShort": "Sök efter användarnamn eller användar-ID",
-    "title": "Bannlysningslista för utrymme",
-    "unbanSuccess": "Hävde bannlysningen för {{name}}",
-    "unbanTitle": "Häv bannlysning för {{name}}?"
+    "unbanSuccess": "Hävde bannlysningen för {{name}}"
   },
   "channels": {
-    "channelInvites": "Kanalinbjudningar",
     "create": {
       "clear": "Rensa",
       "icon": "Kanalikon",
@@ -64,7 +57,6 @@
       "submit": "Skapa kategori",
       "title": "Skapa kategori"
     },
-    "createInvite": "Skapa inbjudan",
     "createInviteLink": "Skapa inbjudningslänk",
     "delete": {
       "body": "Är du säker på att du vill ta bort {{name}}? Denna åtgärd kan inte ångras.",
@@ -78,13 +70,9 @@
       "confirm": "Ta bort kategori",
       "title": "Ta bort kategorin \"{{name}}\"?"
     },
-    "deleteChannelAction": "Ta bort kanal",
     "empty": "Inga kanaler att ordna om",
     "failedMoveMember": "Kunde inte flytta medlem",
     "nameEmpty": "Kanalnamnet får inte vara tomt",
-    "namePlaceholder": "Kanalnamn",
-    "noCategory": "Ingen kategori",
-    "noChannelInvites": "Inga inbjudningar har skapats för #{{channel}} ännu",
     "noSpaceEmojis": "Inga utrymmesemojis ännu",
     "overwrites": "Överskrivningar",
     "pages": {
@@ -92,7 +80,6 @@
       "overview": "Översikt",
       "permissions": "Behörigheter"
     },
-    "permissionOverwrites": "Behörighetsöverskrivningar",
     "permissions": {
       "addOverwrite": "Lägg till behörighetsöverskrivning",
       "flags": {
@@ -184,13 +171,10 @@
     "removeIcon": "Ta bort ikon",
     "reorderHint": "Dra kanaler för att ändra ordning. Placera en kanal direkt under en kategori för att lägga till den i den gruppen. Dra ovanför en kategori för att ta bort den från gruppen.",
     "restoreIcon": "Återställ ikon",
-    "saveOverwrite": "Spara överskrivning",
     "searchTargets": "Sök roller eller medlemmar…",
-    "selectOverwriteTarget": "Välj ett överskrivningsmål för att redigera kanalspecifika behörigheter",
     "settingsTitle": "Kanalinställningar",
     "topic": "Kanalämne",
     "topicHint": "Visas för medlemmar högst upp i kanalen",
-    "topicPlaceholder": "Ämne",
     "uploadEmoji": "Ladda upp emoji",
     "uploadSticker": "Ladda upp dekal"
   },
@@ -327,7 +311,6 @@
     },
     "pages": {
       "bans": "Bannlysningar",
-      "channels": "Kanaler",
       "expressions": "Uttryck",
       "invites": "Inbjudningar",
       "minecraftBridge": "Minecraft-bridge",
@@ -369,7 +352,6 @@
       "hoist": "Visa rollmedlemmar separat från online-medlemmar",
       "mentionable": "Tillåt alla att @mention denna roll",
       "mentionableHint": "Medlemmar med behörigheten \"Nämn @everyone, @here och alla roller\" kan nämna denna roll oavsett denna inställning",
-      "mentionableHintShort": "Medlemmar med behörigheten att nämna alla kan fortfarande nämna denna roll",
       "roleColor": "Rollfärg",
       "roleName": "Rollnamn"
     },
@@ -377,12 +359,10 @@
     "empty": "Inga roller har skapats för detta utrymme ännu",
     "emptySearch": "Inga roller matchar din sökning",
     "everyoneSubtitle": "@everyone – gäller alla utrymmesmedlemmar",
-    "everyoneSuffix": " (@everyone)",
     "hierarchy": {
       "cantAssign": "Du kan inte tilldela eller ta bort denna roll",
       "cantEditRole": "Du kan inte redigera denna roll eftersom den är på eller över din högsta roll",
       "cantManageMember": "Du har inte behörighet att hantera denna medlem",
-      "cantManageMembers": "Du kan inte tilldela eller ta bort medlemmar från denna roll",
       "cantReorder": "Du kan inte ändra ordningen på roller på eller över din högsta roll",
       "dragToReorder": "Dra för att ändra ordning",
       "dragToReorderHierarchy": "Dra för att ändra hierarki",
@@ -399,14 +379,11 @@
       "addFailed": "Kunde inte lägga till medlemmar i rollen",
       "addSuccess_one": "Lade till {{count}} medlem i {{roleName}}",
       "addSuccess_other": "Lade till {{count}} medlemmar i {{roleName}}",
-      "addTitle": "Lägg till medlemmar",
-      "description": "Visa och hantera medlemmar som tilldelats denna roll",
       "emptyAssigned": "Inga medlemmar har tilldelats denna roll",
       "emptySearch": "Inga medlemmar matchar din sökning",
       "noEligible": "Inga medlemmar tillgängliga att lägga till i denna roll",
       "searchPlaceholder": "Sök medlemmar",
-      "selectedCount": "{{selected}}/{{max}} valda",
-      "title": "Rollmedlemmar"
+      "selectedCount": "{{selected}}/{{max}} valda"
     },
     "membersColumn": "Medlemmar",
     "permissions": {
@@ -539,24 +516,11 @@
   "sheet": {
     "membersCount_one": "{{count}} medlem",
     "membersCount_other": "{{count}} medlemmar",
-    "mutedStatus": "Du har tystat den här Space",
-    "muteHelper": "Att tysta en Space förhindrar olästa märken och aviseringsljud om du inte blir omnämnd",
-    "muteSpace": "Tysta {{spaceName}}",
-    "notificationSettingsTitle": "Aviseringsinställningar",
-    "onlineCount_one": "{{count}} online",
-    "onlineCount_other": "{{count}} online",
     "quickActions": {
       "invite": "Bjud in",
       "notifications": "Aviseringar",
       "settings": "Inställningar"
-    },
-    "serverNotificationSettings": "Serverinställningar för aviseringar",
-    "serverSettingsTitle": "Space-inställningar",
-    "settingsSection": "Inställningar",
-    "spaceEmojis": "Space-emoji",
-    "suppressSettings": "Undertryck",
-    "unmuteSpace": "Häv tystning av {{spaceName}}",
-    "userManagementSection": "Användarhantering"
+    }
   },
   "sidebar": {
     "bridges": "Bryggor",

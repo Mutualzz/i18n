@@ -5,7 +5,6 @@
     "addMembersCount_other": "Toevoegen ({{count}})",
     "ban": "Verbannen",
     "clearPermissions": "Wis machtigingen",
-    "createInvite": "Uitnodiging maken",
     "createInviteLink": "Maak een uitnodigingslink",
     "createRole": "Rol maken",
     "creating": "Maken…",
@@ -17,7 +16,6 @@
     "leaveSpace": "Ruimte verlaten",
     "markAllAsRead": "Alles markeren als gelezen",
     "revokeBan": "Verbod intrekken",
-    "unbanMember": "Lid opheffen",
     "unbanning": "Verbanning ongedaan maken…",
     "working": "Bezig…"
   },
@@ -30,18 +28,13 @@
     "bannedAt": "Verboden bij",
     "bannedBy": "Verboden door",
     "description": "Bekijk en beheer de lijst met uitgesloten gebruikers in deze ruimte. Vanaf nu is het verbod gebaseerd op accounts, we zullen in de toekomst IP-verboden introduceren.",
-    "descriptionShort": "Bekijk en beheer uitgesloten gebruikers in deze ruimte",
     "empty": "Er is nog niemand verboden",
     "noReason": "Geen reden opgegeven",
     "reason": "Reden",
     "searchPlaceholder": "Zoek verboden op gebruikers-ID, gebruikersnaam of weergavenaam",
-    "searchPlaceholderShort": "Zoek op gebruikersnaam of gebruikers-ID",
-    "title": "Lijst met ruimteverboden",
-    "unbanSuccess": "De verbanning van {{name}} is opgeheven",
-    "unbanTitle": "{{name}} ongedaan maken?"
+    "unbanSuccess": "De verbanning van {{name}} is opgeheven"
   },
   "channels": {
-    "channelInvites": "Kanaaluitnodigingen",
     "create": {
       "clear": "Wissen",
       "icon": "Kanaalpictogram",
@@ -64,7 +57,6 @@
       "submit": "Categorie maken",
       "title": "Categorie maken"
     },
-    "createInvite": "Uitnodiging maken",
     "createInviteLink": "Maak een uitnodigingslink",
     "delete": {
       "body": "Weet u zeker dat u {{name}} wilt verwijderen? Deze actie kan niet ongedaan worden gemaakt.",
@@ -78,13 +70,9 @@
       "confirm": "Categorie verwijderen",
       "title": "Categorie \"{{name}}\" verwijderen?"
     },
-    "deleteChannelAction": "Kanaal verwijderen",
     "empty": "Geen kanalen om opnieuw te ordenen",
     "failedMoveMember": "Kan lid niet verplaatsen",
     "nameEmpty": "Kanaalnaam mag niet leeg zijn",
-    "namePlaceholder": "Kanaalnaam",
-    "noCategory": "Geen categorie",
-    "noChannelInvites": "Er zijn nog geen uitnodigingen gemaakt voor #{{channel}}",
     "noSpaceEmojis": "Nog geen ruimte-emoji's",
     "overwrites": "Overschrijft",
     "pages": {
@@ -92,7 +80,6 @@
       "overview": "Overzicht",
       "permissions": "Machtigingen"
     },
-    "permissionOverwrites": "Toestemming overschrijft",
     "permissions": {
       "addOverwrite": "Toestemming overschrijven toevoegen",
       "flags": {
@@ -184,13 +171,10 @@
     "removeIcon": "Pictogram verwijderen",
     "reorderHint": "Versleep kanalen om ze opnieuw te ordenen. Plaats een kanaal direct onder een categorie om het aan die groep toe te voegen. Sleep boven een categorie om deze uit de groep te verwijderen.",
     "restoreIcon": "Icoon herstellen",
-    "saveOverwrite": "Opslaan overschrijven",
     "searchTargets": "Zoek rollen of leden…",
-    "selectOverwriteTarget": "Selecteer een overschrijfdoel om kanaalspecifieke machtigingen te bewerken",
     "settingsTitle": "Kanaalinstellingen",
     "topic": "Kanaalonderwerp",
     "topicHint": "Wordt bovenaan het kanaal getoond aan leden",
-    "topicPlaceholder": "Onderwerp",
     "uploadEmoji": "Emoji uploaden",
     "uploadSticker": "Sticker uploaden"
   },
@@ -327,7 +311,6 @@
     },
     "pages": {
       "bans": "Verbanningen",
-      "channels": "Kanalen",
       "expressions": "Expressies",
       "invites": "Uitnodigingen",
       "minecraftBridge": "Minecraft-bridge",
@@ -369,7 +352,6 @@
       "hoist": "Geef rolleden afzonderlijk weer van online leden",
       "mentionable": "Sta iedereen toe deze rol @mention te gebruiken",
       "mentionableHint": "Leden met de machtiging \"Noem @everyone, @here en alle rollen\" kunnen deze rol vermelden, ongeacht deze instelling",
-      "mentionableHintShort": "Leden met de machtiging 'iedereen vermelden' kunnen deze rol nog steeds vermelden",
       "roleColor": "Kleur van de rol",
       "roleName": "Rolnaam"
     },
@@ -377,12 +359,10 @@
     "empty": "Er zijn nog geen rollen gemaakt voor deze ruimte",
     "emptySearch": "Er zijn geen rollen die overeenkomen met uw zoekopdracht",
     "everyoneSubtitle": "@everyone - geldt voor alle leden van de ruimte",
-    "everyoneSuffix": " (@everyone)",
     "hierarchy": {
       "cantAssign": "U kunt deze rol niet toewijzen of verwijderen",
       "cantEditRole": "U kunt deze rol niet bewerken omdat deze zich op of boven uw hoogste rol bevindt",
       "cantManageMember": "U heeft geen toestemming om dit lid te beheren",
-      "cantManageMembers": "U kunt geen leden aan deze rol toewijzen of verwijderen",
       "cantReorder": "U kunt de rollen niet opnieuw rangschikken op of boven uw hoogste rol",
       "dragToReorder": "Sleep om de volgorde te wijzigen",
       "dragToReorderHierarchy": "Sleep om de hiërarchie opnieuw te rangschikken",
@@ -399,14 +379,11 @@
       "addFailed": "Het is niet gelukt om leden aan de rol toe te voegen",
       "addSuccess_one": "{{count}}-lid toegevoegd aan {{roleName}}",
       "addSuccess_other": "{{count}}-leden toegevoegd aan {{roleName}}",
-      "addTitle": "Leden toevoegen",
-      "description": "Bekijk en beheer leden die aan deze rol zijn toegewezen",
       "emptyAssigned": "Er zijn geen leden toegewezen aan deze rol",
       "emptySearch": "Er zijn geen leden die overeenkomen met uw zoekopdracht",
       "noEligible": "Er zijn geen leden beschikbaar om aan deze rol toe te voegen",
       "searchPlaceholder": "Zoek leden",
-      "selectedCount": "{{selected}}/{{max}} geselecteerd",
-      "title": "Rol leden"
+      "selectedCount": "{{selected}}/{{max}} geselecteerd"
     },
     "membersColumn": "Leden",
     "permissions": {
@@ -539,24 +516,11 @@
   "sheet": {
     "membersCount_one": "{{count}} lid",
     "membersCount_other": "{{count}} leden",
-    "mutedStatus": "Je hebt deze ruimte gedempt",
-    "muteHelper": "Het dempen van een ruimte voorkomt ongelezen-badges en meldingsgeluiden, tenzij je wordt vermeld",
-    "muteSpace": "{{spaceName}} dempen",
-    "notificationSettingsTitle": "Meldingsinstellingen",
-    "onlineCount_one": "{{count}} online",
-    "onlineCount_other": "{{count}} online",
     "quickActions": {
       "invite": "Uitnodigen",
       "notifications": "Meldingen",
       "settings": "Instellingen"
-    },
-    "serverNotificationSettings": "Serverinstellingen voor meldingen",
-    "serverSettingsTitle": "Ruimte-instellingen",
-    "settingsSection": "Instellingen",
-    "spaceEmojis": "Ruimte-emoji",
-    "suppressSettings": "Onderdrukken",
-    "unmuteSpace": "Dempen van {{spaceName}} opheffen",
-    "userManagementSection": "Gebruikersbeheer"
+    }
   },
   "sidebar": {
     "bridges": "Bruggen",

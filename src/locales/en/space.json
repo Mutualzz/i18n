@@ -5,7 +5,6 @@
     "addMembersCount_other": "Add ({{count}})",
     "ban": "Ban",
     "clearPermissions": "Clear Permissions",
-    "createInvite": "Create Invite",
     "createInviteLink": "Create Invite Link",
     "createRole": "Create Role",
     "creating": "Creating…",
@@ -17,7 +16,6 @@
     "leaveSpace": "Leave Space",
     "markAllAsRead": "Mark All as Read",
     "revokeBan": "Revoke Ban",
-    "unbanMember": "Unban Member",
     "unbanning": "Unbanning…",
     "working": "Working…"
   },
@@ -30,18 +28,13 @@
     "bannedAt": "Banned At",
     "bannedBy": "Banned By",
     "description": "View and manage the list of banned users in this space. As of right now, bans are account-based. We will be introducing IP bans in the future.",
-    "descriptionShort": "View and manage banned users in this space",
     "empty": "No One Has Been Banned Yet",
     "noReason": "No Reason Provided",
     "reason": "Reason",
     "searchPlaceholder": "Search Bans by User ID, Username or Display Name",
-    "searchPlaceholderShort": "Search by Username or User ID",
-    "title": "Space Ban List",
-    "unbanSuccess": "Successfully Unbanned {{name}}",
-    "unbanTitle": "Unban {{name}}?"
+    "unbanSuccess": "Successfully Unbanned {{name}}"
   },
   "channels": {
-    "channelInvites": "Channel Invites",
     "create": {
       "clear": "Clear",
       "icon": "Channel Icon",
@@ -64,7 +57,6 @@
       "submit": "Create Category",
       "title": "Create Category"
     },
-    "createInvite": "Create Invite",
     "createInviteLink": "Create Invite Link",
     "delete": {
       "body": "Are you sure you want to delete {{name}}? This action cannot be undone.",
@@ -78,13 +70,9 @@
       "confirm": "Delete Category",
       "title": "Delete Category \"{{name}}\"?"
     },
-    "deleteChannelAction": "Delete Channel",
     "empty": "No Channels to Reorder",
     "failedMoveMember": "Failed to Move Member",
     "nameEmpty": "Channel Name Cannot Be Empty",
-    "namePlaceholder": "Channel Name",
-    "noCategory": "No Category",
-    "noChannelInvites": "No Invites Have Been Created for #{{channel}} Yet",
     "noSpaceEmojis": "No Space Emojis Yet",
     "overwrites": "Overwrites",
     "pages": {
@@ -92,7 +80,6 @@
       "overview": "Overview",
       "permissions": "Permissions"
     },
-    "permissionOverwrites": "Permission Overwrites",
     "permissions": {
       "addOverwrite": "Add Permission Overwrite",
       "flags": {
@@ -184,13 +171,10 @@
     "removeIcon": "Remove Icon",
     "reorderHint": "Drag channels to reorder them. Place a channel directly under a category to add it to that group. Drag above a category to remove it from the group.",
     "restoreIcon": "Restore Icon",
-    "saveOverwrite": "Save Overwrite",
     "searchTargets": "Search Roles or Members…",
-    "selectOverwriteTarget": "Select an overwrite target to edit channel-specific permissions",
     "settingsTitle": "Channel Settings",
     "topic": "Channel Topic",
     "topicHint": "Shown to members at the top of the channel",
-    "topicPlaceholder": "Topic",
     "uploadEmoji": "Upload Emoji",
     "uploadSticker": "Upload Sticker"
   },
@@ -329,7 +313,6 @@
     },
     "pages": {
       "bans": "Bans",
-      "channels": "Channels",
       "expressions": "Expressions",
       "invites": "Invites",
       "minecraftBridge": "Minecraft Bridge",
@@ -371,7 +354,6 @@
       "hoist": "Display Role Members Separately from Online Members",
       "mentionable": "Allow Anyone to @mention This Role",
       "mentionableHint": "Members with the \"Mention @everyone, @here, and All Roles\" permission can mention this role regardless of this setting",
-      "mentionableHintShort": "Members with the mention-everyone permission can still mention this role",
       "roleColor": "Role Color",
       "roleName": "Role Name"
     },
@@ -379,12 +361,10 @@
     "empty": "No Roles Have Been Created for This Space Yet",
     "emptySearch": "No Roles Match Your Search",
     "everyoneSubtitle": "@everyone - applies to all space members",
-    "everyoneSuffix": " (@everyone)",
     "hierarchy": {
       "cantAssign": "You can't assign or remove this role",
       "cantEditRole": "You can't edit this role because it's at or above your highest role",
       "cantManageMember": "You don't have permission to manage this member",
-      "cantManageMembers": "You can't assign or remove members from this role",
       "cantReorder": "You can't reorder roles at or above your highest role",
       "dragToReorder": "Drag to Reorder",
       "dragToReorderHierarchy": "Drag to Reorder Hierarchy",
@@ -401,16 +381,13 @@
       "addFailed": "Failed to Add Members to Role",
       "addSuccess_one": "Added {{count}} Member to {{roleName}}",
       "addSuccess_other": "Added {{count}} Members to {{roleName}}",
-      "addTitle": "Add Members",
       "removeFailed": "Failed to Remove Role from Member",
       "removeFromRole": "Remove from Role",
-      "description": "View and manage members assigned to this role",
       "emptyAssigned": "No Members Have Been Assigned This Role",
       "emptySearch": "No Members Match Your Search",
       "noEligible": "No Members Available to Add to This Role",
       "searchPlaceholder": "Search Members",
-      "selectedCount": "{{selected}}/{{max}} Selected",
-      "title": "Role Members"
+      "selectedCount": "{{selected}}/{{max}} Selected"
     },
     "membersColumn": "Members",
     "permissions": {
@@ -550,24 +527,11 @@
   "sheet": {
     "membersCount_one": "{{count}} Member",
     "membersCount_other": "{{count}} Members",
-    "mutedStatus": "You Have Muted This Space",
-    "muteHelper": "Muting a space prevents unread badges and notification sounds unless you are mentioned",
-    "muteSpace": "Mute {{spaceName}}",
-    "notificationSettingsTitle": "Notification Settings",
-    "onlineCount_one": "{{count}} Online",
-    "onlineCount_other": "{{count}} Online",
     "quickActions": {
       "invite": "Invite",
       "notifications": "Notifications",
       "settings": "Settings"
-    },
-    "serverNotificationSettings": "Server Notification Settings",
-    "serverSettingsTitle": "Space Settings",
-    "settingsSection": "Settings",
-    "spaceEmojis": "Space Emoji",
-    "suppressSettings": "Suppress",
-    "unmuteSpace": "Unmute {{spaceName}}",
-    "userManagementSection": "User Management"
+    }
   },
   "sidebar": {
     "bridges": "Bridges",
@@ -584,7 +548,8 @@
     "switchTo": "Switch To",
     "switchToDirectMessages": "Switch to Direct Messages",
     "switchToFeed": "Switch to Feed",
-    "switchToSpaces": "Switch to Spaces"
+    "switchToSpaces": "Switch to Spaces",
+    "noSpaces": "You're not in any spaces yet. Join one or create your own."
   },
   "spaceProfile": {
     "changeNickname": "Change Nickname",

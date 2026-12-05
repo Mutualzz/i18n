@@ -13,7 +13,6 @@
     "changeEmail": "メールアドレスを変更",
     "changePassword": "パスワードを変更",
     "changePasswordSuccess": "パスワードが正常に変更されました",
-    "changeUsername": "ユーザー名を変更",
     "changingUsername": "ユーザー名を変更中",
     "code": "コード",
     "confirm": "確認する",
@@ -38,7 +37,6 @@
     "logoutOtherSessions": "他の場所ではログアウトする",
     "logoutOtherSessionsConfirm": "これにより、他のすべてのデバイスからサインアウトされます。続く？",
     "newEmail": "新しいメールアドレス",
-    "newEmailShort": "新しいメール",
     "newPassword": "新しいパスワード",
     "newUsername": "新しいユーザー名",
     "noSessions": "アクティブなセッションが見つかりません",
@@ -58,12 +56,11 @@
     "unverified": "（未確認）",
     "username": "ユーザー名",
     "verificationCode": "確認コード",
-    "verify": "確認",
-    "verifyEmail": "メールを確認"
+    "verify": "確認"
   },
   "appearance": {
     "adaptWithCurrentTheme": "現在のテーマに合わせる",
-    "colorThemes": "カラーテーマ",
+    "browseThemes": "テーマを探す",
     "convertEmoticons": "絵文字を絵文字に変換する",
     "convertEmoticonsDescription": ":) のようなテキスト絵文字を自動的に絵文字に変換します",
     "createCustomTheme": "カスタムテーマを作成",
@@ -75,7 +72,7 @@
     "noDescription": "説明なし",
     "normal": "通常",
     "preferEmbossed": "エンボススタイルを優先",
-    "preferEmbossedShort": "エンボスを優先",
+    "savedThemes": "保存したテーマ",
     "spellcheck": "スペルチェック",
     "spellcheckDescription": "スペルミスのある単語に下線を引き、右クリックメニューに候補を表示します",
     "startupMode": "起動モード",
@@ -90,7 +87,6 @@
     "uiDensityDefault": "デフォルト",
     "uiDensityDescription": "サイドバー、設定、ナビゲーションの間隔を調整する",
     "uiDensitySpacious": "広々とした",
-    "uiDensityTitle": "UIの密度",
     "yourIcons": "あなたのアイコン",
     "yourThemes": "あなたのテーマ"
   },
@@ -346,8 +342,6 @@
     "image": "画像",
     "name": "名前",
     "nameEmpty": "エクスプレッション名を空にすることはできません",
-    "namePlaceholderEmoji": "私の絵文字",
-    "namePlaceholderSticker": "私のステッカー",
     "noEmojis": "まだ絵文字が作成されていません",
     "noStickers": "まだスタンプが作成されていません",
     "slotsAvailable_one": "残り {{count}} 枠",
@@ -360,32 +354,69 @@
     "upload": "アップロード",
     "uploadEmoji": "絵文字をアップロード",
     "uploadEmojiTitle": "絵文字をアップロード",
-    "uploadFailedEmoji": "絵文字のアップロードに失敗しました",
-    "uploadFailedSticker": "スタンプのアップロードに失敗しました",
     "uploading": "アップロード中…",
     "uploadSticker": "スタンプをアップロード",
-    "uploadStickerTitle": "スタンプをアップロード",
-    "useAs": ":{{name}}: として使用"
+    "uploadStickerTitle": "スタンプをアップロード"
   },
   "fonts": {
+    "actionFailed": "フォントの操作に失敗しました",
+    "browse": "フォントを探す",
     "customFont": "カスタムフォント",
     "defaultOption": "デフォルト（{{family}}）",
+    "delete": "フォントを削除",
+    "deleteDescription": "{{name}} を削除しますか？使用しているプロフィールとテーマはデフォルトのフォントに切り替わります。",
     "label": "フォント",
+    "licenses": {
+      "unknown": "不明なライセンス",
+      "ofl": "SIL Open Font License",
+      "apache": "Apache License 2.0",
+      "ufl": "Ubuntu Font License",
+      "cc0": "パブリックドメイン (CC0)",
+      "owned": "自分で作成した、または権利を持っているフォントです"
+    },
     "loadFromProvider": "Google / Bunny Fontsから読み込む",
     "noFonts": "表示するフォントがありません",
     "noMatch": "カタログに「{{query}}」に一致するフォントはありません",
     "pangram": "いろはにほへとちりぬるをわかよたれそつねならむ",
     "preview": "プレビュー",
+    "private": "非公開",
+    "public": "公開",
+    "publish": {
+      "title": "{{name}} を公開",
+      "description": "公開したフォントはコミュニティのフォントライブラリに表示され、誰でも保存して使えます。",
+      "detected": "このフォントファイルには {{license}} が含まれているため、共有できます。",
+      "notDetected": "このフォントファイルにはライセンスが記載されていません。配布されているライセンスを選んでください。",
+      "licensePlaceholder": "ライセンスを選択",
+      "confirmRights": "このフォントを共有する権利があります",
+      "success": "フォントを公開しました",
+      "failed": "フォントを公開できませんでした",
+      "action": "公開"
+    },
+    "publishAction": "コミュニティに公開",
+    "removed": "スタッフにより削除",
     "resetToDefault": "デフォルトに戻す",
+    "restricted": "このフォントのライセンスでは共有できません",
+    "save": "フォントを保存",
+    "savedLabel": "保存済み",
+    "searchCommunity": "コミュニティのフォントを検索…",
     "searchPlaceholder": "フォントを検索するか、Google Fontの名前を入力…",
     "searchPlaceholderShort": "フォントを検索",
+    "sections": {
+      "own": "あなたのフォント",
+      "saved": "保存したフォント",
+      "community": "コミュニティ",
+      "catalog": "カタログ"
+    },
     "signInToUpload": "カスタムフォントをアップロードするにはサインインしてください",
+    "unpublish": "コミュニティから削除",
+    "unsave": "保存済みから削除",
+    "uploadFailed": "フォントのアップロードに失敗しました",
+    "uploadHint": "TTF、OTF、WOFF、またはWOFF2、最大5 MB。テーマやプロフィールが表示されるときにオンデマンドで読み込まれます。",
     "uploaded": "アップロード済みフォント",
     "uploadedNamed": "アップロード済み · {{name}}",
     "uploadedSuccess": "フォントをアップロードしました",
-    "uploadFailed": "フォントのアップロードに失敗しました",
-    "uploadHint": "TTF、OTF、WOFF、またはWOFF2、最大5 MB。テーマやプロフィールが表示されるときにオンデマンドで読み込まれます。",
-    "useQuoted": "「{{name}}」を使用"
+    "useQuoted": "「{{name}}」を使用",
+    "uses": "保存数: {{count}}"
   },
   "helpAndSupport": "ヘルプとサポート",
   "keybinds": {
@@ -461,6 +492,9 @@
     "resetDmChannelListWidth": "DMリストの幅をリセット",
     "resetDmChannelListWidthAction": "リセット",
     "resetDmChannelListWidthDescription": "ダイレクトメッセージリストをデフォルトの幅に戻す",
+    "resetFeedSidebarWidth": "フィードのサイドバー幅をリセット",
+    "resetFeedSidebarWidthAction": "リセット",
+    "resetFeedSidebarWidthDescription": "フィードのサイドバーをデフォルトの幅に戻します",
     "resetSpaceOrder": "スペースの順序をリセットする",
     "resetSpaceOrderAction": "リセット",
     "resetSpaceOrderDescription": "スペースリストをデフォルトの順序に戻す",
@@ -541,9 +575,9 @@
     "inventoryCancelEdit": "キャンセル",
     "inventoryCancelEditWithLater_one": "キャンセル（以降 +{{count}}）",
     "inventoryCancelEditWithLater_other": "キャンセル（以降 +{{count}}）",
-    "inventoryDelete": "保存済みインベントリを削除",
-    "inventoryDeleteConfirm": "もう一度クリックで削除",
-    "inventoryDeleteConfirmTap": "もう一度タップで削除",
+    "inventoryDelete": "保存されたコピーを削除",
+    "inventoryDeleteConfirm": "もう一度クリックして削除",
+    "inventoryDeleteConfirmTap": "もう一度タップして削除",
     "inventoryEditAmount": "{{slot}} を {{amount}} 個に設定",
     "inventoryEditGive": "{{slot}} に {{item}} を {{amount}} 個付与",
     "inventoryEditOffline": "プレイヤーはオフラインです。次にこのサーバーに参加したときに変更が適用されます。",
@@ -775,7 +809,6 @@
     "shareMusicActivity": "音楽アクティビティを共有",
     "shareMusicActivityDescription": "対応している音楽アプリで聴いている曲を表示します",
     "presenceDescriptionMobile": "デスクトップの離席検出は、一定時間操作がないと自動的に離席中にします。モバイルでは、ステータス選択からオンライン、離席中、取り込み中、非表示を設定できます（時間指定の期間も含む）。",
-    "presenceTitle": "オンライン状態",
     "pushDescriptionDesktop": "プッシュ通知は、離席中またはオフラインのときにモバイルアプリに配信されます。これらの設定はすべてのデバイスで同期されます。",
     "pushDescriptionMobile": "離席中またはオフラインのときにスマートフォンに送信されます。DMは通知シェードからクイック返信に対応しています。",
     "pushTitle": "プッシュ通知",
@@ -807,6 +840,12 @@
     "exploreFeed": "フィードを探索する",
     "finishLater": "あとで完了",
     "next": "次へ",
+    "profileNudge": {
+      "customize": "プロフィールをカスタマイズ",
+      "description": "ブロック、プロフィールテーマ、背景、音楽を追加して、名前以外のあなたも見てもらいましょう。",
+      "notNow": "あとで",
+      "title": "プロフィールを自分らしく"
+    },
     "progress": "ステップ {{current}} / {{total}}",
     "runAgain": "アカウント設定",
     "runAgainAction": "もう一度行う",
@@ -904,7 +943,6 @@
         "deleteSelectedAvatar": "選択したアバターを削除",
         "draftsPlaceholder_one": "{{count}} 件の下書き",
         "draftsPlaceholder_other": "{{count}} 件の下書き",
-        "drawAvatarTitle": "アバターを描く",
         "drawBeforeSaving": "保存する前に何か描いてください",
         "drawDraftsDescription": "保存したスケッチを再開するか、下の下書きを編集し続けます",
         "drawDraftsTitle": "描画下書き",
@@ -943,7 +981,6 @@
     "avatarRemoved": "アバターを削除しました",
     "avatarStudio": "アバタースタジオ",
     "avatarStudioDescriptionDesktop": "アップロード、描画、プレビュー用のフルエディターを開く — または下からすばやく始められます",
-    "avatarStudioDescriptionMobile": "新しいアバターをアップロードするか、下からすばやく始められます",
     "blocks": {
       "activity": "アクティビティ",
       "addLink": "リンクを追加",
@@ -986,7 +1023,6 @@
       "noLinksYet": "リンクはまだありません",
       "noMutualSpaces": "共通のスペースがありません",
       "noRecentActivity": "最近のアクティビティはありません",
-      "noResults": "結果なし",
       "noRolesToShow": "表示するロールがありません",
       "notFriendsYet": "まだフレンドではありません",
       "nowPlaying": "再生中",
@@ -1019,7 +1055,6 @@
     "currentAvatar": "現在のアバター",
     "currentAvatarDescription": "別のアップロードやプリセットに切り替える前に、現在のアバターをプレビューします",
     "customizeProfile": "プロフィールをカスタマイズ",
-    "displayNameDescription": "Mutualzz での名前の表示方法を更新します",
     "done": "完了",
     "draw": {
       "background": "背景",
@@ -1104,7 +1139,6 @@
     },
     "failedRemoveAvatar": "アバターの削除に失敗しました",
     "failedRestoreAvatar": "アバターの復元に失敗しました",
-    "failedUpdateDisplayName": "表示名の更新に失敗しました",
     "failedUpdateAvatar": "アバターを更新できませんでした",
     "failedUploadAvatar": "アバターのアップロードに失敗しました",
     "gallery": {
@@ -1444,7 +1478,6 @@
         "reset": "回転をリセット",
         "title": "回転: {{value}}°"
       },
-      "searchFailed": "検索に失敗しました",
       "selectedBlock": "選択中のブロック",
       "size": {
         "height": "高さ ({{value}}%)",
@@ -1550,7 +1583,6 @@
     "quickEdit": "クイック編集",
     "remove": "削除",
     "removeCurrentAvatar": "現在のアバターを削除",
-    "saveChanges": "変更を保存",
     "saving": "保存中…",
     "seo": {
       "configuredDescription": "Mutualzz で {{name}} のカスタマイズされたプロフィールを表示します",
@@ -1631,6 +1663,8 @@
   "textAndChat": {
     "chatFontScale": "チャットのフォントサイズ",
     "chatFontScaleDescription": "チャネルと DM のメッセージ テキスト サイズを調整する",
+    "confirmDeletes": "削除の確認警告",
+    "confirmDeletesDescription": "メッセージ、投稿、コメントを削除する前に確認します。削除時に Shift キーを押したままにすると確認をスキップできます。",
     "displayTitle": "表示",
     "gifAutoplay": "GIFの自動再生",
     "gifAutoplayDescription": "アニメーション GIF がチャットに表示されると自動的に再生されます",
@@ -1654,22 +1688,27 @@
     "timestampAbsolute": "絶対",
     "timestampFormat": "タイムスタンプ形式",
     "timestampFormatDescription": "メッセージのタイムスタンプの表示方法",
-    "timestampRelative": "相対的",
-    "title": "メッセージ"
+    "timestampRelative": "相対的"
   },
   "themeCreator": {
     "actions": {
       "deleteDraft": "下書きを削除",
       "deleteTheme": "テーマを削除",
+      "inUse": "使用中",
       "publish": "公開",
+      "publishCommunity": "コミュニティに公開",
+      "remix": "リミックス",
       "reset": "リセット",
+      "save": "テーマを保存",
       "saveDraft": "下書きを保存",
-      "saveDraftLower": "下書きを保存",
+      "unpublishCommunity": "コミュニティから削除",
+      "unsave": "保存済みから削除",
       "update": "更新",
       "updateDraft": "下書きを更新",
-      "updateDraftLower": "下書きを更新"
+      "use": "テーマを使用"
     },
     "contrast": {
+      "adaptiveLow": "生成された{{textColor}}は読みにくいです: {{ratio}}:1（目安は {{target}}:1）",
       "background": "背景",
       "low": "{{surface}}上では読みにくいです: {{ratio}}:1（目安は {{target}}:1）",
       "surface": "サーフェス"
@@ -1712,31 +1751,24 @@
       "backgroundDescription": "アプリの背景色",
       "backgroundImage": "背景画像",
       "backgroundImageDescription": "UI の背後に表示されるオプションの壁紙。カラーはフォールバックとして引き続き適用されます。",
-      "backgroundShort": "背景",
       "baseColor": "ベース色",
       "baseColorDescription": "アプリのベース色",
       "baseText": "ベーステキスト色",
-      "baseTextShort": "ベーステキスト",
       "black": "黒色",
       "blackDescription": "明るい背景上のテキストとアイコンに使用する色",
-      "blackShort": "黒",
       "chooseBackgroundImage": "画像を選択してください",
       "danger": "危険色",
       "dangerDescription": "通常、アプリ内のエラーや失敗を示すために使用されます",
-      "dangerShort": "危険",
       "info": "情報色",
       "infoDescription": "通常、追加情報を示すために使用されます",
-      "infoShort": "情報",
       "mutedText": "ミュートテキスト色",
       "mutedTextDescription": "ミュートされたテキストに使用されます",
       "mutedTextShort": "ミュートテキスト",
       "neutral": "ニュートラル色",
       "neutralDescription": "通常、ニュートラルまたは非アクティブな状態を示すために使用されます",
-      "neutralShort": "ニュートラル",
       "primary": "プライマリ色",
       "primaryDescription": "通常、主要なアクションや重要な要素を示すために使用されます",
       "primaryIconsHint": "自動生成されたアイコンはこの色から導出されます",
-      "primaryShort": "プライマリ",
       "primaryText": "プライマリテキスト色",
       "primaryTextDescription": "テキストのベース色",
       "primaryTextHint": "通常、暗い背景には白っぽい色、明るい背景には黒っぽい色が使用されます",
@@ -1747,38 +1779,23 @@
       "secondaryTextShort": "セカンダリテキスト",
       "success": "成功色",
       "successDescription": "通常、成功または肯定的なアクションを示すために使用されます",
-      "successShort": "成功",
       "surface": "サーフェス色",
       "surfaceDescription": "この色はカード、シート、メニューに適用されます",
       "surfaceEmbossedHint": "エンボススタイルを使用する場合は、この色を変更することをお勧めします",
       "surfaceInfo": "特定のUI要素に自動的に適応します",
-      "surfaceShort": "サーフェス",
       "warning": "警告色",
       "warningDescription": "通常、注意を促し、ユーザーの注意を必要とすることを示すために使用されます",
-      "warningShort": "警告",
       "white": "白色",
-      "whiteDescription": "暗い背景上のテキストとアイコンに使用する色",
-      "whiteShort": "白"
+      "whiteDescription": "暗い背景上のテキストとアイコンに使用する色"
     },
     "details": {
-      "adaptiveTheme": "アダプティブテーマ",
-      "adaptiveThemeDescription": "ベースパレットからサーフェスとテキストの色を自動的に導出",
-      "description": "説明",
-      "descriptionPlaceholder": "説明（任意）",
       "namePlaceholder": "マイテーマ",
       "themeDescription": "テーマの説明",
       "themeDescriptionHint": "テーマの簡単な説明",
       "themeName": "テーマ名",
-      "themeNameDescription": "テーマの一意の名前",
-      "themeNameShort": "テーマ名"
-    },
-    "errors": {
-      "deleteFailed": "テーマの削除に失敗しました",
-      "publishFailed": "テーマの公開に失敗しました",
-      "updateFailed": "テーマの更新に失敗しました"
+      "themeNameDescription": "テーマの一意の名前"
     },
     "filters": {
-      "adaptive": "アダプティブ",
       "dark": "ダーク",
       "gradient": "グラデーション",
       "light": "ライト",
@@ -1791,6 +1808,7 @@
       "themeSummary": "{{type}} {{style}}{{adaptive}}テーマ"
     },
     "library": {
+      "actionFailed": "テーマの操作に失敗しました",
       "builtIn": "組み込み",
       "collections": {
         "arcane": "アルケイン",
@@ -1802,8 +1820,18 @@
         "ocean": "オーシャン",
         "romance": "ロマンス"
       },
+      "community": "コミュニティ",
       "drafts": "下書き",
+      "fontsTab": "フォント",
+      "loadMore": "さらに読み込む",
+      "new": "新着",
+      "popular": "人気",
+      "published": "コミュニティに公開しました",
+      "remixed": "リミックスをあなたのテーマに追加しました",
+      "removed": "スタッフにより削除",
       "spaceThemes": "スペーステーマ",
+      "themesTab": "テーマ",
+      "unpublished": "コミュニティから削除しました",
       "yourThemes": "あなたのテーマ"
     },
     "loadedTypes": {
@@ -1813,11 +1841,7 @@
     },
     "manage": {
       "all": "すべて",
-      "filters": "フィルター",
-      "loadThemes": "テーマを読み込む",
-      "noThemesAvailable": "利用可能なテーマがありません",
-      "pickTheme": "テーマを選択",
-      "source": "ソース"
+      "loadThemes": "テーマを読み込む"
     },
     "mock": {
       "categories": {
@@ -1870,26 +1894,8 @@
       "typography": "タイポグラフィ",
       "wallpaper": "壁紙"
     },
-    "preview": {
-      "banner": "テーマをプレビュー中",
-      "bannerNamed": "テーマをプレビュー中: {{name}}",
-      "preview": "プレビュー",
-      "stop": "プレビューを停止",
-      "stopButton": "停止",
-      "stopShort": "プレビューを停止"
-    },
-    "sections": {
-      "base": "ベース",
-      "semantic": "セマンティック",
-      "typography": "タイポグラフィ"
-    },
     "sidebar": {
       "adaptColorsAutomatically": "色を自動的に適応"
-    },
-    "tabs": {
-      "colors": "色",
-      "details": "詳細",
-      "manage": "管理"
     },
     "themeStyles": {
       "gradient": "グラデーション",
@@ -1952,7 +1958,11 @@
     "noiseSuppressionDescriptionMobile": "デバイスのマイクに内蔵のノイズ抑制を使用します",
     "noiseSuppressionOff": "ノイズ抑制オフ",
     "noiseSuppressionOn": "ノイズ抑制オン",
-    "noMicrophones": "マイクが検出されませんでした",
+    "noiseSuppressionQuality": "ノイズ抑制の品質",
+    "noiseSuppressionQualityDescription": "「高」はより多くのノイズを除去しますが、コンピューターのプロセッサーをより多く使用します。処理が追いつかない場合は、自動的に「標準」に戻ります",
+    "noiseSuppressionQualityStandard": "標準",
+    "noiseSuppressionQualityHigh": "高（CPU使用率が高め）",
+    "noiseSuppressionQualityFallback": "コンピューターの処理が「高」に追いつかなかったため、一時的に「標準」に切り替えました",
     "noSpeakers": "スピーカーが検出されませんでした",
     "perUserVolume": "ユーザーごとの音量",
     "perUserVolumeDescription": "ボイスチャンネルにいる間、各参加者の音量スライダーで聞こえ方を調整できます。これらの設定はこのデバイスに保存されます。",
@@ -1983,5 +1993,12 @@
     "voiceActivityDescription": "マイクは話している間だけ送信します。音声検出が敏感すぎる、または鈍すぎる場合は感度を調整してください。",
     "voiceActivitySection": "音声検出",
     "voiceActivityShort": "音声検出"
+  },
+  "whatsNew": {
+    "description": "お使いのバージョンのアップデート（新しい順）",
+    "loading": "アップデートを読み込み中…",
+    "empty": "アップデートはまだありません",
+    "loadMore": "以前のアップデートを読み込む",
+    "new": "NEW"
   }
 }

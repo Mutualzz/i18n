@@ -2,12 +2,10 @@
   "a11y": {
     "allowPermission": "允許 {{label}}",
     "closeModal": "關閉對話框",
-    "closeProfile": "關閉個人檔案",
     "createChannelInCategory": "在分類中建立頻道",
     "decrement": "減少",
     "deleteExpression": "刪除 :{{name}}:",
     "deleteInvite": "刪除邀請",
-    "deleteNamed": "刪除 {{name}}",
     "denyPermission": "拒絕 {{label}}",
     "editWidgetHint": "開啟小工具編輯器。長按可重新排列小工具。",
     "expandWidget": "展開 {{type}} 小工具",
@@ -24,7 +22,6 @@
     "randomColorHint": "選擇隨機顏色",
     "rangeSliderHint": "範圍滑桿。拖曳以調整。",
     "removeColorStop": "移除色標",
-    "removeMemberFromRole": "將 {{member}} 從 {{role}} 移除",
     "reorder": "重新排序",
     "sent": "已傳送",
     "settings": "設定",
@@ -75,6 +72,13 @@
     "sameElse": "YYYY/MM/DD A h:mm"
   },
   "cancel": "取消",
+  "changelog": {
+    "platforms": {
+      "desktop": "桌面{{version}}",
+      "desktopRust": "新版桌面端 {{version}}",
+      "mobile": "手機{{version}}"
+    }
+  },
   "clear": "清除",
   "close": "關閉",
   "connection": {
@@ -100,16 +104,12 @@
     "chooseEmoji": "選擇狀態表情符號",
     "clearA11y": "清除自訂狀態",
     "editA11y": "編輯自訂狀態",
-    "heading": "自訂狀態",
     "label": "狀態",
     "pickEmoji": "選擇表情符號",
     "placeholder": "輸入你的狀態…",
-    "removeEmoji": "移除表情符號",
     "setPlaceholder": "設定自訂狀態…",
-    "setShort": "設定自訂狀態…",
     "syncLyrics": "聽歌時將歌詞顯示為我的狀態",
-    "title": "設定狀態",
-    "whatsOnYourMind": "在想什麼？"
+    "title": "設定狀態"
   },
   "datePicker": {
     "chooseDate": "選擇日期",
@@ -276,6 +276,7 @@
     "spacePartnerRejected": "{{space}} 的合作申請已被拒絕",
     "spaceVanityChanged": "Mutualzz 工作人員將 {{space}} 的自訂連結變更為 /invite/{{code}}",
     "spaceVanityRemoved": "Mutualzz 工作人員移除了 {{space}} 的自訂連結",
+    "themeFontRemoved": "{{font}} 已無法使用，因此 {{theme}} 現在使用預設字型",
     "today": "今天",
     "unreadMentions_one": "{{count}} 則未讀提及",
     "unreadMentions_other": "{{count}} 則未讀提及",
@@ -318,6 +319,7 @@
     "description": "檢舉由工作人員審核。請選擇最符合的原因。",
     "detailsPlaceholder": "補充更多詳情（選填）",
     "reasons": {
+      "copyright": "侵犯著作權或違反授權",
       "harassment": "騷擾或虐待",
       "hate_speech": "仇恨言論",
       "impersonation": "冒充他人",
@@ -333,7 +335,6 @@
     "title": "檢舉 {{label}}"
   },
   "reset": "重設",
-  "restore": "還原",
   "retry": "重試",
   "save": "儲存",
   "saveChanges": "儲存變更",
@@ -354,8 +355,7 @@
     "invisible": "隱身",
     "invisibleDescription": "顯示為離線",
     "offline": "離線",
-    "online": "線上",
-    "saveCustom": "儲存自訂狀態"
+    "online": "線上"
   },
   "support": {
     "categories": {
@@ -453,6 +453,9 @@
   },
   "uploadCustomFont": "上傳自訂字型",
   "whatsNew": {
+    "missed_one": "你還錯過了 {{count}} 則更新",
+    "missed_other": "你還錯過了 {{count}} 則更新",
+    "seeAll": "查看所有更新",
     "title": "什麼是新的"
   }
 }

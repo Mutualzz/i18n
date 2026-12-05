@@ -18,6 +18,7 @@
   "actions": {
     "addReaction": "添加反应",
     "bookmark": "加入书签",
+    "copy": "复制",
     "copyMessageLink": "复制消息链接",
     "copyText": "复制文本",
     "delete": "删除",
@@ -46,12 +47,10 @@
     "button": "称呼",
     "calling": "呼叫…",
     "decline": "衰退",
-    "ended": "通话结束",
     "endedLasted": "通话结束 — 持续 {{duration}}",
     "inCall": "通话中",
     "incoming": "Incoming call",
     "join": "加入通话",
-    "missed": "未接来电",
     "missedFrom": "您错过了 {{name}} 打来的电话",
     "soloTimeout": "你不能在这个频道停留那么久——带宽不会在树上增长",
     "start": "开始通话",
@@ -111,7 +110,6 @@
     "banMember": "封禁 {{username}}",
     "block": "屏蔽",
     "cancelFriendRequest": "取消好友请求",
-    "channelSettings": "频道设置",
     "closeDm": "关闭私信",
     "copyLink": "复制链接",
     "copyProfileLink": "复制个人资料链接",
@@ -137,8 +135,8 @@
     "manageGroup": "管理群组",
     "markAsRead": "标为已读",
     "message": "发消息",
-    "moveDown": "下移",
-    "moveUp": "上移",
+    "moderation": "审核",
+    "moveToVoice": "移动到…",
     "muteChannel": "静音通道",
     "muteDuration1h": "1小时",
     "muteDuration1w": "1周",
@@ -146,7 +144,6 @@
     "muteDuration8h": "8小时",
     "muteNotifications": "静音通知",
     "muteSpace": "静音空间",
-    "muteSpaceForDuration": "静音一段时间…",
     "muteUntilTurnBackOn": "直到我重新打开它",
     "noRolesAssigned": "未分配角色",
     "noRolesToAssign": "没有可分配的角色",
@@ -161,11 +158,13 @@
     "openInStaffPanel": "在员工面板中打开",
     "removeFriend": "删除好友",
     "removeFromGroup": "移出群组",
+    "reorderChannels": "重新排序频道",
     "reportAccount": "此账户",
     "reportSpace": "举报空间",
     "reportSpaceLabel": "此空间",
     "reportUser": "举报用户",
     "roles": "角色",
+    "stream": "直播",
     "suppressEveryone": "压制@everyone",
     "suppressRoles": "禁止提及@role",
     "unblock": "取消屏蔽",
@@ -184,7 +183,6 @@
     "addFriendsHint_one": "还可以再添加 {{count}} 位好友",
     "addFriendsHint_other": "还可以再添加 {{count}} 位好友",
     "createFailed": "创建私信失败",
-    "createGroupA11y": "创建群组私信",
     "createGroupMessage": "创建群组消息",
     "createMessage": "创建消息",
     "createTitle": "新消息",
@@ -193,7 +191,6 @@
     "newMessage": "新消息",
     "rotate90": "旋转 90°",
     "searchPeople": "搜索用户",
-    "selected": "已选",
     "title": "私信"
   },
   "downloading": "下载中…",
@@ -233,10 +230,12 @@
     "actions": {
       "deleteComment": "删除评论",
       "deletePost": "删除帖子",
+      "like": "点赞",
       "openPost": "打开帖子",
       "reportComment": "举报评论",
       "reportPost": "举报帖子",
       "savePost": "保存帖子",
+      "unlike": "取消点赞",
       "unsavePost": "取消保存"
     },
     "comments": {
@@ -268,6 +267,8 @@
       "schedulePost": "排程发帖",
       "viewScheduled": "查看已排程帖子"
     },
+    "deleteCommentConfirm": "确定要删除这条评论吗？此操作无法撤销。",
+    "deletePostConfirm": "确定要删除这条动态吗？此操作无法撤销。",
     "embed": {
       "attachments_one": "{{count}} 个附件",
       "attachments_other": "{{count}} 个附件",
@@ -283,9 +284,7 @@
     },
     "header": {
       "createPost": "发帖",
-      "createPostSheetTitle": "发帖",
-      "customizeProfile": "自定义资料",
-      "myProfile": "我的资料"
+      "createPostSheetTitle": "发帖"
     },
     "media": {
       "goToMediaA11y": "前往媒体 {{index}}",
@@ -317,12 +316,6 @@
       "saves": "收藏",
       "switchMode": "切换到 {{mode}}"
     },
-    "tabs": {
-      "forYou": "推荐",
-      "friends": "好友",
-      "saved": "已保存",
-      "scheduled": "已排程"
-    },
     "title": "动态"
   },
   "friends": {
@@ -332,7 +325,6 @@
     "allCount_other": "全部 — {{count}}",
     "alreadyFriends": "已是好友",
     "alreadySent": "已发送请求",
-    "blockedBeforeRequest": "你已屏蔽此用户。请先取消屏蔽再发送请求。",
     "copied": "已复制",
     "copy": "复制",
     "creatingLink": "正在创建你的好友链接…",
@@ -366,35 +358,26 @@
     "usernamePlaceholder": "输入用户名"
   },
   "groupDm": {
-    "addRecipientFailed": "添加收件人失败",
     "conversationOptionsA11y": "对话选项",
     "delete": "删除群组",
-    "deleteFailed": "删除群组失败",
     "edit": "编辑群组",
     "groupFullCount": "此群组已满（{{current}}/{{max}}）",
     "leave": "离开群组",
-    "leaveFailed": "离开群组失败",
     "manage": {
       "changeIcon": "更改图标",
-      "deleteGroup": "删除群组",
       "groupName": "群组名称",
       "icon": "图标",
-      "leaveGroup": "离开群组",
       "members": "成员",
       "remove": "移除",
       "removeIcon": "移除图标",
-      "removing": "移除中…",
       "round": "圆形",
       "saveChanges": "保存更改",
-      "title": "管理群组",
-      "you": "（你）"
+      "title": "管理群组"
     },
     "maxRecipients": "群组私信不能超过 9 名收件人（含你共 10 人）",
     "membersCount": "成员 — {{value}}",
     "namePlaceholder": "例如：游戏之夜",
     "noFriendsToAdd": "没有可添加的好友",
-    "removeMemberFailed": "移除成员失败",
-    "saveFailed": "保存群组失败",
     "spotsRemaining_one": "剩余 {{count}} 个名额",
     "spotsRemaining_other": "剩余 {{count}} 个名额",
     "title": "群组私信"
@@ -411,16 +394,14 @@
     "openChannelList": "打开频道列表",
     "openMessages": "打开消息",
     "pins": "置顶消息",
-    "search": "搜索消息",
-    "voice": {
-      "closeChatA11y": "关闭聊天"
-    }
+    "search": "搜索消息"
   },
   "home": "首页",
   "loading": "加载中…",
   "loadingChannel": "正在加载频道…",
   "loadingMembersEllipsis": "正在加载成员…",
   "mentions": {
+    "changelog": "更新日志",
     "channelNoAccess": "无访问权限",
     "channels": "频道",
     "channelsMatching": "匹配「{{query}}」的频道",
@@ -435,6 +416,7 @@
     "unknownRole": "未知角色"
   },
   "message": {
+    "deleteConfirm": "确定要删除这条消息吗？此操作无法撤销。",
     "deleteFailed": "删除消息失败：{{error}}",
     "edited": "（已编辑）",
     "jumpFailed": "找不到该消息",
@@ -554,7 +536,9 @@
     "sendsAt": "{{time}} 发送",
     "setTime": "设置时间",
     "tomorrowAt": "明天 {{time}}",
-    "uploadFile": "上传文件"
+    "uploadFile": "上传文件",
+    "uploadPhotos": "照片和视频",
+    "uploadFiles": "文件"
   },
   "search": {
     "activeAfter": "晚于 {{date}}",
@@ -644,6 +628,7 @@
     },
     "controls": {
       "audioInMinecraft": "您已通过 Minecraft 连接 — 麦克风和扬声器在游戏中",
+      "cameraOptions": "摄像头选项",
       "connectedViaMinecraft": "通过 Minecraft 连接",
       "deafen": "闭麦听",
       "deafened": "已闭麦听",
@@ -653,11 +638,11 @@
       "holdToTalkA11y": "按住说话",
       "live": "直播中",
       "mute": "静音",
-      "muted": "已静音",
       "muteStream": "静音直播",
       "muteStreamAudio": "静音直播音频",
       "muteUser": "静音用户",
       "muteUserLocally": "本地静音此用户",
+      "muted": "已静音",
       "noiseSuppression": "噪音抑制",
       "noiseSuppressionA11y": "噪音抑制",
       "noiseSuppressionApplying": "正在申请…",
@@ -670,6 +655,7 @@
       "spaceMuted": "空间静音",
       "stopSharing": "停止共享",
       "streamVolume": "直播音量",
+      "switchCamera": "切换摄像头",
       "talking": "说话中…",
       "undeafen": "取消闭麦听",
       "unmute": "取消静音",
@@ -717,8 +703,7 @@
     "participant": {
       "serverDeafened": "服务器闭麦听",
       "serverMuted": "服务器静音",
-      "speaking": "正在说话",
-      "you": "（你）"
+      "speaking": "正在说话"
     },
     "peopleInVoice_one": "{{count}} 人在语音中",
     "peopleInVoice_other": "{{count}} 人在语音中",
@@ -754,7 +739,6 @@
       "deafenedBody": "此频道有特殊权限。要在其中收听，需要空间版主或管理员取消你的闭麦听。",
       "deafenedTitle": "空间闭麦听",
       "dismiss": "好的！",
-      "dismissMobile": "知道了",
       "mutedBody": "此频道有特殊权限。要在其中发言，需要空间版主或管理员取消你的静音。",
       "mutedTitle": "空间静音"
     },

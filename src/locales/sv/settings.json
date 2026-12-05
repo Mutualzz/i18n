@@ -13,7 +13,6 @@
     "changeEmail": "Byt e-post",
     "changePassword": "Byt lösenord",
     "changePasswordSuccess": "Ditt lösenord har ändrats",
-    "changeUsername": "Byt användarnamn",
     "changingUsername": "Byter användarnamn",
     "code": "Kod",
     "confirm": "Bekräfta",
@@ -38,7 +37,6 @@
     "logoutOtherSessions": "Logga ut överallt annars",
     "logoutOtherSessionsConfirm": "Detta loggar ut dig på alla andra enheter. Fortsätta?",
     "newEmail": "Ny e-postadress",
-    "newEmailShort": "Ny e-post",
     "newPassword": "Nytt lösenord",
     "newUsername": "Nytt användarnamn",
     "noSessions": "Inga aktiva sessioner hittades",
@@ -58,12 +56,11 @@
     "unverified": "(Overifierad)",
     "username": "Användarnamn",
     "verificationCode": "Verifieringskod",
-    "verify": "Verifiera",
-    "verifyEmail": "Verifiera e-post"
+    "verify": "Verifiera"
   },
   "appearance": {
     "adaptWithCurrentTheme": "Anpassa till aktuellt tema",
-    "colorThemes": "Färgteman",
+    "browseThemes": "Bläddra bland teman",
     "convertEmoticons": "Konvertera emotikoner till emoji",
     "convertEmoticonsDescription": "Konvertera automatiskt textemotikoner som :) till emoji",
     "createCustomTheme": "Skapa eget tema",
@@ -75,7 +72,7 @@
     "noDescription": "Ingen beskrivning",
     "normal": "Normal",
     "preferEmbossed": "Föredra präglad stil",
-    "preferEmbossedShort": "Föredra präglad",
+    "savedThemes": "Sparade teman",
     "spellcheck": "Stavningskontroll",
     "spellcheckDescription": "Stryk under felstavade ord och visa förslag i högerklicksmenyn",
     "startupMode": "Startläge",
@@ -90,7 +87,6 @@
     "uiDensityDefault": "Standard",
     "uiDensityDescription": "Justera avstånd i sidopaneler, inställningar och navigering",
     "uiDensitySpacious": "Rymlig",
-    "uiDensityTitle": "UI-täthet",
     "yourIcons": "Dina ikoner",
     "yourThemes": "Dina teman"
   },
@@ -346,8 +342,6 @@
     "image": "Bild",
     "name": "Namn",
     "nameEmpty": "Uttrycksnamnet får inte vara tomt",
-    "namePlaceholderEmoji": "min_emoji",
-    "namePlaceholderSticker": "min_sticker",
     "noEmojis": "Inga emojis skapade ännu",
     "noStickers": "Inga klistermärken skapade ännu",
     "slotsAvailable_one": "{{count}} plats tillgänglig",
@@ -360,32 +354,69 @@
     "upload": "Ladda upp",
     "uploadEmoji": "Ladda upp emoji",
     "uploadEmojiTitle": "Ladda upp emoji",
-    "uploadFailedEmoji": "Kunde inte ladda upp emoji",
-    "uploadFailedSticker": "Kunde inte ladda upp klistermärke",
     "uploading": "Laddar upp…",
     "uploadSticker": "Ladda upp klistermärke",
-    "uploadStickerTitle": "Ladda upp klistermärke",
-    "useAs": "Använd som :{{name}}:"
+    "uploadStickerTitle": "Ladda upp klistermärke"
   },
   "fonts": {
+    "actionFailed": "Typsnittsåtgärden misslyckades",
+    "browse": "Bläddra bland typsnitt",
     "customFont": "Eget typsnitt",
     "defaultOption": "Standard ({{family}})",
+    "delete": "Ta bort typsnitt",
+    "deleteDescription": "Ta bort {{name}}? Profiler och teman som använder det byter till standardtypsnittet.",
     "label": "Typsnitt",
+    "licenses": {
+      "unknown": "Okänd licens",
+      "ofl": "SIL Open Font License",
+      "apache": "Apache License 2.0",
+      "ufl": "Ubuntu Font License",
+      "cc0": "Allmän egendom (CC0)",
+      "owned": "Jag har gjort typsnittet eller äger rättigheterna"
+    },
     "loadFromProvider": "Ladda från Google / Bunny Fonts",
     "noFonts": "Inga typsnitt att visa",
     "noMatch": "Inga katalogtypsnitt matchar \"{{query}}\"",
     "pangram": "Flygande bäckasiner söka hwila på mjuka tuvosängar",
     "preview": "Förhandsvisning",
+    "private": "Privat",
+    "public": "Offentligt",
+    "publish": {
+      "title": "Publicera {{name}}",
+      "description": "Publicerade typsnitt visas i communityns typsnittsbibliotek, där vem som helst kan spara och använda dem.",
+      "detected": "Typsnittsfilen innehåller {{license}}, så den får delas.",
+      "notDetected": "Typsnittsfilen anger ingen licens. Välj licensen den ges ut under.",
+      "licensePlaceholder": "Välj en licens",
+      "confirmRights": "Jag har rätt att dela det här typsnittet",
+      "success": "Typsnitt publicerat",
+      "failed": "Det gick inte att publicera typsnittet",
+      "action": "Publicera"
+    },
+    "publishAction": "Publicera i communityn",
+    "removed": "Borttaget av teamet",
     "resetToDefault": "Återställ till standard",
+    "restricted": "Typsnittets licens tillåter inte delning",
+    "save": "Spara typsnitt",
+    "savedLabel": "Sparat",
+    "searchCommunity": "Sök bland communityns typsnitt…",
     "searchPlaceholder": "Sök typsnitt eller skriv ett Google Font-namn…",
     "searchPlaceholderShort": "Sök typsnitt",
+    "sections": {
+      "own": "Dina typsnitt",
+      "saved": "Sparade typsnitt",
+      "community": "Community",
+      "catalog": "Katalog"
+    },
     "signInToUpload": "Logga in för att ladda upp ett eget typsnitt",
+    "unpublish": "Ta bort från communityn",
+    "unsave": "Ta bort från sparade",
+    "uploadFailed": "Kunde inte ladda upp typsnitt",
+    "uploadHint": "TTF, OTF, WOFF eller WOFF2, upp till 5 MB. Laddas vid behov när ditt tema eller din profil visas.",
     "uploaded": "Uppladdat typsnitt",
     "uploadedNamed": "Uppladdat · {{name}}",
     "uploadedSuccess": "Typsnitt uppladdat",
-    "uploadFailed": "Kunde inte ladda upp typsnitt",
-    "uploadHint": "TTF, OTF, WOFF eller WOFF2, upp till 5 MB. Laddas vid behov när ditt tema eller din profil visas.",
-    "useQuoted": "Använd \"{{name}}\""
+    "useQuoted": "Använd \"{{name}}\"",
+    "uses": "Sparat: {{count}}"
   },
   "helpAndSupport": "Hjälp och support",
   "keybinds": {
@@ -461,6 +492,9 @@
     "resetDmChannelListWidth": "Återställ bredd på DM-lista",
     "resetDmChannelListWidthAction": "Återställ",
     "resetDmChannelListWidthDescription": "Återställ direktmeddelandelistan till standardbredden",
+    "resetFeedSidebarWidth": "Återställ bredd på flödets sidofält",
+    "resetFeedSidebarWidthAction": "Återställ",
+    "resetFeedSidebarWidthDescription": "Återställ flödets sidofält till standardbredden",
     "resetSpaceOrder": "Återställ Space-ordning",
     "resetSpaceOrderAction": "Återställ",
     "resetSpaceOrderDescription": "Återställ din Space-lista till standardordningen",
@@ -541,7 +575,7 @@
     "inventoryCancelEdit": "Avbryt",
     "inventoryCancelEditWithLater_one": "Avbryt (+{{count}} senare)",
     "inventoryCancelEditWithLater_other": "Avbryt (+{{count}} senare)",
-    "inventoryDelete": "Ta bort sparat inventarie",
+    "inventoryDelete": "Ta bort sparad kopia",
     "inventoryDeleteConfirm": "Klicka igen för att ta bort",
     "inventoryDeleteConfirmTap": "Tryck igen för att ta bort",
     "inventoryEditAmount": "Sätt {{slot}} till {{amount}}",
@@ -777,7 +811,6 @@
     "shareMusicActivity": "Dela musikaktivitet",
     "shareMusicActivityDescription": "Visa vad du lyssnar på i musikappar som stöds",
     "presenceDescriptionMobile": "Inaktivitetsdetektering på skrivbordet markerar dig automatiskt som inaktiv efter inaktivitet. På mobilen använder du statusväljaren för Online, Inaktiv, Stör ej eller Osynlig – inklusive tidsbegränsade varaktigheter.",
-    "presenceTitle": "Närvaro",
     "pushDescriptionDesktop": "Push-aviseringar skickas till mobilappen när du är inaktiv eller offline. Dessa inställningar synkas mellan dina enheter.",
     "pushDescriptionMobile": "Skickas till din telefon när du är inaktiv eller offline. Direktmeddelanden stöder snabbsvar från aviseringsfältet.",
     "pushTitle": "Push-aviseringar",
@@ -809,6 +842,12 @@
     "exploreFeed": "Utforska flödet",
     "finishLater": "Slutför senare",
     "next": "Nästa",
+    "profileNudge": {
+      "customize": "Anpassa profil",
+      "description": "Lägg till block, ett profiltema, en bakgrund eller musik så att andra ser mer än ditt namn.",
+      "notNow": "Inte nu",
+      "title": "Gör profilen till din"
+    },
     "progress": "Steg {{current}} av {{total}}",
     "runAgain": "Kontoinställning",
     "runAgainAction": "Kör igen",
@@ -906,7 +945,6 @@
         "deleteSelectedAvatar": "Ta bort vald avatar",
         "draftsPlaceholder_one": "{{count}} utkast",
         "draftsPlaceholder_other": "{{count}} utkast",
-        "drawAvatarTitle": "Rita avatar",
         "drawBeforeSaving": "Rita något innan du sparar",
         "drawDraftsDescription": "Välj en sparad skiss eller fortsätt redigera en nedan",
         "drawDraftsTitle": "Ritutkast",
@@ -945,7 +983,6 @@
     "avatarRemoved": "Avatar borttagen",
     "avatarStudio": "Avatarstudio",
     "avatarStudioDescriptionDesktop": "Öppna den fullständiga redigeraren för uppladdning, ritning och förhandsvisningar — eller hoppa in snabbt nedan",
-    "avatarStudioDescriptionMobile": "Ladda upp en ny avatar eller hoppa in snabbt nedan",
     "blocks": {
       "activity": "Aktivitet",
       "addLink": "Lägg till länk",
@@ -988,7 +1025,6 @@
       "noLinksYet": "Inga länkar ännu",
       "noMutualSpaces": "Inga gemensamma utrymmen",
       "noRecentActivity": "Ingen senaste aktivitet",
-      "noResults": "Inga resultat",
       "noRolesToShow": "Inga roller att visa",
       "notFriendsYet": "Inte vänner ännu",
       "nowPlaying": "Spelas nu",
@@ -1021,7 +1057,6 @@
     "currentAvatar": "Aktuell avatar",
     "currentAvatarDescription": "Förhandsgranska din aktuella avatar innan du byter till en annan uppladdning eller förinställning",
     "customizeProfile": "Anpassa profil",
-    "displayNameDescription": "Uppdatera hur ditt namn visas i Mutualzz",
     "done": "Klar",
     "draw": {
       "background": "Bakgrund",
@@ -1106,7 +1141,6 @@
     },
     "failedRemoveAvatar": "Kunde inte ta bort avatar",
     "failedRestoreAvatar": "Kunde inte återställa avatar",
-    "failedUpdateDisplayName": "Kunde inte uppdatera visningsnamn",
     "failedUpdateAvatar": "Det gick inte att uppdatera avataren",
     "failedUploadAvatar": "Kunde inte ladda upp avatar",
     "gallery": {
@@ -1446,7 +1480,6 @@
         "reset": "Återställ rotation",
         "title": "Rotation: {{value}}°"
       },
-      "searchFailed": "Sökningen misslyckades",
       "selectedBlock": "Valt block",
       "size": {
         "height": "Höjd ({{value}}%)",
@@ -1552,7 +1585,6 @@
     "quickEdit": "Snabbredigering",
     "remove": "Ta bort",
     "removeCurrentAvatar": "Ta bort aktuell avatar",
-    "saveChanges": "Spara ändringar",
     "saving": "Sparar…",
     "seo": {
       "configuredDescription": "Visa {{name}}s anpassade profil på Mutualzz",
@@ -1633,6 +1665,8 @@
   "textAndChat": {
     "chatFontScale": "Chattens teckenstorlek",
     "chatFontScaleDescription": "Skala meddelandetextens storlek i kanaler och DM",
+    "confirmDeletes": "Varning vid borttagning",
+    "confirmDeletesDescription": "Fråga innan ett meddelande, inlägg eller en kommentar tas bort. Håll ned Shift när du tar bort för att hoppa över det.",
     "displayTitle": "Visning",
     "gifAutoplay": "Spela upp GIF:er automatiskt",
     "gifAutoplayDescription": "Spela upp animerade GIF:er automatiskt när de visas i chatten",
@@ -1656,22 +1690,27 @@
     "timestampAbsolute": "Absolut",
     "timestampFormat": "Tidsstämpelformat",
     "timestampFormatDescription": "Hur meddelandenas tidsstämplar visas",
-    "timestampRelative": "Relativ",
-    "title": "Meddelanden"
+    "timestampRelative": "Relativ"
   },
   "themeCreator": {
     "actions": {
       "deleteDraft": "Ta bort utkast",
       "deleteTheme": "Ta bort tema",
+      "inUse": "Används",
       "publish": "Publicera",
+      "publishCommunity": "Publicera i communityn",
+      "remix": "Remixa",
       "reset": "Återställ",
+      "save": "Spara tema",
       "saveDraft": "Spara utkast",
-      "saveDraftLower": "Spara utkast",
+      "unpublishCommunity": "Ta bort från communityn",
+      "unsave": "Ta bort från sparade",
       "update": "Uppdatera",
       "updateDraft": "Uppdatera utkast",
-      "updateDraftLower": "Uppdatera utkast"
+      "use": "Använd tema"
     },
     "contrast": {
+      "adaptiveLow": "Genererad {{textColor}} är svårläst: {{ratio}}:1, sikta på {{target}}:1",
       "background": "bakgrunden",
       "low": "Svårläst på {{surface}}: {{ratio}}:1, sikta på {{target}}:1",
       "surface": "ytor"
@@ -1714,31 +1753,24 @@
       "backgroundDescription": "Appens bakgrundsfärg",
       "backgroundImage": "Bakgrundsbild",
       "backgroundImageDescription": "Valfri bakgrundsbild som visas bakom gränssnittet. Färgen gäller fortfarande som reserv.",
-      "backgroundShort": "Bakgrund",
       "baseColor": "Basfärg",
       "baseColorDescription": "Appens basfärg",
       "baseText": "Bastextfärg",
-      "baseTextShort": "Bastext",
       "black": "Svart färg",
       "blackDescription": "Färgen som används för text och ikoner på ljus bakgrund",
-      "blackShort": "Svart",
       "chooseBackgroundImage": "Välj bild",
       "danger": "Farofärg",
       "dangerDescription": "Används vanligtvis för att ange fel och misslyckanden i appen",
-      "dangerShort": "Fara",
       "info": "Infofärg",
       "infoDescription": "Används vanligtvis för att ange ytterligare information",
-      "infoShort": "Info",
       "mutedText": "Dämpad textfärg",
       "mutedTextDescription": "Används för dämpad text",
       "mutedTextShort": "Dämpad text",
       "neutral": "Neutral färg",
       "neutralDescription": "Används vanligtvis för att ange ett neutralt eller inaktivt tillstånd",
-      "neutralShort": "Neutral",
       "primary": "Primärfärg",
       "primaryDescription": "Används vanligtvis för att ange den primära åtgärden eller viktiga element",
       "primaryIconsHint": "Automatiskt genererade ikoner härleds från den här färgen",
-      "primaryShort": "Primär",
       "primaryText": "Primär textfärg",
       "primaryTextDescription": "Basfärgen för texter",
       "primaryTextHint": "Vanligtvis används vitaktigt på mörka bakgrunder, svartaktigt på ljusa bakgrunder",
@@ -1749,38 +1781,23 @@
       "secondaryTextShort": "Sekundär text",
       "success": "Framgångsfärg",
       "successDescription": "Används vanligtvis för att ange en lyckad eller positiv åtgärd",
-      "successShort": "Framgång",
       "surface": "Ytfärg",
       "surfaceDescription": "Den här färgen tillämpas på kort, ark och menyer",
       "surfaceEmbossedHint": "Om du föredrar präglad stil rekommenderar jag att du ändrar den här färgen",
       "surfaceInfo": "den anpassar sig automatiskt till vissa UI-element",
-      "surfaceShort": "Yta",
       "warning": "Varningsfärg",
       "warningDescription": "Används vanligtvis för att ange försiktighet och kräver användarens uppmärksamhet",
-      "warningShort": "Varning",
       "white": "Vit färg",
-      "whiteDescription": "Färgen som används för text och ikoner på mörk bakgrund",
-      "whiteShort": "Vit"
+      "whiteDescription": "Färgen som används för text och ikoner på mörk bakgrund"
     },
     "details": {
-      "adaptiveTheme": "Adaptivt tema",
-      "adaptiveThemeDescription": "Härled yta- och textfärger automatiskt från en baspalett",
-      "description": "Beskrivning",
-      "descriptionPlaceholder": "Valfri beskrivning",
       "namePlaceholder": "Mitt tema",
       "themeDescription": "Temabeskrivning",
       "themeDescriptionHint": "En kort beskrivning av ditt tema",
       "themeName": "Temanamn",
-      "themeNameDescription": "Ett unikt namn för ditt tema",
-      "themeNameShort": "Temanamn"
-    },
-    "errors": {
-      "deleteFailed": "Kunde inte ta bort tema",
-      "publishFailed": "Kunde inte publicera tema",
-      "updateFailed": "Kunde inte uppdatera tema"
+      "themeNameDescription": "Ett unikt namn för ditt tema"
     },
     "filters": {
-      "adaptive": "Adaptivt",
       "dark": "Mörkt",
       "gradient": "Gradient",
       "light": "Ljust",
@@ -1793,6 +1810,7 @@
       "themeSummary": "{{type}} {{style}}{{adaptive}} tema"
     },
     "library": {
+      "actionFailed": "Temaåtgärden misslyckades",
       "builtIn": "Inbyggda",
       "collections": {
         "arcane": "Mystiskt",
@@ -1804,8 +1822,18 @@
         "ocean": "Hav",
         "romance": "Romantik"
       },
+      "community": "Community",
       "drafts": "Utkast",
+      "fontsTab": "Typsnitt",
+      "loadMore": "Ladda fler",
+      "new": "Nya",
+      "popular": "Populära",
+      "published": "Publicerat i communityn",
+      "remixed": "Remix tillagd i dina teman",
+      "removed": "Borttaget av teamet",
       "spaceThemes": "Utrymmesteman",
+      "themesTab": "Teman",
+      "unpublished": "Borttaget från communityn",
       "yourThemes": "Dina teman"
     },
     "loadedTypes": {
@@ -1815,11 +1843,7 @@
     },
     "manage": {
       "all": "Alla",
-      "filters": "Filter",
-      "loadThemes": "Ladda teman",
-      "noThemesAvailable": "Inga teman tillgängliga",
-      "pickTheme": "Välj ett tema",
-      "source": "Källa"
+      "loadThemes": "Ladda teman"
     },
     "mock": {
       "categories": {
@@ -1872,26 +1896,8 @@
       "typography": "Typografi",
       "wallpaper": "Bakgrundsbild"
     },
-    "preview": {
-      "banner": "Förhandsvisar ett tema just nu",
-      "bannerNamed": "Förhandsvisar ett tema just nu: {{name}}",
-      "preview": "Förhandsvisning",
-      "stop": "Stoppa förhandsvisning",
-      "stopButton": "Stoppa",
-      "stopShort": "Stoppa förhandsvisning"
-    },
-    "sections": {
-      "base": "Bas",
-      "semantic": "Semantisk",
-      "typography": "Typografi"
-    },
     "sidebar": {
       "adaptColorsAutomatically": "Anpassa färger automatiskt"
-    },
-    "tabs": {
-      "colors": "Färger",
-      "details": "Detaljer",
-      "manage": "Hantera"
     },
     "themeStyles": {
       "gradient": "Gradient",
@@ -1954,7 +1960,11 @@
     "noiseSuppressionDescriptionMobile": "Använd enhetens inbyggda brusreducering för din mikrofon",
     "noiseSuppressionOff": "Brusreducering av",
     "noiseSuppressionOn": "Brusreducering på",
-    "noMicrophones": "Inga mikrofoner hittades",
+    "noiseSuppressionQuality": "Kvalitet på brusreducering",
+    "noiseSuppressionQualityDescription": "Hög tar bort mer brus men använder mer av datorns processor. Om datorn inte hänger med växlar den tillbaka till Standard av sig själv",
+    "noiseSuppressionQualityStandard": "Standard",
+    "noiseSuppressionQualityHigh": "Hög (använder mer CPU)",
+    "noiseSuppressionQualityFallback": "Växlade till Standard tills vidare eftersom datorn inte hängde med i Hög",
     "noSpeakers": "Inga högtalare hittades",
     "perUserVolume": "Volym per användare",
     "perUserVolumeDescription": "När du är i en röstkanal använder du volymreglaget på varje deltagare för att justera hur högt de låter för dig. Dessa inställningar sparas på den här enheten.",
@@ -1985,5 +1995,12 @@
     "voiceActivityDescription": "Mikrofonen sänder bara medan du pratar. Justera känsligheten om röstigenkänningen känns för känslig eller för okänslig.",
     "voiceActivitySection": "Röstaktivitet",
     "voiceActivityShort": "Röstaktivitet"
+  },
+  "whatsNew": {
+    "description": "Uppdateringar för din version av appen, nyaste först",
+    "loading": "Läser in uppdateringar…",
+    "empty": "Inga uppdateringar än",
+    "loadMore": "Läs in äldre uppdateringar",
+    "new": "Nytt"
   }
 }

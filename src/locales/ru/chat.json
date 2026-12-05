@@ -18,6 +18,7 @@
   "actions": {
     "addReaction": "Добавить реакцию",
     "bookmark": "В закладки",
+    "copy": "Копировать",
     "copyMessageLink": "Копировать ссылку на сообщение",
     "copyText": "Копировать текст",
     "delete": "Удалить",
@@ -48,12 +49,10 @@
     "button": "Звонок",
     "calling": "Звоним…",
     "decline": "Отклонить",
-    "ended": "Звонок завершён",
     "endedLasted": "Звонок завершён — длился {{duration}}",
     "inCall": "В звонке",
     "incoming": "Incoming call",
     "join": "Присоединиться к звонку",
-    "missed": "Пропущенный звонок",
     "missedFrom": "Вы пропустили звонок от {{name}}",
     "soloTimeout": "Вы не можете так долго оставаться на этом канале — пропускная способность не растёт на деревьях",
     "start": "Начать звонок",
@@ -113,7 +112,6 @@
     "banMember": "Забанить {{username}}",
     "block": "Заблокировать",
     "cancelFriendRequest": "Отменить запрос в друзья",
-    "channelSettings": "Настройки канала",
     "closeDm": "Закрыть ЛС",
     "copyLink": "Копировать ссылку",
     "copyProfileLink": "Копировать ссылку на профиль",
@@ -139,8 +137,8 @@
     "manageGroup": "Управлять группой",
     "markAsRead": "Отметить прочитанным",
     "message": "Сообщение",
-    "moveDown": "Ниже",
-    "moveUp": "Выше",
+    "moderation": "Модерация",
+    "moveToVoice": "Переместить в…",
     "muteChannel": "Отключить звук канала",
     "muteDuration1h": "На 1 час",
     "muteDuration1w": "На 1 неделю",
@@ -148,7 +146,6 @@
     "muteDuration8h": "На 8 часов",
     "muteNotifications": "Отключить уведомления",
     "muteSpace": "Отключить звук пространства",
-    "muteSpaceForDuration": "Отключить звук на время…",
     "muteUntilTurnBackOn": "Пока я не включу снова",
     "noRolesAssigned": "Роли не назначены",
     "noRolesToAssign": "Нет ролей для назначения",
@@ -163,11 +160,13 @@
     "openInStaffPanel": "Открыть в панели сотрудников",
     "removeFriend": "Удалить из друзей",
     "removeFromGroup": "Убрать из группы",
+    "reorderChannels": "Изменить порядок каналов",
     "reportAccount": "этот аккаунт",
     "reportSpace": "Пожаловаться на пространство",
     "reportSpaceLabel": "это пространство",
     "reportUser": "Пожаловаться на пользователя",
     "roles": "Роли",
+    "stream": "Трансляция",
     "suppressEveryone": "Подавить @everyone",
     "suppressRoles": "Подавить упоминания @role",
     "unblock": "Разблокировать",
@@ -188,7 +187,6 @@
     "addFriendsHint_many": "Можно добавить ещё {{count}} друзей",
     "addFriendsHint_other": "Можно добавить ещё {{count}} друзей",
     "createFailed": "Не удалось создать ЛС",
-    "createGroupA11y": "Создать групповой ЛС",
     "createGroupMessage": "Создать групповое сообщение",
     "createMessage": "Создать сообщение",
     "createTitle": "Новое сообщение",
@@ -197,7 +195,6 @@
     "newMessage": "Новое сообщение",
     "rotate90": "Повернуть на 90°",
     "searchPeople": "Поиск людей",
-    "selected": "Выбрано",
     "title": "Личные сообщения"
   },
   "downloading": "Скачивание…",
@@ -237,10 +234,12 @@
     "actions": {
       "deleteComment": "Удалить комментарий",
       "deletePost": "Удалить пост",
+      "like": "Нравится",
       "openPost": "Открыть пост",
       "reportComment": "Пожаловаться на комментарий",
       "reportPost": "Пожаловаться на пост",
       "savePost": "Сохранить пост",
+      "unlike": "Больше не нравится",
       "unsavePost": "Убрать из сохранённых"
     },
     "comments": {
@@ -274,6 +273,8 @@
       "schedulePost": "Отложить пост",
       "viewScheduled": "Посмотреть отложенные посты"
     },
+    "deleteCommentConfirm": "Вы уверены, что хотите удалить этот комментарий? Это действие нельзя отменить.",
+    "deletePostConfirm": "Вы уверены, что хотите удалить эту публикацию? Это действие нельзя отменить.",
     "embed": {
       "attachments_one": "{{count}} вложение",
       "attachments_few": "{{count}} вложений",
@@ -291,9 +292,7 @@
     },
     "header": {
       "createPost": "Создать пост",
-      "createPostSheetTitle": "Создать пост",
-      "customizeProfile": "Настроить профиль",
-      "myProfile": "Мой профиль"
+      "createPostSheetTitle": "Создать пост"
     },
     "media": {
       "goToMediaA11y": "Перейти к медиа {{index}}",
@@ -325,12 +324,6 @@
       "saves": "Сохранённое",
       "switchMode": "Переключить на {{mode}}"
     },
-    "tabs": {
-      "forYou": "Для вас",
-      "friends": "Друзья",
-      "saved": "Сохранённые",
-      "scheduled": "Отложенные"
-    },
     "title": "Лента"
   },
   "friends": {
@@ -342,7 +335,6 @@
     "allCount_other": "Все — {{count}}",
     "alreadyFriends": "Уже в друзьях",
     "alreadySent": "Запрос уже отправлен",
-    "blockedBeforeRequest": "Вы заблокировали этого пользователя. Разблокируйте его перед отправкой запроса.",
     "copied": "Скопировано",
     "copy": "Копировать",
     "creatingLink": "Создание вашей ссылки для друзей…",
@@ -382,35 +374,26 @@
     "usernamePlaceholder": "Введите имя пользователя"
   },
   "groupDm": {
-    "addRecipientFailed": "Не удалось добавить получателя",
     "conversationOptionsA11y": "Параметры беседы",
     "delete": "Удалить группу",
-    "deleteFailed": "Не удалось удалить группу",
     "edit": "Изменить группу",
     "groupFullCount": "Группа заполнена ({{current}}/{{max}})",
     "leave": "Покинуть группу",
-    "leaveFailed": "Не удалось покинуть группу",
     "manage": {
       "changeIcon": "Сменить иконку",
-      "deleteGroup": "Удалить группу",
       "groupName": "Название группы",
       "icon": "Иконка",
-      "leaveGroup": "Покинуть группу",
       "members": "Участники",
       "remove": "Убрать",
       "removeIcon": "Удалить иконку",
-      "removing": "Удаление…",
       "round": "Круглая",
       "saveChanges": "Сохранить изменения",
-      "title": "Управление группой",
-      "you": "(вы)"
+      "title": "Управление группой"
     },
     "maxRecipients": "В групповом ЛС не больше 9 получателей (10 вместе с вами)",
     "membersCount": "Участники — {{value}}",
     "namePlaceholder": "напр. Игровой вечер",
     "noFriendsToAdd": "Нет друзей для добавления",
-    "removeMemberFailed": "Не удалось удалить участника",
-    "saveFailed": "Не удалось сохранить группу",
     "spotsRemaining_one": "Осталось {{count}} место",
     "spotsRemaining_few": "Осталось {{count}} мест",
     "spotsRemaining_many": "Осталось {{count}} мест",
@@ -429,16 +412,14 @@
     "openChannelList": "Открыть список каналов",
     "openMessages": "Открыть сообщения",
     "pins": "Закреплённые сообщения",
-    "search": "Поиск сообщений",
-    "voice": {
-      "closeChatA11y": "Закрыть чат"
-    }
+    "search": "Поиск сообщений"
   },
   "home": "Главная",
   "loading": "Загрузка…",
   "loadingChannel": "Загрузка канала…",
   "loadingMembersEllipsis": "Загрузка участников…",
   "mentions": {
+    "changelog": "Список изменений",
     "channelNoAccess": "Нет доступа",
     "channels": "Каналы",
     "channelsMatching": "Каналы по запросу «{{query}}»",
@@ -462,7 +443,8 @@
     "reactedByMore_many": "Реакция {{emoji}}: {{names}} и ещё {{count}} человек",
     "reactedByMore_other": "Реакция {{emoji}}: {{names}} и ещё {{count}} человека",
     "reactionFailed": "Не удалось обновить реакцию: {{error}}",
-    "scrollToLatestA11y": "Прокрутить к последним сообщениям"
+    "scrollToLatestA11y": "Прокрутить к последним сообщениям",
+    "deleteConfirm": "Вы уверены, что хотите удалить это сообщение? Это действие нельзя отменить."
   },
   "messageList": {
     "label": "Сообщения в {{name}}"
@@ -580,7 +562,9 @@
     "sendsAt": "Отправка {{time}}",
     "setTime": "Задать время",
     "tomorrowAt": "Завтра в {{time}}",
-    "uploadFile": "Загрузить файл"
+    "uploadFile": "Загрузить файл",
+    "uploadPhotos": "Фото и видео",
+    "uploadFiles": "Файлы"
   },
   "search": {
     "activeAfter": "После {{date}}",
@@ -672,6 +656,7 @@
     },
     "controls": {
       "audioInMinecraft": "Вы подключены через Minecraft — микрофон и динамики в игре",
+      "cameraOptions": "Настройки камеры",
       "connectedViaMinecraft": "Подключено через Minecraft",
       "deafen": "Отключить звук",
       "deafened": "Звук отключён",
@@ -681,11 +666,11 @@
       "holdToTalkA11y": "Удерживайте, чтобы говорить",
       "live": "В ЭФИРЕ",
       "mute": "Выключить микрофон",
-      "muted": "Микрофон выключен",
       "muteStream": "Заглушить трансляцию",
       "muteStreamAudio": "Выключить звук трансляции",
       "muteUser": "Заглушить пользователя",
       "muteUserLocally": "Заглушить локально",
+      "muted": "Микрофон выключен",
       "noiseSuppression": "Подавление шума",
       "noiseSuppressionA11y": "Подавление шума",
       "noiseSuppressionApplying": "Применение…",
@@ -698,6 +683,7 @@
       "spaceMuted": "Заглушён в пространстве",
       "stopSharing": "Остановить демонстрацию",
       "streamVolume": "Громкость трансляции",
+      "switchCamera": "Сменить камеру",
       "talking": "Говорите…",
       "undeafen": "Включить звук",
       "unmute": "Включить микрофон",
@@ -745,8 +731,7 @@
     "participant": {
       "serverDeafened": "Звук отключён сервером",
       "serverMuted": "Заглушён сервером",
-      "speaking": "Говорит",
-      "you": "(Вы)"
+      "speaking": "Говорит"
     },
     "peopleInVoice_one": "{{count}} человек в голосовом канале",
     "peopleInVoice_few": "{{count}} человек в голосовом канале",
@@ -788,7 +773,6 @@
       "deafenedBody": "У этого канала особые права. Чтобы слушать, модератор или администратор должен включить вам звук.",
       "deafenedTitle": "Звук отключён в пространстве",
       "dismiss": "Хорошо!",
-      "dismissMobile": "Понятно",
       "mutedBody": "У этого канала особые права. Чтобы говорить, модератор или администратор должен снять с вас заглушение.",
       "mutedTitle": "Заглушён в пространстве"
     },

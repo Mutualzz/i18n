@@ -5,7 +5,6 @@
     "addMembersCount_other": "추가 ({{count}})",
     "ban": "밴",
     "clearPermissions": "권한 지우기",
-    "createInvite": "초대 만들기",
     "createInviteLink": "초대 링크 만들기",
     "createRole": "역할 만들기",
     "creating": "만드는 중…",
@@ -17,7 +16,6 @@
     "leaveSpace": "스페이스 나가기",
     "markAllAsRead": "모두 읽음으로 표시",
     "revokeBan": "밴 해제",
-    "unbanMember": "멤버 밴 해제",
     "unbanning": "밴 해제 중…",
     "working": "작업 중…"
   },
@@ -30,18 +28,13 @@
     "bannedAt": "밴 일시",
     "bannedBy": "밴한 사람",
     "description": "이 스페이스에서 밴된 사용자 목록을 보고 관리합니다. 현재 밴은 계정 기반이며, 향후 IP 밴을 도입할 예정입니다.",
-    "descriptionShort": "이 스페이스에서 밴된 사용자를 보고 관리합니다",
     "empty": "아직 밴된 사용자가 없습니다",
     "noReason": "사유가 제공되지 않았습니다",
     "reason": "사유",
     "searchPlaceholder": "사용자 ID, 사용자 이름 또는 표시 이름으로 밴 검색",
-    "searchPlaceholderShort": "사용자 이름 또는 사용자 ID로 검색",
-    "title": "스페이스 밴 목록",
-    "unbanSuccess": "{{name}} 밴 해제 완료",
-    "unbanTitle": "{{name}} 밴을 해제하시겠습니까?"
+    "unbanSuccess": "{{name}} 밴 해제 완료"
   },
   "channels": {
-    "channelInvites": "채널 초대",
     "create": {
       "clear": "지우기",
       "icon": "채널 아이콘",
@@ -64,7 +57,6 @@
       "submit": "카테고리 만들기",
       "title": "카테고리 만들기"
     },
-    "createInvite": "초대 만들기",
     "createInviteLink": "초대 링크 만들기",
     "delete": {
       "body": "{{name}}을(를) 삭제하시겠습니까? 이 작업은 취소할 수 없습니다.",
@@ -78,13 +70,9 @@
       "confirm": "카테고리 삭제",
       "title": "카테고리 \"{{name}}\"을(를) 삭제할까요?"
     },
-    "deleteChannelAction": "채널 삭제",
     "empty": "순서를 변경할 채널이 없습니다",
     "failedMoveMember": "멤버 이동에 실패했습니다",
     "nameEmpty": "채널 이름은 비워 둘 수 없습니다",
-    "namePlaceholder": "채널 이름",
-    "noCategory": "카테고리 없음",
-    "noChannelInvites": "#{{channel}}에 아직 생성된 초대가 없습니다",
     "noSpaceEmojis": "아직 스페이스 이모지가 없습니다",
     "overwrites": "덮어쓰기",
     "pages": {
@@ -92,7 +80,6 @@
       "overview": "개요",
       "permissions": "권한"
     },
-    "permissionOverwrites": "권한 덮어쓰기",
     "permissions": {
       "addOverwrite": "권한 덮어쓰기 추가",
       "flags": {
@@ -184,13 +171,10 @@
     "removeIcon": "아이콘 제거",
     "reorderHint": "채널을 드래그하여 순서를 변경하세요. 카테고리 바로 아래에 채널을 놓으면 해당 그룹에 추가됩니다. 카테고리 위로 드래그하면 그룹에서 제거됩니다.",
     "restoreIcon": "아이콘 복원",
-    "saveOverwrite": "덮어쓰기 저장",
     "searchTargets": "역할 또는 멤버 검색…",
-    "selectOverwriteTarget": "덮어쓰기 대상을 선택하여 채널별 권한을 편집하세요",
     "settingsTitle": "채널 설정",
     "topic": "채널 주제",
     "topicHint": "채널 상단에 멤버에게 표시됩니다",
-    "topicPlaceholder": "주제",
     "uploadEmoji": "이모지 업로드",
     "uploadSticker": "스티커 업로드"
   },
@@ -327,7 +311,6 @@
     },
     "pages": {
       "bans": "밴",
-      "channels": "채널",
       "expressions": "표현식",
       "invites": "초대",
       "minecraftBridge": "Minecraft 브리지",
@@ -369,7 +352,6 @@
       "hoist": "역할 멤버를 온라인 멤버와 별도로 표시",
       "mentionable": "누구나 이 역할을 @멘션할 수 있도록 허용",
       "mentionableHint": "\"@everyone, @here 및 모든 역할 멘션\" 권한이 있는 멤버는 이 설정과 관계없이 이 역할을 멘션할 수 있습니다",
-      "mentionableHintShort": "전체 멘션 권한이 있는 멤버는 이 역할을 멘션할 수 있습니다",
       "roleColor": "역할 색상",
       "roleName": "역할 이름"
     },
@@ -377,12 +359,10 @@
     "empty": "이 스페이스에 아직 생성된 역할이 없습니다",
     "emptySearch": "검색과 일치하는 역할이 없습니다",
     "everyoneSubtitle": "@everyone - 모든 스페이스 멤버에 적용",
-    "everyoneSuffix": "(@모든 사람)",
     "hierarchy": {
       "cantAssign": "이 역할을 할당하거나 제거할 수 없습니다",
       "cantEditRole": "이 역할은 자신의 최고 역할과 같거나 그 이상에 있어 편집할 수 없습니다",
       "cantManageMember": "이 멤버를 관리할 권한이 없습니다",
-      "cantManageMembers": "이 역할의 멤버를 할당하거나 제거할 수 없습니다",
       "cantReorder": "자신의 최고 역할과 같거나 그 이상의 역할은 순서를 변경할 수 없습니다",
       "dragToReorder": "드래그하여 순서 변경",
       "dragToReorderHierarchy": "드래그하여 계층 순서 변경",
@@ -399,14 +379,11 @@
       "addFailed": "역할에 멤버 추가에 실패했습니다",
       "addSuccess_one": "{{roleName}}에 멤버 {{count}}명을 추가했습니다",
       "addSuccess_other": "{{roleName}}에 멤버 {{count}}명을 추가했습니다",
-      "addTitle": "멤버 추가",
-      "description": "이 역할에 할당된 멤버를 보고 관리합니다",
       "emptyAssigned": "이 역할에 할당된 멤버가 없습니다",
       "emptySearch": "검색과 일치하는 멤버가 없습니다",
       "noEligible": "이 역할에 추가할 수 있는 멤버가 없습니다",
       "searchPlaceholder": "멤버 검색",
-      "selectedCount": "{{selected}}/{{max}} 선택됨",
-      "title": "역할 멤버"
+      "selectedCount": "{{selected}}/{{max}} 선택됨"
     },
     "membersColumn": "멤버",
     "permissions": {
@@ -539,24 +516,11 @@
   "sheet": {
     "membersCount_one": "{{count}} 회원",
     "membersCount_other": "{{count}} 회원",
-    "mutedStatus": "이 공간을 음소거했습니다.",
-    "muteHelper": "스페이스를 음소거하면 내가 언급되지 않는 한 읽지 않은 배지와 알림 소리가 들리지 않습니다",
-    "muteSpace": "음소거 {{spaceName}}",
-    "notificationSettingsTitle": "알림 설정",
-    "onlineCount_one": "{{count}} 온라인",
-    "onlineCount_other": "{{count}} 온라인",
     "quickActions": {
       "invite": "초대하다",
       "notifications": "알림",
       "settings": "설정"
-    },
-    "serverNotificationSettings": "서버 알림 설정",
-    "serverSettingsTitle": "공간 설정",
-    "settingsSection": "설정",
-    "spaceEmojis": "우주 이모티콘",
-    "suppressSettings": "막다",
-    "unmuteSpace": "음소거 해제 {{spaceName}}",
-    "userManagementSection": "사용자 관리"
+    }
   },
   "sidebar": {
     "bridges": "브리지",

@@ -5,7 +5,6 @@
     "addMembersCount_other": "添加（{{count}}）",
     "ban": "封禁",
     "clearPermissions": "清除权限",
-    "createInvite": "创建邀请",
     "createInviteLink": "创建邀请链接",
     "createRole": "创建角色",
     "creating": "创建中…",
@@ -17,7 +16,6 @@
     "leaveSpace": "离开空间",
     "markAllAsRead": "全部标为已读",
     "revokeBan": "撤销封禁",
-    "unbanMember": "解除成员封禁",
     "unbanning": "正在解封…",
     "working": "处理中…"
   },
@@ -30,18 +28,13 @@
     "bannedAt": "封禁时间",
     "bannedBy": "封禁者",
     "description": "查看并管理此空间中被封禁的用户。目前封禁基于账户，我们之后会引入 IP 封禁。",
-    "descriptionShort": "查看并管理此空间中被封禁的用户",
     "empty": "尚未有人被封禁",
     "noReason": "未提供原因",
     "reason": "原因",
     "searchPlaceholder": "按用户 ID、用户名或显示名称搜索封禁",
-    "searchPlaceholderShort": "按用户名或用户 ID 搜索",
-    "title": "空间封禁列表",
-    "unbanSuccess": "已成功解封 {{name}}",
-    "unbanTitle": "解封 {{name}}？"
+    "unbanSuccess": "已成功解封 {{name}}"
   },
   "channels": {
-    "channelInvites": "频道邀请",
     "create": {
       "clear": "清除",
       "icon": "频道图标",
@@ -64,7 +57,6 @@
       "submit": "创建分类",
       "title": "创建分类"
     },
-    "createInvite": "创建邀请",
     "createInviteLink": "创建邀请链接",
     "delete": {
       "body": "确定要删除 {{name}} 吗？此操作无法撤销。",
@@ -78,13 +70,9 @@
       "confirm": "删除分类",
       "title": "删除分类「{{name}}」？"
     },
-    "deleteChannelAction": "删除频道",
     "empty": "没有可重新排序的频道",
     "failedMoveMember": "移动成员失败",
     "nameEmpty": "频道名称不能为空",
-    "namePlaceholder": "频道名称",
-    "noCategory": "无分类",
-    "noChannelInvites": "#{{channel}} 尚未创建任何邀请",
     "noSpaceEmojis": "尚无空间表情",
     "overwrites": "覆盖",
     "pages": {
@@ -92,7 +80,6 @@
       "overview": "概览",
       "permissions": "权限"
     },
-    "permissionOverwrites": "权限覆盖",
     "permissions": {
       "addOverwrite": "添加权限覆盖",
       "flags": {
@@ -184,13 +171,10 @@
     "removeIcon": "移除图标",
     "reorderHint": "拖动频道以重新排序。将频道放在分类正下方可加入该分组。拖到分类上方可移出分组。",
     "restoreIcon": "恢复图标",
-    "saveOverwrite": "保存覆盖",
     "searchTargets": "搜索角色或成员…",
-    "selectOverwriteTarget": "选择覆盖目标以编辑频道专属权限",
     "settingsTitle": "频道设置",
     "topic": "频道主题",
     "topicHint": "显示在频道顶部供成员查看",
-    "topicPlaceholder": "主题",
     "uploadEmoji": "上传表情",
     "uploadSticker": "上传贴纸"
   },
@@ -327,7 +311,6 @@
     },
     "pages": {
       "bans": "封禁",
-      "channels": "频道",
       "expressions": "表情与贴纸",
       "invites": "邀请",
       "minecraftBridge": "Minecraft 桥",
@@ -369,7 +352,6 @@
       "hoist": "将角色成员与在线成员分开显示",
       "mentionable": "允许任何人 @提及此角色",
       "mentionableHint": "拥有「提及 @everyone、@here 和所有角色」权限的成员仍可提及此角色，不受此设置影响",
-      "mentionableHintShort": "拥有提及所有人权限的成员仍可提及此角色",
       "roleColor": "角色颜色",
       "roleName": "角色名称"
     },
@@ -377,12 +359,10 @@
     "empty": "此空间尚未创建任何角色",
     "emptySearch": "没有符合搜索的角色",
     "everyoneSubtitle": "@everyone — 适用于所有空间成员",
-    "everyoneSuffix": "（@每个人）",
     "hierarchy": {
       "cantAssign": "你无法分配或移除此角色",
       "cantEditRole": "你无法编辑此角色，因为它等于或高于你的最高角色",
       "cantManageMember": "你没有权限管理此成员",
-      "cantManageMembers": "你无法从此角色分配或移除成员",
       "cantReorder": "你无法重新排序等于或高于你最高角色的角色",
       "dragToReorder": "拖动以重新排序",
       "dragToReorderHierarchy": "拖动以调整层级",
@@ -399,14 +379,11 @@
       "addFailed": "向角色添加成员失败",
       "addSuccess_one": "已向 {{roleName}} 添加 {{count}} 名成员",
       "addSuccess_other": "已向 {{roleName}} 添加 {{count}} 名成员",
-      "addTitle": "添加成员",
-      "description": "查看并管理已分配此角色的成员",
       "emptyAssigned": "尚未有成员被分配此角色",
       "emptySearch": "没有符合搜索的成员",
       "noEligible": "没有可添加到此角色的成员",
       "searchPlaceholder": "搜索成员",
-      "selectedCount": "已选 {{selected}}/{{max}}",
-      "title": "角色成员"
+      "selectedCount": "已选 {{selected}}/{{max}}"
     },
     "membersColumn": "成员",
     "permissions": {
@@ -539,24 +516,11 @@
   "sheet": {
     "membersCount_one": "{{count}} 会员",
     "membersCount_other": "{{count}} 成员",
-    "mutedStatus": "您已将此空间静音",
-    "muteHelper": "除非提及您，否则将空间静音可以防止出现未读徽章和通知声音",
-    "muteSpace": "静音 {{spaceName}}",
-    "notificationSettingsTitle": "通知设置",
-    "onlineCount_one": "{{count}} 在线",
-    "onlineCount_other": "{{count}} 在线",
     "quickActions": {
       "invite": "邀请",
       "notifications": "通知",
       "settings": "设置"
-    },
-    "serverNotificationSettings": "服务器通知设置",
-    "serverSettingsTitle": "空间设置",
-    "settingsSection": "设置",
-    "spaceEmojis": "太空表情符号",
-    "suppressSettings": "压制",
-    "unmuteSpace": "取消静音 {{spaceName}}",
-    "userManagementSection": "用户管理"
+    }
   },
   "sidebar": {
     "bridges": "桥梁",

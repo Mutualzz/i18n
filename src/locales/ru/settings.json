@@ -13,7 +13,6 @@
     "changeEmail": "Сменить email",
     "changePassword": "Сменить пароль",
     "changePasswordSuccess": "Пароль успешно изменён",
-    "changeUsername": "Сменить имя пользователя",
     "changingUsername": "Смена имени пользователя",
     "code": "Код",
     "confirm": "Подтвердить",
@@ -38,7 +37,6 @@
     "logoutOtherSessions": "Выйти на всех других устройствах",
     "logoutOtherSessionsConfirm": "Это выйдет из аккаунта на всех других устройствах. Продолжить?",
     "newEmail": "Новый email",
-    "newEmailShort": "Новый email",
     "newPassword": "Новый пароль",
     "newUsername": "Новое имя пользователя",
     "noSessions": "Активные сеансы не найдены",
@@ -58,12 +56,11 @@
     "unverified": "(Не подтверждён)",
     "username": "Имя пользователя",
     "verificationCode": "Код подтверждения",
-    "verify": "Подтвердить",
-    "verifyEmail": "Подтвердить email"
+    "verify": "Подтвердить"
   },
   "appearance": {
     "adaptWithCurrentTheme": "Адаптировать под текущую тему",
-    "colorThemes": "Цветовые темы",
+    "browseThemes": "Обзор тем",
     "convertEmoticons": "Преобразовывать смайлики в эмодзи",
     "convertEmoticonsDescription": "Автоматически превращать текстовые смайлики вроде :) в эмодзи",
     "createCustomTheme": "Создать свою тему",
@@ -75,7 +72,7 @@
     "noDescription": "Без описания",
     "normal": "Обычная",
     "preferEmbossed": "Предпочитать рельефный стиль",
-    "preferEmbossedShort": "Рельефный стиль",
+    "savedThemes": "Сохранённые темы",
     "spellcheck": "Проверка орфографии",
     "spellcheckDescription": "Подчёркивать ошибки и показывать предложения в контекстном меню",
     "startupMode": "Режим запуска",
@@ -90,7 +87,6 @@
     "uiDensityDefault": "По умолчанию",
     "uiDensityDescription": "Настройте отступы в боковых панелях, настройках и навигации",
     "uiDensitySpacious": "Просторный",
-    "uiDensityTitle": "Плотность интерфейса",
     "yourIcons": "Ваши иконки",
     "yourThemes": "Ваши темы"
   },
@@ -352,8 +348,6 @@
     "image": "Изображение",
     "name": "Название",
     "nameEmpty": "Название выражения не может быть пустым",
-    "namePlaceholderEmoji": "мой_эмодзи",
-    "namePlaceholderSticker": "мой_стикер",
     "noEmojis": "Эмодзи ещё не созданы",
     "noStickers": "Стикеры ещё не созданы",
     "slotsAvailable_one": "Доступен {{count}} слот",
@@ -368,32 +362,69 @@
     "upload": "Загрузить",
     "uploadEmoji": "Загрузить эмодзи",
     "uploadEmojiTitle": "Загрузить эмодзи",
-    "uploadFailedEmoji": "Не удалось загрузить эмодзи",
-    "uploadFailedSticker": "Не удалось загрузить стикер",
     "uploading": "Загрузка…",
     "uploadSticker": "Загрузить стикер",
-    "uploadStickerTitle": "Загрузить стикер",
-    "useAs": "Использовать как :{{name}}:"
+    "uploadStickerTitle": "Загрузить стикер"
   },
   "fonts": {
+    "actionFailed": "Не удалось выполнить действие со шрифтом",
+    "browse": "Обзор шрифтов",
     "customFont": "Свой шрифт",
     "defaultOption": "По умолчанию ({{family}})",
+    "delete": "Удалить шрифт",
+    "deleteDescription": "Удалить {{name}}? Профили и темы, которые его используют, переключатся на шрифт по умолчанию.",
     "label": "Шрифт",
+    "licenses": {
+      "unknown": "Неизвестная лицензия",
+      "ofl": "SIL Open Font License",
+      "apache": "Apache License 2.0",
+      "ufl": "Ubuntu Font License",
+      "cc0": "Общественное достояние (CC0)",
+      "owned": "Я создал этот шрифт или владею правами на него"
+    },
     "loadFromProvider": "Загрузить из Google / Bunny Fonts",
     "noFonts": "Нет шрифтов для отображения",
     "noMatch": "В каталоге нет шрифтов по запросу «{{query}}»",
     "pangram": "Съешь ещё этих мягких французских булок, да выпей же чаю",
     "preview": "Предпросмотр",
+    "private": "Личный",
+    "public": "Публичный",
+    "publish": {
+      "title": "Опубликовать {{name}}",
+      "description": "Опубликованные шрифты появляются в библиотеке шрифтов сообщества, где любой может сохранить и использовать их.",
+      "detected": "Файл шрифта содержит лицензию {{license}}, поэтому им можно делиться.",
+      "notDetected": "В файле шрифта не указана лицензия. Выберите лицензию, под которой он распространяется.",
+      "licensePlaceholder": "Выберите лицензию",
+      "confirmRights": "У меня есть право делиться этим шрифтом",
+      "success": "Шрифт опубликован",
+      "failed": "Не удалось опубликовать шрифт",
+      "action": "Опубликовать"
+    },
+    "publishAction": "Опубликовать в сообществе",
+    "removed": "Удалён командой",
     "resetToDefault": "Сбросить по умолчанию",
+    "restricted": "Лицензия этого шрифта запрещает распространение",
+    "save": "Сохранить шрифт",
+    "savedLabel": "Сохранён",
+    "searchCommunity": "Поиск шрифтов сообщества…",
     "searchPlaceholder": "Поиск шрифтов или введите название Google Font…",
     "searchPlaceholderShort": "Поиск шрифтов",
+    "sections": {
+      "own": "Ваши шрифты",
+      "saved": "Сохранённые шрифты",
+      "community": "Сообщество",
+      "catalog": "Каталог"
+    },
     "signInToUpload": "Войдите, чтобы загрузить свой шрифт",
+    "unpublish": "Убрать из сообщества",
+    "unsave": "Убрать из сохранённых",
+    "uploadFailed": "Не удалось загрузить шрифт",
+    "uploadHint": "TTF, OTF, WOFF или WOFF2, до 5 МБ. Загружается по запросу при просмотре темы или профиля.",
     "uploaded": "Загруженный шрифт",
     "uploadedNamed": "Загружен · {{name}}",
     "uploadedSuccess": "Шрифт загружен",
-    "uploadFailed": "Не удалось загрузить шрифт",
-    "uploadHint": "TTF, OTF, WOFF или WOFF2, до 5 МБ. Загружается по запросу при просмотре темы или профиля.",
-    "useQuoted": "Использовать «{{name}}»"
+    "useQuoted": "Использовать «{{name}}»",
+    "uses": "Сохранений: {{count}}"
   },
   "helpAndSupport": "Помощь и поддержка",
   "keybinds": {
@@ -469,6 +500,9 @@
     "resetDmChannelListWidth": "Сбросить ширину списка DM",
     "resetDmChannelListWidthAction": "Сбросить",
     "resetDmChannelListWidthDescription": "Восстановить ширину списка личных сообщений по умолчанию",
+    "resetFeedSidebarWidth": "Сбросить ширину боковой панели ленты",
+    "resetFeedSidebarWidthAction": "Сбросить",
+    "resetFeedSidebarWidthDescription": "Вернуть боковой панели ленты ширину по умолчанию",
     "resetSpaceOrder": "Сбросить порядок пространств",
     "resetSpaceOrderAction": "Сбросить",
     "resetSpaceOrderDescription": "Восстановить порядок списка пространств по умолчанию",
@@ -551,7 +585,7 @@
     "inventoryCancelEditWithLater_few": "Отмена (+{{count}} последующих)",
     "inventoryCancelEditWithLater_many": "Отмена (+{{count}} последующих)",
     "inventoryCancelEditWithLater_other": "Отмена (+{{count}} последующих)",
-    "inventoryDelete": "Удалить сохранённый инвентарь",
+    "inventoryDelete": "Удалить сохранённую копию",
     "inventoryDeleteConfirm": "Нажмите ещё раз, чтобы удалить",
     "inventoryDeleteConfirmTap": "Коснитесь ещё раз, чтобы удалить",
     "inventoryEditAmount": "{{slot}}: количество {{amount}}",
@@ -803,7 +837,6 @@
     "shareMusicActivity": "Делиться музыкальной активностью",
     "shareMusicActivityDescription": "Показывать, что вы слушаете в поддерживаемых музыкальных приложениях",
     "presenceDescriptionMobile": "На компьютере бездействие отмечается автоматически. На мобильном используйте выбор статуса: В сети, Отошёл, Не беспокоить или Невидимый — в том числе с таймером.",
-    "presenceTitle": "Присутствие",
     "pushDescriptionDesktop": "Push-уведомления приходят в мобильное приложение, когда вы отошли или офлайн. Эти настройки синхронизируются между устройствами.",
     "pushDescriptionMobile": "Отправляются на телефон, когда вы отошли или офлайн. В ЛС поддерживается быстрый ответ из шторки уведомлений.",
     "pushTitle": "Push-уведомления",
@@ -835,6 +868,12 @@
     "exploreFeed": "Обзор ленты",
     "finishLater": "Закончить позже",
     "next": "Далее",
+    "profileNudge": {
+      "customize": "Настроить профиль",
+      "description": "Добавьте блоки, тему профиля, фон или музыку, чтобы о вас видели больше, чем имя.",
+      "notNow": "Не сейчас",
+      "title": "Сделайте профиль своим"
+    },
     "progress": "Шаг {{current}} из {{total}}",
     "runAgain": "Настройка аккаунта",
     "runAgainAction": "Пройти снова",
@@ -936,7 +975,6 @@
         "draftsPlaceholder_few": "{{count}} черновиков",
         "draftsPlaceholder_many": "{{count}} черновиков",
         "draftsPlaceholder_other": "{{count}} черновиков",
-        "drawAvatarTitle": "Нарисовать аватар",
         "drawBeforeSaving": "Нарисуйте что-нибудь перед сохранением",
         "drawDraftsDescription": "Выберите сохранённый набросок или продолжите редактирование ниже",
         "drawDraftsTitle": "Черновики рисунков",
@@ -975,7 +1013,6 @@
     "avatarRemoved": "Аватар удалён",
     "avatarStudio": "Студия аватара",
     "avatarStudioDescriptionDesktop": "Откройте полный редактор для загрузки, рисования и предпросмотра — или быстро начните ниже",
-    "avatarStudioDescriptionMobile": "Загрузите новый аватар или быстро начните ниже",
     "blocks": {
       "activity": "Активность",
       "addLink": "Добавить ссылку",
@@ -1022,7 +1059,6 @@
       "noLinksYet": "Ссылок пока нет",
       "noMutualSpaces": "Нет общих пространств",
       "noRecentActivity": "Нет недавней активности",
-      "noResults": "Нет результатов",
       "noRolesToShow": "Нет ролей для отображения",
       "notFriendsYet": "Пока не друзья",
       "nowPlaying": "Сейчас играет",
@@ -1055,7 +1091,6 @@
     "currentAvatar": "Текущий аватар",
     "currentAvatarDescription": "Посмотрите текущий аватар перед сменой на другой загруженный или пресет",
     "customizeProfile": "Настроить профиль",
-    "displayNameDescription": "Обновите, как ваше имя отображается в Mutualzz",
     "done": "Готово",
     "draw": {
       "background": "Фон",
@@ -1142,7 +1177,6 @@
     },
     "failedRemoveAvatar": "Не удалось удалить аватар",
     "failedRestoreAvatar": "Не удалось восстановить аватар",
-    "failedUpdateDisplayName": "Не удалось обновить отображаемое имя",
     "failedUpdateAvatar": "Не удалось обновить аватар",
     "failedUploadAvatar": "Не удалось загрузить аватар",
     "gallery": {
@@ -1490,7 +1524,6 @@
         "reset": "Сбросить поворот",
         "title": "Поворот: {{value}}°"
       },
-      "searchFailed": "Поиск не удался",
       "selectedBlock": "Выбранный блок",
       "size": {
         "height": "Высота ({{value}}%)",
@@ -1602,7 +1635,6 @@
     "quickEdit": "Быстрое редактирование",
     "remove": "Удалить",
     "removeCurrentAvatar": "Удалить текущий аватар",
-    "saveChanges": "Сохранить изменения",
     "saving": "Сохранение…",
     "seo": {
       "configuredDescription": "Посмотреть персонализированный профиль {{name}} в Mutualzz",
@@ -1695,6 +1727,8 @@
   "textAndChat": {
     "chatFontScale": "Размер шрифта чата",
     "chatFontScaleDescription": "Масштабировать размер текста сообщений в каналах и ЛС",
+    "confirmDeletes": "Предупреждение об удалении",
+    "confirmDeletesDescription": "Спрашивать перед удалением сообщения, публикации или комментария. Удерживайте Shift при удалении, чтобы пропустить вопрос.",
     "displayTitle": "Отображение",
     "gifAutoplay": "Автовоспроизведение GIF",
     "gifAutoplayDescription": "Автоматически воспроизводить анимированные GIF, когда они появляются в чате",
@@ -1718,22 +1752,27 @@
     "timestampAbsolute": "Абсолютный",
     "timestampFormat": "Формат метки времени",
     "timestampFormatDescription": "Как отображаются метки времени сообщений",
-    "timestampRelative": "Относительный",
-    "title": "Сообщения"
+    "timestampRelative": "Относительный"
   },
   "themeCreator": {
     "actions": {
       "deleteDraft": "Удалить черновик",
       "deleteTheme": "Удалить тему",
+      "inUse": "Используется",
       "publish": "Опубликовать",
+      "publishCommunity": "Опубликовать в сообществе",
+      "remix": "Ремикс",
       "reset": "Сбросить",
+      "save": "Сохранить тему",
       "saveDraft": "Сохранить черновик",
-      "saveDraftLower": "Сохранить черновик",
+      "unpublishCommunity": "Убрать из сообщества",
+      "unsave": "Убрать из сохранённых",
       "update": "Обновить",
       "updateDraft": "Обновить черновик",
-      "updateDraftLower": "Обновить черновик"
+      "use": "Использовать тему"
     },
     "contrast": {
+      "adaptiveLow": "Созданный {{textColor}} плохо читается: {{ratio}}:1, цель — {{target}}:1",
       "background": "фоне",
       "low": "Плохо читается на {{surface}}: {{ratio}}:1, цель — {{target}}:1",
       "surface": "поверхностях"
@@ -1776,31 +1815,24 @@
       "backgroundDescription": "Цвет фона приложения",
       "backgroundImage": "Фоновое изображение",
       "backgroundImageDescription": "Необязательные обои за интерфейсом. Цвет по-прежнему используется как запасной вариант.",
-      "backgroundShort": "Фон",
       "baseColor": "Базовый цвет",
       "baseColorDescription": "Базовый цвет приложения",
       "baseText": "Цвет базового текста",
-      "baseTextShort": "Базовый текст",
       "black": "Чёрный цвет",
       "blackDescription": "Цвет текста и иконок на светлом фоне",
-      "blackShort": "Чёрный",
       "chooseBackgroundImage": "Выбрать изображение",
       "danger": "Цвет опасности",
       "dangerDescription": "Обычно указывает на ошибки и сбои в приложении",
-      "dangerShort": "Опасность",
       "info": "Информационный цвет",
       "infoDescription": "Обычно указывает на дополнительную информацию",
-      "infoShort": "Инфо",
       "mutedText": "Цвет приглушённого текста",
       "mutedTextDescription": "Для приглушённого текста",
       "mutedTextShort": "Приглушённый текст",
       "neutral": "Нейтральный цвет",
       "neutralDescription": "Обычно указывает на нейтральное или неактивное состояние",
-      "neutralShort": "Нейтральный",
       "primary": "Основной цвет",
       "primaryDescription": "Обычно указывает на основное действие или важные элементы",
       "primaryIconsHint": "Автогенерируемые иконки берутся из этого цвета",
-      "primaryShort": "Основной",
       "primaryText": "Цвет основного текста",
       "primaryTextDescription": "Базовый цвет текста",
       "primaryTextHint": "Обычно почти белый на тёмном фоне, почти чёрный на светлом",
@@ -1811,38 +1843,23 @@
       "secondaryTextShort": "Вторичный текст",
       "success": "Цвет успеха",
       "successDescription": "Обычно указывает на успешное или положительное действие",
-      "successShort": "Успех",
       "surface": "Цвет поверхности",
       "surfaceDescription": "Этот цвет применяется к карточкам, листам и меню",
       "surfaceEmbossedHint": "Если предпочитаете рельефный стиль, рекомендую изменить этот цвет",
       "surfaceInfo": "он автоматически адаптируется к некоторым элементам интерфейса",
-      "surfaceShort": "Поверхность",
       "warning": "Цвет предупреждения",
       "warningDescription": "Обычно указывает на осторожность и требует внимания",
-      "warningShort": "Предупреждение",
       "white": "Белый цвет",
-      "whiteDescription": "Цвет текста и иконок на тёмном фоне",
-      "whiteShort": "Белый"
+      "whiteDescription": "Цвет текста и иконок на тёмном фоне"
     },
     "details": {
-      "adaptiveTheme": "Адаптивная тема",
-      "adaptiveThemeDescription": "Автоматически выводить цвета поверхностей и текста из базовой палитры",
-      "description": "Описание",
-      "descriptionPlaceholder": "Необязательное описание",
       "namePlaceholder": "Моя тема",
       "themeDescription": "Описание темы",
       "themeDescriptionHint": "Краткое описание вашей темы",
       "themeName": "Название темы",
-      "themeNameDescription": "Уникальное название вашей темы",
-      "themeNameShort": "Название темы"
-    },
-    "errors": {
-      "deleteFailed": "Не удалось удалить тему",
-      "publishFailed": "Не удалось опубликовать тему",
-      "updateFailed": "Не удалось обновить тему"
+      "themeNameDescription": "Уникальное название вашей темы"
     },
     "filters": {
-      "adaptive": "Адаптивная",
       "dark": "Тёмная",
       "gradient": "Градиент",
       "light": "Светлая",
@@ -1855,6 +1872,7 @@
       "themeSummary": "Тема {{type}} {{style}}{{adaptive}}"
     },
     "library": {
+      "actionFailed": "Не удалось выполнить действие с темой",
       "builtIn": "Встроенные",
       "collections": {
         "arcane": "Тайное",
@@ -1866,8 +1884,18 @@
         "ocean": "Океан",
         "romance": "Романтика"
       },
+      "community": "Сообщество",
       "drafts": "Черновики",
+      "fontsTab": "Шрифты",
+      "loadMore": "Загрузить ещё",
+      "new": "Новые",
+      "popular": "Популярные",
+      "published": "Опубликовано в сообществе",
+      "remixed": "Ремикс добавлен в ваши темы",
+      "removed": "Удалено командой",
       "spaceThemes": "Темы пространств",
+      "themesTab": "Темы",
+      "unpublished": "Удалено из сообщества",
       "yourThemes": "Ваши темы"
     },
     "loadedTypes": {
@@ -1877,11 +1905,7 @@
     },
     "manage": {
       "all": "Все",
-      "filters": "Фильтры",
-      "loadThemes": "Загрузить темы",
-      "noThemesAvailable": "Нет доступных тем",
-      "pickTheme": "Выберите тему",
-      "source": "Источник"
+      "loadThemes": "Загрузить темы"
     },
     "mock": {
       "categories": {
@@ -1934,26 +1958,8 @@
       "typography": "Типографика",
       "wallpaper": "Обои"
     },
-    "preview": {
-      "banner": "Сейчас предпросмотр темы",
-      "bannerNamed": "Сейчас предпросмотр темы: {{name}}",
-      "preview": "Предпросмотр",
-      "stop": "Остановить предпросмотр",
-      "stopButton": "Стоп",
-      "stopShort": "Стоп предпросмотр"
-    },
-    "sections": {
-      "base": "База",
-      "semantic": "Семантика",
-      "typography": "Типографика"
-    },
     "sidebar": {
       "adaptColorsAutomatically": "Автоматически адаптировать цвета"
-    },
-    "tabs": {
-      "colors": "Цвета",
-      "details": "Сведения",
-      "manage": "Управление"
     },
     "themeStyles": {
       "gradient": "Градиент",
@@ -2016,7 +2022,11 @@
     "noiseSuppressionDescriptionMobile": "Использовать встроенное шумоподавление устройства для микрофона",
     "noiseSuppressionOff": "Подавление шума выключено",
     "noiseSuppressionOn": "Подавление шума включено",
-    "noMicrophones": "Микрофоны не обнаружены",
+    "noiseSuppressionQuality": "Качество подавления шума",
+    "noiseSuppressionQualityDescription": "Высокое качество убирает больше шума, но сильнее нагружает процессор компьютера. Если компьютер не справляется, оно само переключится обратно на стандартное",
+    "noiseSuppressionQualityStandard": "Стандартное",
+    "noiseSuppressionQualityHigh": "Высокое (больше нагрузка на ЦП)",
+    "noiseSuppressionQualityFallback": "Временно переключено на стандартное, потому что компьютер не справлялся с высоким",
     "noSpeakers": "Динамики не обнаружены",
     "perUserVolume": "Громкость по пользователям",
     "perUserVolumeDescription": "В голосовом канале используйте ползунок громкости у каждого участника. Настройки сохраняются на этом устройстве.",
@@ -2047,5 +2057,12 @@
     "voiceActivityDescription": "Микрофон передаёт звук только пока вы говорите. Настройте чувствительность, если детекция слишком чувствительна или недостаточно.",
     "voiceActivitySection": "Голосовая активация",
     "voiceActivityShort": "Голосовая активация"
+  },
+  "whatsNew": {
+    "description": "Обновления для вашей версии приложения, сначала новые",
+    "loading": "Загрузка обновлений…",
+    "empty": "Обновлений пока нет",
+    "loadMore": "Загрузить более ранние обновления",
+    "new": "Новое"
   }
 }

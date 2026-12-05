@@ -2,12 +2,10 @@
   "a11y": {
     "allowPermission": "{{label}} 허용",
     "closeModal": "모달 닫기",
-    "closeProfile": "프로필 닫기",
     "createChannelInCategory": "카테고리에 채널 만들기",
     "decrement": "감소",
     "deleteExpression": ":{{name}}: 삭제",
     "deleteInvite": "초대 삭제",
-    "deleteNamed": "{{name}} 삭제",
     "denyPermission": "{{label}} 거부",
     "editWidgetHint": "위젯 편집기를 엽니다. 길게 눌러 순서를 바꿉니다.",
     "expandWidget": "{{type}} 위젯 펼치기",
@@ -24,7 +22,6 @@
     "randomColorHint": "무작위 색상을 고릅니다",
     "rangeSliderHint": "범위 슬라이더. 드래그하여 조절하세요.",
     "removeColorStop": "색상 정지점 제거",
-    "removeMemberFromRole": "{{role}}에서 {{member}} 제거",
     "reorder": "순서 변경",
     "sent": "보냄",
     "settings": "설정",
@@ -75,6 +72,13 @@
     "sameElse": "YYYY.MM.DD A h:mm"
   },
   "cancel": "취소",
+  "changelog": {
+    "platforms": {
+      "desktop": "데스크탑 {{version}}",
+      "desktopRust": "새 데스크톱 {{version}}",
+      "mobile": "모바일 {{version}}"
+    }
+  },
   "clear": "지우기",
   "close": "닫기",
   "connection": {
@@ -100,16 +104,12 @@
     "chooseEmoji": "상태 이모지 선택",
     "clearA11y": "사용자 지정 상태 지우기",
     "editA11y": "사용자 지정 상태 편집",
-    "heading": "사용자 지정 상태",
     "label": "상태",
     "pickEmoji": "이모지 선택",
     "placeholder": "상태를 입력하세요…",
-    "removeEmoji": "이모지 제거",
     "setPlaceholder": "사용자 지정 상태 설정…",
-    "setShort": "사용자 지정 상태 설정…",
     "syncLyrics": "듣는 동안 노래 가사를 상태로 표시",
-    "title": "상태 설정",
-    "whatsOnYourMind": "무슨 생각을 하고 있나요?"
+    "title": "상태 설정"
   },
   "datePicker": {
     "chooseDate": "날짜 선택",
@@ -276,6 +276,7 @@
     "spacePartnerRejected": "{{space}}의 파트너 신청이 거절되었습니다",
     "spaceVanityChanged": "Mutualzz 스태프가 {{space}}의 맞춤 URL을 /invite/{{code}}(으)로 변경했습니다",
     "spaceVanityRemoved": "Mutualzz 스태프가 {{space}}의 맞춤 URL을 제거했습니다",
+    "themeFontRemoved": "{{font}}을(를) 더 이상 사용할 수 없어 {{theme}}이(가) 이제 기본 글꼴을 사용합니다",
     "today": "오늘",
     "unreadMentions_one": "읽지 않은 멘션 {{count}}개",
     "unreadMentions_other": "읽지 않은 멘션 {{count}}개",
@@ -318,6 +319,7 @@
     "description": "신고는 스태프가 검토합니다. 가장 적합한 사유를 선택하세요.",
     "detailsPlaceholder": "자세한 내용 추가 (선택 사항)",
     "reasons": {
+      "copyright": "저작권 또는 라이선스 위반",
       "harassment": "괴롭힘 또는 학대",
       "hate_speech": "혐오 발언",
       "impersonation": "사칭",
@@ -333,7 +335,6 @@
     "title": "{{label}} 신고"
   },
   "reset": "초기화",
-  "restore": "복원",
   "retry": "다시 시도",
   "save": "저장",
   "saveChanges": "변경 사항 저장",
@@ -354,8 +355,7 @@
     "invisible": "숨김",
     "invisibleDescription": "오프라인으로 표시",
     "offline": "오프라인",
-    "online": "온라인",
-    "saveCustom": "사용자 지정 상태 저장"
+    "online": "온라인"
   },
   "support": {
     "categories": {
@@ -453,6 +453,9 @@
   },
   "uploadCustomFont": "사용자 지정 글꼴 업로드",
   "whatsNew": {
+    "missed_one": "놓친 업데이트가 {{count}}개 더 있어요",
+    "missed_other": "놓친 업데이트가 {{count}}개 더 있어요",
+    "seeAll": "모든 업데이트 보기",
     "title": "새로운 소식"
   }
 }

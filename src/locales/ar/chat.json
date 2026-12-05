@@ -18,6 +18,7 @@
   "actions": {
     "addReaction": "إضافة تفاعل",
     "bookmark": "إشارة مرجعية",
+    "copy": "نسخ",
     "copyMessageLink": "نسخ رابط الرسالة",
     "copyText": "نسخ النص",
     "delete": "حذف",
@@ -50,12 +51,10 @@
     "button": "يتصل",
     "calling": "جارٍ الاتصال…",
     "decline": "رفض الدعوة",
-    "ended": "تم إنهاء المكالمة",
     "endedLasted": "انتهت المكالمة — استمرت {{duration}}",
     "inCall": "\"قيد الاتصال\"",
     "incoming": "Incoming call",
     "join": "الانضمام إلى المكالمة",
-    "missed": "مكالمة فائتة",
     "missedFrom": "فاتتك مكالمة من {{name}}",
     "soloTimeout": "لا يمكنك البقاء في هذه القناة لفترة طويلة — عرض النطاق الترددي لا ينمو على الأشجار",
     "start": "بدء اتصال",
@@ -115,7 +114,6 @@
     "banMember": "حظر {{username}}",
     "block": "حجب",
     "cancelFriendRequest": "إلغاء طلب الصداقة",
-    "channelSettings": "إعدادات القناة",
     "closeDm": "إغلاق الرسالة المباشرة",
     "copyLink": "نسخ الرابط",
     "copyProfileLink": "نسخ رابط الملف الشخصي",
@@ -141,8 +139,8 @@
     "manageGroup": "إدارة المجموعة",
     "markAsRead": "تعليم كمقروء",
     "message": "رسالة",
-    "moveDown": "تحريك لأسفل",
-    "moveUp": "تحريك لأعلى",
+    "moderation": "الإشراف",
+    "moveToVoice": "نقل إلى…",
     "muteChannel": "قناة كتم الصوت",
     "muteDuration1h": "لمدة 1 ساعة",
     "muteDuration1w": "لمدة أسبوع واحد",
@@ -150,7 +148,6 @@
     "muteDuration8h": "لمدة 8 ساعات",
     "muteNotifications": "تجاهل الإخطارات",
     "muteSpace": "مساحة كتم الصوت",
-    "muteSpaceForDuration": "كتم الصوت لمدة…",
     "muteUntilTurnBackOn": "حتى أقوم بتشغيله مرة أخرى",
     "noRolesAssigned": "لا أدوار معيّنة",
     "noRolesToAssign": "لا أدوار للتعيين",
@@ -165,11 +162,13 @@
     "openInStaffPanel": "فتح في لوحة الموظفين",
     "removeFriend": "إزالة الصديق",
     "removeFromGroup": "إزالة من المجموعة",
+    "reorderChannels": "إعادة ترتيب القنوات",
     "reportAccount": "هذا الحساب",
     "reportSpace": "الإبلاغ عن المساحة",
     "reportSpaceLabel": "هذه المساحة",
     "reportUser": "الإبلاغ عن المستخدم",
     "roles": "الأدوار",
+    "stream": "البث",
     "suppressEveryone": "قمع @everyone",
     "suppressRoles": "منع إشارات @role",
     "unblock": "إلغاء الحجب",
@@ -192,7 +191,6 @@
     "addFriendsHint_many": "يمكنك إضافة {{count}} أصدقاء آخرين",
     "addFriendsHint_other": "يمكنك إضافة {{count}} أصدقاء آخرين",
     "createFailed": "فشل إنشاء الرسالة المباشرة",
-    "createGroupA11y": "إنشاء مجموعة رسائل مباشرة",
     "createGroupMessage": "إنشاء رسالة جماعية",
     "createMessage": "إنشاء رسالة",
     "createTitle": "رسالة جديدة",
@@ -201,7 +199,6 @@
     "newMessage": "رسالة جديدة",
     "rotate90": "تدوير 90°",
     "searchPeople": "البحث عن أشخاص",
-    "selected": "المحدد",
     "title": "الرسائل المباشرة"
   },
   "downloading": "جارٍ التنزيل…",
@@ -241,10 +238,12 @@
     "actions": {
       "deleteComment": "حذف التعليق",
       "deletePost": "حذف المنشور",
+      "like": "إعجاب",
       "openPost": "فتح المنشور",
       "reportComment": "الإبلاغ عن التعليق",
       "reportPost": "الإبلاغ عن المنشور",
       "savePost": "حفظ المنشور",
+      "unlike": "إلغاء الإعجاب",
       "unsavePost": "إلغاء حفظ المنشور"
     },
     "comments": {
@@ -280,6 +279,8 @@
       "schedulePost": "جدولة المنشور",
       "viewScheduled": "عرض المنشورات المجدولة"
     },
+    "deleteCommentConfirm": "هل تريد بالتأكيد حذف هذا التعليق؟ لا يمكن التراجع عن ذلك.",
+    "deletePostConfirm": "هل تريد بالتأكيد حذف هذا المنشور؟ لا يمكن التراجع عن ذلك.",
     "embed": {
       "attachments_zero": "مرفق {{count}}",
       "attachments_one": "مرفق {{count}}",
@@ -299,9 +300,7 @@
     },
     "header": {
       "createPost": "إنشاء منشور",
-      "createPostSheetTitle": "إنشاء منشور",
-      "customizeProfile": "تخصيص الملف",
-      "myProfile": "ملفي"
+      "createPostSheetTitle": "إنشاء منشور"
     },
     "media": {
       "goToMediaA11y": "الانتقال إلى الوسائط {{index}}",
@@ -333,12 +332,6 @@
       "saves": "المحفوظات",
       "switchMode": "التبديل إلى {{mode}}"
     },
-    "tabs": {
-      "forYou": "لك",
-      "friends": "الأصدقاء",
-      "saved": "المحفوظة",
-      "scheduled": "المجدولة"
-    },
     "title": "الخلاصة"
   },
   "friends": {
@@ -352,7 +345,6 @@
     "allCount_other": "الكل - {{count}}",
     "alreadyFriends": "أصدقاء بالفعل",
     "alreadySent": "تم إرسال الطلب بالفعل",
-    "blockedBeforeRequest": "لقد حجبت هذا المستخدم. ألغِ الحجب قبل إرسال طلب.",
     "copied": "تم النسخ",
     "copy": "نسخ",
     "creatingLink": "جارٍ إنشاء رابط صداقتك…",
@@ -398,35 +390,26 @@
     "usernamePlaceholder": "أدخل اسم المستخدم"
   },
   "groupDm": {
-    "addRecipientFailed": "فشل إضافة المستلم",
     "conversationOptionsA11y": "خيارات المحادثة",
     "delete": "حذف المجموعة",
-    "deleteFailed": "فشل حذف المجموعة",
     "edit": "تعديل المجموعة",
     "groupFullCount": "هذه المجموعة ممتلئة ({{current}}/{{max}})",
     "leave": "مغادرة المجموعة",
-    "leaveFailed": "فشل مغادرة المجموعة",
     "manage": {
       "changeIcon": "تغيير الأيقونة",
-      "deleteGroup": "حذف المجموعة",
       "groupName": "اسم المجموعة",
       "icon": "الأيقونة",
-      "leaveGroup": "مغادرة المجموعة",
       "members": "الأعضاء",
       "remove": "إزالة",
       "removeIcon": "إزالة الأيقونة",
-      "removing": "جارٍ الإزالة…",
       "round": "دائري",
       "saveChanges": "حفظ التغييرات",
-      "title": "إدارة المجموعة",
-      "you": "(أنت)"
+      "title": "إدارة المجموعة"
     },
     "maxRecipients": "لا يمكن أن تتجاوز الرسائل الجماعية المباشرة 9 مستلمين (10 بما فيك)",
     "membersCount": "الأعضاء - {{value}}",
     "namePlaceholder": "مثلًا: ليلة ألعاب",
     "noFriendsToAdd": "لا أصدقاء لإضافتهم",
-    "removeMemberFailed": "فشل إزالة العضو",
-    "saveFailed": "فشل حفظ المجموعة",
     "spotsRemaining_zero": "مكان {{count}} متبقٍ",
     "spotsRemaining_one": "مكان {{count}} متبقٍ",
     "spotsRemaining_two": "مكان {{count}} متبقٍ",
@@ -447,16 +430,14 @@
     "openChannelList": "فتح قائمة القنوات",
     "openMessages": "فتح الرسائل",
     "pins": "الرسائل المثبتة",
-    "search": "البحث في الرسائل",
-    "voice": {
-      "closeChatA11y": "إغلاق الدردشة"
-    }
+    "search": "البحث في الرسائل"
   },
   "home": "الرئيسية",
   "loading": "جارٍ التحميل…",
   "loadingChannel": "جارٍ تحميل القناة…",
   "loadingMembersEllipsis": "جارٍ تحميل الأعضاء…",
   "mentions": {
+    "changelog": "سجل التغييرات",
     "channelNoAccess": "لا يوجد وصول",
     "channels": "القنوات",
     "channelsMatching": "قنوات تطابق \"{{query}}\"",
@@ -482,7 +463,8 @@
     "reactedByMore_many": "تفاعل {{names}} و{{count}} آخرين بـ {{emoji}}",
     "reactedByMore_other": "تفاعل {{names}} و{{count}} آخرين بـ {{emoji}}",
     "reactionFailed": "فشل تحديث التفاعل: {{error}}",
-    "scrollToLatestA11y": "التمرير إلى أحدث الرسائل"
+    "scrollToLatestA11y": "التمرير إلى أحدث الرسائل",
+    "deleteConfirm": "هل تريد بالتأكيد حذف هذه الرسالة؟ لا يمكن التراجع عن ذلك."
   },
   "messageList": {
     "label": "الرسائل في {{name}}"
@@ -606,7 +588,9 @@
     "sendsAt": "تُرسل {{time}}",
     "setTime": "ضبط الوقت",
     "tomorrowAt": "غدًا الساعة {{time}}",
-    "uploadFile": "رفع ملف"
+    "uploadFile": "رفع ملف",
+    "uploadPhotos": "الصور ومقاطع الفيديو",
+    "uploadFiles": "الملفات"
   },
   "search": {
     "activeAfter": "بعد {{date}}",
@@ -700,6 +684,7 @@
     },
     "controls": {
       "audioInMinecraft": "أنت متصل عبر لعبة Minecraft — الميكروفون ومكبرات الصوت موجودة في اللعبة",
+      "cameraOptions": "خيارات الكاميرا",
       "connectedViaMinecraft": "متصل عبر ماين كرافت",
       "deafen": "صمّ",
       "deafened": "مصموم",
@@ -709,11 +694,11 @@
       "holdToTalkA11y": "اضغط للتحدث",
       "live": "الحياة",
       "mute": "كتم",
-      "muted": "مكتوم",
       "muteStream": "كتم البث",
       "muteStreamAudio": "كتم صوت البث",
       "muteUser": "كتم المستخدم",
       "muteUserLocally": "كتم هذا المستخدم محليًا",
+      "muted": "مكتوم",
       "noiseSuppression": "قمع الضوضاء",
       "noiseSuppressionA11y": "قمع الضوضاء",
       "noiseSuppressionApplying": "جارٍ التقديم…",
@@ -726,6 +711,7 @@
       "spaceMuted": "مكتوم في المساحة",
       "stopSharing": "إيقاف المشاركة",
       "streamVolume": "مستوى صوت البث",
+      "switchCamera": "تبديل الكاميرا",
       "talking": "يتحدث…",
       "undeafen": "إلغاء الصمّ",
       "unmute": "إلغاء الكتم",
@@ -773,8 +759,7 @@
     "participant": {
       "serverDeafened": "مصموم من الخادم",
       "serverMuted": "مكتوم من الخادم",
-      "speaking": "يتحدث",
-      "you": "(أنت)"
+      "speaking": "يتحدث"
     },
     "peopleInVoice_zero": "شخص {{count}} في الصوت",
     "peopleInVoice_one": "شخص {{count}} في الصوت",
@@ -822,7 +807,6 @@
       "deafenedBody": "لهذه القناة صلاحيات خاصة. للاستماع فيها، ستحتاج إلى شخص مثل مشرف أو مسؤول المساحة لإلغاء صمّك.",
       "deafenedTitle": "مصموم في المساحة",
       "dismiss": "حسنًا!",
-      "dismissMobile": "فهمت",
       "mutedBody": "لهذه القناة صلاحيات خاصة. للتحدث فيها، ستحتاج إلى شخص مثل مشرف أو مسؤول المساحة لإلغاء كتمك.",
       "mutedTitle": "مكتوم في المساحة"
     },

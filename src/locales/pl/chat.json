@@ -18,6 +18,7 @@
   "actions": {
     "addReaction": "Dodaj reakcję",
     "bookmark": "Dodaj zakładkę",
+    "copy": "Kopiuj",
     "copyMessageLink": "Kopiuj link do wiadomości",
     "copyText": "Kopiuj tekst",
     "delete": "Usuń",
@@ -48,12 +49,10 @@
     "button": "Dzwonić",
     "calling": "Calling…",
     "decline": "Decline",
-    "ended": "Call ended",
     "endedLasted": "Call ended — lasted {{duration}}",
     "inCall": "In call",
     "incoming": "Incoming call",
     "join": "Join Call",
-    "missed": "Missed call",
     "missedFrom": "You missed a call from {{name}}",
     "soloTimeout": "You can't stay in this channel that long — bandwidth doesn't grow on trees",
     "start": "Start Call",
@@ -113,7 +112,6 @@
     "banMember": "Zablokuj {{username}}",
     "block": "Zablokuj",
     "cancelFriendRequest": "Anuluj zaproszenie do znajomych",
-    "channelSettings": "Ustawienia kanału",
     "closeDm": "Zamknij DM",
     "copyLink": "Kopiuj link",
     "copyProfileLink": "Kopiuj link do profilu",
@@ -139,8 +137,8 @@
     "manageGroup": "Zarządzaj grupą",
     "markAsRead": "Oznacz jako przeczytane",
     "message": "Wiadomość",
-    "moveDown": "Opuszczać",
-    "moveUp": "Podnieść",
+    "moderation": "Moderacja",
+    "moveToVoice": "Przenieś do…",
     "muteChannel": "Wycisz kanał",
     "muteDuration1h": "Przez 1 godzinę",
     "muteDuration1w": "Na 1 tydzień",
@@ -148,7 +146,6 @@
     "muteDuration8h": "Przez 8 godzin",
     "muteNotifications": "Wycisz powiadomienia",
     "muteSpace": "Wycisz spację",
-    "muteSpaceForDuration": "Wyciszenie na pewien czas…",
     "muteUntilTurnBackOn": "Dopóki nie włączę go ponownie",
     "noRolesAssigned": "Brak przypisanych ról",
     "noRolesToAssign": "Brak ról do przypisania",
@@ -163,11 +160,13 @@
     "openInStaffPanel": "Otwórz w panelu personelu",
     "removeFriend": "Usuń znajomego",
     "removeFromGroup": "Usuń z grupy",
+    "reorderChannels": "Zmień kolejność kanałów",
     "reportAccount": "to konto",
     "reportSpace": "Zgłoś przestrzeń",
     "reportSpaceLabel": "tę przestrzeń",
     "reportUser": "Zgłoś użytkownika",
     "roles": "Role",
+    "stream": "Strumień",
     "suppressEveryone": "Pomiń @wszystkich",
     "suppressRoles": "Pomiń wzmianki o @role",
     "unblock": "Odblokuj",
@@ -188,7 +187,6 @@
     "addFriendsHint_many": "Możesz dodać {{count}} więcej znajomych",
     "addFriendsHint_other": "Możesz dodać {{count}} więcej znajomych",
     "createFailed": "Nie udało się utworzyć czatu",
-    "createGroupA11y": "Utwórz czat grupowy",
     "createGroupMessage": "Utwórz wiadomość grupową",
     "createMessage": "Utwórz wiadomość",
     "createTitle": "Nowa wiadomość",
@@ -197,7 +195,6 @@
     "newMessage": "Nowa wiadomość",
     "rotate90": "Obróć o 90°",
     "searchPeople": "Szukaj ludzi",
-    "selected": "Wybrany",
     "title": "Wiadomości bezpośrednie"
   },
   "downloading": "Ściąganie…",
@@ -237,10 +234,12 @@
     "actions": {
       "deleteComment": "Usuń komentarz",
       "deletePost": "Usuń wpis",
+      "like": "Polub",
       "openPost": "Otwórz wpis",
       "reportComment": "Zgłoś komentarz",
       "reportPost": "Zgłoś post",
       "savePost": "Zapisz wpis",
+      "unlike": "Cofnij polubienie",
       "unsavePost": "Cofnij zapisanie wpisu"
     },
     "comments": {
@@ -274,6 +273,8 @@
       "schedulePost": "Zaplanuj post",
       "viewScheduled": "Wyświetl zaplanowane posty"
     },
+    "deleteCommentConfirm": "Czy na pewno chcesz usunąć ten komentarz? Tej operacji nie można cofnąć.",
+    "deletePostConfirm": "Czy na pewno chcesz usunąć ten post? Tej operacji nie można cofnąć.",
     "embed": {
       "attachments_one": "Załącznik {{count}}",
       "attachments_few": "Załączniki {{count}}",
@@ -291,9 +292,7 @@
     },
     "header": {
       "createPost": "Utwórz post",
-      "createPostSheetTitle": "Utwórz post",
-      "customizeProfile": "Dostosuj profil",
-      "myProfile": "Mój profil"
+      "createPostSheetTitle": "Utwórz post"
     },
     "media": {
       "goToMediaA11y": "Przejdź do nośnika {{index}}",
@@ -325,12 +324,6 @@
       "saves": "Oszczędza",
       "switchMode": "Przełącz na {{mode}}"
     },
-    "tabs": {
-      "forYou": "Dla Ciebie",
-      "friends": "Znajomi",
-      "saved": "Zapisane",
-      "scheduled": "Zaplanowane"
-    },
     "title": "Feed"
   },
   "friends": {
@@ -342,7 +335,6 @@
     "allCount_other": "Wszystko - {{count}}",
     "alreadyFriends": "Już przyjaciele",
     "alreadySent": "Już wysłano zapytanie",
-    "blockedBeforeRequest": "Zablokowałeś tego użytkownika. Odblokuj je przed wysłaniem zapytania.",
     "copied": "Skopiowano",
     "copy": "Kopiuj",
     "creatingLink": "Tworzenie łącza znajomego…",
@@ -382,35 +374,26 @@
     "usernamePlaceholder": "Wpisz nazwę użytkownika"
   },
   "groupDm": {
-    "addRecipientFailed": "Nie udało się dodać odbiorcy",
     "conversationOptionsA11y": "Opcje rozmowy",
     "delete": "Usuń grupę",
-    "deleteFailed": "Nie udało się usunąć grupy",
     "edit": "Edytuj grupę",
     "groupFullCount": "Ta grupa jest pełna ({{current}}/{{max}})",
     "leave": "Opuść grupę",
-    "leaveFailed": "Nie udało się opuścić grupy",
     "manage": {
       "changeIcon": "Zmień ikonę",
-      "deleteGroup": "Usuń grupę",
       "groupName": "Nazwa grupy",
       "icon": "Ikona",
-      "leaveGroup": "Opuść grupę",
       "members": "Członkowie",
       "remove": "Usuń",
       "removeIcon": "Usuń ikonę",
-      "removing": "Usuwam…",
       "round": "Okrągły",
       "saveChanges": "Zapisz zmiany",
-      "title": "Zarządzaj grupą",
-      "you": "(Ty)"
+      "title": "Zarządzaj grupą"
     },
     "maxRecipients": "Grupowe czaty nie mogą zawierać więcej niż 9 odbiorców (10 łącznie z Tobą)",
     "membersCount": "Członkowie - {{value}}",
     "namePlaceholder": "np. Noc gier",
     "noFriendsToAdd": "Brak znajomych do dodania",
-    "removeMemberFailed": "Nie udało się usunąć członka",
-    "saveFailed": "Nie udało się zapisać grupy",
     "spotsRemaining_one": "Pozostała plamka {{count}}",
     "spotsRemaining_few": "Pozostały plamy {{count}}",
     "spotsRemaining_many": "Pozostały plamy {{count}}",
@@ -429,16 +412,14 @@
     "openChannelList": "Otwórz listę kanałów",
     "openMessages": "Otwórz wiadomości",
     "pins": "Przypięte wiadomości",
-    "search": "Szukaj wiadomości",
-    "voice": {
-      "closeChatA11y": "Zamknij czat"
-    }
+    "search": "Szukaj wiadomości"
   },
   "home": "Strona główna",
   "loading": "Ładowanie…",
   "loadingChannel": "Ładowanie kanału…",
   "loadingMembersEllipsis": "Ładowanie członków…",
   "mentions": {
+    "changelog": "Lista zmian",
     "channelNoAccess": "Brak dostępu",
     "channels": "Kanały",
     "channelsMatching": "Kanały pasujące do „{{query}}”",
@@ -462,7 +443,8 @@
     "reactedByMore_many": "{{emoji}} – zareagowali: {{names}} i {{count}} innych osób",
     "reactedByMore_other": "{{emoji}} – zareagowali: {{names}} i {{count}} innej osoby",
     "reactionFailed": "Nie udało się zaktualizować reakcji: {{error}}",
-    "scrollToLatestA11y": "Przewiń do najnowszych wiadomości"
+    "scrollToLatestA11y": "Przewiń do najnowszych wiadomości",
+    "deleteConfirm": "Czy na pewno chcesz usunąć tę wiadomość? Tej operacji nie można cofnąć."
   },
   "messageList": {
     "label": "Wiadomości w {{name}}"
@@ -580,7 +562,9 @@
     "sendsAt": "Wysyłka: {{time}}",
     "setTime": "Ustaw czas",
     "tomorrowAt": "Jutro o {{time}}",
-    "uploadFile": "Prześlij plik"
+    "uploadFile": "Prześlij plik",
+    "uploadPhotos": "Zdjęcia i filmy",
+    "uploadFiles": "Pliki"
   },
   "search": {
     "activeAfter": "Po {{date}}",
@@ -672,6 +656,7 @@
     },
     "controls": {
       "audioInMinecraft": "Jesteś połączony przez Minecraft — mikrofon i głośniki są w grze",
+      "cameraOptions": "Opcje kamery",
       "connectedViaMinecraft": "Połączono przez Minecraft",
       "deafen": "Wycisz odbiór",
       "deafened": "Ogłuszony",
@@ -681,11 +666,11 @@
       "holdToTalkA11y": "Przytrzymaj, aby porozmawiać",
       "live": "LIVE",
       "mute": "Wycisz",
-      "muted": "Wyciszony",
       "muteStream": "Wycisz strumień",
       "muteStreamAudio": "Wycisz dźwięk strumienia",
       "muteUser": "Wycisz użytkownika",
       "muteUserLocally": "Wycisz tego użytkownika lokalnie",
+      "muted": "Wyciszony",
       "noiseSuppression": "Tłumienie hałasu",
       "noiseSuppressionA11y": "Tłumienie hałasu",
       "noiseSuppressionApplying": "Stosowanie…",
@@ -698,6 +683,7 @@
       "spaceMuted": "Przestrzeń wyciszona",
       "stopSharing": "Przestań się dzielić",
       "streamVolume": "Głośność strumienia",
+      "switchCamera": "Przełącz kamerę",
       "talking": "Rozmawiając…",
       "undeafen": "Włącz odbiór",
       "unmute": "Wyłącz wyciszenie",
@@ -745,8 +731,7 @@
     "participant": {
       "serverDeafened": "Serwer ogłuszony",
       "serverMuted": "Serwer wyciszony",
-      "speaking": "Mówienie",
-      "you": "(Ty)"
+      "speaking": "Mówienie"
     },
     "peopleInVoice_one": "Osoba {{count}} ma głos",
     "peopleInVoice_few": "Osoby {{count}} mają głos",
@@ -788,7 +773,6 @@
       "deafenedBody": "Ten kanał ma specjalne uprawnienia. Aby go słuchać, będziesz potrzebować kogoś, na przykład moderatora przestrzeni lub administratora, który cię ogłuszy.",
       "deafenedTitle": "Kosmos ogłuszony",
       "dismiss": "Dobrze!",
-      "dismissMobile": "Rozumiem",
       "mutedBody": "Ten kanał ma specjalne uprawnienia. Aby móc w nim rozmawiać, potrzebujesz kogoś, na przykład moderatora pokoju lub administratora, który wyłączy wyciszenie.",
       "mutedTitle": "Przestrzeń wyciszona"
     },

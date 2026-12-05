@@ -5,7 +5,6 @@
     "addMembersCount_other": "Ekle ({{count}})",
     "ban": "Yasakla",
     "clearPermissions": "İzinleri temizle",
-    "createInvite": "Davet oluştur",
     "createInviteLink": "Davet bağlantısı oluştur",
     "createRole": "Rol oluştur",
     "creating": "Oluşturuluyor…",
@@ -17,7 +16,6 @@
     "leaveSpace": "Alandan ayrıl",
     "markAllAsRead": "Tümünü okundu işaretle",
     "revokeBan": "Yasağı kaldır",
-    "unbanMember": "Üyenin yasağını kaldır",
     "unbanning": "Yasak kaldırılıyor…",
     "working": "İşleniyor…"
   },
@@ -30,18 +28,13 @@
     "bannedAt": "Yasaklanma zamanı",
     "bannedBy": "Yasaklayan",
     "description": "Bu alandaki yasaklı kullanıcıları görüntüle ve yönet. Şu an yasak hesap tabanlıdır; gelecekte IP yasakları ekleyeceğiz.",
-    "descriptionShort": "Bu alandaki yasaklı kullanıcıları görüntüle ve yönet",
     "empty": "Henüz kimse yasaklanmadı",
     "noReason": "Neden belirtilmedi",
     "reason": "Neden",
     "searchPlaceholder": "Kullanıcı kimliği, kullanıcı adı veya görünen ada göre yasak ara",
-    "searchPlaceholderShort": "Kullanıcı adı veya kullanıcı kimliğine göre ara",
-    "title": "Alan yasak listesi",
-    "unbanSuccess": "{{name}} kullanıcısının yasağı başarıyla kaldırıldı",
-    "unbanTitle": "{{name}} yasağı kaldırılsın mı?"
+    "unbanSuccess": "{{name}} kullanıcısının yasağı başarıyla kaldırıldı"
   },
   "channels": {
-    "channelInvites": "Kanal davetleri",
     "create": {
       "clear": "Temizle",
       "icon": "Kanal simgesi",
@@ -64,7 +57,6 @@
       "submit": "Kategori oluştur",
       "title": "Kategori oluştur"
     },
-    "createInvite": "Davet oluştur",
     "createInviteLink": "Davet bağlantısı oluştur",
     "delete": {
       "body": "{{name}} kanalını silmek istediğinden emin misin? Bu işlem geri alınamaz.",
@@ -78,13 +70,9 @@
       "confirm": "Kategoriyi sil",
       "title": "\"{{name}}\" kategorisi silinsin mi?"
     },
-    "deleteChannelAction": "Kanalı sil",
     "empty": "Yeniden sıralanacak kanal yok",
     "failedMoveMember": "Üye taşınamadı",
     "nameEmpty": "Kanal adı boş olamaz",
-    "namePlaceholder": "Kanal adı",
-    "noCategory": "Kategori yok",
-    "noChannelInvites": "#{{channel}} için henüz davet oluşturulmadı",
     "noSpaceEmojis": "Henüz alan emojisi yok",
     "overwrites": "Üst yazımlar",
     "pages": {
@@ -92,7 +80,6 @@
       "overview": "Genel bakış",
       "permissions": "İzinler"
     },
-    "permissionOverwrites": "İzin üst yazımları",
     "permissions": {
       "addOverwrite": "İzin üst yazımı ekle",
       "flags": {
@@ -184,13 +171,10 @@
     "removeIcon": "Simgeyi kaldır",
     "reorderHint": "Kanalları yeniden sıralamak için sürükle. Bir kanalı doğrudan bir kategorinin altına yerleştirerek o gruba ekle. Gruptan çıkarmak için kategorinin üstüne sürükle.",
     "restoreIcon": "Simgeyi geri yükle",
-    "saveOverwrite": "Üst yazımı kaydet",
     "searchTargets": "Rol veya üye ara…",
-    "selectOverwriteTarget": "Kanala özel izinleri düzenlemek için bir üst yazım hedefi seç",
     "settingsTitle": "Kanal ayarları",
     "topic": "Kanal konusu",
     "topicHint": "Üyelere kanalın üstünde gösterilir",
-    "topicPlaceholder": "Konu",
     "uploadEmoji": "Emoji yükle",
     "uploadSticker": "Çıkartma yükle"
   },
@@ -327,7 +311,6 @@
     },
     "pages": {
       "bans": "Yasaklar",
-      "channels": "Kanallar",
       "expressions": "İfadeler",
       "invites": "Davetler",
       "minecraftBridge": "Minecraft Köprü",
@@ -369,7 +352,6 @@
       "hoist": "Rol üyelerini çevrimiçi üyelerden ayrı göster",
       "mentionable": "Herkesin bu role @mention yapmasına izin ver",
       "mentionableHint": "\"@everyone, @here ve Tüm Rollerden Bahset\" iznine sahip üyeler bu ayardan bağımsız olarak bu rolden bahsedebilir",
-      "mentionableHintShort": "Herkesten bahsetme iznine sahip üyeler yine de bu rolden bahsedebilir",
       "roleColor": "Rol rengi",
       "roleName": "Rol adı"
     },
@@ -377,12 +359,10 @@
     "empty": "Bu alan için henüz rol oluşturulmadı",
     "emptySearch": "Aramanızla eşleşen rol yok",
     "everyoneSubtitle": "@everyone - tüm alan üyelerine uygulanır",
-    "everyoneSuffix": "(@herkes)",
     "hierarchy": {
       "cantAssign": "Bu rolü atayamaz veya kaldıramazsınız",
       "cantEditRole": "Bu rol en yüksek rolünüzde veya üzerinde olduğu için düzenleyemezsiniz",
       "cantManageMember": "Bu üyeyi yönetme izniniz yok",
-      "cantManageMembers": "Bu role üye atayamaz veya kaldıramazsınız",
       "cantReorder": "En yüksek rolünüzdeki veya üzerindeki rolleri yeniden sıralayamazsınız",
       "dragToReorder": "Yeniden sıralamak için sürükle",
       "dragToReorderHierarchy": "Hiyerarşiyi yeniden sıralamak için sürükle",
@@ -399,14 +379,11 @@
       "addFailed": "Üyeler role eklenemedi",
       "addSuccess_one": "{{roleName}} rolüne {{count}} üye eklendi",
       "addSuccess_other": "{{roleName}} rolüne {{count}} üye eklendi",
-      "addTitle": "Üye ekle",
-      "description": "Bu role atanan üyeleri görüntüle ve yönet",
       "emptyAssigned": "Bu role henüz üye atanmadı",
       "emptySearch": "Aramanızla eşleşen üye yok",
       "noEligible": "Bu role eklenebilecek üye yok",
       "searchPlaceholder": "Üye ara",
-      "selectedCount": "{{selected}}/{{max}} seçildi",
-      "title": "Rol üyeleri"
+      "selectedCount": "{{selected}}/{{max}} seçildi"
     },
     "membersColumn": "Üyeler",
     "permissions": {
@@ -539,24 +516,11 @@
   "sheet": {
     "membersCount_one": "{{count}} Üye",
     "membersCount_other": "{{count}} Üyeler",
-    "mutedStatus": "Bu alanı sessize aldınız",
-    "muteHelper": "Bir alanı sessize almak, sizden bahsedilmediği sürece okunmamış rozetleri ve bildirim seslerini önler",
-    "muteSpace": "Sessize al {{spaceName}}",
-    "notificationSettingsTitle": "Bildirim ayarları",
-    "onlineCount_one": "{{count}} Çevrimiçi",
-    "onlineCount_other": "{{count}} Çevrimiçi",
     "quickActions": {
       "invite": "Davet etmek",
       "notifications": "Bildirimler",
       "settings": "Ayarlar"
-    },
-    "serverNotificationSettings": "Sunucu bildirim ayarları",
-    "serverSettingsTitle": "Alan ayarları",
-    "settingsSection": "Ayarlar",
-    "spaceEmojis": "Uzay emojisi",
-    "suppressSettings": "Bastır",
-    "unmuteSpace": "{{spaceName}}'ın sesini aç",
-    "userManagementSection": "Kullanıcı yönetimi"
+    }
   },
   "sidebar": {
     "bridges": "Köprüler",

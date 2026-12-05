@@ -13,7 +13,6 @@
     "changeEmail": "이메일 변경",
     "changePassword": "비밀번호 변경",
     "changePasswordSuccess": "비밀번호가 성공적으로 변경되었습니다",
-    "changeUsername": "사용자 이름 변경",
     "changingUsername": "사용자 이름 변경 중",
     "code": "코드",
     "confirm": "확인",
@@ -38,7 +37,6 @@
     "logoutOtherSessions": "다른 곳에서는 로그아웃하세요.",
     "logoutOtherSessionsConfirm": "이렇게 하면 다른 모든 기기에서 로그아웃됩니다. 계속하다?",
     "newEmail": "새 이메일 주소",
-    "newEmailShort": "새 이메일",
     "newPassword": "새 비밀번호",
     "newUsername": "새 사용자 이름",
     "noSessions": "활성 세션이 없습니다",
@@ -58,12 +56,11 @@
     "unverified": "(미인증)",
     "username": "사용자 이름",
     "verificationCode": "인증 코드",
-    "verify": "인증",
-    "verifyEmail": "이메일 인증"
+    "verify": "인증"
   },
   "appearance": {
     "adaptWithCurrentTheme": "현재 테마에 맞추기",
-    "colorThemes": "색상 테마",
+    "browseThemes": "테마 둘러보기",
     "convertEmoticons": "이모티콘을 이모티콘으로 변환",
     "convertEmoticonsDescription": ":)와 같은 텍스트 이모티콘을 자동으로 이모티콘으로 변환합니다.",
     "createCustomTheme": "맞춤 테마 만들기",
@@ -75,7 +72,7 @@
     "noDescription": "설명 없음",
     "normal": "일반",
     "preferEmbossed": "엠보싱 스타일 선호",
-    "preferEmbossedShort": "엠보싱 선호",
+    "savedThemes": "저장한 테마",
     "spellcheck": "맞춤법 검사",
     "spellcheckDescription": "잘못 쓴 단어에 밑줄을 긋고 마우스 오른쪽 버튼 메뉴에 제안어를 표시합니다",
     "startupMode": "시작 모드",
@@ -90,7 +87,6 @@
     "uiDensityDefault": "기본",
     "uiDensityDescription": "사이드바, 설정, 탐색 사이의 간격 조정",
     "uiDensitySpacious": "넓다",
-    "uiDensityTitle": "UI 밀도",
     "yourIcons": "내 아이콘",
     "yourThemes": "내 테마"
   },
@@ -346,8 +342,6 @@
     "image": "이미지",
     "name": "이름",
     "nameEmpty": "표현 이름은 비워 둘 수 없습니다",
-    "namePlaceholderEmoji": "내_emoji",
-    "namePlaceholderSticker": "내_스티커",
     "noEmojis": "아직 만든 이모지가 없습니다",
     "noStickers": "아직 만든 스티커가 없습니다",
     "slotsAvailable_one": "{{count}}개 슬롯 남음",
@@ -360,32 +354,69 @@
     "upload": "업로드",
     "uploadEmoji": "이모지 업로드",
     "uploadEmojiTitle": "이모지 업로드",
-    "uploadFailedEmoji": "이모지 업로드에 실패했습니다",
-    "uploadFailedSticker": "스티커 업로드에 실패했습니다",
     "uploading": "업로드 중…",
     "uploadSticker": "스티커 업로드",
-    "uploadStickerTitle": "스티커 업로드",
-    "useAs": ":{{name}}: (으)로 사용"
+    "uploadStickerTitle": "스티커 업로드"
   },
   "fonts": {
+    "actionFailed": "글꼴 작업에 실패했습니다",
+    "browse": "글꼴 둘러보기",
     "customFont": "맞춤 글꼴",
     "defaultOption": "기본값 ({{family}})",
+    "delete": "글꼴 삭제",
+    "deleteDescription": "{{name}}을(를) 삭제할까요? 이 글꼴을 쓰는 프로필과 테마는 기본 글꼴로 바뀝니다.",
     "label": "글꼴",
+    "licenses": {
+      "unknown": "알 수 없는 라이선스",
+      "ofl": "SIL Open Font License",
+      "apache": "Apache License 2.0",
+      "ufl": "Ubuntu Font License",
+      "cc0": "퍼블릭 도메인 (CC0)",
+      "owned": "직접 만들었거나 권리를 가진 글꼴입니다"
+    },
     "loadFromProvider": "Google / Bunny Fonts에서 불러오기",
     "noFonts": "표시할 글꼴이 없습니다",
     "noMatch": "카탈로그에서 \"{{query}}\"와(과) 일치하는 글꼴이 없습니다",
     "pangram": "다람쥐 헌 쳇바퀴에 타고파",
     "preview": "미리보기",
+    "private": "비공개",
+    "public": "공개",
+    "publish": {
+      "title": "{{name}} 공개",
+      "description": "공개한 글꼴은 커뮤니티 글꼴 라이브러리에 표시되며 누구나 저장하고 사용할 수 있습니다.",
+      "detected": "이 글꼴 파일에 {{license}}이(가) 포함되어 있어 공유할 수 있습니다.",
+      "notDetected": "이 글꼴 파일에는 라이선스가 적혀 있지 않습니다. 배포에 사용된 라이선스를 선택하세요.",
+      "licensePlaceholder": "라이선스 선택",
+      "confirmRights": "이 글꼴을 공유할 권리가 있습니다",
+      "success": "글꼴을 공개했습니다",
+      "failed": "글꼴을 공개하지 못했습니다",
+      "action": "공개"
+    },
+    "publishAction": "커뮤니티에 공개",
+    "removed": "스태프가 삭제함",
     "resetToDefault": "기본값으로 재설정",
+    "restricted": "이 글꼴의 라이선스는 공유를 허용하지 않습니다",
+    "save": "글꼴 저장",
+    "savedLabel": "저장됨",
+    "searchCommunity": "커뮤니티 글꼴 검색…",
     "searchPlaceholder": "글꼴을 검색하거나 Google Font 이름을 입력하세요…",
     "searchPlaceholderShort": "글꼴 검색",
+    "sections": {
+      "own": "내 글꼴",
+      "saved": "저장한 글꼴",
+      "community": "커뮤니티",
+      "catalog": "카탈로그"
+    },
     "signInToUpload": "맞춤 글꼴을 업로드하려면 로그인하세요",
+    "unpublish": "커뮤니티에서 제거",
+    "unsave": "저장 목록에서 제거",
+    "uploadFailed": "글꼴 업로드에 실패했습니다",
+    "uploadHint": "TTF, OTF, WOFF 또는 WOFF2, 최대 5 MB. 테마나 프로필이 표시될 때 필요에 따라 로드됩니다.",
     "uploaded": "업로드된 글꼴",
     "uploadedNamed": "업로드됨 · {{name}}",
     "uploadedSuccess": "글꼴이 업로드되었습니다",
-    "uploadFailed": "글꼴 업로드에 실패했습니다",
-    "uploadHint": "TTF, OTF, WOFF 또는 WOFF2, 최대 5 MB. 테마나 프로필이 표시될 때 필요에 따라 로드됩니다.",
-    "useQuoted": "\"{{name}}\" 사용"
+    "useQuoted": "\"{{name}}\" 사용",
+    "uses": "저장 수: {{count}}"
   },
   "helpAndSupport": "도움말 및 지원",
   "keybinds": {
@@ -461,6 +492,9 @@
     "resetDmChannelListWidth": "DM 목록 너비 재설정",
     "resetDmChannelListWidthAction": "다시 놓기",
     "resetDmChannelListWidthDescription": "직접 메시지 목록을 기본 너비로 복원",
+    "resetFeedSidebarWidth": "피드 사이드바 너비 초기화",
+    "resetFeedSidebarWidthAction": "초기화",
+    "resetFeedSidebarWidthDescription": "피드 사이드바를 기본 너비로 되돌립니다",
     "resetSpaceOrder": "공간 순서 재설정",
     "resetSpaceOrderAction": "다시 놓기",
     "resetSpaceOrderDescription": "스페이스 목록을 기본 순서로 복원",
@@ -541,9 +575,9 @@
     "inventoryCancelEdit": "취소",
     "inventoryCancelEditWithLater_one": "취소 (이후 +{{count}})",
     "inventoryCancelEditWithLater_other": "취소 (이후 +{{count}})",
-    "inventoryDelete": "저장된 인벤토리 삭제",
-    "inventoryDeleteConfirm": "한 번 더 클릭하면 삭제",
-    "inventoryDeleteConfirmTap": "한 번 더 탭하면 삭제",
+    "inventoryDelete": "저장된 사본 제거",
+    "inventoryDeleteConfirm": "한 번 더 클릭하면 제거",
+    "inventoryDeleteConfirmTap": "한 번 더 탭하면 제거",
     "inventoryEditAmount": "{{slot}}을(를) {{amount}}개로 설정",
     "inventoryEditGive": "{{slot}}에 {{item}} {{amount}}개 지급",
     "inventoryEditOffline": "플레이어가 오프라인입니다. 다음에 이 서버에 접속하면 변경 사항이 적용됩니다.",
@@ -775,7 +809,6 @@
     "shareMusicActivity": "음악 활동 공유",
     "shareMusicActivityDescription": "지원되는 음악 앱에서 듣고 있는 음악을 표시합니다",
     "presenceDescriptionMobile": "데스크톱의 자리 비움 감지는 일정 시간 활동이 없으면 자동으로 자리 비움으로 표시합니다. 모바일에서는 상태 선택기로 온라인, 자리 비움, 방해 금지, 숨김을 설정할 수 있으며 시간 제한 기간도 포함됩니다.",
-    "presenceTitle": "상태",
     "pushDescriptionDesktop": "자리 비움 또는 오프라인 상태일 때 푸시 알림이 모바일 앱으로 전송됩니다. 이 설정은 모든 기기에서 동기화됩니다.",
     "pushDescriptionMobile": "자리 비움 또는 오프라인 상태일 때 휴대폰으로 전송됩니다. DM은 알림창에서 빠른 답장을 지원합니다.",
     "pushTitle": "푸시 알림",
@@ -807,6 +840,12 @@
     "exploreFeed": "피드 살펴보기",
     "finishLater": "나중에 완료",
     "next": "다음",
+    "profileNudge": {
+      "customize": "프로필 꾸미기",
+      "description": "블록, 프로필 테마, 배경, 음악을 추가해 이름 말고도 나를 보여주세요.",
+      "notNow": "나중에",
+      "title": "나만의 프로필 만들기"
+    },
     "progress": "{{total}}단계 중 {{current}}단계",
     "runAgain": "계정 설정",
     "runAgainAction": "다시 진행",
@@ -904,7 +943,6 @@
         "deleteSelectedAvatar": "선택한 아바타 삭제",
         "draftsPlaceholder_one": "{{count}}개의 초안",
         "draftsPlaceholder_other": "{{count}}개의 초안",
-        "drawAvatarTitle": "아바타 그리기",
         "drawBeforeSaving": "저장하기 전에 무언가 그리세요",
         "drawDraftsDescription": "저장된 스케치를 이어서 하거나 아래에서 계속 편집하세요",
         "drawDraftsTitle": "그리기 초안",
@@ -943,7 +981,6 @@
     "avatarRemoved": "아바타가 제거되었습니다",
     "avatarStudio": "아바타 스튜디오",
     "avatarStudioDescriptionDesktop": "업로드, 그리기, 미리보기를 위한 전체 편집기를 열거나 — 아래에서 빠르게 시작하세요",
-    "avatarStudioDescriptionMobile": "새 아바타를 업로드하거나 아래에서 빠르게 시작하세요",
     "blocks": {
       "activity": "활동",
       "addLink": "링크 추가",
@@ -986,7 +1023,6 @@
       "noLinksYet": "아직 링크가 없습니다",
       "noMutualSpaces": "공통 스페이스 없음",
       "noRecentActivity": "최근 활동 없음",
-      "noResults": "결과 없음",
       "noRolesToShow": "표시할 역할 없음",
       "notFriendsYet": "아직 친구가 아닙니다",
       "nowPlaying": "지금 재생 중",
@@ -1019,7 +1055,6 @@
     "currentAvatar": "현재 아바타",
     "currentAvatarDescription": "다른 업로드나 프리셋으로 전환하기 전에 현재 아바타를 미리 봅니다",
     "customizeProfile": "프로필 맞춤 설정",
-    "displayNameDescription": "Mutualzz에서 이름이 표시되는 방식을 업데이트합니다",
     "done": "완료",
     "draw": {
       "background": "배경",
@@ -1104,7 +1139,6 @@
     },
     "failedRemoveAvatar": "아바타 제거에 실패했습니다",
     "failedRestoreAvatar": "아바타 복원에 실패했습니다",
-    "failedUpdateDisplayName": "표시 이름 업데이트에 실패했습니다",
     "failedUpdateAvatar": "아바타를 업데이트하지 못했습니다",
     "failedUploadAvatar": "아바타 업로드에 실패했습니다",
     "gallery": {
@@ -1444,7 +1478,6 @@
         "reset": "회전 초기화",
         "title": "회전: {{value}}°"
       },
-      "searchFailed": "검색에 실패했습니다",
       "selectedBlock": "선택된 블록",
       "size": {
         "height": "높이 ({{value}}%)",
@@ -1550,7 +1583,6 @@
     "quickEdit": "빠른 편집",
     "remove": "제거",
     "removeCurrentAvatar": "현재 아바타 제거",
-    "saveChanges": "변경 사항 저장",
     "saving": "저장 중…",
     "seo": {
       "configuredDescription": "Mutualzz에서 {{name}}의 맞춤 프로필을 확인하세요",
@@ -1631,6 +1663,8 @@
   "textAndChat": {
     "chatFontScale": "채팅 글꼴 크기",
     "chatFontScaleDescription": "채널 및 DM의 메시지 텍스트 크기 조정",
+    "confirmDeletes": "삭제 확인 경고",
+    "confirmDeletesDescription": "메시지, 게시물 또는 댓글을 삭제하기 전에 확인합니다. 삭제할 때 Shift 키를 누르고 있으면 건너뜁니다.",
     "displayTitle": "표시",
     "gifAutoplay": "GIF 자동재생",
     "gifAutoplayDescription": "채팅에 애니메이션 GIF가 표시되면 자동으로 재생",
@@ -1654,22 +1688,27 @@
     "timestampAbsolute": "순수한",
     "timestampFormat": "타임스탬프 형식",
     "timestampFormatDescription": "메시지 타임스탬프가 표시되는 방식",
-    "timestampRelative": "상대적인",
-    "title": "메시지"
+    "timestampRelative": "상대적인"
   },
   "themeCreator": {
     "actions": {
       "deleteDraft": "초안 삭제",
       "deleteTheme": "테마 삭제",
+      "inUse": "사용 중",
       "publish": "게시",
+      "publishCommunity": "커뮤니티에 게시",
+      "remix": "리믹스",
       "reset": "초기화",
+      "save": "테마 저장",
       "saveDraft": "초안 저장",
-      "saveDraftLower": "초안 저장",
+      "unpublishCommunity": "커뮤니티에서 제거",
+      "unsave": "저장 목록에서 제거",
       "update": "업데이트",
       "updateDraft": "초안 업데이트",
-      "updateDraftLower": "초안 업데이트"
+      "use": "테마 사용"
     },
     "contrast": {
+      "adaptiveLow": "생성된 {{textColor}}은(는) 읽기 어렵습니다: {{ratio}}:1, 권장 {{target}}:1",
       "background": "배경",
       "low": "{{surface}} 위에서 읽기 어렵습니다: {{ratio}}:1, 권장 {{target}}:1",
       "surface": "표면"
@@ -1712,31 +1751,24 @@
       "backgroundDescription": "앱의 배경색",
       "backgroundImage": "배경 이미지",
       "backgroundImageDescription": "UI 뒤에 표시되는 선택적 배경화면입니다. 색상은 여전히 ​​대체 수단으로 적용됩니다.",
-      "backgroundShort": "배경",
       "baseColor": "기본 색상",
       "baseColorDescription": "앱의 기본 색상",
       "baseText": "기본 텍스트 색상",
-      "baseTextShort": "기본 텍스트",
       "black": "검정색",
       "blackDescription": "밝은 배경 위의 텍스트와 아이콘에 사용할 색상",
-      "blackShort": "검정",
       "chooseBackgroundImage": "이미지 선택",
       "danger": "위험 색상",
       "dangerDescription": "일반적으로 앱 내 오류와 실패를 나타내는 데 사용됩니다",
-      "dangerShort": "위험",
       "info": "정보 색상",
       "infoDescription": "일반적으로 추가 정보를 나타내는 데 사용됩니다",
-      "infoShort": "정보",
       "mutedText": "흐린 텍스트 색상",
       "mutedTextDescription": "흐린 텍스트에 사용됩니다",
       "mutedTextShort": "흐린 텍스트",
       "neutral": "중립 색상",
       "neutralDescription": "일반적으로 중립적이거나 비활성 상태를 나타내는 데 사용됩니다",
-      "neutralShort": "중립",
       "primary": "기본 색상",
       "primaryDescription": "일반적으로 주요 작업이나 중요한 요소를 나타내는 데 사용됩니다",
       "primaryIconsHint": "자동 생성된 아이콘은 이 색상에서 파생됩니다",
-      "primaryShort": "기본",
       "primaryText": "기본 텍스트 색상",
       "primaryTextDescription": "텍스트의 기본 색상",
       "primaryTextHint": "일반적으로 어두운 배경에는 흰색 계열, 밝은 배경에는 검정 계열이 사용됩니다",
@@ -1747,38 +1779,23 @@
       "secondaryTextShort": "보조 텍스트",
       "success": "성공 색상",
       "successDescription": "일반적으로 성공적이거나 긍정적인 작업을 나타내는 데 사용됩니다",
-      "successShort": "성공",
       "surface": "표면 색상",
       "surfaceDescription": "이 색상은 카드, 시트 및 메뉴에 적용됩니다",
       "surfaceEmbossedHint": "엠보스 스타일을 선호하는 경우 이 색상을 수정하는 것을 권장합니다",
       "surfaceInfo": "특정 UI 요소에 자동으로 적응합니다",
-      "surfaceShort": "표면",
       "warning": "경고 색상",
       "warningDescription": "일반적으로 주의를 나타내며 사용자의 주의가 필요합니다",
-      "warningShort": "경고",
       "white": "흰색",
-      "whiteDescription": "어두운 배경 위의 텍스트와 아이콘에 사용할 색상",
-      "whiteShort": "흰색"
+      "whiteDescription": "어두운 배경 위의 텍스트와 아이콘에 사용할 색상"
     },
     "details": {
-      "adaptiveTheme": "적응형 테마",
-      "adaptiveThemeDescription": "기본 팔레트에서 표면 및 텍스트 색상을 자동으로 파생",
-      "description": "설명",
-      "descriptionPlaceholder": "선택적 설명",
       "namePlaceholder": "내 테마",
       "themeDescription": "테마 설명",
       "themeDescriptionHint": "테마에 대한 간단한 설명",
       "themeName": "테마 이름",
-      "themeNameDescription": "테마의 고유한 이름",
-      "themeNameShort": "테마 이름"
-    },
-    "errors": {
-      "deleteFailed": "테마 삭제에 실패했습니다",
-      "publishFailed": "테마 게시에 실패했습니다",
-      "updateFailed": "테마 업데이트에 실패했습니다"
+      "themeNameDescription": "테마의 고유한 이름"
     },
     "filters": {
-      "adaptive": "적응형",
       "dark": "다크",
       "gradient": "그라데이션",
       "light": "라이트",
@@ -1791,6 +1808,7 @@
       "themeSummary": "{{type}} {{style}}{{adaptive}} 테마"
     },
     "library": {
+      "actionFailed": "테마 작업에 실패했어요",
       "builtIn": "기본 제공",
       "collections": {
         "arcane": "아케인",
@@ -1802,8 +1820,18 @@
         "ocean": "바다",
         "romance": "로맨스"
       },
+      "community": "커뮤니티",
       "drafts": "임시 저장",
+      "fontsTab": "글꼴",
+      "loadMore": "더 불러오기",
+      "new": "최신",
+      "popular": "인기",
+      "published": "커뮤니티에 게시했어요",
+      "remixed": "리믹스를 내 테마에 추가했어요",
+      "removed": "스태프가 삭제함",
       "spaceThemes": "스페이스 테마",
+      "themesTab": "테마",
+      "unpublished": "커뮤니티에서 제거했어요",
       "yourThemes": "내 테마"
     },
     "loadedTypes": {
@@ -1813,11 +1841,7 @@
     },
     "manage": {
       "all": "전체",
-      "filters": "필터",
-      "loadThemes": "테마 불러오기",
-      "noThemesAvailable": "사용 가능한 테마가 없습니다",
-      "pickTheme": "테마 선택",
-      "source": "소스"
+      "loadThemes": "테마 불러오기"
     },
     "mock": {
       "categories": {
@@ -1870,26 +1894,8 @@
       "typography": "타이포그래피",
       "wallpaper": "배경화면"
     },
-    "preview": {
-      "banner": "테마 미리보기 중",
-      "bannerNamed": "테마 미리보기 중: {{name}}",
-      "preview": "미리보기",
-      "stop": "미리보기 중지",
-      "stopButton": "중지",
-      "stopShort": "미리보기 중지"
-    },
-    "sections": {
-      "base": "기본",
-      "semantic": "시맨틱",
-      "typography": "타이포그래피"
-    },
     "sidebar": {
       "adaptColorsAutomatically": "색상 자동 적응"
-    },
-    "tabs": {
-      "colors": "색상",
-      "details": "세부 정보",
-      "manage": "관리"
     },
     "themeStyles": {
       "gradient": "그라데이션",
@@ -1952,7 +1958,11 @@
     "noiseSuppressionDescriptionMobile": "마이크에 장치에 내장된 소음 억제 기능을 사용하세요",
     "noiseSuppressionOff": "소음 억제 꺼짐",
     "noiseSuppressionOn": "소음 억제 켜짐",
-    "noMicrophones": "마이크가 감지되지 않음",
+    "noiseSuppressionQuality": "소음 억제 품질",
+    "noiseSuppressionQualityDescription": "높음은 소음을 더 많이 제거하지만 컴퓨터 프로세서를 더 많이 사용합니다. 컴퓨터가 따라가지 못하면 자동으로 표준으로 돌아갑니다",
+    "noiseSuppressionQualityStandard": "표준",
+    "noiseSuppressionQualityHigh": "높음 (CPU 사용량 높음)",
+    "noiseSuppressionQualityFallback": "컴퓨터가 높음을 처리하지 못해 일시적으로 표준으로 전환되었습니다",
     "noSpeakers": "스피커가 감지되지 않음",
     "perUserVolume": "사용자별 볼륨",
     "perUserVolumeDescription": "음성 채널에 있는 동안 각 참가자의 볼륨 슬라이더로 들리는 크기를 조절할 수 있습니다. 이 설정은 이 기기에 저장됩니다.",
@@ -1983,5 +1993,12 @@
     "voiceActivityDescription": "마이크는 말하는 동안에만 전송됩니다. 음성 감지가 너무 민감하거나 둔하면 감도를 조정하세요.",
     "voiceActivitySection": "음성 감지",
     "voiceActivityShort": "음성 감지"
+  },
+  "whatsNew": {
+    "description": "사용 중인 앱 버전의 업데이트, 최신순",
+    "loading": "업데이트 불러오는 중…",
+    "empty": "아직 업데이트가 없어요",
+    "loadMore": "이전 업데이트 불러오기",
+    "new": "새 소식"
   }
 }

@@ -375,7 +375,6 @@ export const spacePageTitleKeys = {
   theme: "nav.pages.theme",
   partner: "nav.pages.partner",
   roles: "nav.pages.roles",
-  channels: "nav.pages.channels",
   invites: "nav.pages.invites",
   expressions: "nav.pages.expressions",
   bans: "nav.pages.bans",
@@ -424,6 +423,7 @@ export const reportReasonKeys = {
   self_harm: "report.reasons.self_harm",
   impersonation: "report.reasons.impersonation",
   misinformation: "report.reasons.misinformation",
+  copyright: "report.reasons.copyright",
   other: "report.reasons.other",
 } as const;
 

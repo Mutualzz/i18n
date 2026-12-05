@@ -2,12 +2,10 @@
   "a11y": {
     "allowPermission": "Tillåt {{label}}",
     "closeModal": "Stäng dialog",
-    "closeProfile": "Stäng profil",
     "createChannelInCategory": "Skapa kanal i kategori",
     "decrement": "Minska",
     "deleteExpression": "Ta bort :{{name}}:",
     "deleteInvite": "Ta bort inbjudan",
-    "deleteNamed": "Ta bort {{name}}",
     "denyPermission": "Neka {{label}}",
     "editWidgetHint": "Öppnar widgetredigeraren. Tryck länge för att ordna om widgets.",
     "expandWidget": "Expandera {{type}}-widget",
@@ -24,7 +22,6 @@
     "randomColorHint": "Väljer en slumpmässig färg",
     "rangeSliderHint": "Intervallreglage. Justera genom att dra.",
     "removeColorStop": "Ta bort färgpunkt",
-    "removeMemberFromRole": "Ta bort {{member}} från {{role}}",
     "reorder": "Ordna om",
     "sent": "Skickat",
     "settings": "Inställningar",
@@ -75,6 +72,13 @@
     "sameElse": "YYYY-MM-DD HH:mm"
   },
   "cancel": "Avbryt",
+  "changelog": {
+    "platforms": {
+      "desktop": "Skrivbord {{version}}",
+      "desktopRust": "Ny dator {{version}}",
+      "mobile": "Mobil {{version}}"
+    }
+  },
   "clear": "Rensa",
   "close": "Stäng",
   "connection": {
@@ -100,16 +104,12 @@
     "chooseEmoji": "Välj statusemoji",
     "clearA11y": "Rensa anpassad status",
     "editA11y": "Redigera anpassad status",
-    "heading": "Anpassad status",
     "label": "Status",
     "pickEmoji": "Välj en emoji",
     "placeholder": "Ange din status…",
-    "removeEmoji": "Ta bort emoji",
     "setPlaceholder": "Ställ in anpassad status…",
-    "setShort": "Ställ in en anpassad status…",
     "syncLyrics": "Visa låttexter som min status när jag lyssnar",
-    "title": "Ställ in din status",
-    "whatsOnYourMind": "Vad tänker du på?"
+    "title": "Ställ in din status"
   },
   "datePicker": {
     "chooseDate": "Välj datum",
@@ -276,6 +276,7 @@
     "spacePartnerRejected": "Din partneransökan för {{space}} avslogs",
     "spaceVanityChanged": "Mutualzz-teamet ändrade den egna URL:en för {{space}} till /invite/{{code}}",
     "spaceVanityRemoved": "Mutualzz-teamet tog bort den egna URL:en för {{space}}",
+    "themeFontRemoved": "{{font}} är inte längre tillgängligt, så {{theme}} använder nu standardteckensnittet",
     "today": "I dag",
     "unreadMentions_one": "{{count}} oläst omnämnande",
     "unreadMentions_other": "{{count}} olästa omnämnanden",
@@ -318,6 +319,7 @@
     "description": "Anmälningar granskas av personal. Välj den orsak som passar bäst.",
     "detailsPlaceholder": "Lägg till mer detaljer (valfritt)",
     "reasons": {
+      "copyright": "Brott mot upphovsrätt eller licens",
       "harassment": "Trakasserier eller missbruk",
       "hate_speech": "Hatpropaganda",
       "impersonation": "Imitation",
@@ -333,7 +335,6 @@
     "title": "Anmäl {{label}}"
   },
   "reset": "Återställ",
-  "restore": "Återställ",
   "retry": "Försök igen",
   "save": "Spara",
   "saveChanges": "Spara ändringar",
@@ -354,8 +355,7 @@
     "invisible": "Osynlig",
     "invisibleDescription": "Visa som offline",
     "offline": "Offline",
-    "online": "Online",
-    "saveCustom": "Spara anpassad status"
+    "online": "Online"
   },
   "support": {
     "categories": {
@@ -453,6 +453,9 @@
   },
   "uploadCustomFont": "Ladda upp eget typsnitt",
   "whatsNew": {
+    "missed_one": "Du har missat {{count}} uppdatering till",
+    "missed_other": "Du har missat {{count}} uppdateringar till",
+    "seeAll": "Visa alla uppdateringar",
     "title": "Nyheter"
   }
 }

@@ -2,12 +2,10 @@
   "a11y": {
     "allowPermission": "{{label}} erlauben",
     "closeModal": "Modal schließen",
-    "closeProfile": "Profil schließen",
     "createChannelInCategory": "Kanal in Kategorie erstellen",
     "decrement": "Verringern",
     "deleteExpression": ":{{name}}: löschen",
     "deleteInvite": "Einladung löschen",
-    "deleteNamed": "{{name}} löschen",
     "denyPermission": "{{label}} verweigern",
     "editWidgetHint": "Öffnet den Widget-Editor. Lange drücken zum Neuordnen.",
     "expandWidget": "{{type}}-Widget erweitern",
@@ -24,7 +22,6 @@
     "randomColorHint": "Wählt eine zufällige Farbe",
     "rangeSliderHint": "Schieberegler. Zum Anpassen ziehen.",
     "removeColorStop": "Farbstopp entfernen",
-    "removeMemberFromRole": "{{member}} aus {{role}} entfernen",
     "reorder": "Neu anordnen",
     "sent": "Gesendet",
     "settings": "Einstellungen",
@@ -75,6 +72,13 @@
     "sameElse": "DD.MM.YYYY HH:mm"
   },
   "cancel": "Abbrechen",
+  "changelog": {
+    "platforms": {
+      "desktop": "Desktop {{version}}",
+      "desktopRust": "Neuer Desktop {{version}}",
+      "mobile": "Mobil {{version}}"
+    }
+  },
   "clear": "Löschen",
   "close": "Schließen",
   "connection": {
@@ -100,16 +104,12 @@
     "chooseEmoji": "Status-Emoji auswählen",
     "clearA11y": "Benutzerstatus löschen",
     "editA11y": "Benutzerstatus bearbeiten",
-    "heading": "Benutzerstatus",
     "label": "Status",
     "pickEmoji": "Emoji auswählen",
     "placeholder": "Status eingeben…",
-    "removeEmoji": "Emoji entfernen",
     "setPlaceholder": "Benutzerstatus festlegen…",
-    "setShort": "Benutzerstatus festlegen…",
     "syncLyrics": "Songtexte beim Hören als meinen Status anzeigen",
-    "title": "Status festlegen",
-    "whatsOnYourMind": "Was beschäftigt dich?"
+    "title": "Status festlegen"
   },
   "datePicker": {
     "chooseDate": "Datum auswählen",
@@ -276,6 +276,7 @@
     "spacePartnerRejected": "Deine Partnerbewerbung für {{space}} wurde abgelehnt",
     "spaceVanityChanged": "Das Mutualzz-Team hat die eigene URL von {{space}} in /invite/{{code}} geändert",
     "spaceVanityRemoved": "Das Mutualzz-Team hat die eigene URL von {{space}} entfernt",
+    "themeFontRemoved": "{{font}} ist nicht mehr verfügbar, daher verwendet {{theme}} jetzt die Standardschrift",
     "today": "Heute",
     "unreadMentions_one": "{{count}} ungelesene Erwähnung",
     "unreadMentions_other": "{{count}} ungelesene Erwähnungen",
@@ -318,6 +319,7 @@
     "description": "Meldungen werden vom Team geprüft. Wähle den Grund, der am besten passt.",
     "detailsPlaceholder": "Weitere Details hinzufügen (optional)",
     "reasons": {
+      "copyright": "Urheberrechts- oder Lizenzverstoß",
       "harassment": "Belästigung oder Missbrauch",
       "hate_speech": "Hassrede",
       "impersonation": "Identitätsdiebstahl",
@@ -333,7 +335,6 @@
     "title": "{{label}} melden"
   },
   "reset": "Zurücksetzen",
-  "restore": "Wiederherstellen",
   "retry": "Erneut versuchen",
   "save": "Speichern",
   "saveChanges": "Änderungen speichern",
@@ -354,8 +355,7 @@
     "invisible": "Unsichtbar",
     "invisibleDescription": "Als offline anzeigen",
     "offline": "Offline",
-    "online": "Online",
-    "saveCustom": "Benutzerstatus speichern"
+    "online": "Online"
   },
   "support": {
     "categories": {
@@ -453,6 +453,9 @@
   },
   "uploadCustomFont": "Benutzerdefinierte Schriftart hochladen",
   "whatsNew": {
+    "missed_one": "Du hast {{count}} weiteres Update verpasst",
+    "missed_other": "Du hast {{count}} weitere Updates verpasst",
+    "seeAll": "Alle Updates ansehen",
     "title": "Was ist neu"
   }
 }

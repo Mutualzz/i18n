@@ -79,8 +79,11 @@
   "changelogs": {
     "bodyLabel": "本体（値下げ）",
     "bodyPlaceholder": "変更点を説明してください…",
+    "chooseImage": "画像を選択",
     "delete": "消去",
+    "deleteConfirm": "「{{title}}」を削除しますか？まだ見ていないユーザーには表示されなくなり、リンクも使えなくなります。",
     "deleted": "変更ログが削除されました",
+    "deleteTitle": "更新履歴を削除",
     "description": "対象のアプリ バージョンに更新するユーザー向けに新機能ポップアップを公開します",
     "desktop": "デスクトップ {{version}}",
     "desktopVersion": "デスクトップ版",
@@ -93,14 +96,17 @@
       "publish": "変更ログの公開に失敗しました",
       "versionRequired": "少なくとも1つのバージョンを入力してください"
     },
+    "imageLabel": "ヘッダー画像（任意）",
     "imageUrlLabel": "画像の URL (オプション)",
     "imageUrlPlaceholder": "https://…",
     "mobile": "モバイル {{version}}",
     "mobileVersion": "モバイル版",
+    "new": "新しい更新履歴",
     "preview": "プレビュー",
     "publish": "公開",
     "published": "正常に公開されました",
     "publishing": "公開中…",
+    "removeImage": "削除",
     "title": "変更履歴",
     "titleLabel": "タイトル",
     "titlePlaceholder": "このリリースの新機能",
@@ -153,6 +159,7 @@
     "anyType": "すべての種類",
     "backToReports": "通報一覧に戻る",
     "content": {
+      "byAuthor": "作成者: {{author}}",
       "dmContext": "ダイレクトメッセージのコンテキスト",
       "dmContextHint": "プライバシーのため、周囲のメッセージは限定的に表示されます",
       "membersOwnedBy_one": "{{count}} 人のメンバー · オーナー: {{owner}}",
@@ -189,9 +196,11 @@
     },
     "targetTypes": {
       "comment": "コメント",
+      "font": "フォント",
       "message": "メッセージ",
       "post": "投稿",
       "space": "スペース",
+      "theme": "テーマ",
       "user": "ユーザー"
     },
     "toasts": {

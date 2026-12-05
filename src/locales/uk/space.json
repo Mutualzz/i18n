@@ -7,7 +7,6 @@
     "addMembersCount_other": "Додати ({{count}})",
     "ban": "Забанити",
     "clearPermissions": "Очистити дозволи",
-    "createInvite": "Створити запрошення",
     "createInviteLink": "Створити посилання-запрошення",
     "createRole": "Створити роль",
     "creating": "Створення…",
@@ -19,7 +18,6 @@
     "leaveSpace": "Покинути простір",
     "markAllAsRead": "Позначити все як прочитане",
     "revokeBan": "Зняти бан",
-    "unbanMember": "Розбанити учасника",
     "unbanning": "Зняття бану…",
     "working": "Обробка…"
   },
@@ -32,18 +30,13 @@
     "bannedAt": "Забанено",
     "bannedBy": "Забанив",
     "description": "Переглядайте та керуйте списком забанених користувачів у цьому просторі. Наразі бан прив’язаний до облікового запису; у майбутньому ми додамо IP-бани.",
-    "descriptionShort": "Переглядайте та керуйте забаненими користувачами в цьому просторі",
     "empty": "Ще нікого не забанено",
     "noReason": "Причину не вказано",
     "reason": "Причина",
     "searchPlaceholder": "Шукати бани за ID користувача, іменем користувача або відображуваним ім’ям",
-    "searchPlaceholderShort": "Пошук за іменем користувача або ID",
-    "title": "Список банів простору",
-    "unbanSuccess": "Успішно розбанено {{name}}",
-    "unbanTitle": "Розбанити {{name}}?"
+    "unbanSuccess": "Успішно розбанено {{name}}"
   },
   "channels": {
-    "channelInvites": "Запрошення каналу",
     "create": {
       "clear": "Очистити",
       "icon": "Іконка каналу",
@@ -66,7 +59,6 @@
       "submit": "Створити категорію",
       "title": "Створити категорію"
     },
-    "createInvite": "Створити запрошення",
     "createInviteLink": "Створити посилання-запрошення",
     "delete": {
       "body": "Ви впевнені, що хочете видалити {{name}}? Цю дію неможливо скасувати.",
@@ -80,13 +72,9 @@
       "confirm": "Видалити категорію",
       "title": "Видалити категорію «{{name}}»?"
     },
-    "deleteChannelAction": "Видалити канал",
     "empty": "Немає каналів для зміни порядку",
     "failedMoveMember": "Не вдалося перемістити учасника",
     "nameEmpty": "Назва каналу не може бути порожньою",
-    "namePlaceholder": "Назва каналу",
-    "noCategory": "Без категорії",
-    "noChannelInvites": "Для #{{channel}} ще не створено жодного запрошення",
     "noSpaceEmojis": "Ще немає емодзі простору",
     "overwrites": "Перевизначення",
     "pages": {
@@ -94,7 +82,6 @@
       "overview": "Огляд",
       "permissions": "Дозволи"
     },
-    "permissionOverwrites": "Перевизначення дозволів",
     "permissions": {
       "addOverwrite": "Додати перевизначення дозволів",
       "flags": {
@@ -186,13 +173,10 @@
     "removeIcon": "Прибрати іконку",
     "reorderHint": "Перетягуйте канали, щоб змінити їхній порядок. Розмістіть канал безпосередньо під категорією, щоб додати його до цієї групи. Перетягніть вище категорії, щоб прибрати з групи.",
     "restoreIcon": "Відновити іконку",
-    "saveOverwrite": "Зберегти перевизначення",
     "searchTargets": "Пошук ролей або учасників…",
-    "selectOverwriteTarget": "Виберіть ціль перевизначення, щоб редагувати дозволи для цього каналу",
     "settingsTitle": "Налаштування каналу",
     "topic": "Тема каналу",
     "topicHint": "Показується учасникам у верхній частині каналу",
-    "topicPlaceholder": "Тема",
     "uploadEmoji": "Завантажити емодзі",
     "uploadSticker": "Завантажити стікер"
   },
@@ -331,7 +315,6 @@
     },
     "pages": {
       "bans": "Бани",
-      "channels": "Канали",
       "expressions": "Вирази",
       "invites": "Запрошення",
       "minecraftBridge": "Міст Minecraft",
@@ -373,7 +356,6 @@
       "hoist": "Відображати учасників ролі окремо від онлайн-учасників",
       "mentionable": "Дозволити будь-кому @mention цю роль",
       "mentionableHint": "Учасники з дозволом «Згадувати @everyone, @here та всі ролі» можуть згадувати цю роль незалежно від цього налаштування",
-      "mentionableHintShort": "Учасники з дозволом згадувати всіх усе одно можуть згадувати цю роль",
       "roleColor": "Колір ролі",
       "roleName": "Назва ролі"
     },
@@ -381,12 +363,10 @@
     "empty": "Для цього простору ще не створено жодної ролі",
     "emptySearch": "Жодна роль не відповідає вашому пошуку",
     "everyoneSubtitle": "@everyone — застосовується до всіх учасників простору",
-    "everyoneSuffix": " (@everyone)",
     "hierarchy": {
       "cantAssign": "Ви не можете призначити або зняти цю роль",
       "cantEditRole": "Ви не можете редагувати цю роль, бо вона на рівні або вище вашої найвищої ролі",
       "cantManageMember": "У вас немає дозволу керувати цим учасником",
-      "cantManageMembers": "Ви не можете призначати або знімати учасників з цієї ролі",
       "cantReorder": "Ви не можете змінювати порядок ролей на рівні або вище вашої найвищої ролі",
       "dragToReorder": "Перетягніть, щоб змінити порядок",
       "dragToReorderHierarchy": "Перетягніть, щоб змінити ієрархію",
@@ -409,14 +389,11 @@
       "addSuccess_few": "Додано {{count}} учасників до {{roleName}}",
       "addSuccess_many": "Додано {{count}} учасників до {{roleName}}",
       "addSuccess_other": "Додано {{count}} учасників до {{roleName}}",
-      "addTitle": "Додати учасників",
-      "description": "Переглядайте та керуйте учасниками, призначеними на цю роль",
       "emptyAssigned": "Жодному учаснику ще не призначено цю роль",
       "emptySearch": "Жоден учасник не відповідає вашому пошуку",
       "noEligible": "Немає учасників, яких можна додати до цієї ролі",
       "searchPlaceholder": "Пошук учасників",
-      "selectedCount": "{{selected}}/{{max}} вибрано",
-      "title": "Учасники ролі"
+      "selectedCount": "{{selected}}/{{max}} вибрано"
     },
     "membersColumn": "Учасники",
     "permissions": {
@@ -551,26 +528,11 @@
     "membersCount_few": "{{count}} учасники",
     "membersCount_many": "{{count}} учасників",
     "membersCount_other": "{{count}} учасників",
-    "mutedStatus": "Ви вимкнули звук цього простору",
-    "muteHelper": "Вимкнення звуку простору приховує значки непрочитаного та звуки сповіщень, якщо вас не згадали",
-    "muteSpace": "Вимкнути звук {{spaceName}}",
-    "notificationSettingsTitle": "Налаштування сповіщень",
-    "onlineCount_one": "{{count}} онлайн",
-    "onlineCount_few": "{{count}} онлайн",
-    "onlineCount_many": "{{count}} онлайн",
-    "onlineCount_other": "{{count}} онлайн",
     "quickActions": {
       "invite": "Запросити",
       "notifications": "Сповіщення",
       "settings": "Налаштування"
-    },
-    "serverNotificationSettings": "Налаштування сповіщень сервера",
-    "serverSettingsTitle": "Налаштування простору",
-    "settingsSection": "Налаштування",
-    "spaceEmojis": "Emoji простору",
-    "suppressSettings": "Придушити",
-    "unmuteSpace": "Увімкнути звук {{spaceName}}",
-    "userManagementSection": "Керування користувачами"
+    }
   },
   "sidebar": {
     "bridges": "Мости",

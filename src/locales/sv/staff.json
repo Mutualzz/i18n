@@ -79,8 +79,11 @@
   "changelogs": {
     "bodyLabel": "Innehåll (markdown)",
     "bodyPlaceholder": "Beskriv ändringarna…",
+    "chooseImage": "Välj bild",
     "delete": "Ta bort",
+    "deleteConfirm": "Radera \"{{title}}\"? Användare som inte har sett den får den inte längre, och länkar till den slutar fungera.",
     "deleted": "Ändringslogg borttagen",
+    "deleteTitle": "Radera ändringslogg",
     "description": "Publicera popup-fönster med Nyheter för användare som uppdaterar till en viss appversion",
     "desktop": "Skrivbord {{version}}",
     "desktopVersion": "Desktopversion",
@@ -93,14 +96,17 @@
       "publish": "Det gick inte att publicera ändringsloggen",
       "versionRequired": "Ange minst en version"
     },
+    "imageLabel": "Huvudbild (valfritt)",
     "imageUrlLabel": "Bild-URL (valfritt)",
     "imageUrlPlaceholder": "https://…",
     "mobile": "Mobil {{version}}",
     "mobileVersion": "Mobilversion",
+    "new": "Ny ändringslogg",
     "preview": "Förhandsvisning",
     "publish": "Publicera",
     "published": "Publicerades",
     "publishing": "Publicerar…",
+    "removeImage": "Ta bort",
     "title": "Ändringsloggar",
     "titleLabel": "Titel",
     "titlePlaceholder": "Nyheter i den här versionen",
@@ -153,6 +159,7 @@
     "anyType": "Valfri typ",
     "backToReports": "Tillbaka till anmälningar",
     "content": {
+      "byAuthor": "Av {{author}}",
       "dmContext": "Kontext för direktmeddelande",
       "dmContextHint": "Begränsade omgivande meddelanden visas av integritetsskäl",
       "membersOwnedBy_one": "{{count}} medlem · ägs av {{owner}}",
@@ -189,9 +196,11 @@
     },
     "targetTypes": {
       "comment": "Kommentar",
+      "font": "Typsnitt",
       "message": "Meddelande",
       "post": "Inlägg",
       "space": "Utrymme",
+      "theme": "Tema",
       "user": "Användare"
     },
     "toasts": {

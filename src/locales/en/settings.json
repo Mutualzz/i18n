@@ -13,7 +13,6 @@
     "changeEmail": "Change Email",
     "changePassword": "Change Password",
     "changePasswordSuccess": "Your Password Was Changed Successfully",
-    "changeUsername": "Change Username",
     "changingUsername": "Changing Username",
     "code": "Code",
     "confirm": "Confirm",
@@ -38,7 +37,6 @@
     "logoutOtherSessions": "Log Out Everywhere Else",
     "logoutOtherSessionsConfirm": "This will sign you out on all other devices. Continue?",
     "newEmail": "New Email Address",
-    "newEmailShort": "New Email",
     "newPassword": "New Password",
     "newUsername": "New Username",
     "noSessions": "No Active Sessions Found",
@@ -58,12 +56,11 @@
     "unverified": "(Unverified)",
     "username": "Username",
     "verificationCode": "Verification Code",
-    "verify": "Verify",
-    "verifyEmail": "Verify Email"
+    "verify": "Verify"
   },
   "appearance": {
     "adaptWithCurrentTheme": "Adapt with Current Theme",
-    "colorThemes": "Color Themes",
+    "browseThemes": "Browse Themes",
     "convertEmoticons": "Convert Emoticons to Emoji",
     "convertEmoticonsDescription": "Automatically turn text emoticons like :) into emoji",
     "createCustomTheme": "Create Custom Theme",
@@ -75,7 +72,7 @@
     "noDescription": "No Description",
     "normal": "Normal",
     "preferEmbossed": "Prefer Embossed Style",
-    "preferEmbossedShort": "Prefer Embossed",
+    "savedThemes": "Saved Themes",
     "spellcheck": "Spellcheck",
     "spellcheckDescription": "Underline misspelled words and show suggestions in the right-click menu",
     "startupMode": "Startup Mode",
@@ -90,7 +87,6 @@
     "uiDensityDefault": "Default",
     "uiDensityDescription": "Adjust spacing across sidebars, settings, and navigation",
     "uiDensitySpacious": "Spacious",
-    "uiDensityTitle": "UI Density",
     "yourIcons": "Your Icons",
     "yourThemes": "Your Themes"
   },
@@ -240,7 +236,7 @@
     "linuxLibrariesTitle": "Install System Packages?",
     "linuxLibrariesBody": "The new Mutualzz needs a few system packages. Install them now?",
     "linuxLibrariesInstall": "Install",
-    "linuxLibrariesCancelled": "The installation was cancelled.",
+    "linuxLibrariesCancelled": "The installation was canceled.",
     "linuxLibrariesFailed": "The packages couldn't be installed.",
     "linuxLibrariesManualTitle": "Install System Packages",
     "linuxLibrariesManualCommand": "Run this command in a terminal, then turn on the new Mutualzz again.",
@@ -256,7 +252,7 @@
   },
   "discordAuth": {
     "alreadyLinked": "This Discord account is already linked to another Mutualzz account",
-    "cancelled": "Discord Request Cancelled",
+    "cancelled": "Discord Request Canceled",
     "completeDescription": "Choose a username and confirm your date of birth",
     "completeTitle": "Finish Creating Your Account",
     "continueInApp": "Continue in Mutualzz. You can close this tab.",
@@ -346,8 +342,6 @@
     "image": "Image",
     "name": "Name",
     "nameEmpty": "Expression Name Cannot Be Empty",
-    "namePlaceholderEmoji": "my_emoji",
-    "namePlaceholderSticker": "my_sticker",
     "noEmojis": "No Emojis Created Yet",
     "noStickers": "No Stickers Created Yet",
     "slotsAvailable_one": "{{count}} Slot Available",
@@ -360,32 +354,69 @@
     "upload": "Upload",
     "uploadEmoji": "Upload Emoji",
     "uploadEmojiTitle": "Upload Emoji",
-    "uploadFailedEmoji": "Failed to Upload Emoji",
-    "uploadFailedSticker": "Failed to Upload Sticker",
     "uploadSticker": "Upload Sticker",
     "uploadStickerTitle": "Upload Sticker",
-    "uploading": "Uploading…",
-    "useAs": "Use as :{{name}}:"
+    "uploading": "Uploading…"
   },
   "fonts": {
+    "actionFailed": "Font Action Failed",
+    "browse": "Browse Fonts",
     "customFont": "Custom Font",
     "defaultOption": "Default ({{family}})",
+    "delete": "Delete Font",
+    "deleteDescription": "Delete {{name}}? Profiles and themes using it will switch to the default font.",
     "label": "Font",
+    "licenses": {
+      "unknown": "Unknown License",
+      "ofl": "SIL Open Font License",
+      "apache": "Apache License 2.0",
+      "ufl": "Ubuntu Font License",
+      "cc0": "Public Domain (CC0)",
+      "owned": "I Made This Font or Own Its Rights"
+    },
     "loadFromProvider": "Load from Google / Bunny Fonts",
     "noFonts": "No Fonts to Show",
     "noMatch": "No Catalog Fonts Match \"{{query}}\"",
     "pangram": "The quick brown fox jumps over the lazy dog",
     "preview": "Preview",
+    "private": "Private",
+    "public": "Public",
+    "publish": {
+      "title": "Publish {{name}}",
+      "description": "Published fonts show up in the community font library, where anyone can save and use them.",
+      "detected": "This font file includes the {{license}}, so it can be shared.",
+      "notDetected": "This font file doesn't say which license it uses. Pick the license it's released under.",
+      "licensePlaceholder": "Pick a License",
+      "confirmRights": "I have the right to share this font",
+      "success": "Font Published",
+      "failed": "Failed to Publish Font",
+      "action": "Publish"
+    },
+    "publishAction": "Publish to Community",
+    "removed": "Removed by Staff",
     "resetToDefault": "Reset to Default",
+    "restricted": "This Font's License Doesn't Allow Sharing",
+    "save": "Save Font",
+    "savedLabel": "Saved",
+    "searchCommunity": "Search Community Fonts…",
     "searchPlaceholder": "Search Fonts or Type a Google Font Name…",
     "searchPlaceholderShort": "Search Fonts",
+    "sections": {
+      "own": "Your Fonts",
+      "saved": "Saved Fonts",
+      "community": "Community",
+      "catalog": "Catalog"
+    },
     "signInToUpload": "Sign In to Upload a Custom Font",
+    "unpublish": "Remove From Community",
+    "unsave": "Remove From Saved",
     "uploadFailed": "Failed to Upload Font",
     "uploadHint": "TTF, OTF, WOFF, or WOFF2, up to 5 MB. Loads on demand when your theme or profile is viewed.",
     "uploaded": "Uploaded Font",
     "uploadedNamed": "Uploaded · {{name}}",
     "uploadedSuccess": "Font Uploaded",
-    "useQuoted": "Use \"{{name}}\""
+    "useQuoted": "Use \"{{name}}\"",
+    "uses": "Saves: {{count}}"
   },
   "helpAndSupport": "Help & Support",
   "keybinds": {
@@ -461,6 +492,9 @@
     "resetDmChannelListWidth": "Reset DM List Width",
     "resetDmChannelListWidthAction": "Reset",
     "resetDmChannelListWidthDescription": "Restore the direct message list to its default width",
+    "resetFeedSidebarWidth": "Reset Feed Sidebar Width",
+    "resetFeedSidebarWidthAction": "Reset",
+    "resetFeedSidebarWidthDescription": "Restore the feed sidebar to its default width",
     "resetSpaceOrder": "Reset Space Order",
     "resetSpaceOrderAction": "Reset",
     "resetSpaceOrderDescription": "Restore your space list to the default order",
@@ -483,6 +517,7 @@
     "banCommandHint": "Runs as the console. {name} and {reason} are filled in. Only ban and unban commands are allowed, like tempban or litebans:ban.",
     "banCommandLabel": "Ban Command",
     "banDescription": "Bans them on every connected Minecraft server of this bridge and removes them from the bridge. They won't be added back while banned.",
+    "banInGameLater": "No connected server has remote moderation on, so for now this only removes them from the bridge on Mutualzz. They're banned in game once a server with remote moderation connects.",
     "banTitle": "Ban {{name}}?",
     "bannedBy": "Banned by {{name}} on {{date}}",
     "bansEmpty": "No One Is Banned",
@@ -549,9 +584,9 @@
     "inventoryCancelEdit": "Cancel",
     "inventoryCancelEditWithLater_one": "Cancel (+{{count}} Later)",
     "inventoryCancelEditWithLater_other": "Cancel (+{{count}} Later)",
-    "inventoryDelete": "Delete Saved Inventory",
-    "inventoryDeleteConfirm": "Click Again to Delete",
-    "inventoryDeleteConfirmTap": "Tap Again to Delete",
+    "inventoryDelete": "Remove Stored Copy",
+    "inventoryDeleteConfirm": "Click Again to Remove",
+    "inventoryDeleteConfirmTap": "Tap Again to Remove",
     "inventoryEditAmount": "Set {{slot}} to {{amount}}",
     "inventoryEditGive": "Give {{amount}}× {{item}} in {{slot}}",
     "inventoryEditOffline": "Player is offline. Edits are applied the next time they join this server.",
@@ -561,8 +596,8 @@
     "inventoryEditRemove": "Remove {{slot}}",
     "inventoryEditSlot": "Slot {{slot}}",
     "inventoryEditSlotEnder": "Ender Chest {{slot}}",
-    "inventoryEditsCancelled_one": "{{count}} Edit Cancelled",
-    "inventoryEditsCancelled_other": "{{count}} Edits Cancelled",
+    "inventoryEditsCancelled_one": "{{count}} Edit Canceled",
+    "inventoryEditsCancelled_other": "{{count}} Edits Canceled",
     "inventoryEmpty": "No inventory yet. Join the server once and it will show up here.",
     "inventoryEmptyPlayer": "No Inventory Saved for {{name}} Yet",
     "inventoryEnderChest": "Ender Chest",
@@ -791,7 +826,6 @@
     "shareMusicActivity": "Share Music Activity",
     "shareMusicActivityDescription": "Show what you're listening to in supported music apps",
     "presenceDescriptionMobile": "Idle detection on desktop automatically marks you as idle after inactivity. On mobile, use your status picker to set Online, Idle, Do Not Disturb, or Invisible - including timed durations.",
-    "presenceTitle": "Presence",
     "pushDescriptionDesktop": "Push notifications are delivered to the mobile app when you are idle or offline. These settings sync across your devices.",
     "pushDescriptionMobile": "Sent to your phone when you are idle or offline. DMs support quick reply from the notification shade.",
     "pushTitle": "Push Notifications",
@@ -823,6 +857,12 @@
     "exploreFeed": "Explore Feed",
     "finishLater": "Finish Later",
     "next": "Next",
+    "profileNudge": {
+      "customize": "Customize Profile",
+      "description": "Add blocks, a profile theme, a background or music so people see more than your name.",
+      "notNow": "Not Now",
+      "title": "Make Your Profile Yours"
+    },
     "progress": "Step {{current}} of {{total}}",
     "runAgain": "Account Setup",
     "runAgainAction": "Run Again",
@@ -920,7 +960,6 @@
         "deleteSelectedAvatar": "Delete Selected Avatar",
         "draftsPlaceholder_one": "{{count}} Draft",
         "draftsPlaceholder_other": "{{count}} Drafts",
-        "drawAvatarTitle": "Draw Avatar",
         "drawBeforeSaving": "Draw Something Before Saving",
         "drawDraftsDescription": "Pick up a saved sketch or continue editing one below",
         "drawDraftsTitle": "Draw Drafts",
@@ -959,7 +998,6 @@
     "avatarRemoved": "Avatar Removed",
     "avatarStudio": "Avatar Studio",
     "avatarStudioDescriptionDesktop": "Open the full editor for upload, drawing, and previews — or jump in quickly below",
-    "avatarStudioDescriptionMobile": "Upload a new avatar or jump in quickly below",
     "blocks": {
       "activity": "Activity",
       "addLink": "Add Link",
@@ -1002,7 +1040,6 @@
       "noLinksYet": "No Links Yet",
       "noMutualSpaces": "No Mutual Spaces",
       "noRecentActivity": "No Recent Activity",
-      "noResults": "No Results",
       "noRolesToShow": "No Roles to Show",
       "notFriendsYet": "Not Friends Yet",
       "nowPlaying": "Now Playing",
@@ -1035,7 +1072,6 @@
     "currentAvatar": "Current Avatar",
     "currentAvatarDescription": "Preview your current avatar before switching to another upload or preset",
     "customizeProfile": "Customize Profile",
-    "displayNameDescription": "Update how your name appears across Mutualzz",
     "done": "Done",
     "draw": {
       "background": "Background",
@@ -1103,7 +1139,16 @@
         "popout": "Popout"
       },
       "widgetCount_one": "{{count}} Widget on Your Mobile Profile",
-      "widgetCount_other": "{{count}} Widgets on Your Mobile Profile"
+      "widgetCount_other": "{{count}} Widgets on Your Mobile Profile",
+      "arrangeHint": "Hold a widget and drag it to move it. Tap a widget to edit it.",
+      "finishArranging": "Finish Arranging",
+      "widgetSize": "Widget Size: {{size}}",
+      "widgetSizeHint": "Switches to the next size",
+      "addWidget": "Add Widget",
+      "widgetsHint": "Tap a widget to edit it. Hold a widget to rearrange.",
+      "previewHint": "See your full profile page and profile sheet with your unsaved changes",
+      "bannerPosition": "Banner Position",
+      "bannerPositionHint": "Choose which part of your banner shows at the top of your profile"
     },
     "embed": {
       "kinds": {
@@ -1120,7 +1165,6 @@
     },
     "failedRemoveAvatar": "Failed to Remove Avatar",
     "failedRestoreAvatar": "Failed to Restore Avatar",
-    "failedUpdateDisplayName": "Failed to Update Display Name",
     "failedUpdateAvatar": "Failed to Update Avatar",
     "failedUploadAvatar": "Failed to Upload Avatar",
     "gallery": {
@@ -1175,7 +1219,8 @@
         "pageFont": "Page Font",
         "music": "Profile Music",
         "badges": "Badges",
-        "layout": "Layout"
+        "layout": "Layout",
+        "widgets": "Mobile Widgets"
       }
     },
     "inspector": {
@@ -1193,7 +1238,10 @@
           "hint": "Drag to reorder. Hidden badges stay on your account but aren't shown on your profile.",
           "reset": "Reset to Default",
           "show": "Show Badge",
-          "title": "Badges"
+          "title": "Badges",
+          "hintMobile": "Use the arrows to reorder. Hidden badges stay on your account but aren't shown on your profile.",
+          "moveUp": "Move {{badge}} Up",
+          "moveDown": "Move {{badge}} Down"
         },
         "builtIn": "Built-in",
         "changeTheme": "Change",
@@ -1315,7 +1363,7 @@
         "textAlign": "Text Alignment",
         "textEffect": "Text Effect",
         "textAligns": {
-          "center": "Centre",
+          "center": "Center",
           "left": "Left",
           "right": "Right"
         },
@@ -1360,7 +1408,7 @@
         "kind": "Type",
         "mismatch": "That isn't a {{kind}} link this block can play",
         "url": "Link",
-        "urlHint": "Paste a link to a video, track, album or playlist. The type switches automatically when it recognises the link."
+        "urlHint": "Paste a link to a video, track, album or playlist. The type switches automatically when it recognizes the link."
       },
       "failedAdjustCrop": "Failed to Adjust Crop",
       "failedPickImage": "Failed to Pick Image",
@@ -1460,7 +1508,6 @@
         "reset": "Reset Rotation",
         "title": "Rotation: {{value}}°"
       },
-      "searchFailed": "Search Failed",
       "selectedBlock": "Selected Block",
       "size": {
         "height": "Height ({{value}}%)",
@@ -1499,7 +1546,8 @@
         "friends": "Friends",
         "hint": "Who can see this block on your profile. The eye in Layers switches between Everyone and Only me.",
         "nobody": "Only Me",
-        "title": "Visible To"
+        "title": "Visible To",
+        "widgetHint": "Who can see this widget on your profile. Only Me widgets stay visible to you in Edit Widgets."
       },
       "wavNotSupported": "WAV files are not supported. Please upload an MP3.",
       "writeSomething": "Write Something…",
@@ -1566,7 +1614,6 @@
     "quickEdit": "Quick Edit",
     "remove": "Remove",
     "removeCurrentAvatar": "Remove Current Avatar",
-    "saveChanges": "Save Changes",
     "saving": "Saving…",
     "seo": {
       "configuredDescription": "View {{name}}'s customized profile on Mutualzz",
@@ -1613,7 +1660,8 @@
         "emptyLinks_other": "Add at least one link to {{count}} links widgets before saving",
         "emptyStickers_one": "Choose stickers for {{count}} sticker widget before saving",
         "emptyStickers_other": "Choose stickers for {{count}} sticker widgets before saving"
-      }
+      },
+      "copyFromMain": "Copy Widgets from Main Profile"
     }
   },
   "registeredGames": {
@@ -1647,6 +1695,8 @@
   "textAndChat": {
     "chatFontScale": "Chat Font Size",
     "chatFontScaleDescription": "Scale message text size in channels and DMs",
+    "confirmDeletes": "Delete Confirmation Warning",
+    "confirmDeletesDescription": "Ask before deleting a message, post or comment. Hold Shift while deleting to skip it.",
     "displayTitle": "Display",
     "gifAutoplay": "Autoplay GIFs",
     "gifAutoplayDescription": "Play animated GIFs automatically when they appear in chat",
@@ -1670,22 +1720,27 @@
     "timestampAbsolute": "Absolute",
     "timestampFormat": "Timestamp Format",
     "timestampFormatDescription": "How message timestamps are displayed",
-    "timestampRelative": "Relative",
-    "title": "Messages"
+    "timestampRelative": "Relative"
   },
   "themeCreator": {
     "actions": {
       "deleteDraft": "Delete Draft",
       "deleteTheme": "Delete Theme",
+      "inUse": "In Use",
       "publish": "Publish",
+      "publishCommunity": "Publish to Community",
+      "remix": "Remix",
       "reset": "Reset",
+      "save": "Save Theme",
       "saveDraft": "Save Draft",
-      "saveDraftLower": "Save Draft",
+      "unpublishCommunity": "Remove From Community",
+      "unsave": "Remove From Saved",
       "update": "Update",
       "updateDraft": "Update Draft",
-      "updateDraftLower": "Update Draft"
+      "use": "Use Theme"
     },
     "contrast": {
+      "adaptiveLow": "Generated {{textColor}} is hard to read: {{ratio}}:1, aim for {{target}}:1",
       "background": "the background",
       "low": "Hard to read on {{surface}}: {{ratio}}:1, aim for {{target}}:1",
       "surface": "surfaces"
@@ -1728,31 +1783,24 @@
       "backgroundDescription": "The background color of the app",
       "backgroundImage": "Background Image",
       "backgroundImageDescription": "Optional wallpaper shown behind the UI. Color still applies as a fallback.",
-      "backgroundShort": "Background",
       "baseColor": "Base Color",
       "baseColorDescription": "The base color of the app",
       "baseText": "Base Text Color",
-      "baseTextShort": "Base Text",
       "black": "Black Color",
       "blackDescription": "The color to use for text and icons on a light background",
-      "blackShort": "Black",
       "chooseBackgroundImage": "Choose Image",
       "danger": "Danger Color",
       "dangerDescription": "Usually used to indicate errors and failure within the app",
-      "dangerShort": "Danger",
       "info": "Info Color",
       "infoDescription": "Usually used to indicate additional information",
-      "infoShort": "Info",
       "mutedText": "Muted Text Color",
       "mutedTextDescription": "Used for muted texts",
       "mutedTextShort": "Muted Text",
       "neutral": "Neutral Color",
       "neutralDescription": "Usually used to indicate a neutral or inactive state",
-      "neutralShort": "Neutral",
       "primary": "Primary Color",
       "primaryDescription": "Usually used to indicate the primary action or important elements",
       "primaryIconsHint": "Auto-generated icons derive from this color",
-      "primaryShort": "Primary",
       "primaryText": "Primary Text Color",
       "primaryTextDescription": "The base color for texts",
       "primaryTextHint": "Usually white-ish is used on dark backgrounds, black-ish on light backgrounds",
@@ -1763,38 +1811,23 @@
       "secondaryTextShort": "Secondary Text",
       "success": "Success Color",
       "successDescription": "Usually used to indicate a successful or positive action",
-      "successShort": "Success",
       "surface": "Surface Color",
       "surfaceDescription": "This color gets applied to cards, sheets, and menus",
       "surfaceEmbossedHint": "If you prefer using embossed style, I recommend modifying this color",
       "surfaceInfo": "it automatically adapts to certain UI elements",
-      "surfaceShort": "Surface",
       "warning": "Warning Color",
       "warningDescription": "Usually used to indicate caution and requires user attention",
-      "warningShort": "Warning",
       "white": "White Color",
-      "whiteDescription": "The color to use for text and icons on a dark background",
-      "whiteShort": "White"
+      "whiteDescription": "The color to use for text and icons on a dark background"
     },
     "details": {
-      "adaptiveTheme": "Adaptive Theme",
-      "adaptiveThemeDescription": "Auto-derive surface and text colors from a base palette",
-      "description": "Description",
-      "descriptionPlaceholder": "Optional Description",
       "namePlaceholder": "My Theme",
       "themeDescription": "Theme Description",
       "themeDescriptionHint": "A brief description of your theme",
       "themeName": "Theme Name",
-      "themeNameDescription": "A unique name for your theme",
-      "themeNameShort": "Theme Name"
-    },
-    "errors": {
-      "deleteFailed": "Failed to Delete Theme",
-      "publishFailed": "Failed to Publish Theme",
-      "updateFailed": "Failed to Update Theme"
+      "themeNameDescription": "A unique name for your theme"
     },
     "filters": {
-      "adaptive": "Adaptive",
       "dark": "Dark",
       "gradient": "Gradient",
       "light": "Light",
@@ -1807,6 +1840,7 @@
       "themeSummary": "{{type}} {{style}}{{adaptive}} Theme"
     },
     "library": {
+      "actionFailed": "Theme Action Failed",
       "builtIn": "Built-in",
       "collections": {
         "arcane": "Arcane",
@@ -1818,8 +1852,18 @@
         "ocean": "Ocean",
         "romance": "Romance"
       },
+      "community": "Community",
       "drafts": "Drafts",
+      "fontsTab": "Fonts",
+      "loadMore": "Load More",
+      "new": "New",
+      "popular": "Popular",
+      "published": "Published to Community",
+      "remixed": "Remix Added to Your Themes",
+      "removed": "Removed by Staff",
       "spaceThemes": "Space Themes",
+      "themesTab": "Themes",
+      "unpublished": "Removed From Community",
       "yourThemes": "Your Themes"
     },
     "loadedTypes": {
@@ -1829,11 +1873,7 @@
     },
     "manage": {
       "all": "All",
-      "filters": "Filters",
-      "loadThemes": "Load Themes",
-      "noThemesAvailable": "No Themes Available",
-      "pickTheme": "Pick a Theme",
-      "source": "Source"
+      "loadThemes": "Load Themes"
     },
     "mock": {
       "categories": {
@@ -1886,26 +1926,8 @@
       "typography": "Typography",
       "wallpaper": "Wallpaper"
     },
-    "preview": {
-      "banner": "Currently Previewing a Theme",
-      "bannerNamed": "Currently Previewing a Theme: {{name}}",
-      "preview": "Preview",
-      "stop": "Stop Preview",
-      "stopButton": "Stop",
-      "stopShort": "Stop Preview"
-    },
-    "sections": {
-      "base": "Base",
-      "semantic": "Semantic",
-      "typography": "Typography"
-    },
     "sidebar": {
       "adaptColorsAutomatically": "Automatically Adapt Colors"
-    },
-    "tabs": {
-      "colors": "Colors",
-      "details": "Details",
-      "manage": "Manage"
     },
     "themeStyles": {
       "gradient": "Gradient",
@@ -1962,7 +1984,6 @@
     "microphoneVolume": "Microphone Volume",
     "noCameras": "No Cameras Detected",
     "noDevices": "No Devices Detected",
-    "noMicrophones": "No Microphones Detected",
     "noSpeakers": "No Speakers Detected",
     "noiseSuppression": "Noise Suppression",
     "noiseSuppressionApplying": "Applying…",
@@ -1970,6 +1991,11 @@
     "noiseSuppressionDescriptionMobile": "Use your device's built-in noise suppression on your microphone",
     "noiseSuppressionOff": "Noise Suppression Off",
     "noiseSuppressionOn": "Noise Suppression On",
+    "noiseSuppressionQuality": "Noise Suppression Quality",
+    "noiseSuppressionQualityDescription": "High removes more noise but uses more of your computer's processor. If your computer can't keep up, it switches back to Standard on its own",
+    "noiseSuppressionQualityStandard": "Standard",
+    "noiseSuppressionQualityHigh": "High (uses more CPU)",
+    "noiseSuppressionQualityFallback": "Switched to Standard for now because your computer couldn't keep up with High",
     "perUserVolume": "Per-User Volume",
     "perUserVolumeDescription": "While in a voice channel, use the volume slider on each participant to adjust how loud they sound for you. These settings are saved on this device.",
     "pressAKey": "Press a Key…",
@@ -1999,5 +2025,12 @@
     "voiceActivityDescription": "Your microphone only transmits while you are speaking. Adjust sensitivity if voice detection feels too sensitive or not sensitive enough.",
     "voiceActivitySection": "Voice Activity",
     "voiceActivityShort": "Voice Activity"
+  },
+  "whatsNew": {
+    "description": "Updates for your version of the app, newest first",
+    "loading": "Loading Updates…",
+    "empty": "No Updates Yet",
+    "loadMore": "Load Older Updates",
+    "new": "New"
   }
 }

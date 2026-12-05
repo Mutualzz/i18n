@@ -18,6 +18,7 @@
   "actions": {
     "addReaction": "Додати реакцію",
     "bookmark": "До закладок",
+    "copy": "Копіювати",
     "copyMessageLink": "Копіювати посилання на повідомлення",
     "copyText": "Копіювати текст",
     "delete": "Видалити",
@@ -48,12 +49,10 @@
     "button": "Дзвінок",
     "calling": "Дзвонимо…",
     "decline": "Відхилити",
-    "ended": "Дзвінок завершено",
     "endedLasted": "Дзвінок завершено — тривав {{duration}}",
     "inCall": "У дзвінку",
     "incoming": "Incoming call",
     "join": "Приєднатися до дзвінка",
-    "missed": "Пропущений дзвінок",
     "missedFrom": "Ви пропустили дзвінок від {{name}}",
     "soloTimeout": "Ви не можете так довго залишатися на цьому каналі — пропускна здатність не росте на деревах",
     "start": "Почати дзвінок",
@@ -113,7 +112,6 @@
     "banMember": "Забанити {{username}}",
     "block": "Заблокувати",
     "cancelFriendRequest": "Скасувати запит у друзі",
-    "channelSettings": "Налаштування каналу",
     "closeDm": "Закрити ОП",
     "copyLink": "Копіювати посилання",
     "copyProfileLink": "Копіювати посилання на профіль",
@@ -139,8 +137,8 @@
     "manageGroup": "Керувати групою",
     "markAsRead": "Позначити як прочитане",
     "message": "Повідомлення",
-    "moveDown": "Перемістити вниз",
-    "moveUp": "Перемістити вгору",
+    "moderation": "Модерація",
+    "moveToVoice": "Перемістити до…",
     "muteChannel": "Вимкнути звук каналу",
     "muteDuration1h": "На 1 годину",
     "muteDuration1w": "На 1 тиждень",
@@ -148,7 +146,6 @@
     "muteDuration8h": "На 8 годин",
     "muteNotifications": "Вимкнути сповіщення",
     "muteSpace": "Вимкнути звук простору",
-    "muteSpaceForDuration": "Вимкнути звук на певний час…",
     "muteUntilTurnBackOn": "Доки я не увімкну знову",
     "noRolesAssigned": "Ролей не призначено",
     "noRolesToAssign": "Немає ролей для призначення",
@@ -163,11 +160,13 @@
     "openInStaffPanel": "Відкрити в панелі персоналу",
     "removeFriend": "Видалити з друзів",
     "removeFromGroup": "Видалити з групи",
+    "reorderChannels": "Змінити порядок каналів",
     "reportAccount": "цей обліковий запис",
     "reportSpace": "Поскаржитися на простір",
     "reportSpaceLabel": "цей простір",
     "reportUser": "Поскаржитися на користувача",
     "roles": "Ролі",
+    "stream": "Трансляція",
     "suppressEveryone": "Придушити @everyone",
     "suppressRoles": "Придушити згадки @role",
     "unblock": "Розблокувати",
@@ -188,7 +187,6 @@
     "addFriendsHint_many": "Ви можете додати ще {{count}} друзів",
     "addFriendsHint_other": "Ви можете додати ще {{count}} друзів",
     "createFailed": "Не вдалося створити ОП",
-    "createGroupA11y": "Створити групову ОП",
     "createGroupMessage": "Створити групове повідомлення",
     "createMessage": "Створити повідомлення",
     "createTitle": "Нове повідомлення",
@@ -197,7 +195,6 @@
     "newMessage": "Нове повідомлення",
     "rotate90": "Повернути на 90°",
     "searchPeople": "Пошук людей",
-    "selected": "Вибрано",
     "title": "Особисті повідомлення"
   },
   "downloading": "Завантаження…",
@@ -237,10 +234,12 @@
     "actions": {
       "deleteComment": "Видалити коментар",
       "deletePost": "Видалити допис",
+      "like": "Подобається",
       "openPost": "Відкрити допис",
       "reportComment": "Поскаржитися на коментар",
       "reportPost": "Поскаржитися на допис",
       "savePost": "Зберегти допис",
+      "unlike": "Більше не подобається",
       "unsavePost": "Прибрати зі збережених"
     },
     "comments": {
@@ -274,6 +273,8 @@
       "schedulePost": "Запланувати допис",
       "viewScheduled": "Переглянути заплановані дописи"
     },
+    "deleteCommentConfirm": "Ви впевнені, що хочете видалити цей коментар? Цю дію не можна скасувати.",
+    "deletePostConfirm": "Ви впевнені, що хочете видалити цю публікацію? Цю дію не можна скасувати.",
     "embed": {
       "attachments_one": "{{count}} вкладення",
       "attachments_few": "{{count}} вкладень",
@@ -291,9 +292,7 @@
     },
     "header": {
       "createPost": "Створити допис",
-      "createPostSheetTitle": "Створити допис",
-      "customizeProfile": "Налаштувати профіль",
-      "myProfile": "Мій профіль"
+      "createPostSheetTitle": "Створити допис"
     },
     "media": {
       "goToMediaA11y": "Перейти до медіа {{index}}",
@@ -325,12 +324,6 @@
       "saves": "Збережене",
       "switchMode": "Перемкнути на {{mode}}"
     },
-    "tabs": {
-      "forYou": "Для вас",
-      "friends": "Друзі",
-      "saved": "Збережене",
-      "scheduled": "Заплановане"
-    },
     "title": "Стрічка"
   },
   "friends": {
@@ -342,7 +335,6 @@
     "allCount_other": "Усі - {{count}}",
     "alreadyFriends": "Уже друзі",
     "alreadySent": "Запит уже надіслано",
-    "blockedBeforeRequest": "Ви заблокували цього користувача. Розблокуйте його, перш ніж надсилати запит.",
     "copied": "Скопійовано",
     "copy": "Копіювати",
     "creatingLink": "Створення вашого посилання для друзів…",
@@ -382,35 +374,26 @@
     "usernamePlaceholder": "Введіть ім’я користувача"
   },
   "groupDm": {
-    "addRecipientFailed": "Не вдалося додати отримувача",
     "conversationOptionsA11y": "Параметри розмови",
     "delete": "Видалити групу",
-    "deleteFailed": "Не вдалося видалити групу",
     "edit": "Редагувати групу",
     "groupFullCount": "Ця група заповнена ({{current}}/{{max}})",
     "leave": "Покинути групу",
-    "leaveFailed": "Не вдалося покинути групу",
     "manage": {
       "changeIcon": "Змінити піктограму",
-      "deleteGroup": "Видалити групу",
       "groupName": "Назва групи",
       "icon": "Піктограма",
-      "leaveGroup": "Покинути групу",
       "members": "Учасники",
       "remove": "Видалити",
       "removeIcon": "Видалити піктограму",
-      "removing": "Видалення…",
       "round": "Кругла",
       "saveChanges": "Зберегти зміни",
-      "title": "Керувати групою",
-      "you": "(ви)"
+      "title": "Керувати групою"
     },
     "maxRecipients": "Групові ОП не можуть перевищувати 9 отримувачів (10 разом із вами)",
     "membersCount": "Учасники - {{value}}",
     "namePlaceholder": "напр. Ігровий вечір",
     "noFriendsToAdd": "Немає друзів для додавання",
-    "removeMemberFailed": "Не вдалося видалити учасника",
-    "saveFailed": "Не вдалося зберегти групу",
     "spotsRemaining_one": "Залишилося {{count}} місце",
     "spotsRemaining_few": "Залишилося {{count}} місць",
     "spotsRemaining_many": "Залишилося {{count}} місць",
@@ -429,16 +412,14 @@
     "openChannelList": "Відкрити список каналів",
     "openMessages": "Відкрити повідомлення",
     "pins": "Закріплені повідомлення",
-    "search": "Пошук повідомлень",
-    "voice": {
-      "closeChatA11y": "Закрити чат"
-    }
+    "search": "Пошук повідомлень"
   },
   "home": "Головна",
   "loading": "Завантаження…",
   "loadingChannel": "Завантаження каналу…",
   "loadingMembersEllipsis": "Завантаження учасників…",
   "mentions": {
+    "changelog": "Список змін",
     "channelNoAccess": "Немає доступу",
     "channels": "Канали",
     "channelsMatching": "Канали за запитом «{{query}}»",
@@ -462,7 +443,8 @@
     "reactedByMore_many": "Реакція {{emoji}}: {{names}} та ще {{count}} осіб",
     "reactedByMore_other": "Реакція {{emoji}}: {{names}} та ще {{count}} особи",
     "reactionFailed": "Не вдалося оновити реакцію: {{error}}",
-    "scrollToLatestA11y": "Прокрутити до останніх повідомлень"
+    "scrollToLatestA11y": "Прокрутити до останніх повідомлень",
+    "deleteConfirm": "Ви впевнені, що хочете видалити це повідомлення? Цю дію не можна скасувати."
   },
   "messageList": {
     "label": "Повідомлення в {{name}}"
@@ -580,7 +562,9 @@
     "sendsAt": "Надсилання {{time}}",
     "setTime": "Задати час",
     "tomorrowAt": "Завтра о {{time}}",
-    "uploadFile": "Завантажити файл"
+    "uploadFile": "Завантажити файл",
+    "uploadPhotos": "Фото та відео",
+    "uploadFiles": "Файли"
   },
   "search": {
     "activeAfter": "Після {{date}}",
@@ -672,6 +656,7 @@
     },
     "controls": {
       "audioInMinecraft": "Ви підключені через Minecraft — мікрофон і динаміки в грі",
+      "cameraOptions": "Параметри камери",
       "connectedViaMinecraft": "Підключено через Minecraft",
       "deafen": "Вимкнути звук",
       "deafened": "Звук вимкнено",
@@ -681,11 +666,11 @@
       "holdToTalkA11y": "Утримуйте, щоб говорити",
       "live": "НАЖИВО",
       "mute": "Вимкнути мікрофон",
-      "muted": "Мікрофон вимкнено",
       "muteStream": "Вимкнути трансляцію",
       "muteStreamAudio": "Вимкнути звук трансляції",
       "muteUser": "Вимкнути мікрофон користувача",
       "muteUserLocally": "Вимкнути мікрофон цього користувача локально",
+      "muted": "Мікрофон вимкнено",
       "noiseSuppression": "Придушення шуму",
       "noiseSuppressionA11y": "Придушення шуму",
       "noiseSuppressionApplying": "Застосування…",
@@ -698,6 +683,7 @@
       "spaceMuted": "Мікрофон вимкнено в просторі",
       "stopSharing": "Припинити демонстрацію",
       "streamVolume": "Гучність трансляції",
+      "switchCamera": "Змінити камеру",
       "talking": "Говорить…",
       "undeafen": "Увімкнути звук",
       "unmute": "Увімкнути мікрофон",
@@ -745,8 +731,7 @@
     "participant": {
       "serverDeafened": "Звук вимкнено сервером",
       "serverMuted": "Мікрофон вимкнено сервером",
-      "speaking": "Говорить",
-      "you": "(Ви)"
+      "speaking": "Говорить"
     },
     "peopleInVoice_one": "{{count}} особа в голосі",
     "peopleInVoice_few": "{{count}} осіб у голосі",
@@ -788,7 +773,6 @@
       "deafenedBody": "У цього каналу особливі дозволи. Щоб слухати, хтось на кшталт модератора або адміністратора простору має увімкнути ваш звук.",
       "deafenedTitle": "Звук вимкнено в просторі",
       "dismiss": "Гаразд!",
-      "dismissMobile": "Зрозуміло",
       "mutedBody": "У цього каналу особливі дозволи. Щоб говорити, хтось на кшталт модератора або адміністратора простору має увімкнути ваш мікрофон.",
       "mutedTitle": "Мікрофон вимкнено в просторі"
     },

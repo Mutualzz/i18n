@@ -9,7 +9,6 @@
     "addMembersCount_other": "إضافة ({{count}})",
     "ban": "حظر",
     "clearPermissions": "مسح الصلاحيات",
-    "createInvite": "إنشاء دعوة",
     "createInviteLink": "إنشاء رابط دعوة",
     "createRole": "إنشاء دور",
     "creating": "جارٍ الإنشاء…",
@@ -21,7 +20,6 @@
     "leaveSpace": "مغادرة المساحة",
     "markAllAsRead": "تعليم الكل كمقروء",
     "revokeBan": "إلغاء الحظر",
-    "unbanMember": "إلغاء حظر العضو",
     "unbanning": "جارٍ إلغاء الحظر…",
     "working": "جارٍ العمل…"
   },
@@ -34,18 +32,13 @@
     "bannedAt": "تاريخ الحظر",
     "bannedBy": "حظره",
     "description": "عرض وإدارة قائمة المستخدمين المحظورين في هذه المساحة. الحظر حاليًا قائم على الحساب، وسنقدّم حظر IP في المستقبل.",
-    "descriptionShort": "عرض وإدارة المستخدمين المحظورين في هذه المساحة",
     "empty": "لم يُحظر أحد بعد",
     "noReason": "لم يُقدَّم سبب",
     "reason": "السبب",
     "searchPlaceholder": "البحث في الحظر بمعرّف المستخدم أو اسم المستخدم أو الاسم المعروض",
-    "searchPlaceholderShort": "البحث باسم المستخدم أو معرّف المستخدم",
-    "title": "قائمة حظر المساحة",
-    "unbanSuccess": "أُلغي حظر {{name}} بنجاح",
-    "unbanTitle": "إلغاء حظر {{name}}؟"
+    "unbanSuccess": "أُلغي حظر {{name}} بنجاح"
   },
   "channels": {
-    "channelInvites": "دعوات القناة",
     "create": {
       "clear": "مسح",
       "icon": "أيقونة القناة",
@@ -68,7 +61,6 @@
       "submit": "إنشاء فئة",
       "title": "إنشاء فئة"
     },
-    "createInvite": "إنشاء دعوة",
     "createInviteLink": "إنشاء رابط دعوة",
     "delete": {
       "body": "هل أنت متأكد أنك تريد حذف {{name}}؟ لا يمكن التراجع عن هذا الإجراء.",
@@ -82,13 +74,9 @@
       "confirm": "حذف الفئة",
       "title": "حذف الفئة \"{{name}}\"؟"
     },
-    "deleteChannelAction": "حذف القناة",
     "empty": "لا قنوات لإعادة ترتيبها",
     "failedMoveMember": "فشل نقل العضو",
     "nameEmpty": "لا يمكن أن يكون اسم القناة فارغًا",
-    "namePlaceholder": "اسم القناة",
-    "noCategory": "بلا فئة",
-    "noChannelInvites": "لم تُنشأ دعوات لـ #{{channel}} بعد",
     "noSpaceEmojis": "لا رموز مساحة بعد",
     "overwrites": "التجاوزات",
     "pages": {
@@ -96,7 +84,6 @@
       "overview": "نظرة عامة",
       "permissions": "الصلاحيات"
     },
-    "permissionOverwrites": "تجاوزات الصلاحيات",
     "permissions": {
       "addOverwrite": "إضافة تجاوز صلاحية",
       "flags": {
@@ -188,13 +175,10 @@
     "removeIcon": "إزالة الأيقونة",
     "reorderHint": "اسحب القنوات لإعادة ترتيبها. ضع قناة مباشرة تحت فئة لإضافتها إلى تلك المجموعة. اسحب فوق فئة لإزالتها من المجموعة.",
     "restoreIcon": "استعادة الأيقونة",
-    "saveOverwrite": "حفظ التجاوز",
     "searchTargets": "البحث عن أدوار أو أعضاء…",
-    "selectOverwriteTarget": "اختر هدف تجاوز لتعديل صلاحيات خاصة بالقناة",
     "settingsTitle": "إعدادات القناة",
     "topic": "موضوع القناة",
     "topicHint": "يُعرض للأعضاء في أعلى القناة",
-    "topicPlaceholder": "الموضوع",
     "uploadEmoji": "رفع رمز تعبيري",
     "uploadSticker": "رفع ملصق"
   },
@@ -335,7 +319,6 @@
     },
     "pages": {
       "bans": "الحظر",
-      "channels": "القنوات",
       "expressions": "التعبيرات",
       "invites": "الدعوات",
       "minecraftBridge": "جسر ماين كرافت",
@@ -377,7 +360,6 @@
       "hoist": "عرض أعضاء الدور منفصلين عن الأعضاء المتصلين",
       "mentionable": "السماح لأي شخص بـ @mention لهذا الدور",
       "mentionableHint": "الأعضاء الذين لديهم صلاحية \"الإشارة إلى @everyone و@here وجميع الأدوار\" يمكنهم الإشارة إلى هذا الدور بغض النظر عن هذا الإعداد",
-      "mentionableHintShort": "الأعضاء الذين لديهم صلاحية الإشارة للجميع يمكنهم الإشارة إلى هذا الدور",
       "roleColor": "لون الدور",
       "roleName": "اسم الدور"
     },
@@ -385,12 +367,10 @@
     "empty": "لم تُنشأ أي أدوار لهذه المساحة بعد",
     "emptySearch": "لا أدوار تطابق بحثك",
     "everyoneSubtitle": "@everyone - تنطبق على جميع أعضاء المساحة",
-    "everyoneSuffix": "(@الجميع)",
     "hierarchy": {
       "cantAssign": "لا يمكنك تعيين أو إزالة هذا الدور",
       "cantEditRole": "لا يمكنك تعديل هذا الدور لأنه عند أو فوق أعلى دور لديك",
       "cantManageMember": "ليس لديك صلاحية إدارة هذا العضو",
-      "cantManageMembers": "لا يمكنك تعيين أو إزالة أعضاء من هذا الدور",
       "cantReorder": "لا يمكنك إعادة ترتيب أدوار عند أو فوق أعلى دور لديك",
       "dragToReorder": "اسحب لإعادة الترتيب",
       "dragToReorderHierarchy": "اسحب لإعادة ترتيب التسلسل",
@@ -419,14 +399,11 @@
       "addSuccess_few": "أُضيف {{count}} أعضاء إلى {{roleName}}",
       "addSuccess_many": "أُضيف {{count}} أعضاء إلى {{roleName}}",
       "addSuccess_other": "أُضيف {{count}} أعضاء إلى {{roleName}}",
-      "addTitle": "إضافة أعضاء",
-      "description": "عرض وإدارة الأعضاء المعيَّنين لهذا الدور",
       "emptyAssigned": "لم يُعيَّن أي أعضاء لهذا الدور",
       "emptySearch": "لا أعضاء يطابقون بحثك",
       "noEligible": "لا أعضاء متاحون للإضافة إلى هذا الدور",
       "searchPlaceholder": "البحث عن أعضاء",
-      "selectedCount": "{{selected}}/{{max}} محددون",
-      "title": "أعضاء الدور"
+      "selectedCount": "{{selected}}/{{max}} محددون"
     },
     "membersColumn": "الأعضاء",
     "permissions": {
@@ -563,28 +540,11 @@
     "membersCount_few": "{{count}} أعضاء",
     "membersCount_many": "{{count}} عضوًا",
     "membersCount_other": "{{count}} الأعضاء",
-    "mutedStatus": "لقد كتمت هذه المساحة",
-    "muteHelper": "يؤدي كتم المسافة إلى منع ظهور الشارات وأصوات الإشعارات غير المقروءة ما لم يتم ذكرك",
-    "muteSpace": "كتم الصوت {{spaceName}}",
-    "notificationSettingsTitle": "إعدادات الإخطار",
-    "onlineCount_zero": "{{count}} متصل",
-    "onlineCount_one": "{{count}} على الانترنت",
-    "onlineCount_two": "{{count}} متصلان",
-    "onlineCount_few": "{{count}} متصلين",
-    "onlineCount_many": "{{count}} متصلًا",
-    "onlineCount_other": "{{count}} على الانترنت",
     "quickActions": {
       "invite": "يدعو",
       "notifications": "إشعارات",
       "settings": "إعدادات"
-    },
-    "serverNotificationSettings": "إعدادات إشعارات الخادم",
-    "serverSettingsTitle": "إعدادات المساحة",
-    "settingsSection": "إعدادات",
-    "spaceEmojis": "الرموز التعبيرية الفضائية",
-    "suppressSettings": "قمع",
-    "unmuteSpace": "إلغاء كتم صوت {{spaceName}}",
-    "userManagementSection": "إدارة المستخدم"
+    }
   },
   "sidebar": {
     "bridges": "الجسور",

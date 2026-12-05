@@ -5,7 +5,6 @@
     "addMembersCount_other": "Adicionar ({{count}})",
     "ban": "Banir",
     "clearPermissions": "Limpar permissões",
-    "createInvite": "Criar convite",
     "createInviteLink": "Criar link de convite",
     "createRole": "Criar cargo",
     "creating": "Criando…",
@@ -17,7 +16,6 @@
     "leaveSpace": "Sair do espaço",
     "markAllAsRead": "Marcar tudo como lido",
     "revokeBan": "Revogar banimento",
-    "unbanMember": "Desbanir membro",
     "unbanning": "Desbanindo…",
     "working": "Trabalhando…"
   },
@@ -30,18 +28,13 @@
     "bannedAt": "Banido em",
     "bannedBy": "Banido por",
     "description": "Ver e gerenciar a lista de usuários banidos neste espaço. Por enquanto o banimento é por conta; introduziremos banimentos por IP no futuro.",
-    "descriptionShort": "Ver e gerenciar usuários banidos neste espaço",
     "empty": "Ninguém foi banido ainda",
     "noReason": "Nenhum motivo informado",
     "reason": "Motivo",
     "searchPlaceholder": "Buscar banimentos por ID de usuário, nome de usuário ou nome de exibição",
-    "searchPlaceholderShort": "Buscar por nome de usuário ou ID de usuário",
-    "title": "Lista de banimentos do espaço",
-    "unbanSuccess": "{{name}} desbanido com sucesso",
-    "unbanTitle": "Desbanir {{name}}?"
+    "unbanSuccess": "{{name}} desbanido com sucesso"
   },
   "channels": {
-    "channelInvites": "Convites do canal",
     "create": {
       "clear": "Limpar",
       "icon": "Ícone do canal",
@@ -64,7 +57,6 @@
       "submit": "Criar categoria",
       "title": "Criar categoria"
     },
-    "createInvite": "Criar convite",
     "createInviteLink": "Criar link de convite",
     "delete": {
       "body": "Tem certeza de que deseja excluir {{name}}? Esta ação não pode ser desfeita.",
@@ -78,13 +70,9 @@
       "confirm": "Excluir categoria",
       "title": "Excluir a categoria \"{{name}}\"?"
     },
-    "deleteChannelAction": "Excluir canal",
     "empty": "Nenhum canal para reordenar",
     "failedMoveMember": "Falha ao mover membro",
     "nameEmpty": "O nome do canal não pode ficar vazio",
-    "namePlaceholder": "Nome do canal",
-    "noCategory": "Sem categoria",
-    "noChannelInvites": "Nenhum convite foi criado para #{{channel}} ainda",
     "noSpaceEmojis": "Ainda não há emojis do espaço",
     "overwrites": "Exceções",
     "pages": {
@@ -92,7 +80,6 @@
       "overview": "Visão geral",
       "permissions": "Permissões"
     },
-    "permissionOverwrites": "Sobrescritas de permissão",
     "permissions": {
       "addOverwrite": "Adicionar sobrescrita de permissão",
       "flags": {
@@ -184,13 +171,10 @@
     "removeIcon": "Remover ícone",
     "reorderHint": "Arraste os canais para reordená-los. Coloque um canal diretamente abaixo de uma categoria para adicioná-lo a esse grupo. Arraste acima de uma categoria para removê-lo do grupo.",
     "restoreIcon": "Restaurar ícone",
-    "saveOverwrite": "Salvar sobrescrita",
     "searchTargets": "Buscar cargos ou membros…",
-    "selectOverwriteTarget": "Selecione um alvo de sobrescrita para editar as permissões específicas do canal",
     "settingsTitle": "Configurações do canal",
     "topic": "Tópico do canal",
     "topicHint": "Exibido aos membros no topo do canal",
-    "topicPlaceholder": "Tópico",
     "uploadEmoji": "Enviar emoji",
     "uploadSticker": "Enviar figurinha"
   },
@@ -327,7 +311,6 @@
     },
     "pages": {
       "bans": "Banimentos",
-      "channels": "Canais",
       "expressions": "Expressões",
       "invites": "Convites",
       "minecraftBridge": "Minecraft Ponte",
@@ -369,7 +352,6 @@
       "hoist": "Exibir membros do cargo separadamente dos membros online",
       "mentionable": "Permitir que qualquer pessoa @mencione este cargo",
       "mentionableHint": "Membros com a permissão \"Mencionar @everyone, @here e todos os cargos\" podem mencionar este cargo independentemente desta configuração",
-      "mentionableHintShort": "Membros com a permissão de mencionar todos ainda podem mencionar este cargo",
       "roleColor": "Cor do cargo",
       "roleName": "Nome do cargo"
     },
@@ -377,12 +359,10 @@
     "empty": "Nenhum cargo foi criado para este espaço ainda",
     "emptySearch": "Nenhum cargo corresponde à sua busca",
     "everyoneSubtitle": "@everyone - aplica-se a todos os membros do espaço",
-    "everyoneSuffix": " (@everyone)",
     "hierarchy": {
       "cantAssign": "Você não pode atribuir ou remover este cargo",
       "cantEditRole": "Você não pode editar este cargo porque ele está no nível ou acima do seu cargo mais alto",
       "cantManageMember": "Você não tem permissão para gerenciar este membro",
-      "cantManageMembers": "Você não pode atribuir ou remover membros deste cargo",
       "cantReorder": "Você não pode reordenar cargos no nível ou acima do seu cargo mais alto",
       "dragToReorder": "Arraste para reordenar",
       "dragToReorderHierarchy": "Arraste para reordenar a hierarquia",
@@ -399,14 +379,11 @@
       "addFailed": "Falha ao adicionar membros ao cargo",
       "addSuccess_one": "Adicionado {{count}} membro a {{roleName}}",
       "addSuccess_other": "Adicionados {{count}} membros a {{roleName}}",
-      "addTitle": "Adicionar membros",
-      "description": "Ver e gerenciar membros atribuídos a este cargo",
       "emptyAssigned": "Nenhum membro foi atribuído a este cargo",
       "emptySearch": "Nenhum membro corresponde à sua busca",
       "noEligible": "Nenhum membro disponível para adicionar a este cargo",
       "searchPlaceholder": "Buscar membros",
-      "selectedCount": "{{selected}}/{{max}} selecionados",
-      "title": "Membros do cargo"
+      "selectedCount": "{{selected}}/{{max}} selecionados"
     },
     "membersColumn": "Membros",
     "permissions": {
@@ -539,24 +516,11 @@
   "sheet": {
     "membersCount_one": "{{count}} Membro",
     "membersCount_other": "{{count}} Membros",
-    "mutedStatus": "Você desativou este espaço",
-    "muteHelper": "Silenciar um espaço evita avisos não lidos e sons de notificação, a menos que você seja mencionado",
-    "muteSpace": "Silenciar {{spaceName}}",
-    "notificationSettingsTitle": "Configurações de notificação",
-    "onlineCount_one": "{{count}} On-line",
-    "onlineCount_other": "{{count}} On-line",
     "quickActions": {
       "invite": "Convidar",
       "notifications": "Notificações",
       "settings": "Configurações"
-    },
-    "serverNotificationSettings": "Configurações de notificação do servidor",
-    "serverSettingsTitle": "Configurações de espaço",
-    "settingsSection": "Configurações",
-    "spaceEmojis": "Emoji espacial",
-    "suppressSettings": "Suprimir",
-    "unmuteSpace": "Ativar som {{spaceName}}",
-    "userManagementSection": "Gerenciamento de usuários"
+    }
   },
   "sidebar": {
     "bridges": "Pontes",

@@ -79,8 +79,11 @@
   "changelogs": {
     "bodyLabel": "正文（降價）",
     "bodyPlaceholder": "描述一下變化…",
+    "chooseImage": "選擇圖片",
     "delete": "刪除",
+    "deleteConfirm": "刪除「{{title}}」？尚未看到的使用者將不會再收到，指向它的連結也會失效。",
     "deleted": "更新日誌已刪除",
+    "deleteTitle": "刪除更新日誌",
     "description": "為更新至目標應用程式版本的使用者發布新增功能彈出視窗",
     "desktop": "桌面{{version}}",
     "desktopVersion": "桌面版",
@@ -93,14 +96,17 @@
       "publish": "未能發布變更日誌",
       "versionRequired": "請至少填寫一個版本"
     },
+    "imageLabel": "封面圖片（選填）",
     "imageUrlLabel": "圖片網址（可選）",
     "imageUrlPlaceholder": "https://…",
     "mobile": "手機{{version}}",
     "mobileVersion": "手機版",
+    "new": "新增更新日誌",
     "preview": "預覽",
     "publish": "發布",
     "published": "發布成功",
     "publishing": "出版…",
+    "removeImage": "移除",
     "title": "變更日誌",
     "titleLabel": "標題",
     "titlePlaceholder": "此版本中有哪些新內容",
@@ -153,6 +159,7 @@
     "anyType": "任意類型",
     "backToReports": "返回檢舉列表",
     "content": {
+      "byAuthor": "作者：{{author}}",
       "dmContext": "私人訊息脈絡",
       "dmContextHint": "出於隱私考量，僅顯示有限的相鄰訊息",
       "membersOwnedBy_one": "{{count}} 位成員 · 擁有者 {{owner}}",
@@ -189,9 +196,11 @@
     },
     "targetTypes": {
       "comment": "留言",
+      "font": "字型",
       "message": "訊息",
       "post": "貼文",
       "space": "空間",
+      "theme": "主題",
       "user": "使用者"
     },
     "toasts": {

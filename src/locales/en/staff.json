@@ -79,8 +79,11 @@
   "changelogs": {
     "bodyLabel": "Body (Markdown)",
     "bodyPlaceholder": "Describe the Changes…",
+    "chooseImage": "Choose Image",
     "delete": "Delete",
+    "deleteConfirm": "Delete \"{{title}}\"? Users who haven't seen it won't get it anymore, and links to it stop working.",
     "deleted": "Changelog Deleted",
+    "deleteTitle": "Delete Changelog",
     "description": "Publish What's New popups for users who update to a target app version",
     "desktop": "Desktop {{version}}",
     "desktopVersion": "Desktop Version",
@@ -93,14 +96,17 @@
       "publish": "Failed to Publish Changelog",
       "versionRequired": "Provide at least one version"
     },
+    "imageLabel": "Hero Image (Optional)",
     "imageUrlLabel": "Image URL (Optional)",
     "imageUrlPlaceholder": "https://…",
     "mobile": "Mobile {{version}}",
     "mobileVersion": "Mobile Version",
+    "new": "New Changelog",
     "preview": "Preview",
     "publish": "Publish",
     "published": "Published Successfully",
     "publishing": "Publishing…",
+    "removeImage": "Remove",
     "title": "Changelogs",
     "titleLabel": "Title",
     "titlePlaceholder": "What's New in This Release",
@@ -153,6 +159,7 @@
     "anyType": "Any Type",
     "backToReports": "Back to Reports",
     "content": {
+      "byAuthor": "By {{author}}",
       "dmContext": "Direct Message Context",
       "dmContextHint": "Limited surrounding messages are shown for privacy",
       "membersOwnedBy_one": "{{count}} Member · Owned by {{owner}}",
@@ -189,9 +196,11 @@
     },
     "targetTypes": {
       "comment": "Comment",
+      "font": "Font",
       "message": "Message",
       "post": "Post",
       "space": "Space",
+      "theme": "Theme",
       "user": "User"
     },
     "toasts": {

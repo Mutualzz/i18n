@@ -2,12 +2,10 @@
   "a11y": {
     "allowPermission": "Разрешить {{label}}",
     "closeModal": "Закрыть окно",
-    "closeProfile": "Закрыть профиль",
     "createChannelInCategory": "Создать канал в категории",
     "decrement": "Уменьшить",
     "deleteExpression": "Удалить :{{name}}:",
     "deleteInvite": "Удалить приглашение",
-    "deleteNamed": "Удалить {{name}}",
     "denyPermission": "Запретить {{label}}",
     "editWidgetHint": "Открывает редактор виджета. Долгое нажатие — чтобы переставить виджеты.",
     "expandWidget": "Развернуть виджет {{type}}",
@@ -24,7 +22,6 @@
     "randomColorHint": "Выбирает случайный цвет",
     "rangeSliderHint": "Ползунок диапазона. Перетащите для настройки.",
     "removeColorStop": "Удалить точку цвета",
-    "removeMemberFromRole": "Убрать {{member}} из {{role}}",
     "reorder": "Изменить порядок",
     "sent": "Отправлено",
     "settings": "Настройки",
@@ -77,6 +74,13 @@
     "sameElse": "DD.MM.YYYY H:mm"
   },
   "cancel": "Отмена",
+  "changelog": {
+    "platforms": {
+      "desktop": "Компьютер {{version}}",
+      "desktopRust": "Новый десктоп {{version}}",
+      "mobile": "Мобильная {{version}}"
+    }
+  },
   "clear": "Очистить",
   "close": "Закрыть",
   "connection": {
@@ -102,16 +106,12 @@
     "chooseEmoji": "Выбрать эмодзи статуса",
     "clearA11y": "Сбросить статус",
     "editA11y": "Изменить статус",
-    "heading": "Свой статус",
     "label": "Статус",
     "pickEmoji": "Выбрать эмодзи",
     "placeholder": "Введите статус…",
-    "removeEmoji": "Убрать эмодзи",
     "setPlaceholder": "Установить статус…",
-    "setShort": "Установить статус…",
     "syncLyrics": "Показывать текст песни в статусе во время прослушивания",
-    "title": "Установить статус",
-    "whatsOnYourMind": "О чём вы думаете?"
+    "title": "Установить статус"
   },
   "datePicker": {
     "chooseDate": "Выбрать дату",
@@ -284,10 +284,11 @@
     "spacePartnerRejected": "Ваша партнёрская заявка для {{space}} отклонена",
     "spaceVanityChanged": "Команда Mutualzz изменила персональный URL пространства {{space}} на /invite/{{code}}",
     "spaceVanityRemoved": "Команда Mutualzz удалила персональный URL пространства {{space}}",
+    "themeFontRemoved": "Шрифт {{font}} больше недоступен, поэтому тема {{theme}} теперь использует шрифт по умолчанию",
     "today": "Сегодня",
-    "unreadMentions_one": "{{count}} непрочитанное упоминание",
     "unreadMentions_few": "{{count}} непрочитанных упоминания",
     "unreadMentions_many": "{{count}} непрочитанных упоминаний",
+    "unreadMentions_one": "{{count}} непрочитанное упоминание",
     "unreadMentions_other": "{{count}} непрочитанного упоминания",
     "unreads": "Непрочитанные",
     "youWereMentioned": "Вас упомянули"
@@ -330,6 +331,7 @@
     "description": "Жалобы рассматривает команда. Выберите наиболее подходящую причину.",
     "detailsPlaceholder": "Добавьте подробности (необязательно)",
     "reasons": {
+      "copyright": "Нарушение авторских прав или лицензии",
       "harassment": "Домогательства или оскорбления",
       "hate_speech": "Разжигание ненависти",
       "impersonation": "Выдача себя за другого",
@@ -345,7 +347,6 @@
     "title": "Пожаловаться на {{label}}"
   },
   "reset": "Сбросить",
-  "restore": "Восстановить",
   "retry": "Повторить",
   "save": "Сохранить",
   "saveChanges": "Сохранить изменения",
@@ -366,8 +367,7 @@
     "invisible": "Невидимый",
     "invisibleDescription": "Выглядеть офлайн",
     "offline": "Не в сети",
-    "online": "В сети",
-    "saveCustom": "Сохранить статус"
+    "online": "В сети"
   },
   "support": {
     "categories": {
@@ -465,6 +465,11 @@
   },
   "uploadCustomFont": "Загрузить свой шрифт",
   "whatsNew": {
+    "missed_few": "Вы пропустили ещё {{count}} обновления",
+    "missed_many": "Вы пропустили ещё {{count}} обновлений",
+    "missed_one": "Вы пропустили ещё {{count}} обновление",
+    "missed_other": "Вы пропустили ещё {{count}} обновления",
+    "seeAll": "Все обновления",
     "title": "Что нового"
   }
 }

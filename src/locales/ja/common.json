@@ -2,12 +2,10 @@
   "a11y": {
     "allowPermission": "{{label}}を許可",
     "closeModal": "モーダルを閉じる",
-    "closeProfile": "プロフィールを閉じる",
     "createChannelInCategory": "カテゴリにチャンネルを作成",
     "decrement": "減らす",
     "deleteExpression": ":{{name}}:を削除",
     "deleteInvite": "招待を削除",
-    "deleteNamed": "{{name}}を削除",
     "denyPermission": "{{label}}を拒否",
     "editWidgetHint": "ウィジェット編集を開きます。長押しで並べ替え。",
     "expandWidget": "{{type}}ウィジェットを展開",
@@ -24,7 +22,6 @@
     "randomColorHint": "ランダムな色を選びます",
     "rangeSliderHint": "レンジスライダー。ドラッグして調整。",
     "removeColorStop": "カラーストップを削除",
-    "removeMemberFromRole": "{{member}}を{{role}}から削除",
     "reorder": "並べ替え",
     "sent": "送信済み",
     "settings": "設定",
@@ -75,6 +72,13 @@
     "sameElse": "YYYY/MM/DD A h:mm"
   },
   "cancel": "キャンセル",
+  "changelog": {
+    "platforms": {
+      "desktop": "デスクトップ {{version}}",
+      "desktopRust": "新デスクトップ {{version}}",
+      "mobile": "モバイル {{version}}"
+    }
+  },
   "clear": "クリア",
   "close": "閉じる",
   "connection": {
@@ -100,16 +104,12 @@
     "chooseEmoji": "ステータス絵文字を選択",
     "clearA11y": "カスタムステータスをクリア",
     "editA11y": "カスタムステータスを編集",
-    "heading": "カスタムステータス",
     "label": "ステータス",
     "pickEmoji": "絵文字を選ぶ",
     "placeholder": "ステータスを入力…",
-    "removeEmoji": "絵文字を削除",
     "setPlaceholder": "カスタムステータスを設定…",
-    "setShort": "カスタムステータスを設定…",
     "syncLyrics": "再生中は歌詞をステータスに表示",
-    "title": "ステータスを設定",
-    "whatsOnYourMind": "いま何を考えてる？"
+    "title": "ステータスを設定"
   },
   "datePicker": {
     "chooseDate": "日付を選択",
@@ -276,6 +276,7 @@
     "spacePartnerRejected": "{{space}} のパートナー申請は却下されました",
     "spaceVanityChanged": "Mutualzzスタッフが {{space}} のカスタムURLを /invite/{{code}} に変更しました",
     "spaceVanityRemoved": "Mutualzzスタッフが {{space}} のカスタムURLを削除しました",
+    "themeFontRemoved": "{{font}} は利用できなくなったため、{{theme}} はデフォルトのフォントを使用します",
     "today": "今日",
     "unreadMentions_one": "未読のメンション {{count}} 件",
     "unreadMentions_other": "未読のメンション {{count}} 件",
@@ -318,6 +319,7 @@
     "description": "通報はスタッフが確認します。最も当てはまる理由を選んでください。",
     "detailsPlaceholder": "詳細を追加（任意）",
     "reasons": {
+      "copyright": "著作権またはライセンスの侵害",
       "harassment": "嫌がらせまたは虐待",
       "hate_speech": "ヘイトスピーチ",
       "impersonation": "なりすまし",
@@ -333,7 +335,6 @@
     "title": "{{label}} を通報"
   },
   "reset": "リセット",
-  "restore": "復元",
   "retry": "再試行",
   "save": "保存",
   "saveChanges": "変更を保存",
@@ -354,8 +355,7 @@
     "invisible": "オフライン表示",
     "invisibleDescription": "オフラインに見せる",
     "offline": "オフライン",
-    "online": "オンライン",
-    "saveCustom": "カスタムステータスを保存"
+    "online": "オンライン"
   },
   "support": {
     "categories": {
@@ -453,6 +453,9 @@
   },
   "uploadCustomFont": "カスタムフォントをアップロード",
   "whatsNew": {
+    "missed_one": "見逃したアップデートがあと {{count}} 件あります",
+    "missed_other": "見逃したアップデートがあと {{count}} 件あります",
+    "seeAll": "すべてのアップデートを見る",
     "title": "新着情報"
   }
 }

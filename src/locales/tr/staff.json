@@ -79,8 +79,11 @@
   "changelogs": {
     "bodyLabel": "Gövde (işaretleme)",
     "bodyPlaceholder": "Değişiklikleri açıklayın…",
+    "chooseImage": "Görsel seç",
     "delete": "Silmek",
+    "deleteConfirm": "\"{{title}}\" silinsin mi? Henüz görmeyen kullanıcılar artık görmeyecek ve bağlantılar çalışmayacak.",
     "deleted": "Değişiklik günlüğü silindi",
+    "deleteTitle": "Değişiklik günlüğünü sil",
     "description": "Hedef uygulama sürümüne güncelleme yapan kullanıcılar için Yenilikler açılır pencereleri yayınlayın",
     "desktop": "Masaüstü {{version}}",
     "desktopVersion": "Masaüstü sürümü",
@@ -93,14 +96,17 @@
       "publish": "Değişiklik günlüğü yayınlanamadı",
       "versionRequired": "En az bir sürüm girin"
     },
+    "imageLabel": "Kapak görseli (isteğe bağlı)",
     "imageUrlLabel": "Resim URL'si (isteğe bağlı)",
     "imageUrlPlaceholder": "https://…",
     "mobile": "Mobil {{version}}",
     "mobileVersion": "Mobil versiyon",
+    "new": "Yeni değişiklik günlüğü",
     "preview": "Önizleme",
     "publish": "Yayınla",
     "published": "Başarıyla yayınlandı",
     "publishing": "Yayınlanıyor…",
+    "removeImage": "Kaldır",
     "title": "Değişiklik günlükleri",
     "titleLabel": "Başlık",
     "titlePlaceholder": "Bu sürümdeki yenilikler",
@@ -153,6 +159,7 @@
     "anyType": "Herhangi bir tür",
     "backToReports": "Bildirimlere dön",
     "content": {
+      "byAuthor": "Yapan: {{author}}",
       "dmContext": "Doğrudan mesaj bağlamı",
       "dmContextHint": "Gizlilik için sınırlı çevresel mesajlar gösterilir",
       "membersOwnedBy_one": "{{count}} üye · sahibi {{owner}}",
@@ -189,9 +196,11 @@
     },
     "targetTypes": {
       "comment": "Yorum",
+      "font": "Yazı Tipi",
       "message": "Mesaj",
       "post": "Gönderi",
       "space": "Alan",
+      "theme": "Tema",
       "user": "Kullanıcı"
     },
     "toasts": {

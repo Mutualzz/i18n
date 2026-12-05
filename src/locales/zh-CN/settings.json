@@ -13,7 +13,6 @@
     "changeEmail": "修改邮箱",
     "changePassword": "修改密码",
     "changePasswordSuccess": "您的密码已成功修改",
-    "changeUsername": "修改用户名",
     "changingUsername": "修改用户名中",
     "code": "验证码",
     "confirm": "确认",
@@ -38,7 +37,6 @@
     "logoutOtherSessions": "在其他地方注销",
     "logoutOtherSessionsConfirm": "这将使您在所有其他设备上退出。继续？",
     "newEmail": "新邮箱地址",
-    "newEmailShort": "新邮箱",
     "newPassword": "新密码",
     "newUsername": "新用户名",
     "noSessions": "未找到活动会话",
@@ -58,12 +56,11 @@
     "unverified": "（未验证）",
     "username": "用户名",
     "verificationCode": "验证码",
-    "verify": "验证",
-    "verifyEmail": "验证邮箱"
+    "verify": "验证"
   },
   "appearance": {
     "adaptWithCurrentTheme": "跟随当前主题",
-    "colorThemes": "颜色主题",
+    "browseThemes": "浏览主题",
     "convertEmoticons": "将表情符号转换为表情符号",
     "convertEmoticonsDescription": "自动将 :) 等文本表情符号转换为表情符号",
     "createCustomTheme": "创建自定义主题",
@@ -75,7 +72,7 @@
     "noDescription": "暂无描述",
     "normal": "普通",
     "preferEmbossed": "偏好浮雕风格",
-    "preferEmbossedShort": "偏好浮雕",
+    "savedThemes": "已保存的主题",
     "spellcheck": "拼写检查",
     "spellcheckDescription": "为拼写错误的单词添加下划线，并在右键菜单中显示建议",
     "startupMode": "启动方式",
@@ -90,7 +87,6 @@
     "uiDensityDefault": "默认",
     "uiDensityDescription": "调整侧边栏、设置和导航之间的间距",
     "uiDensitySpacious": "宽敞",
-    "uiDensityTitle": "用户界面密度",
     "yourIcons": "您的图标",
     "yourThemes": "您的主题"
   },
@@ -346,8 +342,6 @@
     "image": "图片",
     "name": "名称",
     "nameEmpty": "表情名称不能为空",
-    "namePlaceholderEmoji": "我的表情符号",
-    "namePlaceholderSticker": "我的贴纸",
     "noEmojis": "尚未创建任何表情符号",
     "noStickers": "尚未创建任何贴纸",
     "slotsAvailable_one": "剩余 {{count}} 个槽位",
@@ -360,32 +354,69 @@
     "upload": "上传",
     "uploadEmoji": "上传表情符号",
     "uploadEmojiTitle": "上传表情符号",
-    "uploadFailedEmoji": "上传表情符号失败",
-    "uploadFailedSticker": "上传贴纸失败",
     "uploading": "上传中…",
     "uploadSticker": "上传贴纸",
-    "uploadStickerTitle": "上传贴纸",
-    "useAs": "用作 :{{name}}:"
+    "uploadStickerTitle": "上传贴纸"
   },
   "fonts": {
+    "actionFailed": "字体操作失败",
+    "browse": "浏览字体",
     "customFont": "自定义字体",
     "defaultOption": "默认（{{family}}）",
+    "delete": "删除字体",
+    "deleteDescription": "删除 {{name}}？使用它的个人资料和主题将改用默认字体。",
     "label": "字体",
+    "licenses": {
+      "unknown": "未知许可",
+      "ofl": "SIL Open Font License",
+      "apache": "Apache License 2.0",
+      "ufl": "Ubuntu Font License",
+      "cc0": "公共领域 (CC0)",
+      "owned": "我制作了这款字体或拥有其权利"
+    },
     "loadFromProvider": "从 Google / Bunny Fonts 加载",
     "noFonts": "暂无字体",
     "noMatch": "字体目录中没有与「{{query}}」匹配的字体",
     "pangram": "敏捷的棕色狐狸跳过了懒狗",
     "preview": "预览",
+    "private": "私密",
+    "public": "公开",
+    "publish": {
+      "title": "发布 {{name}}",
+      "description": "已发布的字体会出现在社区字体库中，任何人都可以收藏和使用。",
+      "detected": "此字体文件包含 {{license}}，因此可以分享。",
+      "notDetected": "此字体文件没有注明许可。请选择它所采用的许可。",
+      "licensePlaceholder": "选择许可",
+      "confirmRights": "我有权分享此字体",
+      "success": "字体已发布",
+      "failed": "无法发布字体",
+      "action": "发布"
+    },
+    "publishAction": "发布到社区",
+    "removed": "已被工作人员移除",
     "resetToDefault": "重置为默认",
+    "restricted": "此字体的许可不允许分享",
+    "save": "收藏字体",
+    "savedLabel": "已收藏",
+    "searchCommunity": "搜索社区字体…",
     "searchPlaceholder": "搜索字体或输入 Google Font 名称…",
     "searchPlaceholderShort": "搜索字体",
+    "sections": {
+      "own": "你的字体",
+      "saved": "已收藏的字体",
+      "community": "社区",
+      "catalog": "目录"
+    },
     "signInToUpload": "登录后上传自定义字体",
+    "unpublish": "从社区移除",
+    "unsave": "取消收藏",
+    "uploadFailed": "上传字体失败",
+    "uploadHint": "支持 TTF、OTF、WOFF 或 WOFF2，最大 5 MB。在查看您的主题或个人资料时按需加载。",
     "uploaded": "已上传字体",
     "uploadedNamed": "已上传 · {{name}}",
     "uploadedSuccess": "字体上传成功",
-    "uploadFailed": "上传字体失败",
-    "uploadHint": "支持 TTF、OTF、WOFF 或 WOFF2，最大 5 MB。在查看您的主题或个人资料时按需加载。",
-    "useQuoted": "使用「{{name}}」"
+    "useQuoted": "使用「{{name}}」",
+    "uses": "收藏数：{{count}}"
   },
   "helpAndSupport": "帮助与支持",
   "keybinds": {
@@ -461,6 +492,9 @@
     "resetDmChannelListWidth": "重置 DM 列表宽度",
     "resetDmChannelListWidthAction": "重置",
     "resetDmChannelListWidthDescription": "将私信列表恢复为默认宽度",
+    "resetFeedSidebarWidth": "重置动态侧边栏宽度",
+    "resetFeedSidebarWidthAction": "重置",
+    "resetFeedSidebarWidthDescription": "将动态侧边栏恢复为默认宽度",
     "resetSpaceOrder": "重置空间顺序",
     "resetSpaceOrderAction": "重置",
     "resetSpaceOrderDescription": "将您的空间列表恢复为默认顺序",
@@ -541,9 +575,9 @@
     "inventoryCancelEdit": "取消",
     "inventoryCancelEditWithLater_one": "取消（+{{count}} 项后续）",
     "inventoryCancelEditWithLater_other": "取消（+{{count}} 项后续）",
-    "inventoryDelete": "删除已保存的物品栏",
-    "inventoryDeleteConfirm": "再次点击以删除",
-    "inventoryDeleteConfirmTap": "再次轻触以删除",
+    "inventoryDelete": "移除存储的副本",
+    "inventoryDeleteConfirm": "再次点击以移除",
+    "inventoryDeleteConfirmTap": "再次轻触以移除",
     "inventoryEditAmount": "将{{slot}}设为 {{amount}}",
     "inventoryEditGive": "在{{slot}}给予 {{amount}}× {{item}}",
     "inventoryEditOffline": "玩家已离线。修改将在其下次加入此服务器时生效。",
@@ -775,7 +809,6 @@
     "shareMusicActivity": "分享音乐活动",
     "shareMusicActivityDescription": "显示你在受支持的音乐应用中正在听的内容",
     "presenceDescriptionMobile": "桌面端的空闲检测会在您不活跃后自动将您标记为空闲。在移动端，请使用状态选择器设置在线、空闲、勿扰或隐身——支持定时时长。",
-    "presenceTitle": "在线状态",
     "pushDescriptionDesktop": "当您处于空闲或离线状态时，推送通知将发送到移动应用。这些设置会跨设备同步。",
     "pushDescriptionMobile": "当您处于空闲或离线状态时发送到您的手机。私信支持从通知栏快速回复。",
     "pushTitle": "推送通知",
@@ -807,6 +840,12 @@
     "exploreFeed": "探索饲料",
     "finishLater": "稍后完成",
     "next": "下一步",
+    "profileNudge": {
+      "customize": "自定义个人资料",
+      "description": "添加区块、资料主题、背景或音乐，让大家看到的不只是你的名字。",
+      "notNow": "以后再说",
+      "title": "打造你的个人资料"
+    },
     "progress": "第 {{current}} 步，共 {{total}} 步",
     "runAgain": "账户设置",
     "runAgainAction": "重新进行",
@@ -904,7 +943,6 @@
         "deleteSelectedAvatar": "删除选中头像",
         "draftsPlaceholder_one": "{{count}} 个草稿",
         "draftsPlaceholder_other": "{{count}} 个草稿",
-        "drawAvatarTitle": "绘制头像",
         "drawBeforeSaving": "请先绘制一些内容再保存",
         "drawDraftsDescription": "选择已保存的草稿或在下方继续编辑",
         "drawDraftsTitle": "绘画草稿",
@@ -943,7 +981,6 @@
     "avatarRemoved": "头像已移除",
     "avatarStudio": "头像工作室",
     "avatarStudioDescriptionDesktop": "打开完整编辑器进行上传、绘制和预览，或直接在下方快速操作",
-    "avatarStudioDescriptionMobile": "上传新头像或直接在下方快速操作",
     "blocks": {
       "activity": "动态",
       "addLink": "添加链接",
@@ -986,7 +1023,6 @@
       "noLinksYet": "暂无链接",
       "noMutualSpaces": "没有共同空间",
       "noRecentActivity": "最近没有活动",
-      "noResults": "无结果",
       "noRolesToShow": "暂无身份组",
       "notFriendsYet": "尚未成为好友",
       "nowPlaying": "正在播放",
@@ -1019,7 +1055,6 @@
     "currentAvatar": "当前头像",
     "currentAvatarDescription": "在切换到其他上传或预设之前，预览您当前的头像",
     "customizeProfile": "自定义个人资料",
-    "displayNameDescription": "更新您的名称在 Mutualzz 中的显示方式",
     "done": "完成",
     "draw": {
       "background": "背景",
@@ -1104,7 +1139,6 @@
     },
     "failedRemoveAvatar": "移除头像失败",
     "failedRestoreAvatar": "恢复头像失败",
-    "failedUpdateDisplayName": "更新显示名称失败",
     "failedUpdateAvatar": "更新头像失败",
     "failedUploadAvatar": "上传头像失败",
     "gallery": {
@@ -1444,7 +1478,6 @@
         "reset": "重置旋转",
         "title": "旋转：{{value}}°"
       },
-      "searchFailed": "搜索失败",
       "selectedBlock": "已选中板块",
       "size": {
         "height": "高度（{{value}}%）",
@@ -1550,7 +1583,6 @@
     "quickEdit": "快速编辑",
     "remove": "移除",
     "removeCurrentAvatar": "移除当前头像",
-    "saveChanges": "保存更改",
     "saving": "保存中…",
     "seo": {
       "configuredDescription": "在 Mutualzz 上查看 {{name}} 的定制个人资料",
@@ -1631,6 +1663,8 @@
   "textAndChat": {
     "chatFontScale": "聊天字体大小",
     "chatFontScaleDescription": "缩放频道和 DM 中的消息文本大小",
+    "confirmDeletes": "删除确认警告",
+    "confirmDeletesDescription": "删除消息、动态或评论前进行确认。删除时按住 Shift 可跳过。",
     "displayTitle": "显示",
     "gifAutoplay": "自动播放 GIF",
     "gifAutoplayDescription": "当动画 GIF 出现在聊天中时自动播放",
@@ -1654,22 +1688,27 @@
     "timestampAbsolute": "绝对",
     "timestampFormat": "时间戳格式",
     "timestampFormatDescription": "消息时间戳如何显示",
-    "timestampRelative": "相对的",
-    "title": "留言"
+    "timestampRelative": "相对的"
   },
   "themeCreator": {
     "actions": {
       "deleteDraft": "删除草稿",
       "deleteTheme": "删除主题",
+      "inUse": "使用中",
       "publish": "发布",
+      "publishCommunity": "发布到社区",
+      "remix": "混搭",
       "reset": "重置",
+      "save": "保存主题",
       "saveDraft": "保存草稿",
-      "saveDraftLower": "保存草稿",
+      "unpublishCommunity": "从社区移除",
+      "unsave": "从已保存中移除",
       "update": "更新",
       "updateDraft": "更新草稿",
-      "updateDraftLower": "更新草稿"
+      "use": "使用主题"
     },
     "contrast": {
+      "adaptiveLow": "生成的{{textColor}}难以阅读：{{ratio}}:1，建议达到 {{target}}:1",
       "background": "背景",
       "low": "在{{surface}}上难以阅读：{{ratio}}:1，建议达到 {{target}}:1",
       "surface": "表面"
@@ -1712,31 +1751,24 @@
       "backgroundDescription": "应用的背景颜色",
       "backgroundImage": "背景图片",
       "backgroundImageDescription": "UI 后面显示的可选壁纸。颜色仍然作为后备应用。",
-      "backgroundShort": "背景",
       "baseColor": "基础颜色",
       "baseColorDescription": "应用的基础颜色",
       "baseText": "基础文字颜色",
-      "baseTextShort": "基础文字",
       "black": "黑色",
       "blackDescription": "用于浅色背景上的文字和图标颜色",
-      "blackShort": "黑色",
       "chooseBackgroundImage": "选择图片",
       "danger": "危险颜色",
       "dangerDescription": "通常用于表示应用内的错误和失败",
-      "dangerShort": "危险",
       "info": "信息颜色",
       "infoDescription": "通常用于表示附加信息",
-      "infoShort": "信息",
       "mutedText": "弱化文字颜色",
       "mutedTextDescription": "用于弱化文字",
       "mutedTextShort": "弱化文字",
       "neutral": "中性颜色",
       "neutralDescription": "通常用于表示中性或非活跃状态",
-      "neutralShort": "中性",
       "primary": "主要颜色",
       "primaryDescription": "通常用于表示主要操作或重要元素",
       "primaryIconsHint": "自动生成的图标源自此颜色",
-      "primaryShort": "主要",
       "primaryText": "主要文字颜色",
       "primaryTextDescription": "文字的基础颜色",
       "primaryTextHint": "通常在深色背景上使用近白色，在浅色背景上使用近黑色",
@@ -1747,38 +1779,23 @@
       "secondaryTextShort": "次要文字",
       "success": "成功颜色",
       "successDescription": "通常用于表示成功或积极的操作",
-      "successShort": "成功",
       "surface": "表面颜色",
       "surfaceDescription": "此颜色应用于卡片、面板和菜单",
       "surfaceEmbossedHint": "如果您喜欢浮雕风格，建议修改此颜色",
       "surfaceInfo": "它会自动适配某些 UI 元素",
-      "surfaceShort": "表面",
       "warning": "警告颜色",
       "warningDescription": "通常用于表示需要注意的警示信息",
-      "warningShort": "警告",
       "white": "白色",
-      "whiteDescription": "用于深色背景上的文字和图标颜色",
-      "whiteShort": "白色"
+      "whiteDescription": "用于深色背景上的文字和图标颜色"
     },
     "details": {
-      "adaptiveTheme": "自适应主题",
-      "adaptiveThemeDescription": "从基础调色板自动推导表面和文字颜色",
-      "description": "描述",
-      "descriptionPlaceholder": "可选描述",
       "namePlaceholder": "我的主题",
       "themeDescription": "主题描述",
       "themeDescriptionHint": "对您的主题进行简要描述",
       "themeName": "主题名称",
-      "themeNameDescription": "为您的主题起一个独特的名称",
-      "themeNameShort": "主题名称"
-    },
-    "errors": {
-      "deleteFailed": "删除主题失败",
-      "publishFailed": "发布主题失败",
-      "updateFailed": "更新主题失败"
+      "themeNameDescription": "为您的主题起一个独特的名称"
     },
     "filters": {
-      "adaptive": "自适应",
       "dark": "深色",
       "gradient": "渐变",
       "light": "浅色",
@@ -1791,6 +1808,7 @@
       "themeSummary": "{{type}} {{style}}{{adaptive}}主题"
     },
     "library": {
+      "actionFailed": "主题操作失败",
       "builtIn": "内置",
       "collections": {
         "arcane": "奥秘",
@@ -1802,8 +1820,18 @@
         "ocean": "海洋",
         "romance": "浪漫"
       },
+      "community": "社区",
       "drafts": "草稿",
+      "fontsTab": "字体",
+      "loadMore": "加载更多",
+      "new": "最新",
+      "popular": "热门",
+      "published": "已发布到社区",
+      "remixed": "已将混搭添加到你的主题",
+      "removed": "已被工作人员移除",
       "spaceThemes": "空间主题",
+      "themesTab": "主题",
+      "unpublished": "已从社区移除",
       "yourThemes": "你的主题"
     },
     "loadedTypes": {
@@ -1813,11 +1841,7 @@
     },
     "manage": {
       "all": "全部",
-      "filters": "筛选",
-      "loadThemes": "加载主题",
-      "noThemesAvailable": "暂无可用主题",
-      "pickTheme": "选择主题",
-      "source": "来源"
+      "loadThemes": "加载主题"
     },
     "mock": {
       "categories": {
@@ -1870,26 +1894,8 @@
       "typography": "字体排版",
       "wallpaper": "壁纸"
     },
-    "preview": {
-      "banner": "当前正在预览主题",
-      "bannerNamed": "当前正在预览主题：{{name}}",
-      "preview": "预览",
-      "stop": "停止预览",
-      "stopButton": "停止",
-      "stopShort": "停止预览"
-    },
-    "sections": {
-      "base": "基础",
-      "semantic": "语义",
-      "typography": "字体排版"
-    },
     "sidebar": {
       "adaptColorsAutomatically": "自动适配颜色"
-    },
-    "tabs": {
-      "colors": "颜色",
-      "details": "详情",
-      "manage": "管理"
     },
     "themeStyles": {
       "gradient": "渐变",
@@ -1952,7 +1958,11 @@
     "noiseSuppressionDescriptionMobile": "在麦克风上使用设备的内置噪声抑制功能",
     "noiseSuppressionOff": "噪音抑制关闭",
     "noiseSuppressionOn": "噪声抑制开启",
-    "noMicrophones": "未检测到麦克风",
+    "noiseSuppressionQuality": "噪音抑制质量",
+    "noiseSuppressionQualityDescription": "“高”能去除更多噪音，但会占用更多电脑处理器资源。如果电脑跟不上，会自动切换回“标准”",
+    "noiseSuppressionQualityStandard": "标准",
+    "noiseSuppressionQualityHigh": "高（占用更多 CPU）",
+    "noiseSuppressionQualityFallback": "由于电脑跟不上“高”，已暂时切换为“标准”",
     "noSpeakers": "未检测到扬声器",
     "perUserVolume": "单用户音量",
     "perUserVolumeDescription": "在语音频道中，使用每位参与者的音量滑块调整他们对您的音量大小。这些设置保存在本设备上。",
@@ -1983,5 +1993,12 @@
     "voiceActivityDescription": "仅在您说话时传输麦克风信号。如果语音检测过于灵敏或不够灵敏，请调整灵敏度。",
     "voiceActivitySection": "语音活动",
     "voiceActivityShort": "语音活动"
+  },
+  "whatsNew": {
+    "description": "你所用版本的更新，最新的在前",
+    "loading": "正在加载更新…",
+    "empty": "暂无更新",
+    "loadMore": "加载更早的更新",
+    "new": "新"
   }
 }

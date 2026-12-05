@@ -13,7 +13,6 @@
     "changeEmail": "Змінити електронну пошту",
     "changePassword": "Змінити пароль",
     "changePasswordSuccess": "Ваш пароль успішно змінено",
-    "changeUsername": "Змінити ім’я користувача",
     "changingUsername": "Зміна імені користувача",
     "code": "Код",
     "confirm": "Підтвердити",
@@ -38,7 +37,6 @@
     "logoutOtherSessions": "Вийти на всіх інших пристроях",
     "logoutOtherSessionsConfirm": "Це вийде з акаунта на всіх інших пристроях. Продовжити?",
     "newEmail": "Нова адреса електронної пошти",
-    "newEmailShort": "Нова пошта",
     "newPassword": "Новий пароль",
     "newUsername": "Нове ім’я користувача",
     "noSessions": "Активних сеансів не знайдено",
@@ -58,12 +56,11 @@
     "unverified": "(Не підтверджено)",
     "username": "Ім’я користувача",
     "verificationCode": "Код підтвердження",
-    "verify": "Підтвердити",
-    "verifyEmail": "Підтвердити електронну пошту"
+    "verify": "Підтвердити"
   },
   "appearance": {
     "adaptWithCurrentTheme": "Адаптувати до поточної теми",
-    "colorThemes": "Кольорові теми",
+    "browseThemes": "Огляд тем",
     "convertEmoticons": "Перетворювати смайлики на емодзі",
     "convertEmoticonsDescription": "Автоматично перетворювати текстові смайлики на кшталт :) на емодзі",
     "createCustomTheme": "Створити власну тему",
@@ -75,7 +72,7 @@
     "noDescription": "Без опису",
     "normal": "Звичайна",
     "preferEmbossed": "Надавати перевагу рельєфному стилю",
-    "preferEmbossedShort": "Надавати перевагу рельєфу",
+    "savedThemes": "Збережені теми",
     "spellcheck": "Перевірка правопису",
     "spellcheckDescription": "Підкреслювати слова з помилками та показувати пропозиції в меню правої кнопки миші",
     "startupMode": "Режим запуску",
@@ -90,7 +87,6 @@
     "uiDensityDefault": "За замовчуванням",
     "uiDensityDescription": "Налаштуйте відступи в бічних панелях, налаштуваннях і навігації",
     "uiDensitySpacious": "Просторний",
-    "uiDensityTitle": "Щільність інтерфейсу",
     "yourIcons": "Ваші піктограми",
     "yourThemes": "Ваші теми"
   },
@@ -352,8 +348,6 @@
     "image": "Зображення",
     "name": "Назва",
     "nameEmpty": "Назва виразу не може бути порожньою",
-    "namePlaceholderEmoji": "my_emoji",
-    "namePlaceholderSticker": "my_sticker",
     "noEmojis": "Емодзі ще не створено",
     "noStickers": "Стікерів ще не створено",
     "slotsAvailable_one": "Доступний {{count}} слот",
@@ -368,32 +362,69 @@
     "upload": "Завантажити",
     "uploadEmoji": "Завантажити емодзі",
     "uploadEmojiTitle": "Завантажити емодзі",
-    "uploadFailedEmoji": "Не вдалося завантажити емодзі",
-    "uploadFailedSticker": "Не вдалося завантажити стікер",
     "uploading": "Завантаження…",
     "uploadSticker": "Завантажити стікер",
-    "uploadStickerTitle": "Завантажити стікер",
-    "useAs": "Використовувати як :{{name}}:"
+    "uploadStickerTitle": "Завантажити стікер"
   },
   "fonts": {
+    "actionFailed": "Не вдалося виконати дію зі шрифтом",
+    "browse": "Огляд шрифтів",
     "customFont": "Власний шрифт",
     "defaultOption": "Типовий ({{family}})",
+    "delete": "Видалити шрифт",
+    "deleteDescription": "Видалити {{name}}? Профілі й теми, що його використовують, перейдуть на шрифт за замовчуванням.",
     "label": "Шрифт",
+    "licenses": {
+      "unknown": "Невідома ліцензія",
+      "ofl": "SIL Open Font License",
+      "apache": "Apache License 2.0",
+      "ufl": "Ubuntu Font License",
+      "cc0": "Суспільне надбання (CC0)",
+      "owned": "Я створив цей шрифт або маю права на нього"
+    },
     "loadFromProvider": "Завантажити з Google / Bunny Fonts",
     "noFonts": "Немає шрифтів для показу",
     "noMatch": "У каталозі немає шрифтів, що відповідають \"{{query}}\"",
     "pangram": "Жебракують філософи при ґанку церкви в Гадячі, ще й шатро їхнє ж одразу пізнають",
     "preview": "Попередній перегляд",
+    "private": "Особистий",
+    "public": "Публічний",
+    "publish": {
+      "title": "Опублікувати {{name}}",
+      "description": "Опубліковані шрифти з'являються в бібліотеці шрифтів спільноти, де будь-хто може їх зберегти й використати.",
+      "detected": "Файл шрифту містить ліцензію {{license}}, тож ним можна ділитися.",
+      "notDetected": "У файлі шрифту не вказано ліцензію. Виберіть ліцензію, за якою його поширюють.",
+      "licensePlaceholder": "Виберіть ліцензію",
+      "confirmRights": "Я маю право ділитися цим шрифтом",
+      "success": "Шрифт опубліковано",
+      "failed": "Не вдалося опублікувати шрифт",
+      "action": "Опублікувати"
+    },
+    "publishAction": "Опублікувати в спільноті",
+    "removed": "Видалено командою",
     "resetToDefault": "Скинути до типового",
+    "restricted": "Ліцензія цього шрифту забороняє поширення",
+    "save": "Зберегти шрифт",
+    "savedLabel": "Збережено",
+    "searchCommunity": "Пошук шрифтів спільноти…",
     "searchPlaceholder": "Шукайте шрифти або введіть назву Google Font…",
     "searchPlaceholderShort": "Шукати шрифти",
+    "sections": {
+      "own": "Ваші шрифти",
+      "saved": "Збережені шрифти",
+      "community": "Спільнота",
+      "catalog": "Каталог"
+    },
     "signInToUpload": "Увійдіть, щоб завантажити власний шрифт",
+    "unpublish": "Прибрати зі спільноти",
+    "unsave": "Прибрати зі збережених",
+    "uploadFailed": "Не вдалося завантажити шрифт",
+    "uploadHint": "TTF, OTF, WOFF або WOFF2, до 5 МБ. Завантажується за потреби, коли переглядають вашу тему або профіль.",
     "uploaded": "Завантажений шрифт",
     "uploadedNamed": "Завантажено · {{name}}",
     "uploadedSuccess": "Шрифт завантажено",
-    "uploadFailed": "Не вдалося завантажити шрифт",
-    "uploadHint": "TTF, OTF, WOFF або WOFF2, до 5 МБ. Завантажується за потреби, коли переглядають вашу тему або профіль.",
-    "useQuoted": "Використати \"{{name}}\""
+    "useQuoted": "Використати \"{{name}}\"",
+    "uses": "Збережень: {{count}}"
   },
   "helpAndSupport": "Допомога та підтримка",
   "keybinds": {
@@ -469,6 +500,9 @@
     "resetDmChannelListWidth": "Скинути ширину списку DM",
     "resetDmChannelListWidthAction": "Скинути",
     "resetDmChannelListWidthDescription": "Відновити ширину списку особистих повідомлень за замовчуванням",
+    "resetFeedSidebarWidth": "Скинути ширину бічної панелі стрічки",
+    "resetFeedSidebarWidthAction": "Скинути",
+    "resetFeedSidebarWidthDescription": "Повернути бічній панелі стрічки типову ширину",
     "resetSpaceOrder": "Скинути порядок просторів",
     "resetSpaceOrderAction": "Скинути",
     "resetSpaceOrderDescription": "Відновити порядок списку просторів за замовчуванням",
@@ -551,7 +585,7 @@
     "inventoryCancelEditWithLater_few": "Скасувати (+{{count}} наступні)",
     "inventoryCancelEditWithLater_many": "Скасувати (+{{count}} наступних)",
     "inventoryCancelEditWithLater_other": "Скасувати (+{{count}} наступних)",
-    "inventoryDelete": "Видалити збережений інвентар",
+    "inventoryDelete": "Видалити збережену копію",
     "inventoryDeleteConfirm": "Натисніть ще раз, щоб видалити",
     "inventoryDeleteConfirmTap": "Торкніться ще раз, щоб видалити",
     "inventoryEditAmount": "{{slot}}: кількість {{amount}}",
@@ -803,7 +837,6 @@
     "shareMusicActivity": "Ділитися музичною активністю",
     "shareMusicActivityDescription": "Показувати, що ви слухаєте в підтримуваних музичних застосунках",
     "presenceDescriptionMobile": "Виявлення неактивності на комп’ютері автоматично позначає вас як неактивного після бездіяльності. На мобільному скористайтеся вибором статусу: Онлайн, Неактивний, Не турбувати або Невидимий — включно з обмеженням за часом.",
-    "presenceTitle": "Присутність",
     "pushDescriptionDesktop": "Push-сповіщення надсилаються в мобільний застосунок, коли ви неактивні або офлайн. Ці налаштування синхронізуються між вашими пристроями.",
     "pushDescriptionMobile": "Надсилаються на ваш телефон, коли ви неактивні або офлайн. Особисті повідомлення підтримують швидку відповідь із панелі сповіщень.",
     "pushTitle": "Push-сповіщення",
@@ -835,6 +868,12 @@
     "exploreFeed": "Переглянути стрічку",
     "finishLater": "Завершити пізніше",
     "next": "Далі",
+    "profileNudge": {
+      "customize": "Налаштувати профіль",
+      "description": "Додайте блоки, тему профілю, фон або музику, щоб про вас бачили більше, ніж ім'я.",
+      "notNow": "Не зараз",
+      "title": "Зробіть профіль своїм"
+    },
     "progress": "Крок {{current}} із {{total}}",
     "runAgain": "Налаштування облікового запису",
     "runAgainAction": "Пройти знову",
@@ -936,7 +975,6 @@
         "draftsPlaceholder_few": "Чернеток: {{count}}",
         "draftsPlaceholder_many": "Чернеток: {{count}}",
         "draftsPlaceholder_other": "Чернеток: {{count}}",
-        "drawAvatarTitle": "Намалювати аватар",
         "drawBeforeSaving": "Намалюйте щось перед збереженням",
         "drawDraftsDescription": "Оберіть збережений ескіз або продовжіть редагувати один нижче",
         "drawDraftsTitle": "Чернетки малюнків",
@@ -975,7 +1013,6 @@
     "avatarRemoved": "Аватар прибрано",
     "avatarStudio": "Студія аватара",
     "avatarStudioDescriptionDesktop": "Відкрийте повний редактор для завантаження, малювання та попереднього перегляду — або швидко почніть нижче",
-    "avatarStudioDescriptionMobile": "Завантажте новий аватар або швидко почніть нижче",
     "blocks": {
       "activity": "Активність",
       "addLink": "Додати посилання",
@@ -1022,7 +1059,6 @@
       "noLinksYet": "Посилань ще немає",
       "noMutualSpaces": "Немає спільних просторів",
       "noRecentActivity": "Немає недавньої активності",
-      "noResults": "Немає результатів",
       "noRolesToShow": "Немає ролей для показу",
       "notFriendsYet": "Ще не друзі",
       "nowPlaying": "Зараз грає",
@@ -1055,7 +1091,6 @@
     "currentAvatar": "Поточний аватар",
     "currentAvatarDescription": "Перегляньте поточний аватар, перш ніж перейти до іншого завантаження або пресета",
     "customizeProfile": "Налаштувати профіль",
-    "displayNameDescription": "Оновіть, як ваше ім’я відображається в Mutualzz",
     "done": "Готово",
     "draw": {
       "background": "Тло",
@@ -1142,7 +1177,6 @@
     },
     "failedRemoveAvatar": "Не вдалося прибрати аватар",
     "failedRestoreAvatar": "Не вдалося відновити аватар",
-    "failedUpdateDisplayName": "Не вдалося оновити відображуване ім’я",
     "failedUpdateAvatar": "Не вдалося оновити аватар",
     "failedUploadAvatar": "Не вдалося завантажити аватар",
     "gallery": {
@@ -1490,7 +1524,6 @@
         "reset": "Скинути обертання",
         "title": "Обертання: {{value}}°"
       },
-      "searchFailed": "Пошук не вдався",
       "selectedBlock": "Вибраний блок",
       "size": {
         "height": "Висота ({{value}}%)",
@@ -1602,7 +1635,6 @@
     "quickEdit": "Швидке редагування",
     "remove": "Прибрати",
     "removeCurrentAvatar": "Прибрати поточний аватар",
-    "saveChanges": "Зберегти зміни",
     "saving": "Збереження…",
     "seo": {
       "configuredDescription": "Переглянути персоналізований профіль {{name}} у Mutualzz",
@@ -1695,6 +1727,8 @@
   "textAndChat": {
     "chatFontScale": "Розмір шрифту чату",
     "chatFontScaleDescription": "Масштабувати розмір тексту повідомлень у каналах і DM",
+    "confirmDeletes": "Попередження про видалення",
+    "confirmDeletesDescription": "Запитувати перед видаленням повідомлення, публікації або коментаря. Утримуйте Shift під час видалення, щоб пропустити запит.",
     "displayTitle": "Відображення",
     "gifAutoplay": "Автовідтворення GIF",
     "gifAutoplayDescription": "Автоматично відтворювати анімовані GIF, коли вони з'являються в чаті",
@@ -1718,22 +1752,27 @@
     "timestampAbsolute": "Абсолютний",
     "timestampFormat": "Формат позначки часу",
     "timestampFormatDescription": "Як відображаються позначки часу повідомлень",
-    "timestampRelative": "Відносний",
-    "title": "Повідомлення"
+    "timestampRelative": "Відносний"
   },
   "themeCreator": {
     "actions": {
       "deleteDraft": "Видалити чернетку",
       "deleteTheme": "Видалити тему",
+      "inUse": "Використовується",
       "publish": "Опублікувати",
+      "publishCommunity": "Опублікувати у спільноті",
+      "remix": "Ремікс",
       "reset": "Скинути",
+      "save": "Зберегти тему",
       "saveDraft": "Зберегти чернетку",
-      "saveDraftLower": "Зберегти чернетку",
+      "unpublishCommunity": "Прибрати зі спільноти",
+      "unsave": "Прибрати зі збережених",
       "update": "Оновити",
       "updateDraft": "Оновити чернетку",
-      "updateDraftLower": "Оновити чернетку"
+      "use": "Використати тему"
     },
     "contrast": {
+      "adaptiveLow": "Створений {{textColor}} погано читається: {{ratio}}:1, ціль — {{target}}:1",
       "background": "тлі",
       "low": "Погано читається на {{surface}}: {{ratio}}:1, ціль — {{target}}:1",
       "surface": "поверхнях"
@@ -1776,31 +1815,24 @@
       "backgroundDescription": "Колір тла застосунку",
       "backgroundImage": "Фонове зображення",
       "backgroundImageDescription": "Необов'язкові шпалери за інтерфейсом. Колір все одно застосовується як запасний.",
-      "backgroundShort": "Тло",
       "baseColor": "Базовий колір",
       "baseColorDescription": "Базовий колір застосунку",
       "baseText": "Колір базового тексту",
-      "baseTextShort": "Базовий текст",
       "black": "Чорний колір",
       "blackDescription": "Колір для тексту та піктограм на світлому тлі",
-      "blackShort": "Чорний",
       "chooseBackgroundImage": "Обрати зображення",
       "danger": "Колір небезпеки",
       "dangerDescription": "Зазвичай використовується для позначення помилок і збоїв у застосунку",
-      "dangerShort": "Небезпека",
       "info": "Колір інформації",
       "infoDescription": "Зазвичай використовується для позначення додаткової інформації",
-      "infoShort": "Інформація",
       "mutedText": "Колір приглушеного тексту",
       "mutedTextDescription": "Використовується для приглушених текстів",
       "mutedTextShort": "Приглушений текст",
       "neutral": "Нейтральний колір",
       "neutralDescription": "Зазвичай використовується для позначення нейтрального або неактивного стану",
-      "neutralShort": "Нейтральний",
       "primary": "Основний колір",
       "primaryDescription": "Зазвичай використовується для позначення основної дії або важливих елементів",
       "primaryIconsHint": "Автоматично згенеровані піктограми виводяться з цього кольору",
-      "primaryShort": "Основний",
       "primaryText": "Колір основного тексту",
       "primaryTextDescription": "Базовий колір для текстів",
       "primaryTextHint": "Зазвичай білуватий використовується на темному тлі, чорнуватий — на світлому",
@@ -1811,38 +1843,23 @@
       "secondaryTextShort": "Вторинний текст",
       "success": "Колір успіху",
       "successDescription": "Зазвичай використовується для позначення успішної або позитивної дії",
-      "successShort": "Успіх",
       "surface": "Колір поверхні",
       "surfaceDescription": "Цей колір застосовується до карток, аркушів і меню",
       "surfaceEmbossedHint": "Якщо ви надаєте перевагу рельєфному стилю, рекомендую змінити цей колір",
       "surfaceInfo": "автоматично адаптується до певних елементів інтерфейсу",
-      "surfaceShort": "Поверхня",
       "warning": "Колір попередження",
       "warningDescription": "Зазвичай використовується для позначення обережності та потребує уваги користувача",
-      "warningShort": "Попередження",
       "white": "Білий колір",
-      "whiteDescription": "Колір для тексту та піктограм на темному тлі",
-      "whiteShort": "Білий"
+      "whiteDescription": "Колір для тексту та піктограм на темному тлі"
     },
     "details": {
-      "adaptiveTheme": "Адаптивна тема",
-      "adaptiveThemeDescription": "Автоматично виводити кольори поверхні та тексту з базової палітри",
-      "description": "Опис",
-      "descriptionPlaceholder": "Необов’язковий опис",
       "namePlaceholder": "Моя тема",
       "themeDescription": "Опис теми",
       "themeDescriptionHint": "Короткий опис вашої теми",
       "themeName": "Назва теми",
-      "themeNameDescription": "Унікальна назва для вашої теми",
-      "themeNameShort": "Назва теми"
-    },
-    "errors": {
-      "deleteFailed": "Не вдалося видалити тему",
-      "publishFailed": "Не вдалося опублікувати тему",
-      "updateFailed": "Не вдалося оновити тему"
+      "themeNameDescription": "Унікальна назва для вашої теми"
     },
     "filters": {
-      "adaptive": "Адаптивна",
       "dark": "Темна",
       "gradient": "Градієнт",
       "light": "Світла",
@@ -1855,6 +1872,7 @@
       "themeSummary": "Тема {{type}} {{style}}{{adaptive}}"
     },
     "library": {
+      "actionFailed": "Не вдалося виконати дію з темою",
       "builtIn": "Вбудовані",
       "collections": {
         "arcane": "Таємне",
@@ -1866,8 +1884,18 @@
         "ocean": "Океан",
         "romance": "Романтика"
       },
+      "community": "Спільнота",
       "drafts": "Чернетки",
+      "fontsTab": "Шрифти",
+      "loadMore": "Завантажити ще",
+      "new": "Нові",
+      "popular": "Популярні",
+      "published": "Опубліковано у спільноті",
+      "remixed": "Ремікс додано до ваших тем",
+      "removed": "Видалено командою",
       "spaceThemes": "Теми просторів",
+      "themesTab": "Теми",
+      "unpublished": "Вилучено зі спільноти",
       "yourThemes": "Ваші теми"
     },
     "loadedTypes": {
@@ -1877,11 +1905,7 @@
     },
     "manage": {
       "all": "Усі",
-      "filters": "Фільтри",
-      "loadThemes": "Завантажити теми",
-      "noThemesAvailable": "Немає доступних тем",
-      "pickTheme": "Оберіть тему",
-      "source": "Джерело"
+      "loadThemes": "Завантажити теми"
     },
     "mock": {
       "categories": {
@@ -1934,26 +1958,8 @@
       "typography": "Типографіка",
       "wallpaper": "Шпалери"
     },
-    "preview": {
-      "banner": "Зараз переглядається тема",
-      "bannerNamed": "Зараз переглядається тема: {{name}}",
-      "preview": "Попередній перегляд",
-      "stop": "Зупинити попередній перегляд",
-      "stopButton": "Зупинити",
-      "stopShort": "Зупинити перегляд"
-    },
-    "sections": {
-      "base": "Базові",
-      "semantic": "Семантичні",
-      "typography": "Типографіка"
-    },
     "sidebar": {
       "adaptColorsAutomatically": "Автоматично адаптувати кольори"
-    },
-    "tabs": {
-      "colors": "Кольори",
-      "details": "Подробиці",
-      "manage": "Керування"
     },
     "themeStyles": {
       "gradient": "Градієнт",
@@ -2016,7 +2022,11 @@
     "noiseSuppressionDescriptionMobile": "Використовувати вбудоване шумопоглинання пристрою для мікрофона",
     "noiseSuppressionOff": "Придушення шуму вимкнено",
     "noiseSuppressionOn": "Придушення шуму увімкнено",
-    "noMicrophones": "Мікрофонів не виявлено",
+    "noiseSuppressionQuality": "Якість придушення шуму",
+    "noiseSuppressionQualityDescription": "Висока якість прибирає більше шуму, але сильніше навантажує процесор комп'ютера. Якщо комп'ютер не встигає, вона сама повернеться до стандартної",
+    "noiseSuppressionQualityStandard": "Стандартна",
+    "noiseSuppressionQualityHigh": "Висока (більше навантаження на ЦП)",
+    "noiseSuppressionQualityFallback": "Тимчасово перемкнено на стандартну, бо комп'ютер не встигав із високою",
     "noSpeakers": "Динаміків не виявлено",
     "perUserVolume": "Гучність для кожного користувача",
     "perUserVolumeDescription": "У голосовому каналі скористайтеся повзунком гучності кожного учасника, щоб налаштувати, наскільки голосно ви його чуєте. Ці налаштування зберігаються на цьому пристрої.",
@@ -2047,5 +2057,12 @@
     "voiceActivityDescription": "Мікрофон передає звук лише під час розмови. Відрегулюйте чутливість, якщо виявлення голосу занадто чутливе або недостатньо чутливе.",
     "voiceActivitySection": "Голосова активність",
     "voiceActivityShort": "Голосова активність"
+  },
+  "whatsNew": {
+    "description": "Оновлення для вашої версії застосунку, спершу нові",
+    "loading": "Завантаження оновлень…",
+    "empty": "Оновлень поки немає",
+    "loadMore": "Завантажити старіші оновлення",
+    "new": "Нове"
   }
 }

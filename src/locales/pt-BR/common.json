@@ -2,12 +2,10 @@
   "a11y": {
     "allowPermission": "Permitir {{label}}",
     "closeModal": "Fechar modal",
-    "closeProfile": "Fechar perfil",
     "createChannelInCategory": "Criar canal na categoria",
     "decrement": "Diminuir",
     "deleteExpression": "Excluir :{{name}}:",
     "deleteInvite": "Excluir convite",
-    "deleteNamed": "Excluir {{name}}",
     "denyPermission": "Negar {{label}}",
     "editWidgetHint": "Abre o editor de widgets. Pressione e segure para reordenar.",
     "expandWidget": "Expandir widget {{type}}",
@@ -24,7 +22,6 @@
     "randomColorHint": "Escolhe uma cor aleatória",
     "rangeSliderHint": "Controle deslizante. Arraste para ajustar.",
     "removeColorStop": "Remover ponto de cor",
-    "removeMemberFromRole": "Remover {{member}} de {{role}}",
     "reorder": "Reordenar",
     "sent": "Enviado",
     "settings": "Configurações",
@@ -75,6 +72,13 @@
     "sameElse": "DD/MM/YYYY H:mm"
   },
   "cancel": "Cancelar",
+  "changelog": {
+    "platforms": {
+      "desktop": "Desktop {{version}}",
+      "desktopRust": "Novo desktop {{version}}",
+      "mobile": "Mobile {{version}}"
+    }
+  },
   "clear": "Limpar",
   "close": "Fechar",
   "connection": {
@@ -100,16 +104,12 @@
     "chooseEmoji": "Escolher emoji do status",
     "clearA11y": "Limpar status personalizado",
     "editA11y": "Editar status personalizado",
-    "heading": "Status personalizado",
     "label": "Status",
     "pickEmoji": "Escolha um emoji",
     "placeholder": "Digite seu status…",
-    "removeEmoji": "Remover emoji",
     "setPlaceholder": "Definir status personalizado…",
-    "setShort": "Defina um status personalizado…",
     "syncLyrics": "Mostrar a letra da música como meu status enquanto ouço",
-    "title": "Definir seu status",
-    "whatsOnYourMind": "No que você está pensando?"
+    "title": "Definir seu status"
   },
   "datePicker": {
     "chooseDate": "Escolher data",
@@ -276,6 +276,7 @@
     "spacePartnerRejected": "Sua candidatura de parceria para {{space}} foi recusada",
     "spaceVanityChanged": "A equipe do Mutualzz alterou a URL personalizada de {{space}} para /invite/{{code}}",
     "spaceVanityRemoved": "A equipe do Mutualzz removeu a URL personalizada de {{space}}",
+    "themeFontRemoved": "{{font}} não está mais disponível, então {{theme}} agora usa a fonte padrão",
     "today": "Hoje",
     "unreadMentions_one": "{{count}} menção não lida",
     "unreadMentions_other": "{{count}} menções não lidas",
@@ -319,6 +320,7 @@
     "description": "As denúncias são analisadas pela equipe. Escolha o motivo que melhor se encaixa.",
     "detailsPlaceholder": "Adicione mais detalhes (opcional)",
     "reasons": {
+      "copyright": "Violação de direitos autorais ou licença",
       "harassment": "Assédio ou abuso",
       "hate_speech": "Discurso de ódio",
       "impersonation": "Falsidade ideológica",
@@ -334,7 +336,6 @@
     "title": "Denunciar {{label}}"
   },
   "reset": "Redefinir",
-  "restore": "Restaurar",
   "retry": "Tentar novamente",
   "save": "Salvar",
   "saveChanges": "Salvar alterações",
@@ -355,8 +356,7 @@
     "invisible": "Invisível",
     "invisibleDescription": "Aparecer offline",
     "offline": "Off-line",
-    "online": "On-line",
-    "saveCustom": "Salvar status personalizado"
+    "online": "On-line"
   },
   "support": {
     "categories": {
@@ -454,6 +454,9 @@
   },
   "uploadCustomFont": "Enviar fonte personalizada",
   "whatsNew": {
+    "missed_one": "Você perdeu mais {{count}} novidade",
+    "missed_other": "Você perdeu mais {{count}} novidades",
+    "seeAll": "Ver todas as novidades",
     "title": "Novidades"
   }
 }

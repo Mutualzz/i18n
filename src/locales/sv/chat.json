@@ -18,6 +18,7 @@
   "actions": {
     "addReaction": "Lägg till reaktion",
     "bookmark": "Bokmärk",
+    "copy": "Kopiera",
     "copyMessageLink": "Kopiera meddelandelänk",
     "copyText": "Kopiera text",
     "delete": "Ta bort",
@@ -46,12 +47,10 @@
     "button": "Samtal",
     "calling": "Ringer…",
     "decline": "Avvisa",
-    "ended": "Samtal avslutat",
     "endedLasted": "Samtal avslutat — varade {{duration}}",
     "inCall": "I samtal",
     "incoming": "Incoming call",
     "join": "Gå med i samtal",
-    "missed": "Missat samtal",
     "missedFrom": "Du missade ett samtal från {{name}}",
     "soloTimeout": "Du kan inte stanna i den här kanalen så länge — bandbredd växer inte på träd",
     "start": "Starta samtal",
@@ -111,7 +110,6 @@
     "banMember": "Bannlys {{username}}",
     "block": "Blockera",
     "cancelFriendRequest": "Avbryt vänförfrågan",
-    "channelSettings": "Kanalinställningar",
     "closeDm": "Stäng DM",
     "copyLink": "Kopiera länk",
     "copyProfileLink": "Kopiera profillänk",
@@ -137,8 +135,8 @@
     "manageGroup": "Hantera grupp",
     "markAsRead": "Markera som läst",
     "message": "Meddela",
-    "moveDown": "Flytta ner",
-    "moveUp": "Flytta upp",
+    "moderation": "Moderering",
+    "moveToVoice": "Flytta till…",
     "muteChannel": "Tysta kanal",
     "muteDuration1h": "I 1 timme",
     "muteDuration1w": "I 1 vecka",
@@ -146,7 +144,6 @@
     "muteDuration8h": "I 8 timmar",
     "muteNotifications": "Tysta aviseringar",
     "muteSpace": "Tysta Space",
-    "muteSpaceForDuration": "Tysta under en period…",
     "muteUntilTurnBackOn": "Tills jag slår på det igen",
     "noRolesAssigned": "Inga roller tilldelade",
     "noRolesToAssign": "Inga roller att tilldela",
@@ -161,11 +158,13 @@
     "openInStaffPanel": "Öppna i personalpanelen",
     "removeFriend": "Ta bort vän",
     "removeFromGroup": "Ta bort från grupp",
+    "reorderChannels": "Ändra ordning på kanaler",
     "reportAccount": "det här kontot",
     "reportSpace": "Anmäl utrymme",
     "reportSpaceLabel": "det här utrymmet",
     "reportUser": "Anmäl användare",
     "roles": "Roller",
+    "stream": "Stream",
     "suppressEveryone": "Undertryck @everyone",
     "suppressRoles": "Undertryck @roll-omnämnanden",
     "unblock": "Häv blockering",
@@ -184,7 +183,6 @@
     "addFriendsHint_one": "Du kan lägga till {{count}} vän till",
     "addFriendsHint_other": "Du kan lägga till {{count}} vänner till",
     "createFailed": "Kunde inte skapa DM",
-    "createGroupA11y": "Skapa grupp-DM",
     "createGroupMessage": "Skapa gruppmeddelande",
     "createMessage": "Skapa meddelande",
     "createTitle": "Nytt meddelande",
@@ -193,7 +191,6 @@
     "newMessage": "Nytt meddelande",
     "rotate90": "Rotera 90°",
     "searchPeople": "Sök personer",
-    "selected": "Valda",
     "title": "Direktmeddelanden"
   },
   "downloading": "Laddar ner…",
@@ -233,10 +230,12 @@
     "actions": {
       "deleteComment": "Ta bort kommentar",
       "deletePost": "Ta bort inlägg",
+      "like": "Gilla",
       "openPost": "Öppna inlägg",
       "reportComment": "Anmäl kommentar",
       "reportPost": "Anmäl inlägg",
       "savePost": "Spara inlägg",
+      "unlike": "Sluta gilla",
       "unsavePost": "Ta bort sparat inlägg"
     },
     "comments": {
@@ -268,6 +267,8 @@
       "schedulePost": "Schemalägg inlägg",
       "viewScheduled": "Visa schemalagda inlägg"
     },
+    "deleteCommentConfirm": "Är du säker på att du vill ta bort den här kommentaren? Det går inte att ångra.",
+    "deletePostConfirm": "Är du säker på att du vill ta bort det här inlägget? Det går inte att ångra.",
     "embed": {
       "attachments_one": "{{count}} bilaga",
       "attachments_other": "{{count}} bilagor",
@@ -283,9 +284,7 @@
     },
     "header": {
       "createPost": "Skapa inlägg",
-      "createPostSheetTitle": "Skapa inlägg",
-      "customizeProfile": "Anpassa profil",
-      "myProfile": "Min profil"
+      "createPostSheetTitle": "Skapa inlägg"
     },
     "media": {
       "goToMediaA11y": "Gå till media {{index}}",
@@ -317,12 +316,6 @@
       "saves": "Sparat",
       "switchMode": "Byt till {{mode}}"
     },
-    "tabs": {
-      "forYou": "För dig",
-      "friends": "Vänner",
-      "saved": "Sparat",
-      "scheduled": "Schemalagt"
-    },
     "title": "Flöde"
   },
   "friends": {
@@ -332,7 +325,6 @@
     "allCount_other": "Alla - {{count}}",
     "alreadyFriends": "Redan vänner",
     "alreadySent": "Förfrågan redan skickad",
-    "blockedBeforeRequest": "Du har blockerat den här användaren. Häv blockeringen innan du skickar en förfrågan.",
     "copied": "Kopierat",
     "copy": "Kopiera",
     "creatingLink": "Skapar din vänlänk…",
@@ -366,35 +358,26 @@
     "usernamePlaceholder": "Ange användarnamn"
   },
   "groupDm": {
-    "addRecipientFailed": "Kunde inte lägga till mottagare",
     "conversationOptionsA11y": "Konversationsalternativ",
     "delete": "Ta bort grupp",
-    "deleteFailed": "Kunde inte ta bort gruppen",
     "edit": "Redigera grupp",
     "groupFullCount": "Den här gruppen är full ({{current}}/{{max}})",
     "leave": "Lämna grupp",
-    "leaveFailed": "Kunde inte lämna gruppen",
     "manage": {
       "changeIcon": "Byt ikon",
-      "deleteGroup": "Ta bort grupp",
       "groupName": "Gruppnamn",
       "icon": "Ikon",
-      "leaveGroup": "Lämna grupp",
       "members": "Medlemmar",
       "remove": "Ta bort",
       "removeIcon": "Ta bort ikon",
-      "removing": "Tar bort…",
       "round": "Rund",
       "saveChanges": "Spara ändringar",
-      "title": "Hantera grupp",
-      "you": "(du)"
+      "title": "Hantera grupp"
     },
     "maxRecipients": "Grupp-DM:ar får inte ha fler än 9 mottagare (10 inklusive dig)",
     "membersCount": "Medlemmar - {{value}}",
     "namePlaceholder": "t.ex. Spelkväll",
     "noFriendsToAdd": "Inga vänner att lägga till",
-    "removeMemberFailed": "Kunde inte ta bort medlem",
-    "saveFailed": "Kunde inte spara gruppen",
     "spotsRemaining_one": "{{count}} plats kvar",
     "spotsRemaining_other": "{{count}} platser kvar",
     "title": "Grupp-DM"
@@ -411,16 +394,14 @@
     "openChannelList": "Öppna kanallistan",
     "openMessages": "Öppna meddelanden",
     "pins": "Fästa meddelanden",
-    "search": "Sök meddelanden",
-    "voice": {
-      "closeChatA11y": "Stäng chatt"
-    }
+    "search": "Sök meddelanden"
   },
   "home": "Hem",
   "loading": "Laddar…",
   "loadingChannel": "Laddar kanal…",
   "loadingMembersEllipsis": "Laddar medlemmar…",
   "mentions": {
+    "changelog": "Ändringslogg",
     "channelNoAccess": "Ingen åtkomst",
     "channels": "Kanaler",
     "channelsMatching": "Kanaler som matchar \"{{query}}\"",
@@ -435,6 +416,7 @@
     "unknownRole": "Okänd roll"
   },
   "message": {
+    "deleteConfirm": "Är du säker på att du vill ta bort det här meddelandet? Det går inte att ångra.",
     "deleteFailed": "Kunde inte ta bort meddelandet: {{error}}",
     "edited": "(redigerat)",
     "jumpFailed": "Kunde inte hitta meddelandet",
@@ -554,7 +536,9 @@
     "sendsAt": "Skickas {{time}}",
     "setTime": "Ställ in tid",
     "tomorrowAt": "I morgon kl. {{time}}",
-    "uploadFile": "Ladda upp en fil"
+    "uploadFile": "Ladda upp en fil",
+    "uploadPhotos": "Bilder och videor",
+    "uploadFiles": "Filer"
   },
   "search": {
     "activeAfter": "Efter {{date}}",
@@ -644,6 +628,7 @@
     },
     "controls": {
       "audioInMinecraft": "Du är ansluten via Minecraft — mikrofon och högtalare är i spelet",
+      "cameraOptions": "Kameraalternativ",
       "connectedViaMinecraft": "Ansluten via Minecraft",
       "deafen": "Stäng av ljud",
       "deafened": "Ljud av",
@@ -653,11 +638,11 @@
       "holdToTalkA11y": "Håll för att prata",
       "live": "LIVE",
       "mute": "Stäng av mikrofon",
-      "muted": "Mikrofon av",
       "muteStream": "Stäng av stream",
       "muteStreamAudio": "Stäng av streamljud",
       "muteUser": "Stäng av användare",
       "muteUserLocally": "Stäng av den här användaren lokalt",
+      "muted": "Mikrofon av",
       "noiseSuppression": "Brusreducering",
       "noiseSuppressionA11y": "Brusreducering",
       "noiseSuppressionApplying": "Tillämpar…",
@@ -670,6 +655,7 @@
       "spaceMuted": "Utrymmesmikrofon av",
       "stopSharing": "Sluta dela",
       "streamVolume": "Streamvolym",
+      "switchCamera": "Byt kamera",
       "talking": "Pratar…",
       "undeafen": "Slå på ljud",
       "unmute": "Slå på mikrofon",
@@ -717,8 +703,7 @@
     "participant": {
       "serverDeafened": "Serverljud av",
       "serverMuted": "Servermikrofon av",
-      "speaking": "Pratar",
-      "you": "(Du)"
+      "speaking": "Pratar"
     },
     "peopleInVoice_one": "{{count}} person är i röst",
     "peopleInVoice_other": "{{count}} personer är i röst",
@@ -754,7 +739,6 @@
       "deafenedBody": "Den här kanalen har särskilda behörigheter. För att lyssna behöver någon, till exempel en utrymmesmoderator eller admin, slå på ditt ljud.",
       "deafenedTitle": "Utrymmesljud av",
       "dismiss": "Okej!",
-      "dismissMobile": "Uppfattat",
       "mutedBody": "Den här kanalen har särskilda behörigheter. För att prata behöver någon, till exempel en utrymmesmoderator eller admin, slå på din mikrofon.",
       "mutedTitle": "Utrymmesmikrofon av"
     },

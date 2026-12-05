@@ -18,6 +18,7 @@
   "actions": {
     "addReaction": "リアクションを追加",
     "bookmark": "ブックマーク",
+    "copy": "コピー",
     "copyMessageLink": "メッセージリンクをコピー",
     "copyText": "テキストをコピー",
     "delete": "削除",
@@ -46,12 +47,10 @@
     "button": "電話",
     "calling": "通話中…",
     "decline": "衰退",
-    "ended": "通話が終了しました",
     "endedLasted": "通話が終了しました — {{duration}}続きました",
     "inCall": "通話中",
     "incoming": "Incoming call",
     "join": "通話に参加する",
-    "missed": "不在着信",
     "missedFrom": "{{name}} からの電話に出られませんでした",
     "soloTimeout": "このチャネルにそれほど長く滞在することはできません。帯域幅はツリー上で増加しません",
     "start": "通話を開始する",
@@ -111,7 +110,6 @@
     "banMember": "{{username}} をBAN",
     "block": "ブロック",
     "cancelFriendRequest": "フレンドリクエストをキャンセル",
-    "channelSettings": "チャンネル設定",
     "closeDm": "DM を閉じる",
     "copyLink": "リンクをコピー",
     "copyProfileLink": "プロフィールリンクをコピー",
@@ -137,8 +135,8 @@
     "manageGroup": "グループを管理",
     "markAsRead": "既読にする",
     "message": "メッセージ",
-    "moveDown": "下に移動",
-    "moveUp": "上に移動",
+    "moderation": "モデレーション",
+    "moveToVoice": "移動先…",
     "muteChannel": "チャンネルをミュートする",
     "muteDuration1h": "1時間",
     "muteDuration1w": "1週間",
@@ -146,7 +144,6 @@
     "muteDuration8h": "8時間",
     "muteNotifications": "通知をミュートする",
     "muteSpace": "ミュートスペース",
-    "muteSpaceForDuration": "一定期間ミュートします…",
     "muteUntilTurnBackOn": "再び電源を入れるまで",
     "noRolesAssigned": "ロールが割り当てられていません",
     "noRolesToAssign": "割り当て可能なロールがありません",
@@ -161,11 +158,13 @@
     "openInStaffPanel": "スタッフパネルで開く",
     "removeFriend": "フレンドを削除",
     "removeFromGroup": "グループから削除",
+    "reorderChannels": "チャンネルを並べ替え",
     "reportAccount": "このアカウント",
     "reportSpace": "スペースを報告",
     "reportSpaceLabel": "このスペース",
     "reportUser": "ユーザーを報告",
     "roles": "ロール",
+    "stream": "ストリーム",
     "suppressEveryone": "@everyone を抑制する",
     "suppressRoles": "@role の言及を抑制する",
     "unblock": "ブロック解除",
@@ -184,7 +183,6 @@
     "addFriendsHint_one": "あと{{count}}人のフレンドを追加できます",
     "addFriendsHint_other": "あと{{count}}人のフレンドを追加できます",
     "createFailed": "DMの作成に失敗しました",
-    "createGroupA11y": "グループDMを作成",
     "createGroupMessage": "グループメッセージを作成",
     "createMessage": "メッセージを作成",
     "createTitle": "新しいメッセージ",
@@ -193,7 +191,6 @@
     "newMessage": "新しいメッセージ",
     "rotate90": "90°回転",
     "searchPeople": "ユーザーを検索",
-    "selected": "選択済み",
     "title": "ダイレクトメッセージ"
   },
   "downloading": "ダウンロード中…",
@@ -233,10 +230,12 @@
     "actions": {
       "deleteComment": "コメントを削除",
       "deletePost": "投稿を削除",
+      "like": "いいね",
       "openPost": "投稿を開く",
       "reportComment": "コメントを報告",
       "reportPost": "投稿を報告",
       "savePost": "投稿を保存",
+      "unlike": "いいねを取り消す",
       "unsavePost": "保存を解除"
     },
     "comments": {
@@ -268,6 +267,8 @@
       "schedulePost": "投稿を予約",
       "viewScheduled": "予約投稿を表示"
     },
+    "deleteCommentConfirm": "このコメントを削除してもよろしいですか？この操作は元に戻せません。",
+    "deletePostConfirm": "この投稿を削除してもよろしいですか？この操作は元に戻せません。",
     "embed": {
       "attachments_one": "添付ファイル {{count}} 件",
       "attachments_other": "添付ファイル {{count}} 件",
@@ -283,9 +284,7 @@
     },
     "header": {
       "createPost": "投稿を作成",
-      "createPostSheetTitle": "投稿を作成",
-      "customizeProfile": "プロフィールをカスタマイズ",
-      "myProfile": "マイプロフィール"
+      "createPostSheetTitle": "投稿を作成"
     },
     "media": {
       "goToMediaA11y": "メディア {{index}} に移動",
@@ -317,12 +316,6 @@
       "saves": "保存済み",
       "switchMode": "{{mode}} に切り替え"
     },
-    "tabs": {
-      "forYou": "おすすめ",
-      "friends": "フレンド",
-      "saved": "保存済み",
-      "scheduled": "予約投稿"
-    },
     "title": "フィード"
   },
   "friends": {
@@ -332,7 +325,6 @@
     "allCount_other": "すべて - {{count}}",
     "alreadyFriends": "すでにフレンドです",
     "alreadySent": "すでにリクエストを送信済みです",
-    "blockedBeforeRequest": "このユーザーをブロックしています。リクエストを送信する前にブロックを解除してください。",
     "copied": "コピーしました",
     "copy": "コピー",
     "creatingLink": "フレンドリンクを作成中…",
@@ -366,35 +358,26 @@
     "usernamePlaceholder": "ユーザー名を入力"
   },
   "groupDm": {
-    "addRecipientFailed": "受信者の追加に失敗しました",
     "conversationOptionsA11y": "会話のオプション",
     "delete": "グループを削除",
-    "deleteFailed": "グループの削除に失敗しました",
     "edit": "グループを編集",
     "groupFullCount": "このグループは満員です（{{current}}/{{max}}）",
     "leave": "グループを退出",
-    "leaveFailed": "グループの退出に失敗しました",
     "manage": {
       "changeIcon": "アイコンを変更",
-      "deleteGroup": "グループを削除",
       "groupName": "グループ名",
       "icon": "アイコン",
-      "leaveGroup": "グループを退出",
       "members": "メンバー",
       "remove": "削除",
       "removeIcon": "アイコンを削除",
-      "removing": "削除中…",
       "round": "丸くする",
       "saveChanges": "変更を保存",
-      "title": "グループを管理",
-      "you": "（あなた）"
+      "title": "グループを管理"
     },
     "maxRecipients": "グループDMの受信者は9人までです（自分を含めて10人）",
     "membersCount": "メンバー - {{value}}",
     "namePlaceholder": "例: ゲームナイト",
     "noFriendsToAdd": "追加できるフレンドがいません",
-    "removeMemberFailed": "メンバーの削除に失敗しました",
-    "saveFailed": "グループの保存に失敗しました",
     "spotsRemaining_one": "残り{{count}}枠",
     "spotsRemaining_other": "残り{{count}}枠",
     "title": "グループDM"
@@ -411,16 +394,14 @@
     "openChannelList": "チャンネルリストを開く",
     "openMessages": "メッセージを開く",
     "pins": "ピン留めメッセージ",
-    "search": "メッセージを検索",
-    "voice": {
-      "closeChatA11y": "チャットを閉じる"
-    }
+    "search": "メッセージを検索"
   },
   "home": "ホーム",
   "loading": "読み込み中…",
   "loadingChannel": "チャンネルを読み込み中…",
   "loadingMembersEllipsis": "メンバーを読み込み中…",
   "mentions": {
+    "changelog": "更新履歴",
     "channelNoAccess": "アクセス権なし",
     "channels": "チャンネル",
     "channelsMatching": "「{{query}}」に一致するチャンネル",
@@ -435,6 +416,7 @@
     "unknownRole": "不明なロール"
   },
   "message": {
+    "deleteConfirm": "このメッセージを削除してもよろしいですか？この操作は元に戻せません。",
     "deleteFailed": "メッセージの削除に失敗しました: {{error}}",
     "edited": "(編集済み)",
     "jumpFailed": "メッセージが見つかりませんでした",
@@ -554,7 +536,9 @@
     "sendsAt": "{{time}} に送信",
     "setTime": "時刻を設定",
     "tomorrowAt": "明日 {{time}}",
-    "uploadFile": "ファイルをアップロード"
+    "uploadFile": "ファイルをアップロード",
+    "uploadPhotos": "写真とビデオ",
+    "uploadFiles": "ファイル"
   },
   "search": {
     "activeAfter": "{{date}} 以降",
@@ -644,6 +628,7 @@
     },
     "controls": {
       "audioInMinecraft": "Minecraft 経由で接続されています — マイクとスピーカーはゲーム内にあります",
+      "cameraOptions": "カメラのオプション",
       "connectedViaMinecraft": "Minecraft 経由で接続されました",
       "deafen": "スピーカーミュート",
       "deafened": "スピーカーミュート中",
@@ -653,11 +638,11 @@
       "holdToTalkA11y": "押し続けて話す",
       "live": "ライブ",
       "mute": "ミュート",
-      "muted": "ミュート中",
       "muteStream": "ストリームをミュート",
       "muteStreamAudio": "ストリーム音声をミュート",
       "muteUser": "ユーザーをミュート",
       "muteUserLocally": "このユーザーをローカルでミュート",
+      "muted": "ミュート中",
       "noiseSuppression": "ノイズ対策",
       "noiseSuppressionA11y": "ノイズ抑制",
       "noiseSuppressionApplying": "申請中…",
@@ -670,6 +655,7 @@
       "spaceMuted": "スペースミュート",
       "stopSharing": "共有を停止",
       "streamVolume": "ストリームの音量",
+      "switchCamera": "カメラを切り替え",
       "talking": "話し中…",
       "undeafen": "スピーカーミュート解除",
       "unmute": "ミュート解除",
@@ -717,8 +703,7 @@
     "participant": {
       "serverDeafened": "サーバーでスピーカーミュート",
       "serverMuted": "サーバーでミュート",
-      "speaking": "発話中",
-      "you": "（あなた）"
+      "speaking": "発話中"
     },
     "peopleInVoice_one": "{{count}} 人がボイスチャンネルにいます",
     "peopleInVoice_other": "{{count}} 人がボイスチャンネルにいます",
@@ -754,7 +739,6 @@
       "deafenedBody": "このチャンネルには特別な権限があります。聞くには、スペースモデレーターや管理者などがスピーカーミュートを解除する必要があります。",
       "deafenedTitle": "スペーススピーカーミュート",
       "dismiss": "了解！",
-      "dismissMobile": "わかりました",
       "mutedBody": "このチャンネルには特別な権限があります。話すには、スペースモデレーターや管理者などがミュートを解除する必要があります。",
       "mutedTitle": "スペースミュート"
     },

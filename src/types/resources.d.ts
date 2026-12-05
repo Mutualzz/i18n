@@ -73,7 +73,7 @@ export default interface Resources {
       "termsOfService": "Terms of Service"
     },
     "login": {
-      "deletionCancelled": "Welcome back! Your account deletion has been cancelled.",
+      "deletionCancelled": "Welcome back! Your account deletion has been canceled.",
       "forgotPassword": "Forgot Your Password?",
       "inviteContext": "You are logging in to accept an invite to join a space:",
       "missingCredentials": "Enter your username or email and your password",
@@ -91,14 +91,16 @@ export default interface Resources {
         "defaultSpaceName": "{{displayName}}'s Space",
         "name": "Name",
         "nameRequired": "Name Is Required",
-        "reset": "Reset",
         "spaceNameA11y": "Space Name",
         "title": "Create a Space",
         "upload": "Upload"
       },
+      "discordImport": {
+        "importServer": "Import Your Server",
+        "movingFromDiscord": "Moving From Discord?"
+      },
       "joinSpace": {
         "backToCreating": "Back to Creating",
-        "continue": "Continue",
         "description": "Enter an invite below to join an existing space",
         "examplesIntro": "Invites should look like:",
         "inviteLink": "Invite Link",
@@ -144,6 +146,7 @@ export default interface Resources {
     "actions": {
       "addReaction": "Add Reaction",
       "bookmark": "Bookmark",
+      "copy": "Copy",
       "copyMessageLink": "Copy Message Link",
       "copyText": "Copy Text",
       "delete": "Delete",
@@ -179,12 +182,10 @@ export default interface Resources {
       "button": "Call",
       "calling": "Calling…",
       "decline": "Decline",
-      "ended": "Call Ended",
       "endedLasted": "Call Ended — Lasted {{duration}}",
       "inCall": "In Call",
       "incoming": "Incoming Call",
       "join": "Join Call",
-      "missed": "Missed Call",
       "missedFrom": "You missed a call from {{name}}",
       "soloTimeout": "You can't stay in this channel that long — bandwidth doesn't grow on trees",
       "start": "Start Call",
@@ -244,7 +245,6 @@ export default interface Resources {
       "banMember": "Ban {{username}}",
       "block": "Block",
       "cancelFriendRequest": "Cancel Friend Request",
-      "channelSettings": "Channel Settings",
       "closeDm": "Close DM",
       "copyLink": "Copy Link",
       "copyProfileLink": "Copy Profile Link",
@@ -270,8 +270,8 @@ export default interface Resources {
       "manageGroup": "Manage Group",
       "markAsRead": "Mark as Read",
       "message": "Message",
-      "moveDown": "Move Down",
-      "moveUp": "Move Up",
+      "moderation": "Moderation",
+      "moveToVoice": "Move to…",
       "muteChannel": "Mute Channel",
       "muteDuration1h": "For 1 Hour",
       "muteDuration1w": "For 1 Week",
@@ -279,7 +279,6 @@ export default interface Resources {
       "muteDuration8h": "For 8 Hours",
       "muteNotifications": "Mute Notifications",
       "muteSpace": "Mute Space",
-      "muteSpaceForDuration": "Mute for a Duration…",
       "muteUntilTurnBackOn": "Until I Turn It Back On",
       "noRolesAssigned": "No Roles Assigned",
       "noRolesToAssign": "No Roles to Assign",
@@ -294,11 +293,13 @@ export default interface Resources {
       "openInStaffPanel": "Open in Staff Panel",
       "removeFriend": "Remove Friend",
       "removeFromGroup": "Remove from Group",
+      "reorderChannels": "Reorder Channels",
       "reportAccount": "This Account",
       "reportSpace": "Report Space",
       "reportSpaceLabel": "This Space",
       "reportUser": "Report User",
       "roles": "Roles",
+      "stream": "Stream",
       "suppressEveryone": "Suppress @everyone",
       "suppressRoles": "Suppress @role Mentions",
       "unblock": "Unblock",
@@ -316,7 +317,6 @@ export default interface Resources {
     "dm": {
       "addFriendsHint": "You can add {{count}} more friend" | "You can add {{count}} more friends",
       "createFailed": "Failed to Create DM",
-      "createGroupA11y": "Create Group DM",
       "createGroupMessage": "Create Group Message",
       "createMessage": "Create Message",
       "createTitle": "New Message",
@@ -325,7 +325,6 @@ export default interface Resources {
       "newMessage": "New Message",
       "rotate90": "Rotate 90°",
       "searchPeople": "Search People",
-      "selected": "Selected",
       "title": "Direct Messages"
     },
     "downloading": "Downloading…",
@@ -365,10 +364,12 @@ export default interface Resources {
       "actions": {
         "deleteComment": "Delete Comment",
         "deletePost": "Delete Post",
+        "like": "Like",
         "openPost": "Open Post",
         "reportComment": "Report Comment",
         "reportPost": "Report Post",
         "savePost": "Save Post",
+        "unlike": "Unlike",
         "unsavePost": "Unsave Post"
       },
       "comments": {
@@ -399,6 +400,8 @@ export default interface Resources {
         "schedulePost": "Schedule Post",
         "viewScheduled": "View Scheduled Posts"
       },
+      "deleteCommentConfirm": "Are you sure you want to delete this comment? This can't be undone.",
+      "deletePostConfirm": "Are you sure you want to delete this post? This can't be undone.",
       "embed": {
         "attachments": "{{count}} Attachment" | "{{count}} Attachments",
         "loadingPost": "Loading Post…"
@@ -413,9 +416,7 @@ export default interface Resources {
       },
       "header": {
         "createPost": "Create Post",
-        "createPostSheetTitle": "Create Post",
-        "customizeProfile": "Customize Profile",
-        "myProfile": "My Profile"
+        "createPostSheetTitle": "Create Post"
       },
       "media": {
         "goToMediaA11y": "Go to Media {{index}}",
@@ -447,12 +448,6 @@ export default interface Resources {
         "saves": "Saves",
         "switchMode": "Switch to {{mode}}"
       },
-      "tabs": {
-        "forYou": "For You",
-        "friends": "Friends",
-        "saved": "Saved",
-        "scheduled": "Scheduled"
-      },
       "title": "Feed"
     },
     "friends": {
@@ -461,7 +456,6 @@ export default interface Resources {
       "allCount": "All - {{count}}" | "All - {{count}}",
       "alreadyFriends": "Already Friends",
       "alreadySent": "Already Sent Request",
-      "blockedBeforeRequest": "You have blocked this user. Unblock them before sending a request.",
       "copied": "Copied",
       "copy": "Copy",
       "creatingLink": "Creating Your Friend Link…",
@@ -492,35 +486,26 @@ export default interface Resources {
       "usernamePlaceholder": "Enter Username"
     },
     "groupDm": {
-      "addRecipientFailed": "Failed to Add Recipient",
       "conversationOptionsA11y": "Conversation Options",
       "delete": "Delete Group",
-      "deleteFailed": "Failed to Delete Group",
       "edit": "Edit Group",
       "groupFullCount": "This Group Is Full ({{current}}/{{max}})",
       "leave": "Leave Group",
-      "leaveFailed": "Failed to Leave Group",
       "manage": {
         "changeIcon": "Change Icon",
-        "deleteGroup": "Delete Group",
         "groupName": "Group Name",
         "icon": "Icon",
-        "leaveGroup": "Leave Group",
         "members": "Members",
         "remove": "Remove",
         "removeIcon": "Remove Icon",
-        "removing": "Removing…",
         "round": "Round",
         "saveChanges": "Save Changes",
-        "title": "Manage Group",
-        "you": "(you)"
+        "title": "Manage Group"
       },
       "maxRecipients": "Group DMs cannot exceed 9 recipients (10 including you)",
       "membersCount": "Members - {{value}}",
       "namePlaceholder": "e.g. Game Night",
       "noFriendsToAdd": "No Friends to Add",
-      "removeMemberFailed": "Failed to Remove Member",
-      "saveFailed": "Failed to Save Group",
       "spotsRemaining": "{{count}} Spot Remaining" | "{{count}} Spots Remaining",
       "title": "Group DM"
     },
@@ -543,11 +528,13 @@ export default interface Resources {
     "loadingChannel": "Loading Channel…",
     "loadingMembersEllipsis": "Loading Members…",
     "mentions": {
+      "changelog": "Changelog",
       "channelNoAccess": "No Access",
       "channels": "Channels",
       "channelsMatching": "Channels Matching \"{{query}}\"",
       "members": "Members",
       "membersMatching": "Members Matching \"{{query}}\"",
+      "messageLink": "{{name}} › Message",
       "notifyEveryone": "Notify everyone who has permission to view this channel",
       "notifyHere": "Notify everyone online who has permission to view this channel",
       "notifyRole": "Notify users with this role who have permission to view this channel",
@@ -557,6 +544,7 @@ export default interface Resources {
       "unknownRole": "Unknown Role"
     },
     "message": {
+      "deleteConfirm": "Are you sure you want to delete this message? This can't be undone.",
       "deleteFailed": "Failed to Delete Message: {{error}}",
       "edited": "(edited)",
       "jumpFailed": "Couldn't Find That Message",
@@ -622,6 +610,12 @@ export default interface Resources {
       "previous": "Previous Pinned Message"
     },
     "privateSpace": "Private Space",
+    "profilePopout": {
+      "addRole": "Add Role",
+      "moreRoles": "{{count}} More Role" | "{{count}} More Roles",
+      "removeRole": "Remove {{role}}",
+      "showFewerRoles": "Show Fewer Roles"
+    },
     "reminders": {
       "custom": "Custom…",
       "customInvalid": "Pick a time at least a minute from now and within a year",
@@ -671,7 +665,9 @@ export default interface Resources {
       "sendsAt": "Sends {{time}}",
       "setTime": "Set Time",
       "tomorrowAt": "Tomorrow at {{time}}",
-      "uploadFile": "Upload a File"
+      "uploadFile": "Upload a File",
+      "uploadFiles": "Files",
+      "uploadPhotos": "Photos & Videos"
     },
     "search": {
       "activeAfter": "After {{date}}",
@@ -759,6 +755,7 @@ export default interface Resources {
       },
       "controls": {
         "audioInMinecraft": "You're connected via Minecraft — mic and speakers are in-game",
+        "cameraOptions": "Camera Options",
         "connectedViaMinecraft": "Connected via Minecraft",
         "deafen": "Deafen",
         "deafened": "Deafened",
@@ -785,6 +782,7 @@ export default interface Resources {
         "spaceMuted": "Space Muted",
         "stopSharing": "Stop Sharing",
         "streamVolume": "Stream Volume",
+        "switchCamera": "Switch Camera",
         "talking": "Talking…",
         "undeafen": "Undeafen",
         "unmute": "Unmute",
@@ -890,12 +888,10 @@ export default interface Resources {
     "a11y": {
       "allowPermission": "Allow {{label}}",
       "closeModal": "Close Modal",
-      "closeProfile": "Close Profile",
       "createChannelInCategory": "Create Channel in Category",
       "decrement": "Decrement",
       "deleteExpression": "Delete :{{name}}:",
       "deleteInvite": "Delete Invite",
-      "deleteNamed": "Delete {{name}}",
       "denyPermission": "Deny {{label}}",
       "editWidgetHint": "Opens the widget editor. Long press to rearrange widgets.",
       "expandWidget": "Expand {{type}} Widget",
@@ -912,7 +908,6 @@ export default interface Resources {
       "randomColorHint": "Picks a random color",
       "rangeSliderHint": "Range slider. Adjust by dragging.",
       "removeColorStop": "Remove Color Stop",
-      "removeMemberFromRole": "Remove {{member}} from {{role}}",
       "reorder": "Reorder",
       "sent": "Sent",
       "settings": "Settings",
@@ -962,6 +957,13 @@ export default interface Resources {
       "sameElse": "MM/DD/YYYY h:mm A"
     },
     "cancel": "Cancel",
+    "changelog": {
+      "platforms": {
+        "desktop": "Desktop {{version}}",
+        "desktopRust": "New Desktop {{version}}",
+        "mobile": "Mobile {{version}}"
+      }
+    },
     "clear": "Clear",
     "close": "Close",
     "connection": {
@@ -987,16 +989,12 @@ export default interface Resources {
       "chooseEmoji": "Choose Status Emoji",
       "clearA11y": "Clear Custom Status",
       "editA11y": "Edit Custom Status",
-      "heading": "Custom Status",
       "label": "Status",
       "pickEmoji": "Pick an Emoji",
       "placeholder": "Enter Your Status…",
-      "removeEmoji": "Remove Emoji",
       "setPlaceholder": "Set Custom Status…",
-      "setShort": "Set a Custom Status…",
       "syncLyrics": "Show Song Lyrics as My Status While Listening",
-      "title": "Set Your Status",
-      "whatsOnYourMind": "What's on Your Mind?"
+      "title": "Set Your Status"
     },
     "datePicker": {
       "chooseDate": "Choose Date",
@@ -1071,6 +1069,7 @@ export default interface Resources {
         "shadow": "Shadow",
         "shimmer": "Shimmer"
       },
+      "formatting": "Formatting",
       "italic": "Italic",
       "spoiler": "Spoiler",
       "strikethrough": "Strikethrough",
@@ -1085,6 +1084,7 @@ export default interface Resources {
     },
     "media": {
       "download": "Download",
+      "downloadFailed": "Couldn't download the file",
       "pause": "Pause",
       "play": "Play",
       "volume": "Volume"
@@ -1160,6 +1160,7 @@ export default interface Resources {
       "spacePartnerRejected": "Your partner application for {{space}} was declined",
       "spaceVanityChanged": "Mutualzz staff changed the vanity URL of {{space}} to /invite/{{code}}",
       "spaceVanityRemoved": "Mutualzz staff removed the vanity URL of {{space}}",
+      "themeFontRemoved": "{{font}} is no longer available, so {{theme}} now uses the default font",
       "today": "Today",
       "unreadMentions": "{{count}} Unread Mention" | "{{count}} Unread Mentions",
       "unreads": "Unreads",
@@ -1200,6 +1201,7 @@ export default interface Resources {
       "description": "Reports are reviewed by staff. Choose the reason that best fits.",
       "detailsPlaceholder": "Add More Detail (Optional)",
       "reasons": {
+        "copyright": "Copyright or License Violation",
         "harassment": "Harassment or Abuse",
         "hate_speech": "Hate Speech",
         "impersonation": "Impersonation",
@@ -1215,7 +1217,6 @@ export default interface Resources {
       "title": "Report {{label}}"
     },
     "reset": "Reset",
-    "restore": "Restore",
     "retry": "Retry",
     "save": "Save",
     "saveChanges": "Save Changes",
@@ -1236,8 +1237,7 @@ export default interface Resources {
       "invisible": "Invisible",
       "invisibleDescription": "Appear Offline",
       "offline": "Offline",
-      "online": "Online",
-      "saveCustom": "Save Custom Status"
+      "online": "Online"
     },
     "support": {
       "categories": {
@@ -1348,6 +1348,8 @@ export default interface Resources {
     },
     "uploadCustomFont": "Upload Custom Font",
     "whatsNew": {
+      "missed": "You Missed {{count}} More Update" | "You Missed {{count}} More Updates",
+      "seeAll": "See All Updates",
       "title": "What's New"
     }
   },
@@ -1367,7 +1369,6 @@ export default interface Resources {
       "changeEmail": "Change Email",
       "changePassword": "Change Password",
       "changePasswordSuccess": "Your Password Was Changed Successfully",
-      "changeUsername": "Change Username",
       "changingUsername": "Changing Username",
       "code": "Code",
       "confirm": "Confirm",
@@ -1392,7 +1393,6 @@ export default interface Resources {
       "logoutOtherSessions": "Log Out Everywhere Else",
       "logoutOtherSessionsConfirm": "This will sign you out on all other devices. Continue?",
       "newEmail": "New Email Address",
-      "newEmailShort": "New Email",
       "newPassword": "New Password",
       "newUsername": "New Username",
       "noSessions": "No Active Sessions Found",
@@ -1412,12 +1412,11 @@ export default interface Resources {
       "unverified": "(Unverified)",
       "username": "Username",
       "verificationCode": "Verification Code",
-      "verify": "Verify",
-      "verifyEmail": "Verify Email"
+      "verify": "Verify"
     },
     "appearance": {
       "adaptWithCurrentTheme": "Adapt with Current Theme",
-      "colorThemes": "Color Themes",
+      "browseThemes": "Browse Themes",
       "convertEmoticons": "Convert Emoticons to Emoji",
       "convertEmoticonsDescription": "Automatically turn text emoticons like :) into emoji",
       "createCustomTheme": "Create Custom Theme",
@@ -1429,7 +1428,7 @@ export default interface Resources {
       "noDescription": "No Description",
       "normal": "Normal",
       "preferEmbossed": "Prefer Embossed Style",
-      "preferEmbossedShort": "Prefer Embossed",
+      "savedThemes": "Saved Themes",
       "spellcheck": "Spellcheck",
       "spellcheckDescription": "Underline misspelled words and show suggestions in the right-click menu",
       "startupMode": "Startup Mode",
@@ -1444,7 +1443,6 @@ export default interface Resources {
       "uiDensityDefault": "Default",
       "uiDensityDescription": "Adjust spacing across sidebars, settings, and navigation",
       "uiDensitySpacious": "Spacious",
-      "uiDensityTitle": "UI Density",
       "yourIcons": "Your Icons",
       "yourThemes": "Your Themes"
     },
@@ -1564,7 +1562,7 @@ export default interface Resources {
       "launchAtLogin": "Launch at Login",
       "launchAtLoginDescription": "Start Mutualzz automatically when you sign in to your computer",
       "linuxLibrariesBody": "The new Mutualzz needs a few system packages. Install them now?",
-      "linuxLibrariesCancelled": "The installation was cancelled.",
+      "linuxLibrariesCancelled": "The installation was canceled.",
       "linuxLibrariesCopied": "Copied",
       "linuxLibrariesFailed": "The packages couldn't be installed.",
       "linuxLibrariesInstall": "Install",
@@ -1609,7 +1607,7 @@ export default interface Resources {
     },
     "discordAuth": {
       "alreadyLinked": "This Discord account is already linked to another Mutualzz account",
-      "cancelled": "Discord Request Cancelled",
+      "cancelled": "Discord Request Canceled",
       "completeDescription": "Choose a username and confirm your date of birth",
       "completeTitle": "Finish Creating Your Account",
       "continueInApp": "Continue in Mutualzz. You can close this tab.",
@@ -1629,6 +1627,7 @@ export default interface Resources {
       "username": "Username"
     },
     "discordImport": {
+      "alreadyImported": "You already imported {{server}} into this space on {{date}}. Importing again adds a second copy.",
       "authorizeHint": "Discord will ask you to pick a server and add the Mutualzz bot. The bot leaves once the import finishes.",
       "channels": "Channels",
       "chooseDifferentServer": "Choose a Different Server",
@@ -1638,14 +1637,18 @@ export default interface Resources {
       "emojis": "Emojis",
       "expressionCount": "{{selected}}/{{max}} Emojis & Stickers",
       "expressionLimit": "Spaces can hold {{max}} emojis and stickers. Deselect {{over}} to continue.",
+      "expressionLimitExisting": "This space has room for {{max}} more emojis and stickers. Deselect {{over}} to continue.",
       "expressionsSkipped": "{{count}} emoji or sticker couldn't be downloaded" | "{{count}} emojis or stickers couldn't be downloaded",
       "failed": "Import Failed",
       "import": "Import",
       "importAnother": "Import Another Server",
       "importFromDiscord": "Import from Discord",
+      "importIntoSpaceHint": "Adds what you selected to {{name}}. Nothing already in the space is changed.",
       "importStep": "Import",
       "importStepHint": "Creates a new space with this layout. You can rename it later.",
       "importSummary": "Importing {{channels}} channels, {{roles}} roles and {{expressions}} emojis & stickers",
+      "importTarget": "Import Into",
+      "importedIntoSpace": "Added to your space.",
       "intro": "Import the channel layout, permissions, roles, emojis, stickers and server icon from a Discord server. Message history is not imported.",
       "inviteReady": "Space created. Invite code: {{code}}.",
       "nothingSelected": "Select at Least One Thing to Import",
@@ -1669,12 +1672,14 @@ export default interface Resources {
         "emojis": "Downloading Emojis & Stickers",
         "fetching": "Reading Server from Discord",
         "finishing": "Finishing Up",
+        "preparingSpace": "Preparing Space",
         "roles": "Creating Roles",
         "space": "Creating Space"
       },
       "stickers": "Stickers",
       "successTitle": "{{name}} Is Ready",
-      "tapToToggle": "Tap items to include or skip them"
+      "tapToToggle": "Tap items to include or skip them",
+      "targetNewSpace": "New Space"
     },
     "expressions": {
       "animatedEmojis": "Animated Emojis",
@@ -1689,8 +1694,6 @@ export default interface Resources {
       "image": "Image",
       "name": "Name",
       "nameEmpty": "Expression Name Cannot Be Empty",
-      "namePlaceholderEmoji": "my_emoji",
-      "namePlaceholderSticker": "my_sticker",
       "noEmojis": "No Emojis Created Yet",
       "noStickers": "No Stickers Created Yet",
       "slotsAvailable": "{{count}} Slot Available" | "{{count}} Slots Available",
@@ -1702,32 +1705,69 @@ export default interface Resources {
       "upload": "Upload",
       "uploadEmoji": "Upload Emoji",
       "uploadEmojiTitle": "Upload Emoji",
-      "uploadFailedEmoji": "Failed to Upload Emoji",
-      "uploadFailedSticker": "Failed to Upload Sticker",
       "uploadSticker": "Upload Sticker",
       "uploadStickerTitle": "Upload Sticker",
-      "uploading": "Uploading…",
-      "useAs": "Use as :{{name}}:"
+      "uploading": "Uploading…"
     },
     "fonts": {
+      "actionFailed": "Font Action Failed",
+      "browse": "Browse Fonts",
       "customFont": "Custom Font",
       "defaultOption": "Default ({{family}})",
+      "delete": "Delete Font",
+      "deleteDescription": "Delete {{name}}? Profiles and themes using it will switch to the default font.",
       "label": "Font",
+      "licenses": {
+        "apache": "Apache License 2.0",
+        "cc0": "Public Domain (CC0)",
+        "ofl": "SIL Open Font License",
+        "owned": "I Made This Font or Own Its Rights",
+        "ufl": "Ubuntu Font License",
+        "unknown": "Unknown License"
+      },
       "loadFromProvider": "Load from Google / Bunny Fonts",
       "noFonts": "No Fonts to Show",
       "noMatch": "No Catalog Fonts Match \"{{query}}\"",
       "pangram": "The quick brown fox jumps over the lazy dog",
       "preview": "Preview",
+      "private": "Private",
+      "public": "Public",
+      "publish": {
+        "action": "Publish",
+        "confirmRights": "I have the right to share this font",
+        "description": "Published fonts show up in the community font library, where anyone can save and use them.",
+        "detected": "This font file includes the {{license}}, so it can be shared.",
+        "failed": "Failed to Publish Font",
+        "licensePlaceholder": "Pick a License",
+        "notDetected": "This font file doesn't say which license it uses. Pick the license it's released under.",
+        "success": "Font Published",
+        "title": "Publish {{name}}"
+      },
+      "publishAction": "Publish to Community",
+      "removed": "Removed by Staff",
       "resetToDefault": "Reset to Default",
+      "restricted": "This Font's License Doesn't Allow Sharing",
+      "save": "Save Font",
+      "savedLabel": "Saved",
+      "searchCommunity": "Search Community Fonts…",
       "searchPlaceholder": "Search Fonts or Type a Google Font Name…",
       "searchPlaceholderShort": "Search Fonts",
+      "sections": {
+        "catalog": "Catalog",
+        "community": "Community",
+        "own": "Your Fonts",
+        "saved": "Saved Fonts"
+      },
       "signInToUpload": "Sign In to Upload a Custom Font",
+      "unpublish": "Remove From Community",
+      "unsave": "Remove From Saved",
       "uploadFailed": "Failed to Upload Font",
       "uploadHint": "TTF, OTF, WOFF, or WOFF2, up to 5 MB. Loads on demand when your theme or profile is viewed.",
       "uploaded": "Uploaded Font",
       "uploadedNamed": "Uploaded · {{name}}",
       "uploadedSuccess": "Font Uploaded",
-      "useQuoted": "Use \"{{name}}\""
+      "useQuoted": "Use \"{{name}}\"",
+      "uses": "Saves: {{count}}"
     },
     "helpAndSupport": "Help & Support",
     "keybinds": {
@@ -1803,6 +1843,9 @@ export default interface Resources {
       "resetDmChannelListWidth": "Reset DM List Width",
       "resetDmChannelListWidthAction": "Reset",
       "resetDmChannelListWidthDescription": "Restore the direct message list to its default width",
+      "resetFeedSidebarWidth": "Reset Feed Sidebar Width",
+      "resetFeedSidebarWidthAction": "Reset",
+      "resetFeedSidebarWidthDescription": "Restore the feed sidebar to its default width",
       "resetSpaceOrder": "Reset Space Order",
       "resetSpaceOrderAction": "Reset",
       "resetSpaceOrderDescription": "Restore your space list to the default order",
@@ -1823,6 +1866,7 @@ export default interface Resources {
       "banCommandHint": "Runs as the console. {name} and {reason} are filled in. Only ban and unban commands are allowed, like tempban or litebans:ban.",
       "banCommandLabel": "Ban Command",
       "banDescription": "Bans them on every connected Minecraft server of this bridge and removes them from the bridge. They won't be added back while banned.",
+      "banInGameLater": "No connected server has remote moderation on, so for now this only removes them from the bridge on Mutualzz. They're banned in game once a server with remote moderation connects.",
       "banTitle": "Ban {{name}}?",
       "bannedBy": "Banned by {{name}} on {{date}}",
       "bansEmpty": "No One Is Banned",
@@ -1888,9 +1932,9 @@ export default interface Resources {
       "inventoryCancelAllConfirmTap": "Tap Again to Cancel All",
       "inventoryCancelEdit": "Cancel",
       "inventoryCancelEditWithLater": "Cancel (+{{count}} Later)" | "Cancel (+{{count}} Later)",
-      "inventoryDelete": "Delete Saved Inventory",
-      "inventoryDeleteConfirm": "Click Again to Delete",
-      "inventoryDeleteConfirmTap": "Tap Again to Delete",
+      "inventoryDelete": "Remove Stored Copy",
+      "inventoryDeleteConfirm": "Click Again to Remove",
+      "inventoryDeleteConfirmTap": "Tap Again to Remove",
       "inventoryEditAmount": "Set {{slot}} to {{amount}}",
       "inventoryEditGive": "Give {{amount}}× {{item}} in {{slot}}",
       "inventoryEditOffline": "Player is offline. Edits are applied the next time they join this server.",
@@ -1899,7 +1943,7 @@ export default interface Resources {
       "inventoryEditRemove": "Remove {{slot}}",
       "inventoryEditSlot": "Slot {{slot}}",
       "inventoryEditSlotEnder": "Ender Chest {{slot}}",
-      "inventoryEditsCancelled": "{{count}} Edit Cancelled" | "{{count}} Edits Cancelled",
+      "inventoryEditsCancelled": "{{count}} Edit Canceled" | "{{count}} Edits Canceled",
       "inventoryEmpty": "No inventory yet. Join the server once and it will show up here.",
       "inventoryEmptyPlayer": "No Inventory Saved for {{name}} Yet",
       "inventoryEnderChest": "Ender Chest",
@@ -2120,7 +2164,6 @@ export default interface Resources {
       "musicDescription": "Show the song you're playing on this phone while Mutualzz is open",
       "musicTitle": "Music",
       "presenceDescriptionMobile": "Idle detection on desktop automatically marks you as idle after inactivity. On mobile, use your status picker to set Online, Idle, Do Not Disturb, or Invisible - including timed durations.",
-      "presenceTitle": "Presence",
       "pushDescriptionDesktop": "Push notifications are delivered to the mobile app when you are idle or offline. These settings sync across your devices.",
       "pushDescriptionMobile": "Sent to your phone when you are idle or offline. DMs support quick reply from the notification shade.",
       "pushTitle": "Push Notifications",
@@ -2156,6 +2199,12 @@ export default interface Resources {
       "exploreFeed": "Explore Feed",
       "finishLater": "Finish Later",
       "next": "Next",
+      "profileNudge": {
+        "customize": "Customize Profile",
+        "description": "Add blocks, a profile theme, a background or music so people see more than your name.",
+        "notNow": "Not Now",
+        "title": "Make Your Profile Yours"
+      },
       "progress": "Step {{current}} of {{total}}",
       "runAgain": "Account Setup",
       "runAgainAction": "Run Again",
@@ -2251,7 +2300,6 @@ export default interface Resources {
           "deleteDraft": "Delete Draft",
           "deleteSelectedAvatar": "Delete Selected Avatar",
           "draftsPlaceholder": "{{count}} Draft" | "{{count}} Drafts",
-          "drawAvatarTitle": "Draw Avatar",
           "drawBeforeSaving": "Draw Something Before Saving",
           "drawDraftsDescription": "Pick up a saved sketch or continue editing one below",
           "drawDraftsTitle": "Draw Drafts",
@@ -2290,7 +2338,6 @@ export default interface Resources {
       "avatarRemoved": "Avatar Removed",
       "avatarStudio": "Avatar Studio",
       "avatarStudioDescriptionDesktop": "Open the full editor for upload, drawing, and previews — or jump in quickly below",
-      "avatarStudioDescriptionMobile": "Upload a new avatar or jump in quickly below",
       "blocks": {
         "activity": "Activity",
         "addLink": "Add Link",
@@ -2331,7 +2378,6 @@ export default interface Resources {
         "noLinksYet": "No Links Yet",
         "noMutualSpaces": "No Mutual Spaces",
         "noRecentActivity": "No Recent Activity",
-        "noResults": "No Results",
         "noRolesToShow": "No Roles to Show",
         "notFriendsYet": "Not Friends Yet",
         "nowPlaying": "Now Playing",
@@ -2364,7 +2410,6 @@ export default interface Resources {
       "currentAvatar": "Current Avatar",
       "currentAvatarDescription": "Preview your current avatar before switching to another upload or preset",
       "customizeProfile": "Customize Profile",
-      "displayNameDescription": "Update how your name appears across Mutualzz",
       "done": "Done",
       "draw": {
         "background": "Background",
@@ -2382,9 +2427,13 @@ export default interface Resources {
       },
       "editor": {
         "addLink": "Add Link",
+        "addWidget": "Add Widget",
+        "arrangeHint": "Hold a widget and drag it to move it. Tap a widget to edit it.",
         "backToEditing": "Back to Editing",
         "background": "Background",
         "banner": "Banner",
+        "bannerPosition": "Banner Position",
+        "bannerPositionHint": "Choose which part of your banner shows at the top of your profile",
         "bio": "Bio",
         "bioPlaceholder": "Tell People About Yourself",
         "changeBanner": "Change Banner",
@@ -2396,6 +2445,7 @@ export default interface Resources {
         "failedResetProfile": "Failed to Reset Profile",
         "failedSaveProfile": "Failed to Save Profile",
         "failedUploadBanner": "Failed to Upload Banner",
+        "finishArranging": "Finish Arranging",
         "foldLine": "Visible Without Scrolling",
         "foldLineHint": "Visitors on a typical 16:9 screen see down to this line before scrolling",
         "keepEditing": "Keep Editing",
@@ -2412,6 +2462,7 @@ export default interface Resources {
         "noWidgetsYet": "No Widgets Yet",
         "pageFont": "Page Font",
         "pageFontPlaceholder": "Inter, Rubik, etc",
+        "previewHint": "See your full profile page and profile sheet with your unsaved changes",
         "profileMusicUrl": "Profile Music URL",
         "profileSaved": "Profile Saved",
         "pronouns": "Pronouns",
@@ -2431,7 +2482,10 @@ export default interface Resources {
           "page": "Page",
           "popout": "Popout"
         },
-        "widgetCount": "{{count}} Widget on Your Mobile Profile" | "{{count}} Widgets on Your Mobile Profile"
+        "widgetCount": "{{count}} Widget on Your Mobile Profile" | "{{count}} Widgets on Your Mobile Profile",
+        "widgetSize": "Widget Size: {{size}}",
+        "widgetSizeHint": "Switches to the next size",
+        "widgetsHint": "Tap a widget to edit it. Hold a widget to rearrange."
       },
       "embed": {
         "kinds": {
@@ -2449,7 +2503,6 @@ export default interface Resources {
       "failedRemoveAvatar": "Failed to Remove Avatar",
       "failedRestoreAvatar": "Failed to Restore Avatar",
       "failedUpdateAvatar": "Failed to Update Avatar",
-      "failedUpdateDisplayName": "Failed to Update Display Name",
       "failedUploadAvatar": "Failed to Upload Avatar",
       "gallery": {
         "empty": "Add Images in the Block Settings",
@@ -2481,6 +2534,9 @@ export default interface Resources {
             "alwaysShown": "Always Shown",
             "hide": "Hide Badge",
             "hint": "Drag to reorder. Hidden badges stay on your account but aren't shown on your profile.",
+            "hintMobile": "Use the arrows to reorder. Hidden badges stay on your account but aren't shown on your profile.",
+            "moveDown": "Move {{badge}} Down",
+            "moveUp": "Move {{badge}} Up",
             "reset": "Reset to Default",
             "show": "Show Badge",
             "title": "Badges"
@@ -2603,7 +2659,7 @@ export default interface Resources {
           },
           "textAlign": "Text Alignment",
           "textAligns": {
-            "center": "Centre",
+            "center": "Center",
             "left": "Left",
             "right": "Right"
           },
@@ -2649,7 +2705,7 @@ export default interface Resources {
           "kind": "Type",
           "mismatch": "That isn't a {{kind}} link this block can play",
           "url": "Link",
-          "urlHint": "Paste a link to a video, track, album or playlist. The type switches automatically when it recognises the link."
+          "urlHint": "Paste a link to a video, track, album or playlist. The type switches automatically when it recognizes the link."
         },
         "failedAdjustCrop": "Failed to Adjust Crop",
         "failedPickImage": "Failed to Pick Image",
@@ -2749,7 +2805,6 @@ export default interface Resources {
           "reset": "Reset Rotation",
           "title": "Rotation: {{value}}°"
         },
-        "searchFailed": "Search Failed",
         "selectedBlock": "Selected Block",
         "size": {
           "height": "Height ({{value}}%)",
@@ -2785,7 +2840,8 @@ export default interface Resources {
           "friends": "Friends",
           "hint": "Who can see this block on your profile. The eye in Layers switches between Everyone and Only me.",
           "nobody": "Only Me",
-          "title": "Visible To"
+          "title": "Visible To",
+          "widgetHint": "Who can see this widget on your profile. Only Me widgets stay visible to you in Edit Widgets."
         },
         "wavNotSupported": "WAV files are not supported. Please upload an MP3.",
         "writeSomething": "Write Something…",
@@ -2852,7 +2908,6 @@ export default interface Resources {
       "quickEdit": "Quick Edit",
       "remove": "Remove",
       "removeCurrentAvatar": "Remove Current Avatar",
-      "saveChanges": "Save Changes",
       "saving": "Saving…",
       "seo": {
         "configuredDescription": "View {{name}}'s customized profile on Mutualzz",
@@ -2890,7 +2945,8 @@ export default interface Resources {
           "nameStyle": "Name Style",
           "pageFont": "Page Font",
           "pronouns": "Pronouns",
-          "theme": "Theme"
+          "theme": "Theme",
+          "widgets": "Mobile Widgets"
         },
         "showMain": "Show Main Profile",
         "showSpace": "Show Space Profile",
@@ -2920,6 +2976,7 @@ export default interface Resources {
       },
       "widgets": {
         "copyFromDesktop": "Copy Layout from Desktop",
+        "copyFromMain": "Copy Widgets from Main Profile",
         "defaults": {
           "linkLabel": "My Link",
           "musicTitle": "Favorite Song",
@@ -2962,6 +3019,8 @@ export default interface Resources {
     "textAndChat": {
       "chatFontScale": "Chat Font Size",
       "chatFontScaleDescription": "Scale message text size in channels and DMs",
+      "confirmDeletes": "Delete Confirmation Warning",
+      "confirmDeletesDescription": "Ask before deleting a message, post or comment. Hold Shift while deleting to skip it.",
       "displayTitle": "Display",
       "gifAutoplay": "Autoplay GIFs",
       "gifAutoplayDescription": "Play animated GIFs automatically when they appear in chat",
@@ -2985,20 +3044,24 @@ export default interface Resources {
       "timestampAbsolute": "Absolute",
       "timestampFormat": "Timestamp Format",
       "timestampFormatDescription": "How message timestamps are displayed",
-      "timestampRelative": "Relative",
-      "title": "Messages"
+      "timestampRelative": "Relative"
     },
     "themeCreator": {
       "actions": {
         "deleteDraft": "Delete Draft",
         "deleteTheme": "Delete Theme",
+        "inUse": "In Use",
         "publish": "Publish",
+        "publishCommunity": "Publish to Community",
+        "remix": "Remix",
         "reset": "Reset",
+        "save": "Save Theme",
         "saveDraft": "Save Draft",
-        "saveDraftLower": "Save Draft",
+        "unpublishCommunity": "Remove From Community",
+        "unsave": "Remove From Saved",
         "update": "Update",
         "updateDraft": "Update Draft",
-        "updateDraftLower": "Update Draft"
+        "use": "Use Theme"
       },
       "categories": {
         "colors": "Colors",
@@ -3016,31 +3079,24 @@ export default interface Resources {
         "backgroundDescription": "The background color of the app",
         "backgroundImage": "Background Image",
         "backgroundImageDescription": "Optional wallpaper shown behind the UI. Color still applies as a fallback.",
-        "backgroundShort": "Background",
         "baseColor": "Base Color",
         "baseColorDescription": "The base color of the app",
         "baseText": "Base Text Color",
-        "baseTextShort": "Base Text",
         "black": "Black Color",
         "blackDescription": "The color to use for text and icons on a light background",
-        "blackShort": "Black",
         "chooseBackgroundImage": "Choose Image",
         "danger": "Danger Color",
         "dangerDescription": "Usually used to indicate errors and failure within the app",
-        "dangerShort": "Danger",
         "info": "Info Color",
         "infoDescription": "Usually used to indicate additional information",
-        "infoShort": "Info",
         "mutedText": "Muted Text Color",
         "mutedTextDescription": "Used for muted texts",
         "mutedTextShort": "Muted Text",
         "neutral": "Neutral Color",
         "neutralDescription": "Usually used to indicate a neutral or inactive state",
-        "neutralShort": "Neutral",
         "primary": "Primary Color",
         "primaryDescription": "Usually used to indicate the primary action or important elements",
         "primaryIconsHint": "Auto-generated icons derive from this color",
-        "primaryShort": "Primary",
         "primaryText": "Primary Text Color",
         "primaryTextDescription": "The base color for texts",
         "primaryTextHint": "Usually white-ish is used on dark backgrounds, black-ish on light backgrounds",
@@ -3051,43 +3107,29 @@ export default interface Resources {
         "secondaryTextShort": "Secondary Text",
         "success": "Success Color",
         "successDescription": "Usually used to indicate a successful or positive action",
-        "successShort": "Success",
         "surface": "Surface Color",
         "surfaceDescription": "This color gets applied to cards, sheets, and menus",
         "surfaceEmbossedHint": "If you prefer using embossed style, I recommend modifying this color",
         "surfaceInfo": "it automatically adapts to certain UI elements",
-        "surfaceShort": "Surface",
         "warning": "Warning Color",
         "warningDescription": "Usually used to indicate caution and requires user attention",
-        "warningShort": "Warning",
         "white": "White Color",
-        "whiteDescription": "The color to use for text and icons on a dark background",
-        "whiteShort": "White"
+        "whiteDescription": "The color to use for text and icons on a dark background"
       },
       "contrast": {
+        "adaptiveLow": "Generated {{textColor}} is hard to read: {{ratio}}:1, aim for {{target}}:1",
         "background": "the background",
         "low": "Hard to read on {{surface}}: {{ratio}}:1, aim for {{target}}:1",
         "surface": "surfaces"
       },
       "details": {
-        "adaptiveTheme": "Adaptive Theme",
-        "adaptiveThemeDescription": "Auto-derive surface and text colors from a base palette",
-        "description": "Description",
-        "descriptionPlaceholder": "Optional Description",
         "namePlaceholder": "My Theme",
         "themeDescription": "Theme Description",
         "themeDescriptionHint": "A brief description of your theme",
         "themeName": "Theme Name",
-        "themeNameDescription": "A unique name for your theme",
-        "themeNameShort": "Theme Name"
-      },
-      "errors": {
-        "deleteFailed": "Failed to Delete Theme",
-        "publishFailed": "Failed to Publish Theme",
-        "updateFailed": "Failed to Update Theme"
+        "themeNameDescription": "A unique name for your theme"
       },
       "filters": {
-        "adaptive": "Adaptive",
         "dark": "Dark",
         "gradient": "Gradient",
         "light": "Light",
@@ -3110,6 +3152,7 @@ export default interface Resources {
         "themeSummary": "{{type}} {{style}}{{adaptive}} Theme"
       },
       "library": {
+        "actionFailed": "Theme Action Failed",
         "builtIn": "Built-in",
         "collections": {
           "arcane": "Arcane",
@@ -3121,8 +3164,18 @@ export default interface Resources {
           "ocean": "Ocean",
           "romance": "Romance"
         },
+        "community": "Community",
         "drafts": "Drafts",
+        "fontsTab": "Fonts",
+        "loadMore": "Load More",
+        "new": "New",
+        "popular": "Popular",
+        "published": "Published to Community",
+        "remixed": "Remix Added to Your Themes",
+        "removed": "Removed by Staff",
         "spaceThemes": "Space Themes",
+        "themesTab": "Themes",
+        "unpublished": "Removed From Community",
         "yourThemes": "Your Themes"
       },
       "loadedTypes": {
@@ -3132,11 +3185,7 @@ export default interface Resources {
       },
       "manage": {
         "all": "All",
-        "filters": "Filters",
-        "loadThemes": "Load Themes",
-        "noThemesAvailable": "No Themes Available",
-        "pickTheme": "Pick a Theme",
-        "source": "Source"
+        "loadThemes": "Load Themes"
       },
       "mock": {
         "categories": {
@@ -3189,26 +3238,8 @@ export default interface Resources {
         "typography": "Typography",
         "wallpaper": "Wallpaper"
       },
-      "preview": {
-        "banner": "Currently Previewing a Theme",
-        "bannerNamed": "Currently Previewing a Theme: {{name}}",
-        "preview": "Preview",
-        "stop": "Stop Preview",
-        "stopButton": "Stop",
-        "stopShort": "Stop Preview"
-      },
-      "sections": {
-        "base": "Base",
-        "semantic": "Semantic",
-        "typography": "Typography"
-      },
       "sidebar": {
         "adaptColorsAutomatically": "Automatically Adapt Colors"
-      },
-      "tabs": {
-        "colors": "Colors",
-        "details": "Details",
-        "manage": "Manage"
       },
       "textSizes": {
         "body": "Body",
@@ -3277,7 +3308,6 @@ export default interface Resources {
       "microphoneVolume": "Microphone Volume",
       "noCameras": "No Cameras Detected",
       "noDevices": "No Devices Detected",
-      "noMicrophones": "No Microphones Detected",
       "noSpeakers": "No Speakers Detected",
       "noiseSuppression": "Noise Suppression",
       "noiseSuppressionApplying": "Applying…",
@@ -3285,6 +3315,11 @@ export default interface Resources {
       "noiseSuppressionDescriptionMobile": "Use your device's built-in noise suppression on your microphone",
       "noiseSuppressionOff": "Noise Suppression Off",
       "noiseSuppressionOn": "Noise Suppression On",
+      "noiseSuppressionQuality": "Noise Suppression Quality",
+      "noiseSuppressionQualityDescription": "High removes more noise but uses more of your computer's processor. If your computer can't keep up, it switches back to Standard on its own",
+      "noiseSuppressionQualityFallback": "Switched to Standard for now because your computer couldn't keep up with High",
+      "noiseSuppressionQualityHigh": "High (uses more CPU)",
+      "noiseSuppressionQualityStandard": "Standard",
       "perUserVolume": "Per-User Volume",
       "perUserVolumeDescription": "While in a voice channel, use the volume slider on each participant to adjust how loud they sound for you. These settings are saved on this device.",
       "pressAKey": "Press a Key…",
@@ -3314,6 +3349,13 @@ export default interface Resources {
       "voiceActivityDescription": "Your microphone only transmits while you are speaking. Adjust sensitivity if voice detection feels too sensitive or not sensitive enough.",
       "voiceActivitySection": "Voice Activity",
       "voiceActivityShort": "Voice Activity"
+    },
+    "whatsNew": {
+      "description": "Updates for your version of the app, newest first",
+      "empty": "No Updates Yet",
+      "loadMore": "Load Older Updates",
+      "loading": "Loading Updates…",
+      "new": "New"
     }
   },
   "space": {
@@ -3322,7 +3364,6 @@ export default interface Resources {
       "addMembersCount": "Add ({{count}})" | "Add ({{count}})",
       "ban": "Ban",
       "clearPermissions": "Clear Permissions",
-      "createInvite": "Create Invite",
       "createInviteLink": "Create Invite Link",
       "createRole": "Create Role",
       "creating": "Creating…",
@@ -3334,7 +3375,6 @@ export default interface Resources {
       "leaveSpace": "Leave Space",
       "markAllAsRead": "Mark All as Read",
       "revokeBan": "Revoke Ban",
-      "unbanMember": "Unban Member",
       "unbanning": "Unbanning…",
       "working": "Working…"
     },
@@ -3347,18 +3387,13 @@ export default interface Resources {
       "bannedAt": "Banned At",
       "bannedBy": "Banned By",
       "description": "View and manage the list of banned users in this space. As of right now, bans are account-based. We will be introducing IP bans in the future.",
-      "descriptionShort": "View and manage banned users in this space",
       "empty": "No One Has Been Banned Yet",
       "noReason": "No Reason Provided",
       "reason": "Reason",
       "searchPlaceholder": "Search Bans by User ID, Username or Display Name",
-      "searchPlaceholderShort": "Search by Username or User ID",
-      "title": "Space Ban List",
-      "unbanSuccess": "Successfully Unbanned {{name}}",
-      "unbanTitle": "Unban {{name}}?"
+      "unbanSuccess": "Successfully Unbanned {{name}}"
     },
     "channels": {
-      "channelInvites": "Channel Invites",
       "create": {
         "clear": "Clear",
         "icon": "Channel Icon",
@@ -3381,7 +3416,6 @@ export default interface Resources {
         "submit": "Create Category",
         "title": "Create Category"
       },
-      "createInvite": "Create Invite",
       "createInviteLink": "Create Invite Link",
       "delete": {
         "body": "Are you sure you want to delete {{name}}? This action cannot be undone.",
@@ -3395,13 +3429,9 @@ export default interface Resources {
         "confirm": "Delete Category",
         "title": "Delete Category \"{{name}}\"?"
       },
-      "deleteChannelAction": "Delete Channel",
       "empty": "No Channels to Reorder",
       "failedMoveMember": "Failed to Move Member",
       "nameEmpty": "Channel Name Cannot Be Empty",
-      "namePlaceholder": "Channel Name",
-      "noCategory": "No Category",
-      "noChannelInvites": "No Invites Have Been Created for #{{channel}} Yet",
       "noSpaceEmojis": "No Space Emojis Yet",
       "overwrites": "Overwrites",
       "pages": {
@@ -3409,7 +3439,6 @@ export default interface Resources {
         "overview": "Overview",
         "permissions": "Permissions"
       },
-      "permissionOverwrites": "Permission Overwrites",
       "permissions": {
         "addOverwrite": "Add Permission Overwrite",
         "flags": {
@@ -3501,13 +3530,10 @@ export default interface Resources {
       "removeIcon": "Remove Icon",
       "reorderHint": "Drag channels to reorder them. Place a channel directly under a category to add it to that group. Drag above a category to remove it from the group.",
       "restoreIcon": "Restore Icon",
-      "saveOverwrite": "Save Overwrite",
       "searchTargets": "Search Roles or Members…",
-      "selectOverwriteTarget": "Select an overwrite target to edit channel-specific permissions",
       "settingsTitle": "Channel Settings",
       "topic": "Channel Topic",
       "topicHint": "Shown to members at the top of the channel",
-      "topicPlaceholder": "Topic",
       "uploadEmoji": "Upload Emoji",
       "uploadSticker": "Upload Sticker"
     },
@@ -3645,7 +3671,6 @@ export default interface Resources {
       },
       "pages": {
         "bans": "Bans",
-        "channels": "Channels",
         "expressions": "Expressions",
         "invites": "Invites",
         "minecraftBridge": "Minecraft Bridge",
@@ -3687,7 +3712,6 @@ export default interface Resources {
         "hoist": "Display Role Members Separately from Online Members",
         "mentionable": "Allow Anyone to @mention This Role",
         "mentionableHint": "Members with the \"Mention @everyone, @here, and All Roles\" permission can mention this role regardless of this setting",
-        "mentionableHintShort": "Members with the mention-everyone permission can still mention this role",
         "roleColor": "Role Color",
         "roleName": "Role Name"
       },
@@ -3695,12 +3719,10 @@ export default interface Resources {
       "empty": "No Roles Have Been Created for This Space Yet",
       "emptySearch": "No Roles Match Your Search",
       "everyoneSubtitle": "@everyone - applies to all space members",
-      "everyoneSuffix": " (@everyone)",
       "hierarchy": {
         "cantAssign": "You can't assign or remove this role",
         "cantEditRole": "You can't edit this role because it's at or above your highest role",
         "cantManageMember": "You don't have permission to manage this member",
-        "cantManageMembers": "You can't assign or remove members from this role",
         "cantReorder": "You can't reorder roles at or above your highest role",
         "dragToReorder": "Drag to Reorder",
         "dragToReorderHierarchy": "Drag to Reorder Hierarchy",
@@ -3714,16 +3736,13 @@ export default interface Resources {
         "addDescription": "Add up to {{max}} members to {{roleName}}",
         "addFailed": "Failed to Add Members to Role",
         "addSuccess": "Added {{count}} Member to {{roleName}}" | "Added {{count}} Members to {{roleName}}",
-        "addTitle": "Add Members",
-        "description": "View and manage members assigned to this role",
         "emptyAssigned": "No Members Have Been Assigned This Role",
         "emptySearch": "No Members Match Your Search",
         "noEligible": "No Members Available to Add to This Role",
         "removeFailed": "Failed to Remove Role from Member",
         "removeFromRole": "Remove from Role",
         "searchPlaceholder": "Search Members",
-        "selectedCount": "{{selected}}/{{max}} Selected",
-        "title": "Role Members"
+        "selectedCount": "{{selected}}/{{max}} Selected"
       },
       "membersColumn": "Members",
       "permissions": {
@@ -3862,23 +3881,11 @@ export default interface Resources {
     },
     "sheet": {
       "membersCount": "{{count}} Member" | "{{count}} Members",
-      "muteHelper": "Muting a space prevents unread badges and notification sounds unless you are mentioned",
-      "muteSpace": "Mute {{spaceName}}",
-      "mutedStatus": "You Have Muted This Space",
-      "notificationSettingsTitle": "Notification Settings",
-      "onlineCount": "{{count}} Online" | "{{count}} Online",
       "quickActions": {
         "invite": "Invite",
         "notifications": "Notifications",
         "settings": "Settings"
-      },
-      "serverNotificationSettings": "Server Notification Settings",
-      "serverSettingsTitle": "Space Settings",
-      "settingsSection": "Settings",
-      "spaceEmojis": "Space Emoji",
-      "suppressSettings": "Suppress",
-      "unmuteSpace": "Unmute {{spaceName}}",
-      "userManagementSection": "User Management"
+      }
     },
     "sidebar": {
       "bridges": "Bridges",
@@ -3889,6 +3896,7 @@ export default interface Resources {
       "doneReorderingA11y": "Done Reordering Spaces",
       "friends": "Friends",
       "moreOptions": "More Options",
+      "noSpaces": "You're not in any spaces yet. Join one or create your own.",
       "reorder": "Reorder",
       "reorderA11y": "Reorder Spaces",
       "spaces": "Spaces",
@@ -4015,7 +4023,10 @@ export default interface Resources {
     "changelogs": {
       "bodyLabel": "Body (Markdown)",
       "bodyPlaceholder": "Describe the Changes…",
+      "chooseImage": "Choose Image",
       "delete": "Delete",
+      "deleteConfirm": "Delete \"{{title}}\"? Users who haven't seen it won't get it anymore, and links to it stop working.",
+      "deleteTitle": "Delete Changelog",
       "deleted": "Changelog Deleted",
       "description": "Publish What's New popups for users who update to a target app version",
       "desktop": "Desktop {{version}}",
@@ -4029,14 +4040,17 @@ export default interface Resources {
         "publish": "Failed to Publish Changelog",
         "versionRequired": "Provide at least one version"
       },
+      "imageLabel": "Hero Image (Optional)",
       "imageUrlLabel": "Image URL (Optional)",
       "imageUrlPlaceholder": "https://…",
       "mobile": "Mobile {{version}}",
       "mobileVersion": "Mobile Version",
+      "new": "New Changelog",
       "preview": "Preview",
       "publish": "Publish",
       "published": "Published Successfully",
       "publishing": "Publishing…",
+      "removeImage": "Remove",
       "title": "Changelogs",
       "titleLabel": "Title",
       "titlePlaceholder": "What's New in This Release",
@@ -4089,6 +4103,7 @@ export default interface Resources {
       "anyType": "Any Type",
       "backToReports": "Back to Reports",
       "content": {
+        "byAuthor": "By {{author}}",
         "dmContext": "Direct Message Context",
         "dmContextHint": "Limited surrounding messages are shown for privacy",
         "membersOwnedBy": "{{count}} Member · Owned by {{owner}}" | "{{count}} Members · Owned by {{owner}}",
@@ -4124,9 +4139,11 @@ export default interface Resources {
       },
       "targetTypes": {
         "comment": "Comment",
+        "font": "Font",
         "message": "Message",
         "post": "Post",
         "space": "Space",
+        "theme": "Theme",
         "user": "User"
       },
       "toasts": {

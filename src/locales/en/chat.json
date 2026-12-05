@@ -10,6 +10,7 @@
   "actions": {
     "addReaction": "Add Reaction",
     "bookmark": "Bookmark",
+    "copy": "Copy",
     "copyMessageLink": "Copy Message Link",
     "copyText": "Copy Text",
     "delete": "Delete",
@@ -46,12 +47,10 @@
     "button": "Call",
     "calling": "Calling…",
     "decline": "Decline",
-    "ended": "Call Ended",
     "endedLasted": "Call Ended — Lasted {{duration}}",
     "inCall": "In Call",
     "incoming": "Incoming Call",
     "join": "Join Call",
-    "missed": "Missed Call",
     "missedFrom": "You missed a call from {{name}}",
     "soloTimeout": "You can't stay in this channel that long — bandwidth doesn't grow on trees",
     "start": "Start Call",
@@ -111,7 +110,6 @@
     "banMember": "Ban {{username}}",
     "block": "Block",
     "cancelFriendRequest": "Cancel Friend Request",
-    "channelSettings": "Channel Settings",
     "closeDm": "Close DM",
     "copyLink": "Copy Link",
     "copyProfileLink": "Copy Profile Link",
@@ -137,8 +135,8 @@
     "manageGroup": "Manage Group",
     "markAsRead": "Mark as Read",
     "message": "Message",
-    "moveDown": "Move Down",
-    "moveUp": "Move Up",
+    "moderation": "Moderation",
+    "moveToVoice": "Move to…",
     "muteChannel": "Mute Channel",
     "muteDuration1h": "For 1 Hour",
     "muteDuration1w": "For 1 Week",
@@ -146,7 +144,6 @@
     "muteDuration8h": "For 8 Hours",
     "muteNotifications": "Mute Notifications",
     "muteSpace": "Mute Space",
-    "muteSpaceForDuration": "Mute for a Duration…",
     "muteUntilTurnBackOn": "Until I Turn It Back On",
     "noRolesAssigned": "No Roles Assigned",
     "noRolesToAssign": "No Roles to Assign",
@@ -161,11 +158,13 @@
     "openInStaffPanel": "Open in Staff Panel",
     "removeFriend": "Remove Friend",
     "removeFromGroup": "Remove from Group",
+    "reorderChannels": "Reorder Channels",
     "reportAccount": "This Account",
     "reportSpace": "Report Space",
     "reportSpaceLabel": "This Space",
     "reportUser": "Report User",
     "roles": "Roles",
+    "stream": "Stream",
     "suppressEveryone": "Suppress @everyone",
     "suppressRoles": "Suppress @role Mentions",
     "unblock": "Unblock",
@@ -184,7 +183,6 @@
     "addFriendsHint_one": "You can add {{count}} more friend",
     "addFriendsHint_other": "You can add {{count}} more friends",
     "createFailed": "Failed to Create DM",
-    "createGroupA11y": "Create Group DM",
     "createGroupMessage": "Create Group Message",
     "createMessage": "Create Message",
     "createTitle": "New Message",
@@ -193,7 +191,6 @@
     "newMessage": "New Message",
     "rotate90": "Rotate 90°",
     "searchPeople": "Search People",
-    "selected": "Selected",
     "title": "Direct Messages"
   },
   "downloading": "Downloading…",
@@ -233,10 +230,12 @@
     "actions": {
       "deleteComment": "Delete Comment",
       "deletePost": "Delete Post",
+      "like": "Like",
       "openPost": "Open Post",
       "reportComment": "Report Comment",
       "reportPost": "Report Post",
       "savePost": "Save Post",
+      "unlike": "Unlike",
       "unsavePost": "Unsave Post"
     },
     "comments": {
@@ -268,6 +267,8 @@
       "schedulePost": "Schedule Post",
       "viewScheduled": "View Scheduled Posts"
     },
+    "deleteCommentConfirm": "Are you sure you want to delete this comment? This can't be undone.",
+    "deletePostConfirm": "Are you sure you want to delete this post? This can't be undone.",
     "embed": {
       "attachments_one": "{{count}} Attachment",
       "attachments_other": "{{count}} Attachments",
@@ -283,9 +284,7 @@
     },
     "header": {
       "createPost": "Create Post",
-      "createPostSheetTitle": "Create Post",
-      "customizeProfile": "Customize Profile",
-      "myProfile": "My Profile"
+      "createPostSheetTitle": "Create Post"
     },
     "media": {
       "goToMediaA11y": "Go to Media {{index}}",
@@ -317,12 +316,6 @@
       "saves": "Saves",
       "switchMode": "Switch to {{mode}}"
     },
-    "tabs": {
-      "forYou": "For You",
-      "friends": "Friends",
-      "saved": "Saved",
-      "scheduled": "Scheduled"
-    },
     "title": "Feed"
   },
   "friends": {
@@ -332,7 +325,6 @@
     "allCount_other": "All - {{count}}",
     "alreadyFriends": "Already Friends",
     "alreadySent": "Already Sent Request",
-    "blockedBeforeRequest": "You have blocked this user. Unblock them before sending a request.",
     "copied": "Copied",
     "copy": "Copy",
     "creatingLink": "Creating Your Friend Link…",
@@ -366,35 +358,26 @@
     "usernamePlaceholder": "Enter Username"
   },
   "groupDm": {
-    "addRecipientFailed": "Failed to Add Recipient",
     "conversationOptionsA11y": "Conversation Options",
     "delete": "Delete Group",
-    "deleteFailed": "Failed to Delete Group",
     "edit": "Edit Group",
     "groupFullCount": "This Group Is Full ({{current}}/{{max}})",
     "leave": "Leave Group",
-    "leaveFailed": "Failed to Leave Group",
     "manage": {
       "changeIcon": "Change Icon",
-      "deleteGroup": "Delete Group",
       "groupName": "Group Name",
       "icon": "Icon",
-      "leaveGroup": "Leave Group",
       "members": "Members",
       "remove": "Remove",
       "removeIcon": "Remove Icon",
-      "removing": "Removing…",
       "round": "Round",
       "saveChanges": "Save Changes",
-      "title": "Manage Group",
-      "you": "(you)"
+      "title": "Manage Group"
     },
     "maxRecipients": "Group DMs cannot exceed 9 recipients (10 including you)",
     "membersCount": "Members - {{value}}",
     "namePlaceholder": "e.g. Game Night",
     "noFriendsToAdd": "No Friends to Add",
-    "removeMemberFailed": "Failed to Remove Member",
-    "saveFailed": "Failed to Save Group",
     "spotsRemaining_one": "{{count}} Spot Remaining",
     "spotsRemaining_other": "{{count}} Spots Remaining",
     "title": "Group DM"
@@ -411,21 +394,20 @@
     "openChannelList": "Open Channel List",
     "openMessages": "Open Messages",
     "pins": "Pinned Messages",
-    "search": "Search Messages",
-    "voice": {
-      "closeChatA11y": "Close Chat"
-    }
+    "search": "Search Messages"
   },
   "home": "Home",
   "loading": "Loading…",
   "loadingChannel": "Loading Channel…",
   "loadingMembersEllipsis": "Loading Members…",
   "mentions": {
+    "changelog": "Changelog",
     "channelNoAccess": "No Access",
     "channels": "Channels",
     "channelsMatching": "Channels Matching \"{{query}}\"",
     "members": "Members",
     "membersMatching": "Members Matching \"{{query}}\"",
+    "messageLink": "{{name}} › Message",
     "notifyEveryone": "Notify everyone who has permission to view this channel",
     "notifyHere": "Notify everyone online who has permission to view this channel",
     "notifyRole": "Notify users with this role who have permission to view this channel",
@@ -435,6 +417,7 @@
     "unknownRole": "Unknown Role"
   },
   "message": {
+    "deleteConfirm": "Are you sure you want to delete this message? This can't be undone.",
     "deleteFailed": "Failed to Delete Message: {{error}}",
     "edited": "(edited)",
     "jumpFailed": "Couldn't Find That Message",
@@ -503,6 +486,13 @@
     "previous": "Previous Pinned Message"
   },
   "privateSpace": "Private Space",
+  "profilePopout": {
+    "addRole": "Add Role",
+    "moreRoles_one": "{{count}} More Role",
+    "moreRoles_other": "{{count}} More Roles",
+    "removeRole": "Remove {{role}}",
+    "showFewerRoles": "Show Fewer Roles"
+  },
   "reminders": {
     "custom": "Custom…",
     "customInvalid": "Pick a time at least a minute from now and within a year",
@@ -554,7 +544,9 @@
     "sendsAt": "Sends {{time}}",
     "setTime": "Set Time",
     "tomorrowAt": "Tomorrow at {{time}}",
-    "uploadFile": "Upload a File"
+    "uploadFile": "Upload a File",
+    "uploadPhotos": "Photos & Videos",
+    "uploadFiles": "Files"
   },
   "search": {
     "activeAfter": "After {{date}}",
@@ -644,6 +636,7 @@
     },
     "controls": {
       "audioInMinecraft": "You're connected via Minecraft — mic and speakers are in-game",
+      "cameraOptions": "Camera Options",
       "connectedViaMinecraft": "Connected via Minecraft",
       "deafen": "Deafen",
       "deafened": "Deafened",
@@ -670,6 +663,7 @@
       "spaceMuted": "Space Muted",
       "stopSharing": "Stop Sharing",
       "streamVolume": "Stream Volume",
+      "switchCamera": "Switch Camera",
       "talking": "Talking…",
       "undeafen": "Undeafen",
       "unmute": "Unmute",
@@ -717,8 +711,7 @@
     "participant": {
       "serverDeafened": "Server Deafened",
       "serverMuted": "Server Muted",
-      "speaking": "Speaking",
-      "you": "(You)"
+      "speaking": "Speaking"
     },
     "peopleInVoice_one": "{{count}} Person Is in Voice",
     "peopleInVoice_other": "{{count}} People Are in Voice",
@@ -755,7 +748,6 @@
       "deafenedBody": "This channel has special permissions. To listen in it, you'll need someone, like a space moderator or admin, to undeafen you.",
       "deafenedTitle": "Space Deafened",
       "dismiss": "Alrighty!",
-      "dismissMobile": "Got It",
       "mutedBody": "This channel has special permissions. To speak in it, you'll need someone, like a space moderator or admin, to unmute you.",
       "mutedTitle": "Space Muted"
     },

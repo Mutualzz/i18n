@@ -13,7 +13,6 @@
     "changeEmail": "變更電子郵件",
     "changePassword": "變更密碼",
     "changePasswordSuccess": "您的密碼已成功變更",
-    "changeUsername": "變更使用者名稱",
     "changingUsername": "變更使用者名稱中",
     "code": "驗證碼",
     "confirm": "確認",
@@ -38,7 +37,6 @@
     "logoutOtherSessions": "在其他地方註銷",
     "logoutOtherSessionsConfirm": "這將使您在所有其他設備上退出。繼續？",
     "newEmail": "新電子郵件地址",
-    "newEmailShort": "新電子郵件",
     "newPassword": "新密碼",
     "newUsername": "新使用者名稱",
     "noSessions": "未找到活動會話",
@@ -58,12 +56,11 @@
     "unverified": "（未驗證）",
     "username": "使用者名稱",
     "verificationCode": "驗證碼",
-    "verify": "驗證",
-    "verifyEmail": "驗證電子郵件"
+    "verify": "驗證"
   },
   "appearance": {
     "adaptWithCurrentTheme": "配合目前佈景主題",
-    "colorThemes": "色彩佈景主題",
+    "browseThemes": "瀏覽主題",
     "convertEmoticons": "將表情符號轉換為表情符號",
     "convertEmoticonsDescription": "自動將 :) 等文字表情符號轉換為表情符號",
     "createCustomTheme": "建立自訂佈景主題",
@@ -75,7 +72,7 @@
     "noDescription": "無說明",
     "normal": "一般",
     "preferEmbossed": "偏好浮雕樣式",
-    "preferEmbossedShort": "偏好浮雕",
+    "savedThemes": "已儲存的主題",
     "spellcheck": "拼字檢查",
     "spellcheckDescription": "在拼錯的單詞下方顯示底線，並在右鍵選單中提供建議",
     "startupMode": "啟動方式",
@@ -90,7 +87,6 @@
     "uiDensityDefault": "預設",
     "uiDensityDescription": "調整側邊欄、設定和導覽之間的間距",
     "uiDensitySpacious": "寬敞",
-    "uiDensityTitle": "使用者界面密度",
     "yourIcons": "您的圖示",
     "yourThemes": "您的佈景主題"
   },
@@ -346,8 +342,6 @@
     "image": "圖片",
     "name": "名稱",
     "nameEmpty": "表情名稱不能為空",
-    "namePlaceholderEmoji": "我的表情符號",
-    "namePlaceholderSticker": "我的貼紙",
     "noEmojis": "尚未建立任何表情符號",
     "noStickers": "尚未建立任何貼圖",
     "slotsAvailable_one": "剩餘 {{count}} 個名額",
@@ -360,32 +354,69 @@
     "upload": "上傳",
     "uploadEmoji": "上傳表情符號",
     "uploadEmojiTitle": "上傳表情符號",
-    "uploadFailedEmoji": "上傳表情符號失敗",
-    "uploadFailedSticker": "上傳貼圖失敗",
     "uploading": "上傳中……",
     "uploadSticker": "上傳貼圖",
-    "uploadStickerTitle": "上傳貼圖",
-    "useAs": "使用為 :{{name}}:"
+    "uploadStickerTitle": "上傳貼圖"
   },
   "fonts": {
+    "actionFailed": "字型操作失敗",
+    "browse": "瀏覽字型",
     "customFont": "自訂字型",
     "defaultOption": "預設（{{family}}）",
+    "delete": "刪除字型",
+    "deleteDescription": "刪除 {{name}}？使用它的個人檔案和主題將改用預設字型。",
     "label": "字型",
+    "licenses": {
+      "unknown": "未知授權",
+      "ofl": "SIL Open Font License",
+      "apache": "Apache License 2.0",
+      "ufl": "Ubuntu Font License",
+      "cc0": "公有領域 (CC0)",
+      "owned": "我製作了這款字型或擁有其權利"
+    },
     "loadFromProvider": "從 Google / Bunny Fonts 載入",
     "noFonts": "無字型可顯示",
     "noMatch": "目錄中沒有符合「{{query}}」的字型",
     "pangram": "敏捷的棕色狐狸跳過了懶惰的狗",
     "preview": "預覽",
+    "private": "私人",
+    "public": "公開",
+    "publish": {
+      "title": "發布 {{name}}",
+      "description": "已發布的字型會出現在社群字型庫中，任何人都可以收藏和使用。",
+      "detected": "此字型檔案包含 {{license}}，因此可以分享。",
+      "notDetected": "此字型檔案沒有註明授權。請選擇它採用的授權。",
+      "licensePlaceholder": "選擇授權",
+      "confirmRights": "我有權分享此字型",
+      "success": "字型已發布",
+      "failed": "無法發布字型",
+      "action": "發布"
+    },
+    "publishAction": "發布到社群",
+    "removed": "已被工作人員移除",
     "resetToDefault": "重設為預設值",
+    "restricted": "此字型的授權不允許分享",
+    "save": "收藏字型",
+    "savedLabel": "已收藏",
+    "searchCommunity": "搜尋社群字型…",
     "searchPlaceholder": "搜尋字型或輸入 Google Font 名稱……",
     "searchPlaceholderShort": "搜尋字型",
+    "sections": {
+      "own": "你的字型",
+      "saved": "已收藏的字型",
+      "community": "社群",
+      "catalog": "目錄"
+    },
     "signInToUpload": "登入以上傳自訂字型",
+    "unpublish": "從社群移除",
+    "unsave": "取消收藏",
+    "uploadFailed": "上傳字型失敗",
+    "uploadHint": "支援 TTF、OTF、WOFF 或 WOFF2，最大 5 MB。在您的佈景主題或個人資料被查看時隨需載入。",
     "uploaded": "已上傳的字型",
     "uploadedNamed": "已上傳 · {{name}}",
     "uploadedSuccess": "字型已上傳",
-    "uploadFailed": "上傳字型失敗",
-    "uploadHint": "支援 TTF、OTF、WOFF 或 WOFF2，最大 5 MB。在您的佈景主題或個人資料被查看時隨需載入。",
-    "useQuoted": "使用「{{name}}」"
+    "useQuoted": "使用「{{name}}」",
+    "uses": "收藏數：{{count}}"
   },
   "helpAndSupport": "說明與支援",
   "keybinds": {
@@ -461,6 +492,9 @@
     "resetDmChannelListWidth": "重置 DM 清單寬度",
     "resetDmChannelListWidthAction": "重置",
     "resetDmChannelListWidthDescription": "將私訊清單恢復為預設寬度",
+    "resetFeedSidebarWidth": "重設動態側邊欄寬度",
+    "resetFeedSidebarWidthAction": "重設",
+    "resetFeedSidebarWidthDescription": "將動態側邊欄恢復為預設寬度",
     "resetSpaceOrder": "重置空間順序",
     "resetSpaceOrderAction": "重置",
     "resetSpaceOrderDescription": "將您的空間清單還原為預設順序",
@@ -541,9 +575,9 @@
     "inventoryCancelEdit": "取消",
     "inventoryCancelEditWithLater_one": "取消（+{{count}} 項後續）",
     "inventoryCancelEditWithLater_other": "取消（+{{count}} 項後續）",
-    "inventoryDelete": "刪除已儲存的物品欄",
-    "inventoryDeleteConfirm": "再點一次以刪除",
-    "inventoryDeleteConfirmTap": "再輕觸一次以刪除",
+    "inventoryDelete": "移除儲存的副本",
+    "inventoryDeleteConfirm": "再次點擊以移除",
+    "inventoryDeleteConfirmTap": "再次輕觸以移除",
     "inventoryEditAmount": "將{{slot}}設為 {{amount}}",
     "inventoryEditGive": "在{{slot}}給予 {{amount}}× {{item}}",
     "inventoryEditOffline": "玩家已離線。修改將在對方下次加入此伺服器時套用。",
@@ -775,7 +809,6 @@
     "shareMusicActivity": "分享音樂活動",
     "shareMusicActivityDescription": "顯示你在支援的音樂應用程式中正在聽的內容",
     "presenceDescriptionMobile": "桌面版閒置偵測會在無操作後自動將您標記為閒置。在行動裝置上，請使用狀態選擇器設定在線、閒置、請勿打擾或隱形，包含限時選項。",
-    "presenceTitle": "在線狀態",
     "pushDescriptionDesktop": "當您閒置或離線時，推播通知會傳送至行動應用程式。這些設定會在您的裝置之間同步。",
     "pushDescriptionMobile": "當您閒置或離線時傳送至您的手機。私訊支援從通知欄快速回覆。",
     "pushTitle": "推播通知",
@@ -807,6 +840,12 @@
     "exploreFeed": "探索飼料",
     "finishLater": "稍後完成",
     "next": "下一步",
+    "profileNudge": {
+      "customize": "自訂個人檔案",
+      "description": "新增區塊、檔案主題、背景或音樂，讓大家看到的不只是你的名字。",
+      "notNow": "以後再說",
+      "title": "打造你的個人檔案"
+    },
     "progress": "第 {{current}} 步，共 {{total}} 步",
     "runAgain": "帳戶設定",
     "runAgainAction": "重新進行",
@@ -904,7 +943,6 @@
         "deleteSelectedAvatar": "刪除選取的頭像",
         "draftsPlaceholder_one": "{{count}} 個草稿",
         "draftsPlaceholder_other": "{{count}} 個草稿",
-        "drawAvatarTitle": "繪製頭像",
         "drawBeforeSaving": "請先繪製內容再儲存",
         "drawDraftsDescription": "選取已儲存的草圖或在下方繼續編輯",
         "drawDraftsTitle": "繪圖草稿",
@@ -943,7 +981,6 @@
     "avatarRemoved": "頭像已移除",
     "avatarStudio": "頭像工作室",
     "avatarStudioDescriptionDesktop": "開啟完整編輯器以進行上傳、繪圖和預覽，或直接在下方快速操作",
-    "avatarStudioDescriptionMobile": "上傳新頭像，或直接在下方快速操作",
     "blocks": {
       "activity": "動態",
       "addLink": "新增連結",
@@ -986,7 +1023,6 @@
       "noLinksYet": "尚無連結",
       "noMutualSpaces": "無共同空間",
       "noRecentActivity": "最近沒有活動",
-      "noResults": "無結果",
       "noRolesToShow": "無身分組可顯示",
       "notFriendsYet": "尚未成為好友",
       "nowPlaying": "正在播放",
@@ -1019,7 +1055,6 @@
     "currentAvatar": "目前頭像",
     "currentAvatarDescription": "在切換到其他上傳或預設頭像之前，預覽您目前的頭像",
     "customizeProfile": "自訂個人資料",
-    "displayNameDescription": "更新您的名稱在 Mutualzz 中的顯示方式",
     "done": "完成",
     "draw": {
       "background": "背景",
@@ -1104,7 +1139,6 @@
     },
     "failedRemoveAvatar": "移除頭像失敗",
     "failedRestoreAvatar": "還原頭像失敗",
-    "failedUpdateDisplayName": "更新顯示名稱失敗",
     "failedUpdateAvatar": "更新頭像失敗",
     "failedUploadAvatar": "上傳頭像失敗",
     "gallery": {
@@ -1444,7 +1478,6 @@
         "reset": "重設旋轉",
         "title": "旋轉：{{value}}°"
       },
-      "searchFailed": "搜尋失敗",
       "selectedBlock": "已選取的區塊",
       "size": {
         "height": "高度（{{value}}%）",
@@ -1550,7 +1583,6 @@
     "quickEdit": "快速編輯",
     "remove": "移除",
     "removeCurrentAvatar": "移除目前頭像",
-    "saveChanges": "儲存變更",
     "saving": "儲存中……",
     "seo": {
       "configuredDescription": "在 Mutualzz 上查看 {{name}} 的客製化個人資料",
@@ -1631,6 +1663,8 @@
   "textAndChat": {
     "chatFontScale": "聊天字體大小",
     "chatFontScaleDescription": "縮放頻道和 DM 中的訊息文字大小",
+    "confirmDeletes": "刪除確認警告",
+    "confirmDeletesDescription": "刪除訊息、動態或留言前進行確認。刪除時按住 Shift 可略過。",
     "displayTitle": "顯示",
     "gifAutoplay": "自動播放 GIF",
     "gifAutoplayDescription": "當動畫 GIF 出現在聊天中時自動播放",
@@ -1654,22 +1688,27 @@
     "timestampAbsolute": "絕對",
     "timestampFormat": "時間戳格式",
     "timestampFormatDescription": "訊息時間戳記如何顯示",
-    "timestampRelative": "相對的",
-    "title": "留言"
+    "timestampRelative": "相對的"
   },
   "themeCreator": {
     "actions": {
       "deleteDraft": "刪除草稿",
       "deleteTheme": "刪除佈景主題",
+      "inUse": "使用中",
       "publish": "發布",
+      "publishCommunity": "發布到社群",
+      "remix": "混搭",
       "reset": "重設",
+      "save": "儲存主題",
       "saveDraft": "儲存草稿",
-      "saveDraftLower": "儲存草稿",
+      "unpublishCommunity": "從社群移除",
+      "unsave": "從已儲存中移除",
       "update": "更新",
       "updateDraft": "更新草稿",
-      "updateDraftLower": "更新草稿"
+      "use": "使用主題"
     },
     "contrast": {
+      "adaptiveLow": "產生的{{textColor}}不易閱讀：{{ratio}}:1，建議達到 {{target}}:1",
       "background": "背景",
       "low": "在{{surface}}上不易閱讀：{{ratio}}:1，建議達到 {{target}}:1",
       "surface": "表面"
@@ -1712,31 +1751,24 @@
       "backgroundDescription": "應用程式的背景顏色",
       "backgroundImage": "背景圖片",
       "backgroundImageDescription": "UI 後面顯示的選用壁紙。顏色仍然作為後備應用。",
-      "backgroundShort": "背景",
       "baseColor": "基礎顏色",
       "baseColorDescription": "應用程式的基礎顏色",
       "baseText": "基礎文字顏色",
-      "baseTextShort": "基礎文字",
       "black": "黑色",
       "blackDescription": "在淺色背景上用於文字和圖示的顏色",
-      "blackShort": "黑色",
       "chooseBackgroundImage": "選擇圖片",
       "danger": "危險顏色",
       "dangerDescription": "通常用於表示應用程式中的錯誤和失敗",
-      "dangerShort": "危險",
       "info": "資訊顏色",
       "infoDescription": "通常用於表示額外資訊",
-      "infoShort": "資訊",
       "mutedText": "靜音文字顏色",
       "mutedTextDescription": "用於靜音文字",
       "mutedTextShort": "靜音文字",
       "neutral": "中性顏色",
       "neutralDescription": "通常用於表示中性或非活躍狀態",
-      "neutralShort": "中性",
       "primary": "主要顏色",
       "primaryDescription": "通常用於表示主要操作或重要元素",
       "primaryIconsHint": "自動產生的圖示源自此顏色",
-      "primaryShort": "主要",
       "primaryText": "主要文字顏色",
       "primaryTextDescription": "文字的基礎顏色",
       "primaryTextHint": "通常在深色背景上使用偏白色，在淺色背景上使用偏黑色",
@@ -1747,38 +1779,23 @@
       "secondaryTextShort": "次要文字",
       "success": "成功顏色",
       "successDescription": "通常用於表示成功或正向的操作",
-      "successShort": "成功",
       "surface": "表面顏色",
       "surfaceDescription": "此顏色套用於卡片、底頁和選單",
       "surfaceEmbossedHint": "如果您偏好使用浮雕樣式，建議修改此顏色",
       "surfaceInfo": "它會自動適應特定的 UI 元素",
-      "surfaceShort": "表面",
       "warning": "警告顏色",
       "warningDescription": "通常用於表示需要注意且需要使用者關注",
-      "warningShort": "警告",
       "white": "白色",
-      "whiteDescription": "在深色背景上用於文字和圖示的顏色",
-      "whiteShort": "白色"
+      "whiteDescription": "在深色背景上用於文字和圖示的顏色"
     },
     "details": {
-      "adaptiveTheme": "自適應佈景主題",
-      "adaptiveThemeDescription": "從基礎調色板自動推導表面和文字顏色",
-      "description": "說明",
-      "descriptionPlaceholder": "選填說明",
       "namePlaceholder": "我的佈景主題",
       "themeDescription": "佈景主題說明",
       "themeDescriptionHint": "您佈景主題的簡短說明",
       "themeName": "佈景主題名稱",
-      "themeNameDescription": "您佈景主題的唯一名稱",
-      "themeNameShort": "佈景主題名稱"
-    },
-    "errors": {
-      "deleteFailed": "刪除佈景主題失敗",
-      "publishFailed": "發布佈景主題失敗",
-      "updateFailed": "更新佈景主題失敗"
+      "themeNameDescription": "您佈景主題的唯一名稱"
     },
     "filters": {
-      "adaptive": "自適應",
       "dark": "深色",
       "gradient": "漸層",
       "light": "淺色",
@@ -1791,6 +1808,7 @@
       "themeSummary": "{{type}} {{style}}{{adaptive}} 佈景主題"
     },
     "library": {
+      "actionFailed": "主題操作失敗",
       "builtIn": "內建",
       "collections": {
         "arcane": "奧秘",
@@ -1802,8 +1820,18 @@
         "ocean": "海洋",
         "romance": "浪漫"
       },
+      "community": "社群",
       "drafts": "草稿",
+      "fontsTab": "字型",
+      "loadMore": "載入更多",
+      "new": "最新",
+      "popular": "熱門",
+      "published": "已發布到社群",
+      "remixed": "已將混搭加入你的主題",
+      "removed": "已被工作人員移除",
       "spaceThemes": "空間主題",
+      "themesTab": "主題",
+      "unpublished": "已從社群移除",
       "yourThemes": "你的主題"
     },
     "loadedTypes": {
@@ -1813,11 +1841,7 @@
     },
     "manage": {
       "all": "全部",
-      "filters": "篩選器",
-      "loadThemes": "載入佈景主題",
-      "noThemesAvailable": "無可用的佈景主題",
-      "pickTheme": "選擇佈景主題",
-      "source": "來源"
+      "loadThemes": "載入佈景主題"
     },
     "mock": {
       "categories": {
@@ -1870,26 +1894,8 @@
       "typography": "排版",
       "wallpaper": "桌布"
     },
-    "preview": {
-      "banner": "目前正在預覽佈景主題",
-      "bannerNamed": "目前正在預覽佈景主題：{{name}}",
-      "preview": "預覽",
-      "stop": "停止預覽",
-      "stopButton": "停止",
-      "stopShort": "停止預覽"
-    },
-    "sections": {
-      "base": "基礎",
-      "semantic": "語意",
-      "typography": "排版"
-    },
     "sidebar": {
       "adaptColorsAutomatically": "自動調整顏色"
-    },
-    "tabs": {
-      "colors": "顏色",
-      "details": "詳細資料",
-      "manage": "管理"
     },
     "themeStyles": {
       "gradient": "漸層",
@@ -1952,7 +1958,11 @@
     "noiseSuppressionDescriptionMobile": "在麥克風上使用設備的內建噪音抑制功能",
     "noiseSuppressionOff": "噪音抑制關閉",
     "noiseSuppressionOn": "噪音抑制開啟",
-    "noMicrophones": "未偵測到麥克風",
+    "noiseSuppressionQuality": "噪音抑制品質",
+    "noiseSuppressionQualityDescription": "「高」能去除更多噪音，但會佔用更多電腦處理器資源。如果電腦跟不上，會自動切換回「標準」",
+    "noiseSuppressionQualityStandard": "標準",
+    "noiseSuppressionQualityHigh": "高（佔用更多 CPU）",
+    "noiseSuppressionQualityFallback": "由於電腦跟不上「高」，已暫時切換為「標準」",
     "noSpeakers": "未偵測到揚聲器",
     "perUserVolume": "個別使用者音量",
     "perUserVolumeDescription": "在語音頻道中，使用每位參與者的音量滑桿來調整他們對您的音量大小。這些設定儲存在此裝置上。",
@@ -1983,5 +1993,12 @@
     "voiceActivityDescription": "您的麥克風僅在您說話時傳送聲音。若語音偵測過於靈敏或不夠靈敏，請調整靈敏度。",
     "voiceActivitySection": "語音偵測",
     "voiceActivityShort": "語音偵測"
+  },
+  "whatsNew": {
+    "description": "你所用版本的更新，最新的在前",
+    "loading": "正在載入更新…",
+    "empty": "尚無更新",
+    "loadMore": "載入更早的更新",
+    "new": "新"
   }
 }
