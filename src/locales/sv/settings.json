@@ -1195,7 +1195,8 @@
         "pageFont": "Sidtypsnitt",
         "music": "Profilmusik",
         "badges": "Märken",
-        "layout": "Layout"
+        "layout": "Layout",
+        "typingEmojis": "Skrivindikator"
       }
     },
     "inspector": {
@@ -1244,6 +1245,18 @@
         "theme": "Profiltema",
         "themeHint": "Färgar om knappar, kort och text på din profil för alla som tittar på den",
         "title": "Utseende",
+        "typingAnimations": {
+          "bounce": "Studs",
+          "jelly": "Gelé",
+          "pulse": "Puls",
+          "shimmer": "Skimmer",
+          "spin": "Snurr",
+          "wave": "Våg"
+        },
+        "typingEmojis": "Skrivindikator",
+        "typingEmojisHint": "Välj 3 emojis som studsar i stället för prickar när du skriver.",
+        "typingEmojisReset": "Använd prickar",
+        "typingEmojisSlot": "Emoji {{number}}",
         "yourThemes": "Dina teman"
       },
       "arrange": {
@@ -1681,6 +1694,8 @@
     "sendTypingIndicatorsDescription": "Låt andra veta när du skriver",
     "showAvatarsOnEveryMessage": "Visa användaravatarer",
     "showAvatarsOnEveryMessageDescription": "Visa avatarer i kompakt läge samtidigt som den förtätade layouten behålls",
+    "showCustomTypingEmojis": "Visa anpassade skriv-emojis",
+    "showCustomTypingEmojisDescription": "Visa de emojis som andra väljer för sin skrivindikator i stället för prickar",
     "showLinkEmbeds": "Visa länkinbäddningar",
     "showLinkEmbedsDescription": "Förhandsvisa länkar, bilder och videor i meddelanden",
     "showRoleColorsInMessages": "Visa rollfärger på namn",

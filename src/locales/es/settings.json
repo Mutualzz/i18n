@@ -1197,7 +1197,8 @@
         "pageFont": "Fuente de la página",
         "music": "Música del perfil",
         "badges": "Insignias",
-        "layout": "Diseño"
+        "layout": "Diseño",
+        "typingEmojis": "Indicador de escritura"
       }
     },
     "inspector": {
@@ -1246,6 +1247,18 @@
         "theme": "Tema del perfil",
         "themeHint": "Cambia el color de botones, tarjetas y texto de tu perfil para todos los que lo vean",
         "title": "Apariencia",
+        "typingAnimations": {
+          "bounce": "Rebote",
+          "jelly": "Gelatina",
+          "pulse": "Pulso",
+          "shimmer": "Destello",
+          "spin": "Giro",
+          "wave": "Ola"
+        },
+        "typingEmojis": "Indicador de escritura",
+        "typingEmojisHint": "Elige 3 emojis que reboten en lugar de puntos cuando escribes.",
+        "typingEmojisReset": "Usar puntos",
+        "typingEmojisSlot": "Emoji {{number}}",
         "yourThemes": "Tus temas"
       },
       "arrange": {
@@ -1683,6 +1696,8 @@
     "sendTypingIndicatorsDescription": "Deja que otros sepan cuando estás escribiendo",
     "showAvatarsOnEveryMessage": "Mostrar avatares de usuario",
     "showAvatarsOnEveryMessageDescription": "Muestre avatares en modo compacto manteniendo el diseño condensado",
+    "showCustomTypingEmojis": "Mostrar emojis de escritura personalizados",
+    "showCustomTypingEmojisDescription": "Ver los emojis que otros eligen para su indicador de escritura en lugar de puntos",
     "showLinkEmbeds": "Mostrar enlace incrustado",
     "showLinkEmbedsDescription": "Vista previa de enlaces, imágenes y vídeos en mensajes",
     "showRoleColorsInMessages": "Mostrar colores de roles en los nombres",

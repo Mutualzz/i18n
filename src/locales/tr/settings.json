@@ -1195,7 +1195,8 @@
         "pageFont": "Sayfa yazı tipi",
         "music": "Profil müziği",
         "badges": "Rozetler",
-        "layout": "Düzen"
+        "layout": "Düzen",
+        "typingEmojis": "Yazma göstergesi"
       }
     },
     "inspector": {
@@ -1244,6 +1245,18 @@
         "theme": "Profil teması",
         "themeHint": "Profilini görüntüleyen herkes için düğmeleri, kartları ve metni yeniden renklendirir",
         "title": "Görünüm",
+        "typingAnimations": {
+          "bounce": "Zıplama",
+          "jelly": "Jöle",
+          "pulse": "Nabız",
+          "shimmer": "Parıltı",
+          "spin": "Dönme",
+          "wave": "Dalga"
+        },
+        "typingEmojis": "Yazma göstergesi",
+        "typingEmojisHint": "Yazarken noktalar yerine zıplayan 3 emoji seç.",
+        "typingEmojisReset": "Noktaları kullan",
+        "typingEmojisSlot": "Emoji {{number}}",
         "yourThemes": "Temaların"
       },
       "arrange": {
@@ -1681,6 +1694,8 @@
     "sendTypingIndicatorsDescription": "Yazarken başkalarına haber verin",
     "showAvatarsOnEveryMessage": "Kullanıcı avatarlarını göster",
     "showAvatarsOnEveryMessageDescription": "Yoğunlaştırılmış düzeni korurken avatarları kompakt modda gösterin",
+    "showCustomTypingEmojis": "Özel yazma emojilerini göster",
+    "showCustomTypingEmojisDescription": "Yazma göstergesinde noktalar yerine başkalarının seçtiği emojileri göster",
     "showLinkEmbeds": "Bağlantı yerleştirmelerini göster",
     "showLinkEmbedsDescription": "Mesajlardaki bağlantıları, resimleri ve videoları önizleyin",
     "showRoleColorsInMessages": "Adlarda rol renklerini göster",

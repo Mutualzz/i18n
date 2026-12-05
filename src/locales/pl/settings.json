@@ -1237,7 +1237,8 @@
         "pageFont": "Czcionka strony",
         "music": "Muzyka profilowa",
         "badges": "Odznaki",
-        "layout": "Układ"
+        "layout": "Układ",
+        "typingEmojis": "Wskaźnik pisania"
       }
     },
     "inspector": {
@@ -1286,6 +1287,18 @@
         "theme": "Motyw profilu",
         "themeHint": "Zmienia kolory przycisków, kart i tekstu na Twoim profilu dla każdego, kto go ogląda",
         "title": "Wygląd",
+        "typingAnimations": {
+          "bounce": "Podskok",
+          "jelly": "Galaretka",
+          "pulse": "Puls",
+          "shimmer": "Połysk",
+          "spin": "Obrót",
+          "wave": "Fala"
+        },
+        "typingEmojis": "Wskaźnik pisania",
+        "typingEmojisHint": "Wybierz 3 emoji, które podskakują zamiast kropek, gdy piszesz.",
+        "typingEmojisReset": "Używaj kropek",
+        "typingEmojisSlot": "Emoji {{number}}",
         "yourThemes": "Twoje motywy"
       },
       "arrange": {
@@ -1743,6 +1756,8 @@
     "sendTypingIndicatorsDescription": "Informuj innych, gdy piszesz",
     "showAvatarsOnEveryMessage": "Pokazuj awatary użytkowników",
     "showAvatarsOnEveryMessageDescription": "Pokazuj awatary w trybie kompaktowym, zachowując skondensowany układ",
+    "showCustomTypingEmojis": "Pokazuj niestandardowe emoji pisania",
+    "showCustomTypingEmojisDescription": "Pokazuj emoji wybrane przez innych we wskaźniku pisania zamiast kropek",
     "showLinkEmbeds": "Pokazuj osadzenia linków",
     "showLinkEmbedsDescription": "Podgląd linków, obrazów i filmów w wiadomościach",
     "showRoleColorsInMessages": "Pokazuj kolory ról na nazwach",

@@ -1197,7 +1197,8 @@
         "pageFont": "Fonte da página",
         "music": "Música do perfil",
         "badges": "Insígnias",
-        "layout": "Layout"
+        "layout": "Layout",
+        "typingEmojis": "Indicador de digitação"
       }
     },
     "inspector": {
@@ -1246,6 +1247,18 @@
         "theme": "Tema do perfil",
         "themeHint": "Muda as cores dos botões, cartões e textos do seu perfil para todos que o visitarem",
         "title": "Aparência",
+        "typingAnimations": {
+          "bounce": "Pulo",
+          "jelly": "Gelatina",
+          "pulse": "Pulsar",
+          "shimmer": "Brilho",
+          "spin": "Giro",
+          "wave": "Onda"
+        },
+        "typingEmojis": "Indicador de digitação",
+        "typingEmojisHint": "Escolha 3 emojis que pulam no lugar dos pontos quando você digita.",
+        "typingEmojisReset": "Usar pontos",
+        "typingEmojisSlot": "Emoji {{number}}",
         "yourThemes": "Seus temas"
       },
       "arrange": {
@@ -1683,6 +1696,8 @@
     "sendTypingIndicatorsDescription": "Avise outras pessoas quando você estiver digitando",
     "showAvatarsOnEveryMessage": "Mostrar avatares de usuários",
     "showAvatarsOnEveryMessageDescription": "Mostre avatares no modo compacto, mantendo o layout condensado",
+    "showCustomTypingEmojis": "Mostrar emojis de digitação personalizados",
+    "showCustomTypingEmojisDescription": "Ver os emojis que outras pessoas escolhem para o indicador de digitação em vez de pontos",
     "showLinkEmbeds": "Mostrar incorporações de links",
     "showLinkEmbedsDescription": "Visualize links, imagens e vídeos em mensagens",
     "showRoleColorsInMessages": "Mostrar cores de funções nos nomes",

@@ -1197,7 +1197,8 @@
         "pageFont": "Carattere della pagina",
         "music": "Musica del profilo",
         "badges": "Badge",
-        "layout": "Layout"
+        "layout": "Layout",
+        "typingEmojis": "Indicatore di digitazione"
       }
     },
     "inspector": {
@@ -1246,6 +1247,18 @@
         "theme": "Tema del profilo",
         "themeHint": "Ricolora pulsanti, schede e testo del tuo profilo per chiunque lo visiti",
         "title": "Aspetto",
+        "typingAnimations": {
+          "bounce": "Rimbalzo",
+          "jelly": "Gelatina",
+          "pulse": "Pulsazione",
+          "shimmer": "Luccichio",
+          "spin": "Rotazione",
+          "wave": "Onda"
+        },
+        "typingEmojis": "Indicatore di digitazione",
+        "typingEmojisHint": "Scegli 3 emoji che rimbalzano al posto dei puntini mentre scrivi.",
+        "typingEmojisReset": "Usa i puntini",
+        "typingEmojisSlot": "Emoji {{number}}",
         "yourThemes": "I tuoi temi"
       },
       "arrange": {
@@ -1683,6 +1696,8 @@
     "sendTypingIndicatorsDescription": "Fai sapere agli altri quando stai digitando",
     "showAvatarsOnEveryMessage": "Mostra gli avatar degli utenti",
     "showAvatarsOnEveryMessageDescription": "Mostra gli avatar in modalità compatta mantenendo il layout ridotto",
+    "showCustomTypingEmojis": "Mostra emoji di digitazione personalizzate",
+    "showCustomTypingEmojisDescription": "Mostra le emoji scelte dagli altri per l'indicatore di digitazione al posto dei puntini",
     "showLinkEmbeds": "Mostra gli incorporamenti dei collegamenti",
     "showLinkEmbedsDescription": "Anteprima di collegamenti, immagini e video nei messaggi",
     "showRoleColorsInMessages": "Mostra i colori dei ruoli sui nomi",

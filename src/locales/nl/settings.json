@@ -1195,7 +1195,8 @@
         "pageFont": "Paginalettertype",
         "music": "Profielmuziek",
         "badges": "Badges",
-        "layout": "Lay-out"
+        "layout": "Lay-out",
+        "typingEmojis": "Typindicator"
       }
     },
     "inspector": {
@@ -1244,6 +1245,18 @@
         "theme": "Profielthema",
         "themeHint": "Kleurt knoppen, kaarten en tekst op je profiel opnieuw in voor iedereen die het bekijkt",
         "title": "Uiterlijk",
+        "typingAnimations": {
+          "bounce": "Stuiteren",
+          "jelly": "Pudding",
+          "pulse": "Pulseren",
+          "shimmer": "Glinsteren",
+          "spin": "Draaien",
+          "wave": "Golf"
+        },
+        "typingEmojis": "Typindicator",
+        "typingEmojisHint": "Kies 3 emoji's die stuiteren in plaats van puntjes terwijl je typt.",
+        "typingEmojisReset": "Puntjes gebruiken",
+        "typingEmojisSlot": "Emoji {{number}}",
         "yourThemes": "Jouw thema's"
       },
       "arrange": {
@@ -1681,6 +1694,8 @@
     "sendTypingIndicatorsDescription": "Laat anderen weten wanneer je aan het typen bent",
     "showAvatarsOnEveryMessage": "Gebruikersavatars tonen",
     "showAvatarsOnEveryMessageDescription": "Toon avatars in compacte modus met behoud van de verdichte lay-out",
+    "showCustomTypingEmojis": "Aangepaste typ-emoji's tonen",
+    "showCustomTypingEmojisDescription": "Toon de emoji's die anderen voor hun typindicator kiezen in plaats van puntjes",
     "showLinkEmbeds": "Linkinsluitingen tonen",
     "showLinkEmbedsDescription": "Voorbeeld tonen van links, afbeeldingen en video's in berichten",
     "showRoleColorsInMessages": "Toon rolkleuren bij namen",

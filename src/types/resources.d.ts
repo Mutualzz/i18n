@@ -2570,6 +2570,18 @@ export default interface Resources {
           "theme": "Profile Theme",
           "themeHint": "Recolors buttons, cards and text on your profile for everyone who views it",
           "title": "Appearance",
+          "typingAnimations": {
+            "bounce": "Bounce",
+            "jelly": "Jelly",
+            "pulse": "Pulse",
+            "shimmer": "Shimmer",
+            "spin": "Spin",
+            "wave": "Wave"
+          },
+          "typingEmojis": "Typing Indicator",
+          "typingEmojisHint": "Pick 3 emojis that bounce instead of dots when you type.",
+          "typingEmojisReset": "Use Dots",
+          "typingEmojisSlot": "Emoji {{number}}",
           "yourThemes": "Your Themes"
         },
         "arrange": {
@@ -2946,6 +2958,7 @@ export default interface Resources {
           "pageFont": "Page Font",
           "pronouns": "Pronouns",
           "theme": "Theme",
+          "typingEmojis": "Typing Indicator",
           "widgets": "Mobile Widgets"
         },
         "showMain": "Show Main Profile",
@@ -3035,6 +3048,8 @@ export default interface Resources {
       "sendTypingIndicatorsDescription": "Let others know when you are typing",
       "showAvatarsOnEveryMessage": "Show User Avatars",
       "showAvatarsOnEveryMessageDescription": "Show avatars in compact mode while keeping the condensed layout",
+      "showCustomTypingEmojis": "Show Custom Typing Emojis",
+      "showCustomTypingEmojisDescription": "Show the emojis people pick for their typing indicator instead of dots",
       "showLinkEmbeds": "Show Link Embeds",
       "showLinkEmbedsDescription": "Preview links, images, and videos in messages",
       "showRoleColorsInMessages": "Show Role Colors on Names",

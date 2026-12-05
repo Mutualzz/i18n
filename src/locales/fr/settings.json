@@ -1197,7 +1197,8 @@
         "pageFont": "Police de la page",
         "music": "Musique de profil",
         "badges": "Badges",
-        "layout": "Mise en page"
+        "layout": "Mise en page",
+        "typingEmojis": "Indicateur de saisie"
       }
     },
     "inspector": {
@@ -1246,6 +1247,18 @@
         "theme": "Thème du profil",
         "themeHint": "Recolore les boutons, cartes et textes de votre profil pour tous ceux qui le consultent",
         "title": "Apparence",
+        "typingAnimations": {
+          "bounce": "Rebond",
+          "jelly": "Gelée",
+          "pulse": "Pulsation",
+          "shimmer": "Scintillement",
+          "spin": "Rotation",
+          "wave": "Vague"
+        },
+        "typingEmojis": "Indicateur de saisie",
+        "typingEmojisHint": "Choisis 3 emojis qui rebondissent à la place des points quand tu écris.",
+        "typingEmojisReset": "Utiliser les points",
+        "typingEmojisSlot": "Emoji {{number}}",
         "yourThemes": "Vos thèmes"
       },
       "arrange": {
@@ -1683,6 +1696,8 @@
     "sendTypingIndicatorsDescription": "Faites savoir aux autres lorsque vous tapez",
     "showAvatarsOnEveryMessage": "Afficher les avatars des utilisateurs",
     "showAvatarsOnEveryMessageDescription": "Afficher les avatars en mode compact tout en conservant la mise en page condensée",
+    "showCustomTypingEmojis": "Afficher les emojis de saisie personnalisés",
+    "showCustomTypingEmojisDescription": "Afficher les emojis choisis par les autres pour leur indicateur de saisie au lieu des points",
     "showLinkEmbeds": "Afficher les intégrations de liens",
     "showLinkEmbedsDescription": "Aperçu des liens, des images et des vidéos dans les messages",
     "showRoleColorsInMessages": "Afficher les couleurs des rôles sur les noms",

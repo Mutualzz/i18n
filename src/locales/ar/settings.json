@@ -1279,7 +1279,8 @@
         "pageFont": "خط الصفحة",
         "music": "موسيقى الملف الشخصي",
         "badges": "الشارات",
-        "layout": "التخطيط"
+        "layout": "التخطيط",
+        "typingEmojis": "مؤشر الكتابة"
       }
     },
     "inspector": {
@@ -1328,6 +1329,18 @@
         "theme": "سمة الملف الشخصي",
         "themeHint": "يعيد تلوين الأزرار والبطاقات والنصوص في ملفك الشخصي لكل من يشاهده",
         "title": "المظهر",
+        "typingAnimations": {
+          "bounce": "ارتداد",
+          "jelly": "هلام",
+          "pulse": "نبض",
+          "shimmer": "لمعان",
+          "spin": "دوران",
+          "wave": "موجة"
+        },
+        "typingEmojis": "مؤشر الكتابة",
+        "typingEmojisHint": "اختر 3 رموز تعبيرية تتحرك بدلاً من النقاط عندما تكتب.",
+        "typingEmojisReset": "استخدام النقاط",
+        "typingEmojisSlot": "الرمز {{number}}",
         "yourThemes": "سماتك"
       },
       "arrange": {
@@ -1805,6 +1818,8 @@
     "sendTypingIndicatorsDescription": "أخبر الآخرين عندما تكتب",
     "showAvatarsOnEveryMessage": "الصور الرمزية للأعضاء",
     "showAvatarsOnEveryMessageDescription": "عرض الصور الرمزية في الوضع المضغوط مع الحفاظ على التخطيط المكثف",
+    "showCustomTypingEmojis": "إظهار رموز الكتابة المخصصة",
+    "showCustomTypingEmojisDescription": "عرض الرموز التعبيرية التي يختارها الأشخاص لمؤشر الكتابة بدلاً من النقاط",
     "showLinkEmbeds": "عرض تضمينات الرابط",
     "showLinkEmbedsDescription": "معاينة الروابط والصور ومقاطع الفيديو في الرسائل",
     "showRoleColorsInMessages": "إظهار ألوان الدور على الأسماء",

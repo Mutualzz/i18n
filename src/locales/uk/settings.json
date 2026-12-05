@@ -1237,7 +1237,8 @@
         "pageFont": "Шрифт сторінки",
         "music": "Музика профілю",
         "badges": "Значки",
-        "layout": "Макет"
+        "layout": "Макет",
+        "typingEmojis": "Індикатор набору"
       }
     },
     "inspector": {
@@ -1286,6 +1287,18 @@
         "theme": "Тема профілю",
         "themeHint": "Перефарбовує кнопки, картки й текст у вашому профілі для всіх, хто його переглядає",
         "title": "Вигляд",
+        "typingAnimations": {
+          "bounce": "Стрибок",
+          "jelly": "Желе",
+          "pulse": "Пульс",
+          "shimmer": "Мерехтіння",
+          "spin": "Обертання",
+          "wave": "Хвиля"
+        },
+        "typingEmojis": "Індикатор набору",
+        "typingEmojisHint": "Виберіть 3 емодзі, які стрибають замість крапок, коли ви друкуєте.",
+        "typingEmojisReset": "Використовувати крапки",
+        "typingEmojisSlot": "Емодзі {{number}}",
         "yourThemes": "Ваші теми"
       },
       "arrange": {
@@ -1743,6 +1756,8 @@
     "sendTypingIndicatorsDescription": "Повідомляти інших, коли ви друкуєте",
     "showAvatarsOnEveryMessage": "Показувати аватари користувачів",
     "showAvatarsOnEveryMessageDescription": "Показувати аватари в компактному режимі, зберігаючи стислий макет",
+    "showCustomTypingEmojis": "Показувати користувацькі емодзі набору",
+    "showCustomTypingEmojisDescription": "Показувати емодзі, обрані іншими для індикатора набору, замість крапок",
     "showLinkEmbeds": "Показувати вбудовані посилання",
     "showLinkEmbedsDescription": "Попередній перегляд посилань, зображень і відео в повідомленнях",
     "showRoleColorsInMessages": "Показувати кольори ролей на іменах",

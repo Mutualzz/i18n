@@ -1193,7 +1193,8 @@
         "pageFont": "ページフォント",
         "music": "プロフィール音楽",
         "badges": "バッジ",
-        "layout": "レイアウト"
+        "layout": "レイアウト",
+        "typingEmojis": "入力中インジケーター"
       }
     },
     "inspector": {
@@ -1242,6 +1243,18 @@
         "theme": "プロフィールテーマ",
         "themeHint": "プロフィールを見るすべての人に対して、ボタン、カード、テキストの色を変えます",
         "title": "外観",
+        "typingAnimations": {
+          "bounce": "バウンド",
+          "jelly": "ゼリー",
+          "pulse": "パルス",
+          "shimmer": "きらめき",
+          "spin": "スピン",
+          "wave": "ウェーブ"
+        },
+        "typingEmojis": "入力中インジケーター",
+        "typingEmojisHint": "入力中に点の代わりに弾む絵文字を3つ選んでください。",
+        "typingEmojisReset": "点を使う",
+        "typingEmojisSlot": "絵文字 {{number}}",
         "yourThemes": "あなたのテーマ"
       },
       "arrange": {
@@ -1679,6 +1692,8 @@
     "sendTypingIndicatorsDescription": "入力していることを他の人に知らせる",
     "showAvatarsOnEveryMessage": "ユーザーのアバターを表示する",
     "showAvatarsOnEveryMessageDescription": "凝縮されたレイアウトを維持しながら、アバターをコンパクト モードで表示します",
+    "showCustomTypingEmojis": "カスタム入力中絵文字を表示",
+    "showCustomTypingEmojisDescription": "入力中インジケーターに、点の代わりに相手が選んだ絵文字を表示します",
     "showLinkEmbeds": "リンクの埋め込みを表示",
     "showLinkEmbedsDescription": "メッセージ内のリンク、画像、ビデオをプレビューする",
     "showRoleColorsInMessages": "名前に役割の色を表示する",

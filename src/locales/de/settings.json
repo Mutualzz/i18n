@@ -1195,7 +1195,8 @@
         "pageFont": "Seitenschrift",
         "music": "Profilmusik",
         "badges": "Abzeichen",
-        "layout": "Layout"
+        "layout": "Layout",
+        "typingEmojis": "Tippanzeige"
       }
     },
     "inspector": {
@@ -1244,6 +1245,18 @@
         "theme": "Profil-Theme",
         "themeHint": "Färbt Buttons, Karten und Text in deinem Profil für alle Besucher um",
         "title": "Darstellung",
+        "typingAnimations": {
+          "bounce": "Hüpfen",
+          "jelly": "Wackelpudding",
+          "pulse": "Pulsieren",
+          "shimmer": "Schimmern",
+          "spin": "Drehen",
+          "wave": "Welle"
+        },
+        "typingEmojis": "Tippanzeige",
+        "typingEmojisHint": "Wähle 3 Emojis, die beim Tippen statt Punkten hüpfen.",
+        "typingEmojisReset": "Punkte verwenden",
+        "typingEmojisSlot": "Emoji {{number}}",
         "yourThemes": "Deine Themes"
       },
       "arrange": {
@@ -1681,6 +1694,8 @@
     "sendTypingIndicatorsDescription": "Andere wissen lassen, wenn du gerade tippst",
     "showAvatarsOnEveryMessage": "Nutzeravatare anzeigen",
     "showAvatarsOnEveryMessageDescription": "Avatare im kompakten Modus anzeigen und dabei das verdichtete Layout beibehalten",
+    "showCustomTypingEmojis": "Eigene Tipp-Emojis anzeigen",
+    "showCustomTypingEmojisDescription": "Die Emojis anzeigen, die andere für ihre Tippanzeige ausgewählt haben, statt Punkten",
     "showLinkEmbeds": "Link-Einbettungen anzeigen",
     "showLinkEmbedsDescription": "Vorschau für Links, Bilder und Videos in Nachrichten anzeigen",
     "showRoleColorsInMessages": "Rollenfarben bei Namen anzeigen",

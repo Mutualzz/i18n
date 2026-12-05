@@ -1193,7 +1193,8 @@
         "pageFont": "頁面字型",
         "music": "個人資料音樂",
         "badges": "徽章",
-        "layout": "佈局"
+        "layout": "佈局",
+        "typingEmojis": "輸入提示"
       }
     },
     "inspector": {
@@ -1242,6 +1243,18 @@
         "theme": "個人資料主題",
         "themeHint": "為所有檢視者重新上色你個人資料上的按鈕、卡片和文字",
         "title": "外觀",
+        "typingAnimations": {
+          "bounce": "彈跳",
+          "jelly": "果凍",
+          "pulse": "脈動",
+          "shimmer": "閃光",
+          "spin": "旋轉",
+          "wave": "波浪"
+        },
+        "typingEmojis": "輸入提示",
+        "typingEmojisHint": "選擇 3 個表情符號，在你輸入時代替圓點跳動。",
+        "typingEmojisReset": "使用圓點",
+        "typingEmojisSlot": "表情符號 {{number}}",
         "yourThemes": "你的主題"
       },
       "arrange": {
@@ -1679,6 +1692,8 @@
     "sendTypingIndicatorsDescription": "讓其他人知道您何時打字",
     "showAvatarsOnEveryMessage": "顯示使用者頭像",
     "showAvatarsOnEveryMessageDescription": "以緊湊模式顯示頭像，同時保持簡潔佈局",
+    "showCustomTypingEmojis": "顯示自訂輸入表情",
+    "showCustomTypingEmojisDescription": "在輸入提示中顯示對方選擇的表情符號，而不是圓點",
     "showLinkEmbeds": "顯示連結嵌入",
     "showLinkEmbedsDescription": "預覽訊息中的連結、圖像和視頻",
     "showRoleColorsInMessages": "在名稱上顯示角色顏色",

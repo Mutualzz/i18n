@@ -1193,7 +1193,8 @@
         "pageFont": "페이지 글꼴",
         "music": "프로필 음악",
         "badges": "배지",
-        "layout": "레이아웃"
+        "layout": "레이아웃",
+        "typingEmojis": "입력 중 표시"
       }
     },
     "inspector": {
@@ -1242,6 +1243,18 @@
         "theme": "프로필 테마",
         "themeHint": "프로필을 보는 모든 사람에게 버튼, 카드, 텍스트 색상을 바꿔 보여줍니다",
         "title": "모양",
+        "typingAnimations": {
+          "bounce": "통통",
+          "jelly": "젤리",
+          "pulse": "펄스",
+          "shimmer": "반짝임",
+          "spin": "회전",
+          "wave": "웨이브"
+        },
+        "typingEmojis": "입력 중 표시",
+        "typingEmojisHint": "입력할 때 점 대신 튀어 오를 이모지 3개를 고르세요.",
+        "typingEmojisReset": "점 사용",
+        "typingEmojisSlot": "이모지 {{number}}",
         "yourThemes": "내 테마"
       },
       "arrange": {
@@ -1679,6 +1692,8 @@
     "sendTypingIndicatorsDescription": "입력 중임을 다른 사람에게 알립니다.",
     "showAvatarsOnEveryMessage": "사용자 아바타 표시",
     "showAvatarsOnEveryMessageDescription": "압축된 레이아웃을 유지하면서 컴팩트 모드로 아바타를 표시합니다.",
+    "showCustomTypingEmojis": "사용자 지정 입력 중 이모지 표시",
+    "showCustomTypingEmojisDescription": "입력 중 표시에 점 대신 상대방이 고른 이모지를 표시합니다",
     "showLinkEmbeds": "링크 삽입 표시",
     "showLinkEmbedsDescription": "메시지의 링크, 이미지, 비디오 미리보기",
     "showRoleColorsInMessages": "이름에 역할 색상 표시",

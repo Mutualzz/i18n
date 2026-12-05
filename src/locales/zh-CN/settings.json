@@ -1193,7 +1193,8 @@
         "pageFont": "页面字体",
         "music": "个人音乐",
         "badges": "徽章",
-        "layout": "布局"
+        "layout": "布局",
+        "typingEmojis": "输入提示"
       }
     },
     "inspector": {
@@ -1242,6 +1243,18 @@
         "theme": "个人资料主题",
         "themeHint": "为所有查看者重新着色你个人资料上的按钮、卡片和文字",
         "title": "外观",
+        "typingAnimations": {
+          "bounce": "弹跳",
+          "jelly": "果冻",
+          "pulse": "脉动",
+          "shimmer": "闪光",
+          "spin": "旋转",
+          "wave": "波浪"
+        },
+        "typingEmojis": "输入提示",
+        "typingEmojisHint": "选择 3 个表情，在你输入时代替圆点跳动。",
+        "typingEmojisReset": "使用圆点",
+        "typingEmojisSlot": "表情 {{number}}",
         "yourThemes": "你的主题"
       },
       "arrange": {
@@ -1679,6 +1692,8 @@
     "sendTypingIndicatorsDescription": "让其他人知道您何时打字",
     "showAvatarsOnEveryMessage": "显示用户头像",
     "showAvatarsOnEveryMessageDescription": "以紧凑模式显示头像，同时保持简洁布局",
+    "showCustomTypingEmojis": "显示自定义输入表情",
+    "showCustomTypingEmojisDescription": "在输入提示中显示对方选择的表情，而不是圆点",
     "showLinkEmbeds": "显示链接嵌入",
     "showLinkEmbedsDescription": "预览消息中的链接、图像和视频",
     "showRoleColorsInMessages": "在名称上显示角色颜色",

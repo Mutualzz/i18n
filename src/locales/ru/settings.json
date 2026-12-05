@@ -1237,7 +1237,8 @@
         "pageFont": "Шрифт страницы",
         "music": "Музыка профиля",
         "badges": "Значки",
-        "layout": "Макет"
+        "layout": "Макет",
+        "typingEmojis": "Индикатор набора"
       }
     },
     "inspector": {
@@ -1286,6 +1287,18 @@
         "theme": "Тема профиля",
         "themeHint": "Перекрашивает кнопки, карточки и текст в вашем профиле для всех, кто его смотрит",
         "title": "Оформление",
+        "typingAnimations": {
+          "bounce": "Прыжок",
+          "jelly": "Желе",
+          "pulse": "Пульс",
+          "shimmer": "Мерцание",
+          "spin": "Вращение",
+          "wave": "Волна"
+        },
+        "typingEmojis": "Индикатор набора",
+        "typingEmojisHint": "Выберите 3 эмодзи, которые прыгают вместо точек, когда вы печатаете.",
+        "typingEmojisReset": "Использовать точки",
+        "typingEmojisSlot": "Эмодзи {{number}}",
         "yourThemes": "Ваши темы"
       },
       "arrange": {
@@ -1743,6 +1756,8 @@
     "sendTypingIndicatorsDescription": "Показывать другим, когда вы печатаете",
     "showAvatarsOnEveryMessage": "Показывать аватары пользователей",
     "showAvatarsOnEveryMessageDescription": "Показывать аватары в компактном режиме, сохраняя сжатый макет",
+    "showCustomTypingEmojis": "Показывать пользовательские эмодзи набора",
+    "showCustomTypingEmojisDescription": "Показывать эмодзи, выбранные другими для индикатора набора, вместо точек",
     "showLinkEmbeds": "Показывать встроенные ссылки",
     "showLinkEmbedsDescription": "Предпросмотр ссылок, изображений и видео в сообщениях",
     "showRoleColorsInMessages": "Показывать цвета ролей на именах",
