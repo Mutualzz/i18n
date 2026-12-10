@@ -4,6 +4,13 @@
     "highContrastDescription": "テキストと UI 要素のコントラストを高める",
     "reducedMotion": "動きの減少",
     "reducedMotionDescription": "アプリ全体でアニメーションとモーションエフェクトを最小限に抑える",
+    "cosmeticAnimation": "コスメティックのアニメーション",
+    "cosmeticAnimationDescription": "アバターデコレーション、プロフィールエフェクト、プロフィールフレームが動くタイミングです。ネームプレートはホバー時のみ動きます。視差効果を減らすとすべて止まります。",
+    "cosmeticAnimationModes": {
+      "always": "常に",
+      "hover": "ホバー時",
+      "never": "オフ"
+    },
     "title": "アクセシビリティ"
   },
   "account": {
@@ -911,7 +918,8 @@
     "registeredGames": "登録されたゲーム",
     "sessions": "アクティブなセッション",
     "textAndChat": "テキストメッセージとチャット",
-    "voiceAndVideo": "音声とビデオ"
+    "voiceAndVideo": "音声とビデオ",
+    "overlay": "ゲームオーバーレイ"
   },
   "privacy": {
     "blockedUsers": "ブロックされたユーザー",
@@ -1237,6 +1245,7 @@
         "nameStyle": "表示名のスタイル",
         "noTheme": "テーマなし（閲覧者のテーマを使用）",
         "noThemesFound": "検索に一致するテーマはありません",
+        "openCosmeticCreator": "コスメティック作成を開く",
         "resetEffectColor": "エフェクトの色をリセット",
         "resetNameColor": "名前の色をリセット",
         "searchThemes": "テーマを検索",
@@ -1255,7 +1264,13 @@
         "typingEmojisHint": "入力中に点の代わりに弾む絵文字を3つ選んでください。",
         "typingEmojisReset": "点を使う",
         "typingEmojisSlot": "絵文字 {{number}}",
-        "yourThemes": "あなたのテーマ"
+        "yourThemes": "あなたのテーマ",
+        "avatarDecoration": "アバターデコレーション",
+        "nameplate": "ネームプレート",
+        "profileEffect": "プロフィールエフェクト",
+        "profileFrame": "プロフィールフレーム",
+        "cosmetics": "コスメティック",
+        "cosmeticsHint": "アバターとプロフィールカードの周り、名前の後ろ、プロフィールの上に表示されるものです。クリックして変更できます。クリエイターでの変更はこのプロフィールとは別にすぐ反映されます。"
       },
       "arrange": {
         "bottom": "下揃え",
@@ -1668,7 +1683,10 @@
     "remove": "ゲームを削除する",
     "scanning": "スキャン処理中…",
     "selectProcess": "選択",
-    "toggleShare": "ステータスで表示"
+    "toggleShare": "ステータスで表示",
+    "toggleOverlay": "このゲームでオーバーレイを表示",
+    "overlayOn": "オーバーレイ オン",
+    "overlayOff": "オーバーレイ オフ"
   },
   "staffPanel": "スタッフパネル",
   "syncFailed": "設定を保存できませんでした。変更は元に戻されました。",
@@ -1944,6 +1962,233 @@
       "saturationDescription": "画像の色の鮮やかさ"
     }
   },
+  "cosmeticCreator": {
+    "title": "コスメティック作成",
+    "close": "閉じる",
+    "preview": "プレビュー",
+    "actionFailed": "問題が発生しました。もう一度お試しください。",
+    "pages": {
+      "yours": "自分",
+      "details": "詳細",
+      "layers": "レイヤー",
+      "new": "新規",
+      "library": "ライブラリ"
+    },
+    "actions": {
+      "create": "作成",
+      "save": "保存",
+      "reset": "リセット",
+      "equip": "装備",
+      "unequip": "外す",
+      "useMain": "メインプロフィールを使用",
+      "noneHere": "ここではなし",
+      "publish": "公開",
+      "unpublish": "公開を取り消す",
+      "delete": "削除",
+      "unsave": "保存済みから削除",
+      "use": "使う",
+      "remix": "リミックス"
+    },
+    "delete": {
+      "title": "デコレーションを削除",
+      "description": "「{{name}}」を削除しますか？保存した人は自分のコピーを保持します。"
+    },
+    "yours": {
+      "wearingMain": "メインプロフィールで装備中",
+      "wearingSpace": "{{space}}で装備中",
+      "nothing": "何も装備していません",
+      "equipped": "装備中",
+      "public": "公開",
+      "private": "非公開",
+      "removed": "スタッフにより削除"
+    },
+    "details": {
+      "name": "名前",
+      "nameHint": "ライブラリと保存した人に表示されます。",
+      "description": "説明",
+      "descriptionHint": "任意、500文字まで。"
+    },
+    "layers": {
+      "empty": "レイヤーを追加して始めましょう。",
+      "selectLayer": "編集するレイヤーを選択してください。",
+      "moveUp": "上へ",
+      "moveDown": "下へ",
+      "remove": "レイヤーを削除",
+      "colors": "色",
+      "color": "色",
+      "addColor": "色を追加",
+      "removeColor": "色を削除",
+      "thickness": "太さ",
+      "glowSize": "グローのサイズ",
+      "animation": "アニメーション",
+      "duration": "長さ",
+      "rotateNeedsColors": "回転には2色以上が必要です。",
+      "types": {
+        "ring": "リング",
+        "glow": "グロー",
+        "image": "画像",
+        "fill": "グラデーション",
+        "sparkles": "キラキラ",
+        "orbit": "オービット",
+        "shimmer": "シマー"
+      },
+      "animations": {
+        "none": "なし",
+        "rotate": "回転",
+        "pulse": "パルス",
+        "shift": "シフト",
+        "flow": "フロー",
+        "twinkle": "きらめき"
+      },
+      "style": "スタイル",
+      "styles": {
+        "smooth": "なめらか",
+        "bands": "ストライプ",
+        "dashed": "破線"
+      },
+      "offset": "オフセット",
+      "offsetHint": "リングを内側（マイナス）または外側（プラス）に動かします。",
+      "drag": "ドラッグして並べ替え",
+      "replaceImage": "画像を置き換え",
+      "angle": "角度",
+      "lowContrast": "この色では名前が読みにくいかもしれません（コントラスト {{ratio}}、目安 {{target}}）。名前の後ろのフェードで少し読みやすくなります。",
+      "shiftNeedsColors": "シフトとフローには 2 色以上必要です。",
+      "nameplateAnimationHint": "ネームプレートのアニメーションは行にカーソルを合わせている間だけ再生されます。",
+      "dashes": "破線の数",
+      "cardRadius": "カードの角",
+      "count": "数",
+      "sparkleSize": "キラキラのサイズ",
+      "dotSize": "ドットのサイズ",
+      "shuffle": "シャッフル",
+      "bandWidth": "帯の幅",
+      "shimmerHint": "シマーは繰り返し横切ります。視差効果を減らす設定では表示されません。",
+      "add": "レイヤーを追加",
+      "chooseImage": "画像を選択",
+      "usage": "{{count}} / {{max}} レイヤー",
+      "hints": {
+        "ring": "アバターの周りのリング",
+        "glow": "アバターの後ろのやわらかな光",
+        "fill": "単色またはグラデーションの背景",
+        "image": "自分の PNG・GIF・WebP をアップロード",
+        "sparkles": "きらめく星",
+        "orbit": "アバターの周りを回るドット",
+        "shimmer": "横切る光"
+      }
+    },
+    "templates": {
+      "blank": "空白",
+      "pride": "プライド",
+      "rainbow": "レインボー",
+      "philadelphia": "フィラデルフィア・プライド",
+      "transgender": "トランスジェンダー",
+      "bisexual": "バイセクシュアル",
+      "pansexual": "パンセクシュアル",
+      "nonbinary": "ノンバイナリー",
+      "lesbian": "レズビアン",
+      "asexual": "アセクシュアル",
+      "aromantic": "アロマンティック",
+      "aroace": "アロエース",
+      "genderfluid": "ジェンダーフルイド",
+      "agender": "アジェンダー",
+      "genderqueer": "ジェンダークィア",
+      "intersex": "インターセックス"
+    },
+    "new": {},
+    "previewPlaces": {
+      "chat": "チャット",
+      "memberList": "メンバーリスト",
+      "sizes": "サイズ",
+      "profile": "プロフィール",
+      "dmList": "DM リスト",
+      "hoverHint": "行にカーソルを合わせるとアニメーション画像が再生されます。",
+      "addEffectImage": "レイヤーを追加すると、プロフィール上でエフェクトを確認できます。"
+    },
+    "library": {
+      "yours": "自分",
+      "previewing": "{{name}} をプレビュー中",
+      "previewingBy": "{{author}} の {{name}} をプレビュー中"
+    },
+    "upload": {
+      "title": "アップロードの前に",
+      "formats": "PNG・GIF・WebP、{{megabytes}} MB まで。アニメーション GIF・WebP は動き、PNG は静止画です。",
+      "size": "{{size}} px、または幅 {{minimum}} px 以上の正方形の画像を使ってください。自動でサイズ調整されます。",
+      "decorationLayout": "アバターは中央の {{avatar}} px に表示されます。アバターが見えるようその部分は透明にしてください。絵は縁からはみ出しても大丈夫です。",
+      "decorationSmallAvatars": "{{minimum}} px 未満のアバターでは、縁からはみ出した部分は表示されません。",
+      "sizeNameplate": "{{size}} px、または幅 {{minimum}} px 以上で同じ 5:1 の比率の画像を使ってください。自動でサイズ調整されます。",
+      "nameplateLayout": "アバターと名前は左側に表示されます。名前が読みやすいよう、細かい模様は右側に寄せてください。",
+      "nameplateAnimation": "アニメーションのネームプレートは、行にカーソルを合わせている間だけ再生されます。",
+      "sizeProfileEffect": "幅 {{width}} px・高さ {{maxHeight}} px まで、または同じ比率で幅 {{minimum}} px 以上の画像を使ってください。幅 {{width}} に調整されます。",
+      "profileEffectLayout": "プロフィールカード全体に上から描かれ、高すぎる部分は下で切り取られます。プロフィールが読みやすいよう、中央は透明にしてください。",
+      "profileEffectAnimation": "アニメーションのエフェクトはプロフィールを開いている間ループします。視差効果を減らす設定では最初のフレームを表示します。",
+      "sizeProfileFrame": "{{size}} px、または幅 {{minimum}} px 以上の正方形の画像を使ってください。自動でサイズ調整されます。",
+      "profileFrameLayout": "カードの端は各辺から {{outset}} px 内側にあります。使われるのは外側の {{slice}} px だけです。角は描いたまま、辺はカードの高さに合わせて繰り返されるので、中央は空けておいてください。",
+      "profileFrameAnimation": "アニメーションするフレームはプロフィールを開いている間ループします。視差効果を減らす設定では最初のフレームが表示されます。"
+    },
+    "kindText": {
+      "decoration": {
+        "mine": "自分のデコレーション",
+        "saved": "保存したデコレーション",
+        "empty": "まだデコレーションを作っていません。",
+        "noneHere": "このスペースではデコレーションなし",
+        "new": "新しいデコレーション",
+        "newHint": "空白のデコレーションかテンプレートから始めましょう。あとで何でも変更できます。",
+        "blankDetail": "リング1つから開始",
+        "search": "デコレーションを検索",
+        "libraryEmpty": "デコレーションが見つかりません。",
+        "save": "デコレーションを保存",
+        "message": "新しいデコレーションを試しています！",
+        "none": "デコレーションなし"
+      },
+      "nameplate": {
+        "mine": "自分のネームプレート",
+        "saved": "保存したネームプレート",
+        "empty": "まだネームプレートを作っていません。",
+        "noneHere": "このスペースではネームプレートなし",
+        "new": "新しいネームプレート",
+        "newHint": "空白のネームプレートかテンプレートから始めましょう。あとで何でも変更できます。",
+        "blankDetail": "グラデーション 1 つから",
+        "search": "ネームプレートを検索",
+        "libraryEmpty": "ネームプレートが見つかりません。",
+        "save": "ネームプレートを保存",
+        "message": "新しいネームプレートを試しています！",
+        "none": "ネームプレートなし"
+      },
+      "profileEffect": {
+        "mine": "自分のプロフィールエフェクト",
+        "saved": "保存したプロフィールエフェクト",
+        "empty": "まだプロフィールエフェクトを作っていません。",
+        "noneHere": "このスペースではプロフィールエフェクトなし",
+        "new": "新しいプロフィールエフェクト",
+        "newHint": "空白のプロフィールエフェクトかテンプレートから始めて、レイヤーページでグラデーションか画像を追加しましょう。",
+        "blankDetail": "空：グラデーションか画像を追加してください",
+        "search": "プロフィールエフェクトを検索",
+        "libraryEmpty": "プロフィールエフェクトが見つかりません。",
+        "save": "プロフィールエフェクトを保存",
+        "message": "新しいプロフィールエフェクトを試しています！",
+        "none": "プロフィールエフェクトなし"
+      },
+      "profileFrame": {
+        "mine": "自分のプロフィールフレーム",
+        "saved": "保存したプロフィールフレーム",
+        "empty": "まだプロフィールフレームを作成していません。",
+        "noneHere": "このスペースのプロフィールフレームなし",
+        "new": "新しいプロフィールフレーム",
+        "newHint": "空のフレームかテンプレートから始めましょう。プロフィールカード全体を囲みます。",
+        "blankDetail": "カードを囲む枠線1本",
+        "search": "プロフィールフレームを検索",
+        "libraryEmpty": "プロフィールフレームが見つかりません。",
+        "save": "プロフィールフレームを保存",
+        "message": "新しいプロフィールフレームを試しています！",
+        "none": "プロフィールフレームなし"
+      }
+    },
+    "kinds": {
+      "decoration": "デコレーション",
+      "nameplate": "ネームプレート",
+      "profileEffect": "プロフィールエフェクト",
+      "profileFrame": "プロフィールフレーム"
+    }
+  },
   "title": "設定",
   "voice": {
     "autoSensitivity": "入力感度を自動的に決定する",
@@ -2015,5 +2260,23 @@
     "empty": "アップデートはまだありません",
     "loadMore": "以前のアップデートを読み込む",
     "new": "NEW"
+  },
+  "overlay": {
+    "enable": "ゲーム内オーバーレイを有効にする",
+    "enableDescription": "ボイスチャンネルとメッセージ通知をゲームの上に表示します。ボーダーレスまたはウィンドウモードで動作し、排他的フルスクリーンでは動作しません",
+    "hotkey": "インタラクティブモードのショートカット",
+    "hotkeyDescription": "ゲーム中に押すと、オーバーレイをクリックしてウィジェットを移動できます。Escapeでゲームに戻ります",
+    "opacity": "オーバーレイの不透明度",
+    "toasts": "オーバーレイの通知",
+    "toastsDescription": "デスクトップ通知と同じルールが使われます",
+    "toastFilters": {
+      "all": "ダイレクトメッセージとメンション",
+      "dms": "ダイレクトメッセージのみ",
+      "mentions": "メンションのみ",
+      "off": "オフ"
+    },
+    "positions": "ウィジェットの位置",
+    "positionsDescription": "ボイスウィジェットと通知を元の隅に戻します",
+    "resetPositions": "位置をリセット"
   }
 }

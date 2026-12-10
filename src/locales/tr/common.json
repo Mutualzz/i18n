@@ -281,7 +281,8 @@
     "unreadMentions_one": "{{count}} okunmamış bahsetme",
     "unreadMentions_other": "{{count}} okunmamış bahsetme",
     "unreads": "Okunmamışlar",
-    "youWereMentioned": "Senden bahsedildi"
+    "youWereMentioned": "Senden bahsedildi",
+    "cosmeticRemoved": "{{name}}, Mutualzz ekibi tarafından kaldırıldı ve artık hiçbir yerde görünmüyor"
   },
   "open": "Aç",
   "proceed": "Devam et",

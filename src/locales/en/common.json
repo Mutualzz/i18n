@@ -283,7 +283,8 @@
     "unreadMentions_one": "{{count}} Unread Mention",
     "unreadMentions_other": "{{count}} Unread Mentions",
     "unreads": "Unreads",
-    "youWereMentioned": "You Were Mentioned"
+    "youWereMentioned": "You Were Mentioned",
+    "cosmeticRemoved": "{{name}} was removed by Mutualzz staff and no longer shows anywhere"
   },
   "open": "Open",
   "proceed": "Proceed",

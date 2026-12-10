@@ -4,6 +4,13 @@
     "highContrastDescription": "增加文本和 UI 元素的对比度",
     "reducedMotion": "减少运动",
     "reducedMotionDescription": "最小化整个应用程序中的动画和运动效果",
+    "cosmeticAnimation": "装扮动画",
+    "cosmeticAnimationDescription": "头像装饰、个人资料特效和个人资料边框何时动起来。名牌只在悬停时动。减少动态效果会全部停止。",
+    "cosmeticAnimationModes": {
+      "always": "始终",
+      "hover": "悬停时",
+      "never": "从不"
+    },
     "title": "无障碍"
   },
   "account": {
@@ -911,7 +918,8 @@
     "registeredGames": "注册游戏",
     "sessions": "活跃会话",
     "textAndChat": "短信和聊天",
-    "voiceAndVideo": "语音与视频"
+    "voiceAndVideo": "语音与视频",
+    "overlay": "游戏内覆盖"
   },
   "privacy": {
     "blockedUsers": "被阻止的用户",
@@ -1237,6 +1245,7 @@
         "nameStyle": "显示名称样式",
         "noTheme": "无主题（使用访客的主题）",
         "noThemesFound": "没有符合搜索的主题",
+        "openCosmeticCreator": "打开装饰创作器",
         "resetEffectColor": "重置效果颜色",
         "resetNameColor": "重置名称颜色",
         "searchThemes": "搜索主题",
@@ -1255,7 +1264,13 @@
         "typingEmojisHint": "选择 3 个表情，在你输入时代替圆点跳动。",
         "typingEmojisReset": "使用圆点",
         "typingEmojisSlot": "表情 {{number}}",
-        "yourThemes": "你的主题"
+        "yourThemes": "你的主题",
+        "avatarDecoration": "头像装饰",
+        "nameplate": "名牌",
+        "profileEffect": "个人资料特效",
+        "profileFrame": "个人资料边框",
+        "cosmetics": "装扮",
+        "cosmeticsHint": "显示在你头像和个人资料卡片周围、名字后面和个人资料上方的内容。点击即可更改。在创作器中的修改会立即生效，与此个人资料无关。"
       },
       "arrange": {
         "bottom": "底部对齐",
@@ -1668,7 +1683,10 @@
     "remove": "删除游戏",
     "scanning": "扫描过程…",
     "selectProcess": "选择",
-    "toggleShare": "显示状态"
+    "toggleShare": "显示状态",
+    "toggleOverlay": "在此游戏中显示覆盖",
+    "overlayOn": "覆盖已开启",
+    "overlayOff": "覆盖已关闭"
   },
   "staffPanel": "员工面板",
   "syncFailed": "无法保存设置。您的更改已恢复。",
@@ -1944,6 +1962,233 @@
       "saturationDescription": "图片的色彩鲜艳程度"
     }
   },
+  "cosmeticCreator": {
+    "title": "装饰创作器",
+    "close": "关闭",
+    "preview": "预览",
+    "actionFailed": "出了点问题，请重试。",
+    "pages": {
+      "yours": "我的",
+      "details": "详情",
+      "layers": "图层",
+      "new": "新建",
+      "library": "素材库"
+    },
+    "actions": {
+      "create": "创建",
+      "save": "保存",
+      "reset": "重置",
+      "equip": "装备",
+      "unequip": "卸下",
+      "useMain": "使用主资料",
+      "noneHere": "此处不使用",
+      "publish": "发布",
+      "unpublish": "取消发布",
+      "delete": "删除",
+      "unsave": "从已保存中移除",
+      "use": "使用",
+      "remix": "混搭"
+    },
+    "delete": {
+      "title": "删除装饰",
+      "description": "要删除「{{name}}」吗？已保存的人会保留自己的副本。"
+    },
+    "yours": {
+      "wearingMain": "在主资料中佩戴",
+      "wearingSpace": "在 {{space}} 中佩戴",
+      "nothing": "未装备任何装饰",
+      "equipped": "已装备",
+      "public": "公开",
+      "private": "私密",
+      "removed": "已被工作人员移除"
+    },
+    "details": {
+      "name": "名称",
+      "nameHint": "会显示在库中，也会显示给保存它的人。",
+      "description": "描述",
+      "descriptionHint": "可选，最多 500 个字符。"
+    },
+    "layers": {
+      "empty": "添加一个图层开始吧。",
+      "selectLayer": "选择一个图层进行编辑。",
+      "moveUp": "上移",
+      "moveDown": "下移",
+      "remove": "移除图层",
+      "colors": "颜色",
+      "color": "颜色",
+      "addColor": "添加颜色",
+      "removeColor": "移除颜色",
+      "thickness": "粗细",
+      "glowSize": "光晕大小",
+      "animation": "动画",
+      "duration": "时长",
+      "rotateNeedsColors": "旋转至少需要两种颜色。",
+      "types": {
+        "ring": "圆环",
+        "glow": "光晕",
+        "image": "图片",
+        "fill": "渐变",
+        "sparkles": "闪光",
+        "orbit": "环绕",
+        "shimmer": "微光"
+      },
+      "animations": {
+        "none": "无",
+        "rotate": "旋转",
+        "pulse": "脉动",
+        "shift": "流动",
+        "flow": "流转",
+        "twinkle": "闪烁"
+      },
+      "style": "样式",
+      "styles": {
+        "smooth": "平滑",
+        "bands": "色带",
+        "dashed": "虚线"
+      },
+      "offset": "偏移",
+      "offsetHint": "向内（负数）或向外（正数）移动圆环。",
+      "drag": "拖动以重新排序",
+      "replaceImage": "替换图片",
+      "angle": "角度",
+      "lowContrast": "在这些颜色上名字可能不易阅读（对比度 {{ratio}}，建议 {{target}}）。名字后面的渐隐会有一点帮助。",
+      "shiftNeedsColors": "流动和流转至少需要两种颜色。",
+      "nameplateAnimationHint": "名牌动画会在有人悬停该行时播放。",
+      "dashes": "虚线数量",
+      "cardRadius": "卡片圆角",
+      "count": "数量",
+      "sparkleSize": "闪光大小",
+      "dotSize": "圆点大小",
+      "shuffle": "打乱",
+      "bandWidth": "光带宽度",
+      "shimmerHint": "微光会不断扫过；开启减少动态效果时隐藏。",
+      "add": "添加图层",
+      "chooseImage": "选择图片",
+      "usage": "{{count}} / {{max}} 个图层",
+      "hints": {
+        "ring": "头像周围的圆环",
+        "glow": "头像后面的柔光",
+        "fill": "纯色或渐变背景",
+        "image": "上传你自己的 PNG、GIF 或 WebP",
+        "sparkles": "闪烁的星星",
+        "orbit": "绕头像旋转的圆点",
+        "shimmer": "扫过的光"
+      }
+    },
+    "templates": {
+      "blank": "空白",
+      "pride": "骄傲",
+      "rainbow": "彩虹",
+      "philadelphia": "费城骄傲",
+      "transgender": "跨性别",
+      "bisexual": "双性恋",
+      "pansexual": "泛性恋",
+      "nonbinary": "非二元",
+      "lesbian": "女同性恋",
+      "asexual": "无性恋",
+      "aromantic": "无浪漫倾向",
+      "aroace": "无性无浪漫",
+      "genderfluid": "性别流动",
+      "agender": "无性别",
+      "genderqueer": "性别酷儿",
+      "intersex": "间性人"
+    },
+    "new": {},
+    "previewPlaces": {
+      "chat": "聊天",
+      "memberList": "成员列表",
+      "sizes": "尺寸",
+      "profile": "个人资料",
+      "dmList": "私信列表",
+      "hoverHint": "将鼠标悬停在某一行上即可播放动态图片。",
+      "addEffectImage": "添加图层即可在个人资料上看到特效。"
+    },
+    "library": {
+      "yours": "你的",
+      "previewing": "正在预览 {{name}}",
+      "previewingBy": "正在预览 {{author}} 的 {{name}}"
+    },
+    "upload": {
+      "title": "上传之前",
+      "formats": "PNG、GIF 或 WebP，最大 {{megabytes}} MB。动态 GIF 和 WebP 会播放，PNG 保持静止。",
+      "size": "使用 {{size}} px，或宽度至少 {{minimum}} px 的正方形图片，会自动缩放。",
+      "decorationLayout": "头像位于中间的 {{avatar}} px。请让这部分保持透明以露出头像，图案可以超出边缘。",
+      "decorationSmallAvatars": "在小于 {{minimum}} px 的头像上，超出边缘的图案会被隐藏。",
+      "sizeNameplate": "使用 {{size}} px，或宽度至少 {{minimum}} px、比例同为 5:1 的图片，会自动缩放。",
+      "nameplateLayout": "头像和名字位于左侧。请把繁杂的细节放在右侧，让名字保持清晰可读。",
+      "nameplateAnimation": "动态名牌只会在有人悬停该行时播放。",
+      "sizeProfileEffect": "使用宽 {{width}} px、高不超过 {{maxHeight}} px 的图片，或比例相同且宽度至少 {{minimum}} px 的图片，会缩放到 {{width}} 宽。",
+      "profileEffectLayout": "从顶部开始覆盖整个个人资料卡片，过高的部分会在底部被裁掉。请让中间保持透明，以便个人资料清晰可读。",
+      "profileEffectAnimation": "动态特效会在个人资料打开时循环播放；开启减少动态效果时显示第一帧。",
+      "sizeProfileFrame": "使用 {{size}} 像素，或宽度至少 {{minimum}} 像素的正方形图片。会自动调整大小。",
+      "profileFrameLayout": "卡片边缘位于每边向内 {{outset}} 像素处。只使用外侧 {{slice}} 像素：角保持原样，边会按卡片高度重复，所以中间请留空。",
+      "profileFrameAnimation": "动态边框在个人资料打开时循环播放；开启减少动态效果时显示第一帧。"
+    },
+    "kindText": {
+      "decoration": {
+        "mine": "你的装饰",
+        "saved": "已保存的装饰",
+        "empty": "你还没有制作任何装饰。",
+        "noneHere": "在此空间中无装饰",
+        "new": "新建装饰",
+        "newHint": "从空白装饰或模板开始，之后可以随意修改。",
+        "blankDetail": "从一个圆环开始",
+        "search": "搜索装饰",
+        "libraryEmpty": "未找到装饰。",
+        "save": "保存装饰",
+        "message": "正在试用我的新装饰！",
+        "none": "无装饰"
+      },
+      "nameplate": {
+        "mine": "你的名牌",
+        "saved": "已保存的名牌",
+        "empty": "你还没有制作任何名牌。",
+        "noneHere": "在此空间中无名牌",
+        "new": "新建名牌",
+        "newHint": "从空白名牌或模板开始，之后可以随意修改。",
+        "blankDetail": "从一个渐变开始",
+        "search": "搜索名牌",
+        "libraryEmpty": "未找到名牌。",
+        "save": "保存名牌",
+        "message": "正在试用我的新名牌！",
+        "none": "无名牌"
+      },
+      "profileEffect": {
+        "mine": "你的个人资料特效",
+        "saved": "已保存的个人资料特效",
+        "empty": "你还没有制作任何个人资料特效。",
+        "noneHere": "在此空间中无个人资料特效",
+        "new": "新建个人资料特效",
+        "newHint": "从空白个人资料特效或模板开始，然后在图层页面添加渐变或图片。",
+        "blankDetail": "空：请添加渐变或图片",
+        "search": "搜索个人资料特效",
+        "libraryEmpty": "未找到个人资料特效。",
+        "save": "保存个人资料特效",
+        "message": "正在试用我的新个人资料特效！",
+        "none": "无个人资料特效"
+      },
+      "profileFrame": {
+        "mine": "你的个人资料边框",
+        "saved": "已保存的个人资料边框",
+        "empty": "你还没有制作任何个人资料边框。",
+        "noneHere": "此空间中无个人资料边框",
+        "new": "新建个人资料边框",
+        "newHint": "从空白边框或模板开始。它会环绕整个个人资料卡片。",
+        "blankDetail": "卡片周围的一圈边框",
+        "search": "搜索个人资料边框",
+        "libraryEmpty": "未找到个人资料边框。",
+        "save": "保存个人资料边框",
+        "message": "正在试用我的新个人资料边框！",
+        "none": "无个人资料边框"
+      }
+    },
+    "kinds": {
+      "decoration": "装饰",
+      "nameplate": "名牌",
+      "profileEffect": "个人资料特效",
+      "profileFrame": "个人资料边框"
+    }
+  },
   "title": "设置",
   "voice": {
     "autoSensitivity": "自动确定输入灵敏度",
@@ -2015,5 +2260,23 @@
     "empty": "暂无更新",
     "loadMore": "加载更早的更新",
     "new": "新"
+  },
+  "overlay": {
+    "enable": "启用游戏内覆盖",
+    "enableDescription": "在游戏上方显示你的语音频道和消息通知。适用于无边框或窗口模式，不支持独占全屏",
+    "hotkey": "交互模式快捷键",
+    "hotkeyDescription": "在游戏中按下即可点击覆盖并移动其小组件。按 Escape 返回游戏",
+    "opacity": "覆盖不透明度",
+    "toasts": "覆盖中的通知",
+    "toastsDescription": "与桌面通知使用相同的规则",
+    "toastFilters": {
+      "all": "私信和提及",
+      "dms": "仅私信",
+      "mentions": "仅提及",
+      "off": "关闭"
+    },
+    "positions": "小组件位置",
+    "positionsDescription": "将语音小组件和通知移回原来的角落",
+    "resetPositions": "重置位置"
   }
 }

@@ -167,7 +167,12 @@
       "messageContext": "Nachrichtenkontext",
       "noText": "(kein Textinhalt)",
       "reported": "GEMELDET",
-      "unknown": "Unbekannt"
+      "unknown": "Unbekannt",
+      "cosmeticKinds": {
+        "decoration": "Avatar-Dekoration",
+        "nameplate": "Namensschild",
+        "profileEffect": "Profileffekt"
+      }
     },
     "detailsTitle": "Meldungsdetails",
     "dismiss": "Abweisen",
@@ -201,7 +206,8 @@
       "post": "Beitrag",
       "space": "Space",
       "theme": "Theme",
-      "user": "Benutzer"
+      "user": "Benutzer",
+      "cosmetic": "Kosmetik"
     },
     "toasts": {
       "actionCompleted": "Aktion abgeschlossen",

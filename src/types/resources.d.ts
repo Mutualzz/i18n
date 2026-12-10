@@ -118,6 +118,7 @@ export default interface Resources {
       "displayName": "Display Name",
       "email": "Email",
       "hasAccount": "Already Have an Account?",
+      "legalConsent": "By registering, you agree to our <terms>Terms of Service</terms> and <privacy>Privacy Policy</privacy>.",
       "password": "Password",
       "title": "Create an Account",
       "username": "Username"
@@ -1102,6 +1103,7 @@ export default interface Resources {
       "bookmarkCount": "{{count}} / {{max}} Bookmarks",
       "bookmarks": "Bookmarks",
       "clearAllMentions": "Clear All Mentions",
+      "cosmeticRemoved": "{{name}} was removed by Mutualzz staff and no longer shows anywhere",
       "directMessage": "Direct Message",
       "dismiss": "Dismiss",
       "earlier": "Earlier",
@@ -1356,6 +1358,13 @@ export default interface Resources {
   "settings": {
     "about": "About",
     "accessibility": {
+      "cosmeticAnimation": "Cosmetic Animations",
+      "cosmeticAnimationDescription": "When avatar decorations, profile effects and profile frames move. Nameplates only move on hover. Reduced Motion stops them all.",
+      "cosmeticAnimationModes": {
+        "always": "Always",
+        "hover": "On Hover",
+        "never": "Never"
+      },
       "highContrast": "High Contrast",
       "highContrastDescription": "Increase contrast for text and UI elements",
       "reducedMotion": "Reduced Motion",
@@ -1551,6 +1560,236 @@ export default interface Resources {
         "name": "Twitch"
       },
       "unavailable": "Coming Later"
+    },
+    "cosmeticCreator": {
+      "actionFailed": "Something went wrong. Please try again.",
+      "actions": {
+        "create": "Create",
+        "delete": "Delete",
+        "equip": "Equip",
+        "noneHere": "None Here",
+        "publish": "Publish",
+        "remix": "Remix",
+        "reset": "Reset",
+        "save": "Save",
+        "unequip": "Unequip",
+        "unpublish": "Unpublish",
+        "unsave": "Remove from Saved",
+        "use": "Use",
+        "useMain": "Use Main Profile"
+      },
+      "close": "Close",
+      "delete": {
+        "description": "Delete \"{{name}}\"? People who saved it keep their own copy.",
+        "title": "Delete Decoration"
+      },
+      "details": {
+        "description": "Description",
+        "descriptionHint": "Optional, up to 500 characters.",
+        "name": "Name",
+        "nameHint": "Shown in the library and to people who save it."
+      },
+      "kindText": {
+        "decoration": {
+          "blankDetail": "One ring to start with",
+          "empty": "You haven't made any decorations yet.",
+          "libraryEmpty": "No decorations found.",
+          "message": "Trying out my new decoration!",
+          "mine": "Your Decorations",
+          "new": "New Decoration",
+          "newHint": "Start from a blank decoration or a template. You can change everything after.",
+          "none": "No decoration",
+          "noneHere": "No decoration in this space",
+          "save": "Save Decoration",
+          "saved": "Saved Decorations",
+          "search": "Search decorations"
+        },
+        "nameplate": {
+          "blankDetail": "One gradient to start with",
+          "empty": "You haven't made any nameplates yet.",
+          "libraryEmpty": "No nameplates found.",
+          "message": "Trying out my new nameplate!",
+          "mine": "Your Nameplates",
+          "new": "New Nameplate",
+          "newHint": "Start from a blank nameplate or a template. You can change everything after.",
+          "none": "No nameplate",
+          "noneHere": "No nameplate in this space",
+          "save": "Save Nameplate",
+          "saved": "Saved Nameplates",
+          "search": "Search nameplates"
+        },
+        "profileEffect": {
+          "blankDetail": "Empty: add a gradient or an image",
+          "empty": "You haven't made any profile effects yet.",
+          "libraryEmpty": "No profile effects found.",
+          "message": "Trying out my new profile effect!",
+          "mine": "Your Profile Effects",
+          "new": "New Profile Effect",
+          "newHint": "Start from a blank profile effect or a template, then add a gradient or an image on the Layers page.",
+          "none": "No profile effect",
+          "noneHere": "No profile effect in this space",
+          "save": "Save Profile Effect",
+          "saved": "Saved Profile Effects",
+          "search": "Search profile effects"
+        },
+        "profileFrame": {
+          "blankDetail": "One border around the card",
+          "empty": "You haven't made any profile frames yet.",
+          "libraryEmpty": "No profile frames found.",
+          "message": "Trying out my new profile frame!",
+          "mine": "Your Profile Frames",
+          "new": "New Profile Frame",
+          "newHint": "Start from a blank frame or a template. It goes around your whole profile card.",
+          "none": "No profile frame",
+          "noneHere": "No profile frame in this space",
+          "save": "Save Profile Frame",
+          "saved": "Saved Profile Frames",
+          "search": "Search profile frames"
+        }
+      },
+      "kinds": {
+        "decoration": "Decoration",
+        "nameplate": "Nameplate",
+        "profileEffect": "Profile Effect",
+        "profileFrame": "Profile Frame"
+      },
+      "layers": {
+        "add": "Add Layer",
+        "addColor": "Add Color",
+        "angle": "Angle",
+        "animation": "Animation",
+        "animations": {
+          "flow": "Flow",
+          "none": "None",
+          "pulse": "Pulse",
+          "rotate": "Rotate",
+          "shift": "Shift",
+          "twinkle": "Twinkle"
+        },
+        "bandWidth": "Band Width",
+        "cardRadius": "Card Corners",
+        "chooseImage": "Choose Image",
+        "color": "Color",
+        "colors": "Colors",
+        "count": "Count",
+        "dashes": "Dashes",
+        "dotSize": "Dot Size",
+        "drag": "Drag to reorder",
+        "duration": "Duration",
+        "empty": "Add a layer to start.",
+        "glowSize": "Glow Size",
+        "hints": {
+          "fill": "A color or gradient background",
+          "glow": "A soft glow behind the avatar",
+          "image": "Upload your own PNG, GIF or WebP",
+          "orbit": "Dots circling the avatar",
+          "ring": "A ring around the avatar",
+          "shimmer": "A light that sweeps across",
+          "sparkles": "Twinkling stars"
+        },
+        "lowContrast": "Names may be hard to read on these colors (contrast {{ratio}}, aim for {{target}}). The fade behind names helps a little.",
+        "moveDown": "Move Down",
+        "moveUp": "Move Up",
+        "nameplateAnimationHint": "Nameplate animations play while someone hovers the row.",
+        "offset": "Offset",
+        "offsetHint": "Moves the ring inward (negative) or outward (positive).",
+        "remove": "Remove Layer",
+        "removeColor": "Remove Color",
+        "replaceImage": "Replace Image",
+        "rotateNeedsColors": "Rotate needs at least two colors.",
+        "selectLayer": "Select a layer to edit it.",
+        "shiftNeedsColors": "Shift and Flow need at least two colors.",
+        "shimmerHint": "The shimmer sweeps across over and over; with reduced motion it's hidden.",
+        "shuffle": "Shuffle",
+        "sparkleSize": "Sparkle Size",
+        "style": "Style",
+        "styles": {
+          "bands": "Bands",
+          "dashed": "Dashed",
+          "smooth": "Smooth"
+        },
+        "thickness": "Thickness",
+        "types": {
+          "fill": "Gradient",
+          "glow": "Glow",
+          "image": "Image",
+          "orbit": "Orbit",
+          "ring": "Ring",
+          "shimmer": "Shimmer",
+          "sparkles": "Sparkles"
+        },
+        "usage": "{{count}} of {{max}} layers"
+      },
+      "library": {
+        "previewing": "Previewing {{name}}",
+        "previewingBy": "Previewing {{name}} by {{author}}",
+        "yours": "Yours"
+      },
+      "new": {
+
+      },
+      "pages": {
+        "details": "Details",
+        "layers": "Layers",
+        "library": "Library",
+        "new": "New",
+        "yours": "Yours"
+      },
+      "preview": "Preview",
+      "previewPlaces": {
+        "addEffectImage": "Add a layer to see your effect on the profile.",
+        "chat": "Chat",
+        "dmList": "DM List",
+        "hoverHint": "Hover a row to play animated images.",
+        "memberList": "Member List",
+        "pressHint": "Press and hold a row to play animated images.",
+        "profile": "Profile",
+        "sizes": "Sizes"
+      },
+      "templates": {
+        "agender": "Agender",
+        "aroace": "Aroace",
+        "aromantic": "Aromantic",
+        "asexual": "Asexual",
+        "bisexual": "Bisexual",
+        "blank": "Blank",
+        "genderfluid": "Genderfluid",
+        "genderqueer": "Genderqueer",
+        "intersex": "Intersex",
+        "lesbian": "Lesbian",
+        "nonbinary": "Nonbinary",
+        "pansexual": "Pansexual",
+        "philadelphia": "Philadelphia Pride",
+        "pride": "Pride",
+        "rainbow": "Rainbow",
+        "transgender": "Transgender"
+      },
+      "title": "Cosmetic Creator",
+      "upload": {
+        "decorationLayout": "Your avatar sits in the middle {{avatar}} px. Keep that area transparent so your avatar shows through; art can reach past its edge.",
+        "decorationSmallAvatars": "On avatars smaller than {{minimum}} px, art that reaches past the edge is hidden.",
+        "formats": "PNG, GIF or WebP, up to {{megabytes}} MB. Animated GIF and WebP play; PNG stays still.",
+        "nameplateAnimation": "Animated nameplates only play while someone hovers the row.",
+        "nameplateLayout": "Your avatar and name sit on the left. Keep busy detail toward the right so names stay readable.",
+        "profileEffectAnimation": "Animated effects loop while the profile is open; with reduced motion they show the first frame.",
+        "profileEffectLayout": "It's drawn from the top across the whole profile card; taller art is cropped at the bottom. Keep the middle see-through so the profile stays readable.",
+        "profileFrameAnimation": "Animated frames loop while the profile is open; with reduced motion they show the first frame.",
+        "profileFrameLayout": "The card's edge sits {{outset}} px in from each side. Only the outer {{slice}} px are used: corners stay as drawn and edges repeat to fit any card height, so keep the middle empty.",
+        "size": "Use {{size}} px, or any square image at least {{minimum}} px wide. It's resized to fit.",
+        "sizeNameplate": "Use {{size}} px, or any image with the same 5:1 shape at least {{minimum}} px wide. It's resized to fit.",
+        "sizeProfileEffect": "Use {{width}} px wide and up to {{maxHeight}} px tall, or any image at least {{minimum}} px wide with the same shape. It's resized to {{width}} wide.",
+        "sizeProfileFrame": "Use {{size}} px, or any square image at least {{minimum}} px wide. It's resized to fit.",
+        "title": "Before you upload"
+      },
+      "yours": {
+        "equipped": "Equipped",
+        "nothing": "Nothing equipped",
+        "private": "Private",
+        "public": "Public",
+        "removed": "Removed by Staff",
+        "wearingMain": "Wearing on your main profile",
+        "wearingSpace": "Wearing in {{space}}"
+      }
     },
     "credits": "Credits",
     "desktop": {
@@ -2248,6 +2487,24 @@ export default interface Resources {
       "welcomeDescription": "Set up your profile, explore the feed, or jump into spaces",
       "welcomeTitle": "Welcome to Mutualzz"
     },
+    "overlay": {
+      "enable": "Enable In-Game Overlay",
+      "enableDescription": "Shows your voice channel and message notifications on top of games. Works in borderless or windowed mode, not in exclusive fullscreen",
+      "hotkey": "Interactive Mode Shortcut",
+      "hotkeyDescription": "Press it in a game to click the overlay and move its widgets. Press Escape to go back to your game",
+      "opacity": "Overlay Opacity",
+      "positions": "Widget Positions",
+      "positionsDescription": "Move the voice widget and notifications back to their corners",
+      "resetPositions": "Reset Positions",
+      "toastFilters": {
+        "all": "Direct Messages and Mentions",
+        "dms": "Only Direct Messages",
+        "mentions": "Only Mentions",
+        "off": "Off"
+      },
+      "toasts": "Notifications in the Overlay",
+      "toastsDescription": "Uses the same rules as your desktop notifications"
+    },
     "pages": {
       "accessibility": "Accessibility",
       "appearance": "Appearance",
@@ -2265,6 +2522,7 @@ export default interface Resources {
       "minecraftBridge": "Minecraft Bridge",
       "myAccount": "My Account",
       "notifications": "Notifications",
+      "overlay": "Game Overlay",
       "privacy": "Privacy & Safety",
       "profile": "Profile",
       "registeredGames": "Registered Games",
@@ -2530,6 +2788,7 @@ export default interface Resources {
         "adjustCrop": "Adjust Crop",
         "appearance": {
           "applied": "Applied: {{name}}",
+          "avatarDecoration": "Avatar Decoration",
           "badges": {
             "alwaysShown": "Always Shown",
             "hide": "Hide Badge",
@@ -2543,6 +2802,8 @@ export default interface Resources {
           },
           "builtIn": "Built-in",
           "changeTheme": "Change",
+          "cosmetics": "Cosmetics",
+          "cosmeticsHint": "What you wear around your avatar and profile card, behind your name and over your profile. Click one to change it. Changes in the creator apply right away, separate from this profile.",
           "darkThemes": "Dark",
           "effectColor": "Effect Color",
           "effectColorDescription": "Color of the glow, shadow or outline. Defaults to your name color.",
@@ -2562,8 +2823,12 @@ export default interface Resources {
           "nameFont": "Name Font",
           "nameFontDescription": "Used only for your display name. Leave empty to use the page font.",
           "nameStyle": "Display Name Style",
+          "nameplate": "Nameplate",
           "noTheme": "No Theme (Use the Viewer's Theme)",
           "noThemesFound": "No Themes Match Your Search",
+          "openCosmeticCreator": "Open Cosmetic Creator",
+          "profileEffect": "Profile Effect",
+          "profileFrame": "Profile Frame",
           "resetEffectColor": "Reset Effect Color",
           "resetNameColor": "Reset Name Color",
           "searchThemes": "Search Themes",
@@ -3021,9 +3286,12 @@ export default interface Resources {
       "notSeeing": "Not Seeing Your Game?",
       "nowPlaying": "Now Playing!",
       "officialGame": "Official Game",
+      "overlayOff": "Overlay Off",
+      "overlayOn": "Overlay On",
       "remove": "Remove Game",
       "scanning": "Scanning Processes…",
       "selectProcess": "Select",
+      "toggleOverlay": "Show Overlay in This Game",
       "toggleShare": "Show in Status"
     },
     "staffPanel": "Staff Panel",
@@ -4119,6 +4387,11 @@ export default interface Resources {
       "backToReports": "Back to Reports",
       "content": {
         "byAuthor": "By {{author}}",
+        "cosmeticKinds": {
+          "decoration": "Avatar decoration",
+          "nameplate": "Nameplate",
+          "profileEffect": "Profile effect"
+        },
         "dmContext": "Direct Message Context",
         "dmContextHint": "Limited surrounding messages are shown for privacy",
         "membersOwnedBy": "{{count}} Member · Owned by {{owner}}" | "{{count}} Members · Owned by {{owner}}",
@@ -4154,6 +4427,7 @@ export default interface Resources {
       },
       "targetTypes": {
         "comment": "Comment",
+        "cosmetic": "Cosmetic",
         "font": "Font",
         "message": "Message",
         "post": "Post",

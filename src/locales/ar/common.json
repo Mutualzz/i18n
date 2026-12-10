@@ -301,7 +301,8 @@
     "unreadMentions_two": "{{count}} إشارتان غير مقروءتين",
     "unreadMentions_zero": "{{count}} إشارات غير مقروءة",
     "unreads": "غير مقروءة",
-    "youWereMentioned": "تمت الإشارة إليك"
+    "youWereMentioned": "تمت الإشارة إليك",
+    "cosmeticRemoved": "أزال فريق Mutualzz {{name}} ولم يعد يظهر في أي مكان"
   },
   "open": "فتح",
   "proceed": "متابعة",

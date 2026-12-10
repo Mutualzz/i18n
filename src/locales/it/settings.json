@@ -4,6 +4,13 @@
     "highContrastDescription": "Aumenta il contrasto per il testo e gli elementi dell'interfaccia utente",
     "reducedMotion": "Movimento ridotto",
     "reducedMotionDescription": "Riduci al minimo le animazioni e gli effetti di movimento in tutta l'app",
+    "cosmeticAnimation": "Animazioni cosmetici",
+    "cosmeticAnimationDescription": "Quando si muovono decorazioni avatar, effetti e cornici profilo. Le targhette si muovono solo al passaggio del mouse. Movimento ridotto li ferma tutti.",
+    "cosmeticAnimationModes": {
+      "always": "Sempre",
+      "hover": "Al passaggio",
+      "never": "Mai"
+    },
     "title": "Accessibilità"
   },
   "account": {
@@ -915,7 +922,8 @@
     "registeredGames": "Giochi registrati",
     "sessions": "Sessioni attive",
     "textAndChat": "SMS e chat",
-    "voiceAndVideo": "Voce e video"
+    "voiceAndVideo": "Voce e video",
+    "overlay": "Overlay di gioco"
   },
   "privacy": {
     "blockedUsers": "Utenti bloccati",
@@ -1241,6 +1249,7 @@
         "nameStyle": "Stile del nome visualizzato",
         "noTheme": "Nessun tema (usa quello di chi guarda)",
         "noThemesFound": "Nessun tema corrisponde alla ricerca",
+        "openCosmeticCreator": "Apri creatore di cosmetici",
         "resetEffectColor": "Ripristina colore dell'effetto",
         "resetNameColor": "Ripristina colore del nome",
         "searchThemes": "Cerca temi",
@@ -1259,7 +1268,13 @@
         "typingEmojisHint": "Scegli 3 emoji che rimbalzano al posto dei puntini mentre scrivi.",
         "typingEmojisReset": "Usa i puntini",
         "typingEmojisSlot": "Emoji {{number}}",
-        "yourThemes": "I tuoi temi"
+        "yourThemes": "I tuoi temi",
+        "avatarDecoration": "Decorazione avatar",
+        "nameplate": "Targhetta",
+        "profileEffect": "Effetto profilo",
+        "profileFrame": "Cornice profilo",
+        "cosmetics": "Cosmetici",
+        "cosmeticsHint": "Cosa indossi intorno all'avatar e alla scheda del profilo, dietro il nome e sopra il profilo. Clicca su uno per cambiarlo. Le modifiche nel creatore si applicano subito, separate da questo profilo."
       },
       "arrange": {
         "bottom": "Allinea in basso",
@@ -1672,7 +1687,10 @@
     "remove": "Rimuovi il gioco",
     "scanning": "Processi di scansione…",
     "selectProcess": "Selezionare",
-    "toggleShare": "Mostra nello stato"
+    "toggleShare": "Mostra nello stato",
+    "toggleOverlay": "Mostra overlay in questo gioco",
+    "overlayOn": "Overlay attivo",
+    "overlayOff": "Overlay disattivato"
   },
   "staffPanel": "Pannello staff",
   "syncFailed": "Impossibile salvare le impostazioni. Le tue modifiche sono state annullate.",
@@ -1948,6 +1966,233 @@
       "saturationDescription": "Quanto è colorata l'immagine"
     }
   },
+  "cosmeticCreator": {
+    "title": "Creatore di cosmetici",
+    "close": "Chiudi",
+    "preview": "Anteprima",
+    "actionFailed": "Qualcosa è andato storto. Riprova.",
+    "pages": {
+      "yours": "Tuoi",
+      "details": "Dettagli",
+      "layers": "Livelli",
+      "new": "Nuovo",
+      "library": "Libreria"
+    },
+    "actions": {
+      "create": "Crea",
+      "save": "Salva",
+      "reset": "Ripristina",
+      "equip": "Equipaggia",
+      "unequip": "Rimuovi",
+      "useMain": "Usa profilo principale",
+      "noneHere": "Nessuna qui",
+      "publish": "Pubblica",
+      "unpublish": "Annulla pubblicazione",
+      "delete": "Elimina",
+      "unsave": "Rimuovi dai salvati",
+      "use": "Usa",
+      "remix": "Remix"
+    },
+    "delete": {
+      "title": "Elimina decorazione",
+      "description": "Eliminare «{{name}}»? Chi l'ha salvata ne conserva una copia."
+    },
+    "yours": {
+      "wearingMain": "Indossata sul profilo principale",
+      "wearingSpace": "Indossata in {{space}}",
+      "nothing": "Niente equipaggiato",
+      "equipped": "Equipaggiata",
+      "public": "Pubblica",
+      "private": "Privata",
+      "removed": "Rimossa dallo staff"
+    },
+    "details": {
+      "name": "Nome",
+      "nameHint": "Mostrato nella libreria e a chi la salva.",
+      "description": "Descrizione",
+      "descriptionHint": "Facoltativa, fino a 500 caratteri."
+    },
+    "layers": {
+      "empty": "Aggiungi un livello per iniziare.",
+      "selectLayer": "Seleziona un livello per modificarlo.",
+      "moveUp": "Sposta su",
+      "moveDown": "Sposta giù",
+      "remove": "Rimuovi livello",
+      "colors": "Colori",
+      "color": "Colore",
+      "addColor": "Aggiungi colore",
+      "removeColor": "Rimuovi colore",
+      "thickness": "Spessore",
+      "glowSize": "Dimensione bagliore",
+      "animation": "Animazione",
+      "duration": "Durata",
+      "rotateNeedsColors": "La rotazione richiede almeno due colori.",
+      "types": {
+        "ring": "Anello",
+        "glow": "Bagliore",
+        "image": "Immagine",
+        "fill": "Sfumatura",
+        "sparkles": "Scintille",
+        "orbit": "Orbita",
+        "shimmer": "Bagliore"
+      },
+      "animations": {
+        "none": "Nessuna",
+        "rotate": "Rotazione",
+        "pulse": "Pulsazione",
+        "shift": "Scorri",
+        "flow": "Flusso",
+        "twinkle": "Scintillio"
+      },
+      "style": "Stile",
+      "styles": {
+        "smooth": "Sfumato",
+        "bands": "Bande",
+        "dashed": "Tratteggiato"
+      },
+      "offset": "Spostamento",
+      "offsetHint": "Sposta l'anello verso l'interno (negativo) o l'esterno (positivo).",
+      "drag": "Trascina per riordinare",
+      "replaceImage": "Sostituisci immagine",
+      "angle": "Angolo",
+      "lowContrast": "I nomi potrebbero essere difficili da leggere su questi colori (contrasto {{ratio}}, obiettivo {{target}}). La sfumatura dietro i nomi aiuta un po'.",
+      "shiftNeedsColors": "Scorri e Flusso richiedono almeno due colori.",
+      "nameplateAnimationHint": "Le animazioni della targhetta partono quando qualcuno passa il mouse sulla riga.",
+      "dashes": "Trattini",
+      "cardRadius": "Angoli della scheda",
+      "count": "Numero",
+      "sparkleSize": "Dimensione scintille",
+      "dotSize": "Dimensione punti",
+      "shuffle": "Mescola",
+      "bandWidth": "Larghezza banda",
+      "shimmerHint": "Il bagliore passa di continuo; con il movimento ridotto viene nascosto.",
+      "add": "Aggiungi livello",
+      "chooseImage": "Scegli immagine",
+      "usage": "{{count}} di {{max}} livelli",
+      "hints": {
+        "ring": "Un anello intorno all'avatar",
+        "glow": "Un bagliore morbido dietro l'avatar",
+        "fill": "Uno sfondo a tinta unita o sfumato",
+        "image": "Carica il tuo PNG, GIF o WebP",
+        "sparkles": "Stelle che scintillano",
+        "orbit": "Punti che girano intorno all'avatar",
+        "shimmer": "Una luce che attraversa"
+      }
+    },
+    "templates": {
+      "blank": "Vuota",
+      "pride": "Pride",
+      "rainbow": "Arcobaleno",
+      "philadelphia": "Pride di Filadelfia",
+      "transgender": "Transgender",
+      "bisexual": "Bisessuale",
+      "pansexual": "Pansessuale",
+      "nonbinary": "Non binario",
+      "lesbian": "Lesbica",
+      "asexual": "Asessuale",
+      "aromantic": "Aromantico",
+      "aroace": "Aroace",
+      "genderfluid": "Genderfluid",
+      "agender": "Agender",
+      "genderqueer": "Genderqueer",
+      "intersex": "Intersex"
+    },
+    "new": {},
+    "previewPlaces": {
+      "chat": "Chat",
+      "memberList": "Elenco membri",
+      "sizes": "Dimensioni",
+      "profile": "Profilo",
+      "dmList": "Lista DM",
+      "hoverHint": "Passa il mouse su una riga per riprodurre le immagini animate.",
+      "addEffectImage": "Aggiungi un livello per vedere il tuo effetto sul profilo."
+    },
+    "library": {
+      "yours": "Tua",
+      "previewing": "Anteprima di {{name}}",
+      "previewingBy": "Anteprima di {{name}} di {{author}}"
+    },
+    "upload": {
+      "title": "Prima di caricare",
+      "formats": "PNG, GIF o WebP, fino a {{megabytes}} MB. GIF e WebP animati si muovono; il PNG resta fermo.",
+      "size": "Usa {{size}} px o un'immagine quadrata larga almeno {{minimum}} px. Viene ridimensionata.",
+      "decorationLayout": "Il tuo avatar occupa i {{avatar}} px centrali. Lascia quell'area trasparente così si vede l'avatar; il disegno può uscire dal bordo.",
+      "decorationSmallAvatars": "Sugli avatar sotto i {{minimum}} px, la parte che esce dal bordo viene nascosta.",
+      "sizeNameplate": "Usa {{size}} px o un'immagine con la stessa forma 5:1 larga almeno {{minimum}} px. Viene ridimensionata.",
+      "nameplateLayout": "Avatar e nome stanno a sinistra. Tieni i dettagli più fitti a destra così i nomi restano leggibili.",
+      "nameplateAnimation": "Le targhette animate si muovono solo quando qualcuno passa il mouse sulla riga.",
+      "sizeProfileEffect": "Usa {{width}} px di larghezza e fino a {{maxHeight}} px di altezza, o un'immagine con la stessa forma larga almeno {{minimum}} px. Viene ridimensionata a {{width}} di larghezza.",
+      "profileEffectLayout": "Viene disegnato dall'alto su tutta la scheda profilo; la parte più alta viene tagliata in fondo. Lascia il centro trasparente così il profilo resta leggibile.",
+      "profileEffectAnimation": "Gli effetti animati vanno in loop finché il profilo è aperto; con il movimento ridotto mostrano il primo fotogramma.",
+      "sizeProfileFrame": "Usa {{size}} px o un'immagine quadrata larga almeno {{minimum}} px. Viene ridimensionata.",
+      "profileFrameLayout": "Il bordo della scheda è a {{outset}} px da ogni lato. Si usano solo i {{slice}} px esterni: gli angoli restano come disegnati e i lati si ripetono per ogni altezza, quindi lascia vuoto il centro.",
+      "profileFrameAnimation": "Le cornici animate vanno in loop finché il profilo è aperto; con movimento ridotto mostrano il primo fotogramma."
+    },
+    "kindText": {
+      "decoration": {
+        "mine": "Le tue decorazioni",
+        "saved": "Decorazioni salvate",
+        "empty": "Non hai ancora creato decorazioni.",
+        "noneHere": "Nessuna decorazione in questo spazio",
+        "new": "Nuova decorazione",
+        "newHint": "Inizia da una decorazione vuota o da un modello. Potrai cambiare tutto dopo.",
+        "blankDetail": "Un anello per iniziare",
+        "search": "Cerca decorazioni",
+        "libraryEmpty": "Nessuna decorazione trovata.",
+        "save": "Salva decorazione",
+        "message": "Sto provando la mia nuova decorazione!",
+        "none": "Nessuna decorazione"
+      },
+      "nameplate": {
+        "mine": "Le tue targhette",
+        "saved": "Targhette salvate",
+        "empty": "Non hai ancora creato targhette.",
+        "noneHere": "Nessuna targhetta in questo spazio",
+        "new": "Nuova targhetta",
+        "newHint": "Inizia da una targhetta vuota o da un modello. Potrai cambiare tutto dopo.",
+        "blankDetail": "Una sfumatura per iniziare",
+        "search": "Cerca targhette",
+        "libraryEmpty": "Nessuna targhetta trovata.",
+        "save": "Salva targhetta",
+        "message": "Sto provando la mia nuova targhetta!",
+        "none": "Nessuna targhetta"
+      },
+      "profileEffect": {
+        "mine": "I tuoi effetti profilo",
+        "saved": "Effetti profilo salvati",
+        "empty": "Non hai ancora creato effetti profilo.",
+        "noneHere": "Nessun effetto profilo in questo spazio",
+        "new": "Nuovo effetto profilo",
+        "newHint": "Inizia da un effetto profilo vuoto o da un modello, poi aggiungi una sfumatura o un'immagine nella pagina Livelli.",
+        "blankDetail": "Vuoto: aggiungi una sfumatura o un'immagine",
+        "search": "Cerca effetti profilo",
+        "libraryEmpty": "Nessun effetto profilo trovato.",
+        "save": "Salva effetto profilo",
+        "message": "Sto provando il mio nuovo effetto profilo!",
+        "none": "Nessun effetto profilo"
+      },
+      "profileFrame": {
+        "mine": "Le tue cornici profilo",
+        "saved": "Cornici profilo salvate",
+        "empty": "Non hai ancora creato cornici profilo.",
+        "noneHere": "Nessuna cornice profilo in questo spazio",
+        "new": "Nuova cornice profilo",
+        "newHint": "Parti da una cornice vuota o da un modello. Circonda tutta la scheda del profilo.",
+        "blankDetail": "Un bordo intorno alla scheda",
+        "search": "Cerca cornici profilo",
+        "libraryEmpty": "Nessuna cornice profilo trovata.",
+        "save": "Salva cornice profilo",
+        "message": "Sto provando la mia nuova cornice profilo!",
+        "none": "Nessuna cornice profilo"
+      }
+    },
+    "kinds": {
+      "decoration": "Decorazione",
+      "nameplate": "Targhetta",
+      "profileEffect": "Effetto profilo",
+      "profileFrame": "Cornice profilo"
+    }
+  },
   "title": "Impostazioni",
   "voice": {
     "autoSensitivity": "Determina automaticamente la sensibilità dell'ingresso",
@@ -2019,5 +2264,23 @@
     "empty": "Ancora nessuna novità",
     "loadMore": "Carica novità precedenti",
     "new": "Nuovo"
+  },
+  "overlay": {
+    "enable": "Attiva overlay in gioco",
+    "enableDescription": "Mostra il tuo canale vocale e le notifiche dei messaggi sopra i giochi. Funziona in modalità finestra o finestra senza bordi, non a schermo intero esclusivo",
+    "hotkey": "Scorciatoia modalità interattiva",
+    "hotkeyDescription": "Premila in gioco per cliccare sull'overlay e spostarne i widget. Premi Esc per tornare al gioco",
+    "opacity": "Opacità dell'overlay",
+    "toasts": "Notifiche nell'overlay",
+    "toastsDescription": "Usa le stesse regole delle notifiche desktop",
+    "toastFilters": {
+      "all": "Messaggi diretti e menzioni",
+      "dms": "Solo messaggi diretti",
+      "mentions": "Solo menzioni",
+      "off": "Disattivate"
+    },
+    "positions": "Posizione dei widget",
+    "positionsDescription": "Riporta il widget vocale e le notifiche nei loro angoli",
+    "resetPositions": "Ripristina posizioni"
   }
 }

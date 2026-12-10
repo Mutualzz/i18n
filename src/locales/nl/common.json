@@ -281,7 +281,8 @@
     "unreadMentions_one": "{{count}} ongelezen vermelding",
     "unreadMentions_other": "{{count}} ongelezen vermeldingen",
     "unreads": "Ongelezen",
-    "youWereMentioned": "Je werd genoemd"
+    "youWereMentioned": "Je werd genoemd",
+    "cosmeticRemoved": "{{name}} is verwijderd door Mutualzz-medewerkers en wordt nergens meer getoond"
   },
   "open": "Openen",
   "proceed": "Doorgaan",

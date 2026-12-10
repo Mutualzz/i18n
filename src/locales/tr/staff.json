@@ -167,7 +167,12 @@
       "messageContext": "Mesaj bağlamı",
       "noText": "(metin içeriği yok)",
       "reported": "BİLDİRİLDİ",
-      "unknown": "Bilinmiyor"
+      "unknown": "Bilinmiyor",
+      "cosmeticKinds": {
+        "decoration": "Avatar süsü",
+        "nameplate": "İsim plakası",
+        "profileEffect": "Profil efekti"
+      }
     },
     "detailsTitle": "Bildirim ayrıntıları",
     "dismiss": "Reddet",
@@ -201,7 +206,8 @@
       "post": "Gönderi",
       "space": "Alan",
       "theme": "Tema",
-      "user": "Kullanıcı"
+      "user": "Kullanıcı",
+      "cosmetic": "Kozmetik"
     },
     "toasts": {
       "actionCompleted": "Eylem tamamlandı",

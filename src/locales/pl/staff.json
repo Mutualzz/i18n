@@ -169,7 +169,12 @@
       "messageContext": "Kontekst wiadomości",
       "noText": "(bez treści tekstowej)",
       "reported": "ZGŁOSZONE",
-      "unknown": "Nieznany"
+      "unknown": "Nieznany",
+      "cosmeticKinds": {
+        "decoration": "Dekoracja awatara",
+        "nameplate": "Tabliczka z nazwą",
+        "profileEffect": "Efekt profilu"
+      }
     },
     "detailsTitle": "Szczegóły raportu",
     "dismiss": "Odrzuć",
@@ -203,7 +208,8 @@
       "post": "Opublikuj",
       "space": "Przestrzeń",
       "theme": "Motyw",
-      "user": "Użytkownik"
+      "user": "Użytkownik",
+      "cosmetic": "Kosmetyk"
     },
     "toasts": {
       "actionCompleted": "Akcja zakończona",

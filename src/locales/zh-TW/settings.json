@@ -4,6 +4,13 @@
     "highContrastDescription": "增加文字和 UI 元素的對比度",
     "reducedMotion": "減少運動",
     "reducedMotionDescription": "最小化整個應用程式中的動畫和運動效果",
+    "cosmeticAnimation": "裝扮動畫",
+    "cosmeticAnimationDescription": "頭像裝飾、個人檔案特效和個人檔案邊框何時動起來。名牌只在滑鼠停留時動。減少動態效果會全部停止。",
+    "cosmeticAnimationModes": {
+      "always": "一律",
+      "hover": "滑鼠停留時",
+      "never": "永不"
+    },
     "title": "無障礙"
   },
   "account": {
@@ -911,7 +918,8 @@
     "registeredGames": "註冊遊戲",
     "sessions": "活躍會話",
     "textAndChat": "簡訊和聊天",
-    "voiceAndVideo": "語音與視訊"
+    "voiceAndVideo": "語音與視訊",
+    "overlay": "遊戲內覆蓋"
   },
   "privacy": {
     "blockedUsers": "被封鎖的用戶",
@@ -1237,6 +1245,7 @@
         "nameStyle": "顯示名稱樣式",
         "noTheme": "不使用主題（套用訪客的主題）",
         "noThemesFound": "沒有符合搜尋的主題",
+        "openCosmeticCreator": "開啟裝飾創作器",
         "resetEffectColor": "重設效果顏色",
         "resetNameColor": "重設名稱顏色",
         "searchThemes": "搜尋主題",
@@ -1255,7 +1264,13 @@
         "typingEmojisHint": "選擇 3 個表情符號，在你輸入時代替圓點跳動。",
         "typingEmojisReset": "使用圓點",
         "typingEmojisSlot": "表情符號 {{number}}",
-        "yourThemes": "你的主題"
+        "yourThemes": "你的主題",
+        "avatarDecoration": "頭像裝飾",
+        "nameplate": "名牌",
+        "profileEffect": "個人檔案特效",
+        "profileFrame": "個人檔案邊框",
+        "cosmetics": "裝扮",
+        "cosmeticsHint": "顯示在你頭像和個人檔案卡片周圍、名稱後方和個人檔案上方的內容。點擊即可更改。在創作器中的修改會立即生效，與此個人檔案無關。"
       },
       "arrange": {
         "bottom": "靠下對齊",
@@ -1668,7 +1683,10 @@
     "remove": "刪除遊戲",
     "scanning": "掃描過程…",
     "selectProcess": "選擇",
-    "toggleShare": "顯示狀態"
+    "toggleShare": "顯示狀態",
+    "toggleOverlay": "在此遊戲中顯示覆蓋",
+    "overlayOn": "覆蓋已開啟",
+    "overlayOff": "覆蓋已關閉"
   },
   "staffPanel": "員工面板",
   "syncFailed": "無法儲存設定。您的變更已恢復。",
@@ -1944,6 +1962,233 @@
       "saturationDescription": "圖片的色彩鮮豔程度"
     }
   },
+  "cosmeticCreator": {
+    "title": "裝飾創作器",
+    "close": "關閉",
+    "preview": "預覽",
+    "actionFailed": "發生問題，請再試一次。",
+    "pages": {
+      "yours": "我的",
+      "details": "詳細資料",
+      "layers": "圖層",
+      "new": "新增",
+      "library": "素材庫"
+    },
+    "actions": {
+      "create": "建立",
+      "save": "儲存",
+      "reset": "重設",
+      "equip": "裝備",
+      "unequip": "卸下",
+      "useMain": "使用主要個人檔案",
+      "noneHere": "此處不使用",
+      "publish": "發佈",
+      "unpublish": "取消發佈",
+      "delete": "刪除",
+      "unsave": "從已儲存中移除",
+      "use": "使用",
+      "remix": "混搭"
+    },
+    "delete": {
+      "title": "刪除裝飾",
+      "description": "要刪除「{{name}}」嗎？已儲存的人會保留自己的副本。"
+    },
+    "yours": {
+      "wearingMain": "在主要個人檔案中配戴",
+      "wearingSpace": "在 {{space}} 中配戴",
+      "nothing": "未裝備任何裝飾",
+      "equipped": "已裝備",
+      "public": "公開",
+      "private": "私人",
+      "removed": "已被工作人員移除"
+    },
+    "details": {
+      "name": "名稱",
+      "nameHint": "會顯示在資料庫中，也會顯示給儲存它的人。",
+      "description": "描述",
+      "descriptionHint": "選填，最多 500 個字元。"
+    },
+    "layers": {
+      "empty": "新增一個圖層開始吧。",
+      "selectLayer": "選擇一個圖層來編輯。",
+      "moveUp": "上移",
+      "moveDown": "下移",
+      "remove": "移除圖層",
+      "colors": "顏色",
+      "color": "顏色",
+      "addColor": "新增顏色",
+      "removeColor": "移除顏色",
+      "thickness": "粗細",
+      "glowSize": "光暈大小",
+      "animation": "動畫",
+      "duration": "時長",
+      "rotateNeedsColors": "旋轉至少需要兩種顏色。",
+      "types": {
+        "ring": "圓環",
+        "glow": "光暈",
+        "image": "圖片",
+        "fill": "漸層",
+        "sparkles": "閃光",
+        "orbit": "環繞",
+        "shimmer": "微光"
+      },
+      "animations": {
+        "none": "無",
+        "rotate": "旋轉",
+        "pulse": "脈動",
+        "shift": "流動",
+        "flow": "流轉",
+        "twinkle": "閃爍"
+      },
+      "style": "樣式",
+      "styles": {
+        "smooth": "平滑",
+        "bands": "色帶",
+        "dashed": "虛線"
+      },
+      "offset": "偏移",
+      "offsetHint": "向內（負數）或向外（正數）移動圓環。",
+      "drag": "拖曳以重新排序",
+      "replaceImage": "替換圖片",
+      "angle": "角度",
+      "lowContrast": "在這些顏色上名稱可能不易閱讀（對比度 {{ratio}}，建議 {{target}}）。名稱後方的淡出會有一點幫助。",
+      "shiftNeedsColors": "流動和流轉至少需要兩種顏色。",
+      "nameplateAnimationHint": "名牌動畫會在有人將游標停在該列時播放。",
+      "dashes": "虛線數量",
+      "cardRadius": "卡片圓角",
+      "count": "數量",
+      "sparkleSize": "閃光大小",
+      "dotSize": "圓點大小",
+      "shuffle": "打亂",
+      "bandWidth": "光帶寬度",
+      "shimmerHint": "微光會不斷掃過；開啟減少動態效果時隱藏。",
+      "add": "新增圖層",
+      "chooseImage": "選擇圖片",
+      "usage": "{{count}} / {{max}} 個圖層",
+      "hints": {
+        "ring": "頭像周圍的圓環",
+        "glow": "頭像後方的柔光",
+        "fill": "純色或漸層背景",
+        "image": "上傳你自己的 PNG、GIF 或 WebP",
+        "sparkles": "閃爍的星星",
+        "orbit": "繞著頭像旋轉的圓點",
+        "shimmer": "掃過的光"
+      }
+    },
+    "templates": {
+      "blank": "空白",
+      "pride": "驕傲",
+      "rainbow": "彩虹",
+      "philadelphia": "費城驕傲",
+      "transgender": "跨性別",
+      "bisexual": "雙性戀",
+      "pansexual": "泛性戀",
+      "nonbinary": "非二元",
+      "lesbian": "女同性戀",
+      "asexual": "無性戀",
+      "aromantic": "無浪漫傾向",
+      "aroace": "無性無浪漫",
+      "genderfluid": "性別流動",
+      "agender": "無性別",
+      "genderqueer": "性別酷兒",
+      "intersex": "雙性人"
+    },
+    "new": {},
+    "previewPlaces": {
+      "chat": "聊天",
+      "memberList": "成員列表",
+      "sizes": "尺寸",
+      "profile": "個人檔案",
+      "dmList": "私訊列表",
+      "hoverHint": "將滑鼠游標停在某一列上即可播放動態圖片。",
+      "addEffectImage": "加入圖層即可在個人檔案上看到特效。"
+    },
+    "library": {
+      "yours": "你的",
+      "previewing": "正在預覽 {{name}}",
+      "previewingBy": "正在預覽 {{author}} 的 {{name}}"
+    },
+    "upload": {
+      "title": "上傳之前",
+      "formats": "PNG、GIF 或 WebP，最大 {{megabytes}} MB。動態 GIF 和 WebP 會播放，PNG 保持靜止。",
+      "size": "使用 {{size}} px，或寬度至少 {{minimum}} px 的正方形圖片，會自動縮放。",
+      "decorationLayout": "頭像位於中間的 {{avatar}} px。請讓這部分保持透明以露出頭像，圖案可以超出邊緣。",
+      "decorationSmallAvatars": "在小於 {{minimum}} px 的頭像上，超出邊緣的圖案會被隱藏。",
+      "sizeNameplate": "使用 {{size}} px，或寬度至少 {{minimum}} px、比例同為 5:1 的圖片，會自動縮放。",
+      "nameplateLayout": "頭像和名稱位於左側。請把繁雜的細節放在右側，讓名稱保持清晰易讀。",
+      "nameplateAnimation": "動態名牌只會在有人將游標停在該列時播放。",
+      "sizeProfileEffect": "使用寬 {{width}} px、高不超過 {{maxHeight}} px 的圖片，或比例相同且寬度至少 {{minimum}} px 的圖片，會縮放到 {{width}} 寬。",
+      "profileEffectLayout": "從頂部開始覆蓋整張個人檔案卡片，過高的部分會在底部被裁掉。請讓中間保持透明，讓個人檔案清晰易讀。",
+      "profileEffectAnimation": "動態特效會在個人檔案開啟時循環播放；開啟減少動態效果時顯示第一格。",
+      "sizeProfileFrame": "使用 {{size}} 像素，或寬度至少 {{minimum}} 像素的正方形圖片。會自動調整大小。",
+      "profileFrameLayout": "卡片邊緣位於每邊向內 {{outset}} 像素處。只使用外側 {{slice}} 像素：角保持原樣，邊會依卡片高度重複，所以中間請留空。",
+      "profileFrameAnimation": "動態邊框在個人檔案開啟時循環播放；開啟減少動態效果時顯示第一格。"
+    },
+    "kindText": {
+      "decoration": {
+        "mine": "你的裝飾",
+        "saved": "已儲存的裝飾",
+        "empty": "你還沒有製作任何裝飾。",
+        "noneHere": "在此空間中無裝飾",
+        "new": "新增裝飾",
+        "newHint": "從空白裝飾或範本開始，之後可以隨意修改。",
+        "blankDetail": "從一個圓環開始",
+        "search": "搜尋裝飾",
+        "libraryEmpty": "找不到裝飾。",
+        "save": "儲存裝飾",
+        "message": "正在試用我的新裝飾！",
+        "none": "無裝飾"
+      },
+      "nameplate": {
+        "mine": "你的名牌",
+        "saved": "已儲存的名牌",
+        "empty": "你還沒有製作任何名牌。",
+        "noneHere": "在此空間中無名牌",
+        "new": "新增名牌",
+        "newHint": "從空白名牌或範本開始，之後可以隨意修改。",
+        "blankDetail": "從一個漸層開始",
+        "search": "搜尋名牌",
+        "libraryEmpty": "找不到名牌。",
+        "save": "儲存名牌",
+        "message": "正在試用我的新名牌！",
+        "none": "無名牌"
+      },
+      "profileEffect": {
+        "mine": "你的個人檔案特效",
+        "saved": "已儲存的個人檔案特效",
+        "empty": "你還沒有製作任何個人檔案特效。",
+        "noneHere": "在此空間中無個人檔案特效",
+        "new": "新增個人檔案特效",
+        "newHint": "從空白個人檔案特效或範本開始，然後在圖層頁面加入漸層或圖片。",
+        "blankDetail": "空：請加入漸層或圖片",
+        "search": "搜尋個人檔案特效",
+        "libraryEmpty": "找不到個人檔案特效。",
+        "save": "儲存個人檔案特效",
+        "message": "正在試用我的新個人檔案特效！",
+        "none": "無個人檔案特效"
+      },
+      "profileFrame": {
+        "mine": "你的個人檔案邊框",
+        "saved": "已儲存的個人檔案邊框",
+        "empty": "你還沒有製作任何個人檔案邊框。",
+        "noneHere": "此空間中無個人檔案邊框",
+        "new": "新增個人檔案邊框",
+        "newHint": "從空白邊框或範本開始。它會環繞整張個人檔案卡片。",
+        "blankDetail": "卡片周圍的一圈邊框",
+        "search": "搜尋個人檔案邊框",
+        "libraryEmpty": "找不到個人檔案邊框。",
+        "save": "儲存個人檔案邊框",
+        "message": "正在試用我的新個人檔案邊框！",
+        "none": "無個人檔案邊框"
+      }
+    },
+    "kinds": {
+      "decoration": "裝飾",
+      "nameplate": "名牌",
+      "profileEffect": "個人檔案特效",
+      "profileFrame": "個人檔案邊框"
+    }
+  },
   "title": "設定",
   "voice": {
     "autoSensitivity": "自動判斷輸入靈敏度",
@@ -2015,5 +2260,23 @@
     "empty": "尚無更新",
     "loadMore": "載入更早的更新",
     "new": "新"
+  },
+  "overlay": {
+    "enable": "啟用遊戲內覆蓋",
+    "enableDescription": "在遊戲上方顯示你的語音頻道和訊息通知。適用於無邊框或視窗模式，不支援獨佔全螢幕",
+    "hotkey": "互動模式快速鍵",
+    "hotkeyDescription": "在遊戲中按下即可點擊覆蓋並移動其小工具。按 Escape 返回遊戲",
+    "opacity": "覆蓋不透明度",
+    "toasts": "覆蓋中的通知",
+    "toastsDescription": "與桌面通知使用相同的規則",
+    "toastFilters": {
+      "all": "私人訊息和提及",
+      "dms": "僅私人訊息",
+      "mentions": "僅提及",
+      "off": "關閉"
+    },
+    "positions": "小工具位置",
+    "positionsDescription": "將語音小工具和通知移回原本的角落",
+    "resetPositions": "重設位置"
   }
 }

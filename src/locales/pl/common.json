@@ -291,7 +291,8 @@
     "unreadMentions_one": "{{count}} nieprzeczytana wzmianka",
     "unreadMentions_other": "{{count}} nieprzeczytanej wzmianki",
     "unreads": "Nieprzeczytane",
-    "youWereMentioned": "Wspomniano o Tobie"
+    "youWereMentioned": "Wspomniano o Tobie",
+    "cosmeticRemoved": "{{name}} został usunięty przez zespół Mutualzz i nie jest już nigdzie widoczny"
   },
   "open": "Otwórz",
   "proceed": "Kontynuuj",

@@ -291,7 +291,8 @@
     "unreadMentions_one": "{{count}} непрочитана згадка",
     "unreadMentions_other": "{{count}} непрочитаної згадки",
     "unreads": "Непрочитані",
-    "youWereMentioned": "Вас згадали"
+    "youWereMentioned": "Вас згадали",
+    "cosmeticRemoved": "{{name}} видалено працівниками Mutualzz, і воно більше ніде не показується"
   },
   "open": "Відкрити",
   "proceed": "Продовжити",

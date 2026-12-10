@@ -281,7 +281,8 @@
     "unreadMentions_one": "읽지 않은 멘션 {{count}}개",
     "unreadMentions_other": "읽지 않은 멘션 {{count}}개",
     "unreads": "읽지 않음",
-    "youWereMentioned": "멘션되었습니다"
+    "youWereMentioned": "멘션되었습니다",
+    "cosmeticRemoved": "{{name}}이(가) Mutualzz 스태프에 의해 삭제되어 더 이상 표시되지 않아요"
   },
   "open": "열기",
   "proceed": "계속",

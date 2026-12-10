@@ -169,7 +169,12 @@
       "messageContext": "Контекст сообщения",
       "noText": "(нет текста)",
       "reported": "ЖАЛОБА",
-      "unknown": "Неизвестно"
+      "unknown": "Неизвестно",
+      "cosmeticKinds": {
+        "decoration": "Украшение аватара",
+        "nameplate": "Табличка с именем",
+        "profileEffect": "Эффект профиля"
+      }
     },
     "detailsTitle": "Детали жалобы",
     "dismiss": "Отклонить",
@@ -203,7 +208,8 @@
       "post": "Пост",
       "space": "Пространство",
       "theme": "Тема",
-      "user": "Пользователь"
+      "user": "Пользователь",
+      "cosmetic": "Косметика"
     },
     "toasts": {
       "actionCompleted": "Действие выполнено",

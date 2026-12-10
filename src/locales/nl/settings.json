@@ -4,6 +4,13 @@
     "highContrastDescription": "Verhoog het contrast voor tekst en UI-elementen",
     "reducedMotion": "Verminderde beweging",
     "reducedMotionDescription": "Minimaliseer animaties en bewegingseffecten in de hele app",
+    "cosmeticAnimation": "Cosmetische animaties",
+    "cosmeticAnimationDescription": "Wanneer avatardecoraties, profieleffecten en profielkaders bewegen. Naamplaatjes bewegen alleen bij hover. Minder beweging stopt ze allemaal.",
+    "cosmeticAnimationModes": {
+      "always": "Altijd",
+      "hover": "Bij hover",
+      "never": "Nooit"
+    },
     "title": "Toegankelijkheid"
   },
   "account": {
@@ -913,7 +920,8 @@
     "registeredGames": "Geregistreerde spellen",
     "sessions": "Actieve sessies",
     "textAndChat": "Tekst & chat",
-    "voiceAndVideo": "Spraak en video"
+    "voiceAndVideo": "Spraak en video",
+    "overlay": "Game-overlay"
   },
   "privacy": {
     "blockedUsers": "Geblokkeerde gebruikers",
@@ -1239,6 +1247,7 @@
         "nameStyle": "Stijl van weergavenaam",
         "noTheme": "Geen thema (thema van de kijker gebruiken)",
         "noThemesFound": "Geen thema's gevonden voor je zoekopdracht",
+        "openCosmeticCreator": "Cosmeticamaker openen",
         "resetEffectColor": "Effectkleur resetten",
         "resetNameColor": "Naamkleur resetten",
         "searchThemes": "Thema's zoeken",
@@ -1257,7 +1266,13 @@
         "typingEmojisHint": "Kies 3 emoji's die stuiteren in plaats van puntjes terwijl je typt.",
         "typingEmojisReset": "Puntjes gebruiken",
         "typingEmojisSlot": "Emoji {{number}}",
-        "yourThemes": "Jouw thema's"
+        "yourThemes": "Jouw thema's",
+        "avatarDecoration": "Avatardecoratie",
+        "nameplate": "Naambord",
+        "profileEffect": "Profieleffect",
+        "profileFrame": "Profielkader",
+        "cosmetics": "Cosmetica",
+        "cosmeticsHint": "Wat je draagt rond je avatar en profielkaart, achter je naam en over je profiel. Klik erop om het te wijzigen. Wijzigingen in de maker gelden meteen, los van dit profiel."
       },
       "arrange": {
         "bottom": "Onder uitlijnen",
@@ -1670,7 +1685,10 @@
     "remove": "Spel verwijderen",
     "scanning": "Processen scannen…",
     "selectProcess": "Selecteren",
-    "toggleShare": "Tonen in status"
+    "toggleShare": "Tonen in status",
+    "toggleOverlay": "Overlay tonen in deze game",
+    "overlayOn": "Overlay aan",
+    "overlayOff": "Overlay uit"
   },
   "staffPanel": "Staffpaneel",
   "syncFailed": "Instellingen konden niet worden opgeslagen. Je wijzigingen zijn teruggedraaid.",
@@ -1946,6 +1964,233 @@
       "saturationDescription": "Hoe kleurrijk de afbeelding is"
     }
   },
+  "cosmeticCreator": {
+    "title": "Cosmeticamaker",
+    "close": "Sluiten",
+    "preview": "Voorbeeld",
+    "actionFailed": "Er ging iets mis. Probeer het opnieuw.",
+    "pages": {
+      "yours": "Jouw",
+      "details": "Details",
+      "layers": "Lagen",
+      "new": "Nieuw",
+      "library": "Bibliotheek"
+    },
+    "actions": {
+      "create": "Maken",
+      "save": "Opslaan",
+      "reset": "Herstellen",
+      "equip": "Dragen",
+      "unequip": "Afdoen",
+      "useMain": "Hoofdprofiel gebruiken",
+      "noneHere": "Hier geen",
+      "publish": "Publiceren",
+      "unpublish": "Publicatie intrekken",
+      "delete": "Verwijderen",
+      "unsave": "Verwijderen uit opgeslagen",
+      "use": "Gebruiken",
+      "remix": "Remixen"
+    },
+    "delete": {
+      "title": "Decoratie verwijderen",
+      "description": "\"{{name}}\" verwijderen? Wie het heeft opgeslagen, houdt een eigen kopie."
+    },
+    "yours": {
+      "wearingMain": "Gedragen op je hoofdprofiel",
+      "wearingSpace": "Gedragen in {{space}}",
+      "nothing": "Niets gedragen",
+      "equipped": "Gedragen",
+      "public": "Openbaar",
+      "private": "Privé",
+      "removed": "Verwijderd door staff"
+    },
+    "details": {
+      "name": "Naam",
+      "nameHint": "Wordt getoond in de bibliotheek en aan wie het opslaat.",
+      "description": "Beschrijving",
+      "descriptionHint": "Optioneel, tot 500 tekens."
+    },
+    "layers": {
+      "empty": "Voeg een laag toe om te beginnen.",
+      "selectLayer": "Selecteer een laag om die te bewerken.",
+      "moveUp": "Omhoog",
+      "moveDown": "Omlaag",
+      "remove": "Laag verwijderen",
+      "colors": "Kleuren",
+      "color": "Kleur",
+      "addColor": "Kleur toevoegen",
+      "removeColor": "Kleur verwijderen",
+      "thickness": "Dikte",
+      "glowSize": "Gloedgrootte",
+      "animation": "Animatie",
+      "duration": "Duur",
+      "rotateNeedsColors": "Draaien heeft minstens twee kleuren nodig.",
+      "types": {
+        "ring": "Ring",
+        "glow": "Gloed",
+        "image": "Afbeelding",
+        "fill": "Verloop",
+        "sparkles": "Glinsters",
+        "orbit": "Baan",
+        "shimmer": "Glans"
+      },
+      "animations": {
+        "none": "Geen",
+        "rotate": "Draaien",
+        "pulse": "Pulseren",
+        "shift": "Verschuiven",
+        "flow": "Stromen",
+        "twinkle": "Twinkelen"
+      },
+      "style": "Stijl",
+      "styles": {
+        "smooth": "Vloeiend",
+        "bands": "Banen",
+        "dashed": "Gestippeld"
+      },
+      "offset": "Verschuiving",
+      "offsetHint": "Verplaatst de ring naar binnen (negatief) of naar buiten (positief).",
+      "drag": "Sleep om te herschikken",
+      "replaceImage": "Afbeelding vervangen",
+      "angle": "Hoek",
+      "lowContrast": "Namen zijn op deze kleuren misschien slecht leesbaar (contrast {{ratio}}, streef naar {{target}}). De vervaging achter namen helpt een beetje.",
+      "shiftNeedsColors": "Verschuiven en Stromen hebben minstens twee kleuren nodig.",
+      "nameplateAnimationHint": "Naambordanimaties spelen af terwijl iemand over de rij beweegt.",
+      "dashes": "Streepjes",
+      "cardRadius": "Kaarthoeken",
+      "count": "Aantal",
+      "sparkleSize": "Glinstergrootte",
+      "dotSize": "Stipgrootte",
+      "shuffle": "Schudden",
+      "bandWidth": "Bandbreedte",
+      "shimmerHint": "De glans trekt steeds opnieuw voorbij; met verminderde beweging is hij verborgen.",
+      "add": "Laag toevoegen",
+      "chooseImage": "Afbeelding kiezen",
+      "usage": "{{count}} van {{max}} lagen",
+      "hints": {
+        "ring": "Een ring rond de avatar",
+        "glow": "Een zachte gloed achter de avatar",
+        "fill": "Een kleur of verloop als achtergrond",
+        "image": "Upload je eigen PNG, GIF of WebP",
+        "sparkles": "Twinkelende sterren",
+        "orbit": "Stippen die rond de avatar draaien",
+        "shimmer": "Een licht dat voorbijtrekt"
+      }
+    },
+    "templates": {
+      "blank": "Leeg",
+      "pride": "Pride",
+      "rainbow": "Regenboog",
+      "philadelphia": "Philadelphia Pride",
+      "transgender": "Transgender",
+      "bisexual": "Biseksueel",
+      "pansexual": "Panseksueel",
+      "nonbinary": "Non-binair",
+      "lesbian": "Lesbisch",
+      "asexual": "Aseksueel",
+      "aromantic": "Aromantisch",
+      "aroace": "Aroace",
+      "genderfluid": "Genderfluïde",
+      "agender": "Agender",
+      "genderqueer": "Genderqueer",
+      "intersex": "Intersekse"
+    },
+    "new": {},
+    "previewPlaces": {
+      "chat": "Chat",
+      "memberList": "Ledenlijst",
+      "sizes": "Formaten",
+      "profile": "Profiel",
+      "dmList": "DM-lijst",
+      "hoverHint": "Beweeg over een rij om geanimeerde afbeeldingen af te spelen.",
+      "addEffectImage": "Voeg een laag toe om je effect op het profiel te zien."
+    },
+    "library": {
+      "yours": "Van jou",
+      "previewing": "Voorbeeld van {{name}}",
+      "previewingBy": "Voorbeeld van {{name}} door {{author}}"
+    },
+    "upload": {
+      "title": "Voordat je uploadt",
+      "formats": "PNG, GIF of WebP, tot {{megabytes}} MB. Geanimeerde GIF's en WebP's spelen af; PNG blijft stil.",
+      "size": "Gebruik {{size}} px of een vierkante afbeelding van minstens {{minimum}} px breed. Die wordt passend geschaald.",
+      "decorationLayout": "Je avatar zit in de middelste {{avatar}} px. Houd dat deel transparant zodat je avatar zichtbaar blijft; de afbeelding mag over de rand heen.",
+      "decorationSmallAvatars": "Bij avatars kleiner dan {{minimum}} px wordt wat over de rand gaat verborgen.",
+      "sizeNameplate": "Gebruik {{size}} px of een afbeelding met dezelfde 5:1-verhouding van minstens {{minimum}} px breed. Die wordt passend geschaald.",
+      "nameplateLayout": "Je avatar en naam staan links. Houd drukke details aan de rechterkant zodat namen leesbaar blijven.",
+      "nameplateAnimation": "Geanimeerde naamborden spelen alleen af terwijl iemand over de rij beweegt.",
+      "sizeProfileEffect": "Gebruik {{width}} px breed en tot {{maxHeight}} px hoog, of een afbeelding met dezelfde vorm van minstens {{minimum}} px breed. Die wordt geschaald naar {{width}} breed.",
+      "profileEffectLayout": "Het wordt vanaf de bovenkant over de hele profielkaart getekend; wat hoger is wordt onderaan afgesneden. Houd het midden doorzichtig zodat het profiel leesbaar blijft.",
+      "profileEffectAnimation": "Geanimeerde effecten herhalen zolang het profiel open is; met verminderde beweging tonen ze het eerste beeld.",
+      "sizeProfileFrame": "Gebruik {{size}} px, of een vierkante afbeelding van minstens {{minimum}} px breed. Hij wordt passend geschaald.",
+      "profileFrameLayout": "De rand van de kaart ligt {{outset}} px binnen elke zijde. Alleen de buitenste {{slice}} px worden gebruikt: hoeken blijven zoals getekend en randen herhalen voor elke kaarthoogte, dus laat het midden leeg.",
+      "profileFrameAnimation": "Geanimeerde kaders herhalen zolang het profiel open is; met minder beweging zie je het eerste beeld."
+    },
+    "kindText": {
+      "decoration": {
+        "mine": "Jouw decoraties",
+        "saved": "Opgeslagen decoraties",
+        "empty": "Je hebt nog geen decoraties gemaakt.",
+        "noneHere": "Geen decoratie in deze space",
+        "new": "Nieuwe decoratie",
+        "newHint": "Begin met een lege decoratie of een sjabloon. Je kunt daarna alles aanpassen.",
+        "blankDetail": "Eén ring om mee te beginnen",
+        "search": "Decoraties zoeken",
+        "libraryEmpty": "Geen decoraties gevonden.",
+        "save": "Decoratie opslaan",
+        "message": "Ik probeer mijn nieuwe decoratie uit!",
+        "none": "Geen decoratie"
+      },
+      "nameplate": {
+        "mine": "Jouw naamborden",
+        "saved": "Opgeslagen naamborden",
+        "empty": "Je hebt nog geen naamborden gemaakt.",
+        "noneHere": "Geen naambord in deze space",
+        "new": "Nieuw naambord",
+        "newHint": "Begin met een leeg naambord of een sjabloon. Je kunt daarna alles aanpassen.",
+        "blankDetail": "Eén verloop om mee te beginnen",
+        "search": "Naamborden zoeken",
+        "libraryEmpty": "Geen naamborden gevonden.",
+        "save": "Naambord opslaan",
+        "message": "Ik probeer mijn nieuwe naambord uit!",
+        "none": "Geen naambord"
+      },
+      "profileEffect": {
+        "mine": "Jouw profieleffecten",
+        "saved": "Opgeslagen profieleffecten",
+        "empty": "Je hebt nog geen profieleffecten gemaakt.",
+        "noneHere": "Geen profieleffect in deze space",
+        "new": "Nieuw profieleffect",
+        "newHint": "Begin met een leeg profieleffect of een sjabloon en voeg daarna een verloop of afbeelding toe op de pagina Lagen.",
+        "blankDetail": "Leeg: voeg een verloop of afbeelding toe",
+        "search": "Profieleffecten zoeken",
+        "libraryEmpty": "Geen profieleffecten gevonden.",
+        "save": "Profieleffect opslaan",
+        "message": "Ik probeer mijn nieuwe profieleffect uit!",
+        "none": "Geen profieleffect"
+      },
+      "profileFrame": {
+        "mine": "Jouw profielkaders",
+        "saved": "Opgeslagen profielkaders",
+        "empty": "Je hebt nog geen profielkaders gemaakt.",
+        "noneHere": "Geen profielkader in deze space",
+        "new": "Nieuw profielkader",
+        "newHint": "Begin met een leeg kader of een sjabloon. Het zit rond je hele profielkaart.",
+        "blankDetail": "Eén rand rond de kaart",
+        "search": "Profielkaders zoeken",
+        "libraryEmpty": "Geen profielkaders gevonden.",
+        "save": "Profielkader opslaan",
+        "message": "Ik probeer mijn nieuwe profielkader uit!",
+        "none": "Geen profielkader"
+      }
+    },
+    "kinds": {
+      "decoration": "Decoratie",
+      "nameplate": "Naambord",
+      "profileEffect": "Profieleffect",
+      "profileFrame": "Profielkader"
+    }
+  },
   "title": "Instellingen",
   "voice": {
     "autoSensitivity": "Bepaal automatisch de ingangsgevoeligheid",
@@ -2017,5 +2262,23 @@
     "empty": "Nog geen updates",
     "loadMore": "Oudere updates laden",
     "new": "Nieuw"
+  },
+  "overlay": {
+    "enable": "In-game-overlay inschakelen",
+    "enableDescription": "Toont je spraakkanaal en berichtmeldingen boven games. Werkt in randloos venster of venstermodus, niet in exclusief volledig scherm",
+    "hotkey": "Sneltoets interactieve modus",
+    "hotkeyDescription": "Druk erop in een game om op de overlay te klikken en de widgets te verplaatsen. Druk op Escape om terug te gaan naar je game",
+    "opacity": "Doorzichtigheid overlay",
+    "toasts": "Meldingen in de overlay",
+    "toastsDescription": "Gebruikt dezelfde regels als je bureaubladmeldingen",
+    "toastFilters": {
+      "all": "Directe berichten en vermeldingen",
+      "dms": "Alleen directe berichten",
+      "mentions": "Alleen vermeldingen",
+      "off": "Uit"
+    },
+    "positions": "Widgetposities",
+    "positionsDescription": "Zet de spraakwidget en meldingen terug in hun hoeken",
+    "resetPositions": "Posities herstellen"
   }
 }

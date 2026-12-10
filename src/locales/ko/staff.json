@@ -167,7 +167,12 @@
       "messageContext": "메시지 맥락",
       "noText": "(텍스트 콘텐츠 없음)",
       "reported": "신고됨",
-      "unknown": "알 수 없음"
+      "unknown": "알 수 없음",
+      "cosmeticKinds": {
+        "decoration": "아바타 장식",
+        "nameplate": "이름표",
+        "profileEffect": "프로필 효과"
+      }
     },
     "detailsTitle": "신고 세부정보",
     "dismiss": "기각",
@@ -201,7 +206,8 @@
       "post": "게시물",
       "space": "스페이스",
       "theme": "테마",
-      "user": "사용자"
+      "user": "사용자",
+      "cosmetic": "꾸미기 아이템"
     },
     "toasts": {
       "actionCompleted": "작업이 완료되었습니다",

@@ -281,7 +281,8 @@
     "unreadMentions_one": "{{count}} 則未讀提及",
     "unreadMentions_other": "{{count}} 則未讀提及",
     "unreads": "未讀",
-    "youWereMentioned": "有人提到了你"
+    "youWereMentioned": "有人提到了你",
+    "cosmeticRemoved": "{{name}} 已被 Mutualzz 工作人員移除，不會再顯示在任何地方"
   },
   "open": "開啟",
   "proceed": "繼續",

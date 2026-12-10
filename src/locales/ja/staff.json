@@ -167,7 +167,12 @@
       "messageContext": "メッセージのコンテキスト",
       "noText": "（テキストコンテンツなし）",
       "reported": "通報対象",
-      "unknown": "不明"
+      "unknown": "不明",
+      "cosmeticKinds": {
+        "decoration": "アバターデコレーション",
+        "nameplate": "ネームプレート",
+        "profileEffect": "プロフィールエフェクト"
+      }
     },
     "detailsTitle": "通報の詳細",
     "dismiss": "却下",
@@ -201,7 +206,8 @@
       "post": "投稿",
       "space": "スペース",
       "theme": "テーマ",
-      "user": "ユーザー"
+      "user": "ユーザー",
+      "cosmetic": "コスメ"
     },
     "toasts": {
       "actionCompleted": "アクションが完了しました",

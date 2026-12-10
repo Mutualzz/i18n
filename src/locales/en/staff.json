@@ -167,7 +167,12 @@
       "messageContext": "Message Context",
       "noText": "(No Text Content)",
       "reported": "REPORTED",
-      "unknown": "Unknown"
+      "unknown": "Unknown",
+      "cosmeticKinds": {
+        "decoration": "Avatar decoration",
+        "nameplate": "Nameplate",
+        "profileEffect": "Profile effect"
+      }
     },
     "detailsTitle": "Report Details",
     "dismiss": "Dismiss",
@@ -201,7 +206,8 @@
       "post": "Post",
       "space": "Space",
       "theme": "Theme",
-      "user": "User"
+      "user": "User",
+      "cosmetic": "Cosmetic"
     },
     "toasts": {
       "actionCompleted": "Action Completed",

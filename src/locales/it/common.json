@@ -281,7 +281,8 @@
     "unreadMentions_one": "{{count}} menzione non letta",
     "unreadMentions_other": "{{count}} menzioni non lette",
     "unreads": "Non letti",
-    "youWereMentioned": "Sei stato menzionato"
+    "youWereMentioned": "Sei stato menzionato",
+    "cosmeticRemoved": "{{name}} è stato rimosso dallo staff di Mutualzz e non viene più mostrato"
   },
   "open": "Apri",
   "proceed": "Procedi",

@@ -169,7 +169,12 @@
       "messageContext": "Контекст повідомлення",
       "noText": "(немає текстового вмісту)",
       "reported": "СКАРГА",
-      "unknown": "Невідомо"
+      "unknown": "Невідомо",
+      "cosmeticKinds": {
+        "decoration": "Прикраса аватара",
+        "nameplate": "Табличка з іменем",
+        "profileEffect": "Ефект профілю"
+      }
     },
     "detailsTitle": "Деталі скарги",
     "dismiss": "Відхилити",
@@ -203,7 +208,8 @@
       "post": "Допис",
       "space": "Простір",
       "theme": "Тема",
-      "user": "Користувач"
+      "user": "Користувач",
+      "cosmetic": "Косметика"
     },
     "toasts": {
       "actionCompleted": "Дію виконано",

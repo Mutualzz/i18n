@@ -4,6 +4,13 @@
     "highContrastDescription": "Aumentar el contraste del texto y los elementos de la interfaz de usuario.",
     "reducedMotion": "Movimiento reducido",
     "reducedMotionDescription": "Minimiza animaciones y efectos de movimiento en toda la aplicación.",
+    "cosmeticAnimation": "Animaciones cosméticas",
+    "cosmeticAnimationDescription": "Cuándo se mueven las decoraciones de avatar, los efectos y los marcos de perfil. Las placas de nombre solo se mueven al pasar el cursor. Movimiento reducido los detiene todos.",
+    "cosmeticAnimationModes": {
+      "always": "Siempre",
+      "hover": "Al pasar el cursor",
+      "never": "Nunca"
+    },
     "title": "Accesibilidad"
   },
   "account": {
@@ -915,7 +922,8 @@
     "registeredGames": "Juegos registrados",
     "sessions": "Sesiones activas",
     "textAndChat": "Texto y chat",
-    "voiceAndVideo": "Voz y vídeo"
+    "voiceAndVideo": "Voz y vídeo",
+    "overlay": "Overlay de juego"
   },
   "privacy": {
     "blockedUsers": "Usuarios bloqueados",
@@ -1241,6 +1249,7 @@
         "nameStyle": "Estilo del nombre visible",
         "noTheme": "Sin tema (usar el tema del visitante)",
         "noThemesFound": "Ningún tema coincide con tu búsqueda",
+        "openCosmeticCreator": "Abrir creador de cosméticos",
         "resetEffectColor": "Restablecer color del efecto",
         "resetNameColor": "Restablecer color del nombre",
         "searchThemes": "Buscar temas",
@@ -1259,7 +1268,13 @@
         "typingEmojisHint": "Elige 3 emojis que reboten en lugar de puntos cuando escribes.",
         "typingEmojisReset": "Usar puntos",
         "typingEmojisSlot": "Emoji {{number}}",
-        "yourThemes": "Tus temas"
+        "yourThemes": "Tus temas",
+        "avatarDecoration": "Decoración de avatar",
+        "nameplate": "Placa de nombre",
+        "profileEffect": "Efecto de perfil",
+        "profileFrame": "Marco de perfil",
+        "cosmetics": "Cosméticos",
+        "cosmeticsHint": "Lo que llevas alrededor de tu avatar y tu tarjeta de perfil, detrás de tu nombre y sobre tu perfil. Haz clic en uno para cambiarlo. Los cambios en el creador se aplican al momento, aparte de este perfil."
       },
       "arrange": {
         "bottom": "Alinear abajo",
@@ -1672,7 +1687,10 @@
     "remove": "Quitar juego",
     "scanning": "Procesos de escaneo…",
     "selectProcess": "Seleccionar",
-    "toggleShare": "Mostrar en estado"
+    "toggleShare": "Mostrar en estado",
+    "toggleOverlay": "Mostrar overlay en este juego",
+    "overlayOn": "Overlay activado",
+    "overlayOff": "Overlay desactivado"
   },
   "staffPanel": "Panel del personal",
   "syncFailed": "No se pudo guardar la configuración. Tus cambios fueron revertidos.",
@@ -1948,6 +1966,234 @@
       "saturationDescription": "Lo colorida que es la imagen"
     }
   },
+  "cosmeticCreator": {
+    "title": "Creador de cosméticos",
+    "close": "Cerrar",
+    "preview": "Vista previa",
+    "actionFailed": "Algo salió mal. Inténtalo de nuevo.",
+    "pages": {
+      "yours": "Tuyos",
+      "details": "Detalles",
+      "layers": "Capas",
+      "new": "Nuevo",
+      "library": "Biblioteca"
+    },
+    "actions": {
+      "create": "Crear",
+      "save": "Guardar",
+      "reset": "Restablecer",
+      "equip": "Equipar",
+      "unequip": "Desequipar",
+      "useMain": "Usar perfil principal",
+      "noneHere": "Ninguno aquí",
+      "publish": "Publicar",
+      "unpublish": "Dejar de publicar",
+      "delete": "Eliminar",
+      "unsave": "Quitar de guardados",
+      "use": "Usar",
+      "remix": "Remezclar"
+    },
+    "delete": {
+      "title": "Eliminar decoración",
+      "description": "¿Eliminar «{{name}}»? Quienes lo guardaron conservan su propia copia."
+    },
+    "yours": {
+      "wearingMain": "Equipado en tu perfil principal",
+      "wearingSpace": "Equipado en {{space}}",
+      "nothing": "Nada equipado",
+      "equipped": "Equipado",
+      "public": "Público",
+      "private": "Privado",
+      "removed": "Eliminado por el staff"
+    },
+    "details": {
+      "name": "Nombre",
+      "nameHint": "Se muestra en la biblioteca y a quienes lo guarden.",
+      "description": "Descripción",
+      "descriptionHint": "Opcional, hasta 500 caracteres."
+    },
+    "layers": {
+      "empty": "Añade una capa para empezar.",
+      "selectLayer": "Selecciona una capa para editarla.",
+      "moveUp": "Subir",
+      "moveDown": "Bajar",
+      "remove": "Quitar capa",
+      "colors": "Colores",
+      "color": "Color",
+      "addColor": "Añadir color",
+      "removeColor": "Quitar color",
+      "thickness": "Grosor",
+      "glowSize": "Tamaño del brillo",
+      "animation": "Animación",
+      "duration": "Duración",
+      "rotateNeedsColors": "Girar necesita al menos dos colores.",
+      "types": {
+        "ring": "Anillo",
+        "glow": "Brillo",
+        "image": "Imagen",
+        "fill": "Degradado",
+        "sparkles": "Destellos",
+        "orbit": "Órbita",
+        "shimmer": "Brillo"
+      },
+      "animations": {
+        "none": "Ninguna",
+        "rotate": "Girar",
+        "pulse": "Pulso",
+        "shift": "Desplazar",
+        "flow": "Fluir",
+        "twinkle": "Parpadeo"
+      },
+      "style": "Estilo",
+      "styles": {
+        "smooth": "Suave",
+        "bands": "Franjas",
+        "dashed": "Discontinuo"
+      },
+      "offset": "Desplazamiento",
+      "offsetHint": "Mueve el anillo hacia dentro (negativo) o hacia fuera (positivo).",
+      "drag": "Arrastra para reordenar",
+      "replaceImage": "Reemplazar imagen",
+      "angle": "Ángulo",
+      "lowContrast": "Los nombres pueden leerse mal sobre estos colores (contraste {{ratio}}, objetivo {{target}}). El difuminado detrás de los nombres ayuda un poco.",
+      "shiftNeedsColors": "Desplazar y Fluir necesitan al menos dos colores.",
+      "nameplateAnimationHint": "Las animaciones de la placa se reproducen mientras alguien pasa el cursor por la fila.",
+      "dashes": "Trazos",
+      "cardRadius": "Esquinas de la tarjeta",
+      "count": "Cantidad",
+      "sparkleSize": "Tamaño del destello",
+      "dotSize": "Tamaño del punto",
+      "shuffle": "Mezclar",
+      "bandWidth": "Ancho de la franja",
+      "shimmerHint": "El brillo pasa una y otra vez; con movimiento reducido se oculta.",
+      "add": "Añadir capa",
+      "chooseImage": "Elegir imagen",
+      "usage": "{{count}} de {{max}} capas",
+      "hints": {
+        "ring": "Un anillo alrededor del avatar",
+        "glow": "Un brillo suave detrás del avatar",
+        "fill": "Un fondo de color o degradado",
+        "image": "Sube tu propio PNG, GIF o WebP",
+        "sparkles": "Estrellas que parpadean",
+        "orbit": "Puntos que giran alrededor del avatar",
+        "shimmer": "Una luz que pasa por encima"
+      }
+    },
+    "templates": {
+      "blank": "En blanco",
+      "pride": "Orgullo",
+      "rainbow": "Arcoíris",
+      "philadelphia": "Orgullo de Filadelfia",
+      "transgender": "Transgénero",
+      "bisexual": "Bisexual",
+      "pansexual": "Pansexual",
+      "nonbinary": "No binario",
+      "lesbian": "Lésbico",
+      "asexual": "Asexual",
+      "aromantic": "Arromántico",
+      "aroace": "Aroace",
+      "genderfluid": "Género fluido",
+      "agender": "Agénero",
+      "genderqueer": "Genderqueer",
+      "intersex": "Intersexual"
+    },
+    "new": {},
+    "previewPlaces": {
+      "chat": "Chat",
+      "memberList": "Lista de miembros",
+      "sizes": "Tamaños",
+      "profile": "Perfil",
+      "dmList": "Lista de MD",
+      "hoverHint": "Pasa el cursor por una fila para reproducir imágenes animadas.",
+      "pressHint": "Mantén pulsada una fila para reproducir imágenes animadas.",
+      "addEffectImage": "Añade una capa para ver tu efecto en el perfil."
+    },
+    "library": {
+      "yours": "Tuyo",
+      "previewing": "Vista previa de {{name}}",
+      "previewingBy": "Vista previa de {{name}} de {{author}}"
+    },
+    "upload": {
+      "title": "Antes de subir",
+      "formats": "PNG, GIF o WebP, hasta {{megabytes}} MB. Los GIF y WebP animados se reproducen; PNG se queda quieto.",
+      "size": "Usa {{size}} px o cualquier imagen cuadrada de al menos {{minimum}} px de ancho. Se ajusta automáticamente.",
+      "decorationLayout": "Tu avatar ocupa los {{avatar}} px del centro. Deja esa zona transparente para que se vea tu avatar; el arte puede salir del borde.",
+      "decorationSmallAvatars": "En avatares de menos de {{minimum}} px, el arte que sale del borde se oculta.",
+      "sizeNameplate": "Usa {{size}} px o cualquier imagen con la misma forma 5:1 de al menos {{minimum}} px de ancho. Se ajusta automáticamente.",
+      "nameplateLayout": "Tu avatar y tu nombre van a la izquierda. Deja los detalles recargados a la derecha para que los nombres se lean bien.",
+      "nameplateAnimation": "Las placas animadas solo se mueven mientras alguien pasa el cursor por la fila.",
+      "sizeProfileEffect": "Usa {{width}} px de ancho y hasta {{maxHeight}} px de alto, o cualquier imagen con la misma forma de al menos {{minimum}} px de ancho. Se ajusta a {{width}} de ancho.",
+      "profileEffectLayout": "Se dibuja desde arriba sobre toda la tarjeta de perfil; el arte más alto se recorta por abajo. Deja el centro transparente para que el perfil se lea bien.",
+      "profileEffectAnimation": "Los efectos animados se repiten mientras el perfil está abierto; con movimiento reducido muestran el primer fotograma.",
+      "sizeProfileFrame": "Usa {{size}} px o cualquier imagen cuadrada de al menos {{minimum}} px de ancho. Se ajusta al tamaño.",
+      "profileFrameLayout": "El borde de la tarjeta queda {{outset}} px hacia dentro de cada lado. Solo se usan los {{slice}} px exteriores: las esquinas quedan tal cual y los bordes se repiten para cualquier altura, así que deja el centro vacío.",
+      "profileFrameAnimation": "Los marcos animados se repiten mientras el perfil está abierto; con movimiento reducido muestran el primer fotograma."
+    },
+    "kindText": {
+      "decoration": {
+        "mine": "Tus decoraciones",
+        "saved": "Decoraciones guardadas",
+        "empty": "Aún no has creado decoraciones.",
+        "noneHere": "Sin decoración en este espacio",
+        "new": "Nueva decoración",
+        "newHint": "Empieza con una decoración en blanco o una plantilla. Después puedes cambiarlo todo.",
+        "blankDetail": "Un anillo para empezar",
+        "search": "Buscar decoraciones",
+        "libraryEmpty": "No se encontraron decoraciones.",
+        "save": "Guardar decoración",
+        "message": "¡Probando mi nueva decoración!",
+        "none": "Sin decoración"
+      },
+      "nameplate": {
+        "mine": "Tus placas de nombre",
+        "saved": "Placas de nombre guardadas",
+        "empty": "Aún no has creado placas de nombre.",
+        "noneHere": "Sin placa de nombre en este espacio",
+        "new": "Nueva placa de nombre",
+        "newHint": "Empieza con una placa de nombre en blanco o una plantilla. Después puedes cambiarlo todo.",
+        "blankDetail": "Un degradado para empezar",
+        "search": "Buscar placas de nombre",
+        "libraryEmpty": "No se encontraron placas de nombre.",
+        "save": "Guardar placa de nombre",
+        "message": "¡Probando mi nueva placa de nombre!",
+        "none": "Sin placa de nombre"
+      },
+      "profileEffect": {
+        "mine": "Tus efectos de perfil",
+        "saved": "Efectos de perfil guardados",
+        "empty": "Aún no has creado efectos de perfil.",
+        "noneHere": "Sin efecto de perfil en este espacio",
+        "new": "Nuevo efecto de perfil",
+        "newHint": "Empieza con un efecto de perfil en blanco o una plantilla y luego añade un degradado o una imagen en la página Capas.",
+        "blankDetail": "Vacío: añade un degradado o una imagen",
+        "search": "Buscar efectos de perfil",
+        "libraryEmpty": "No se encontraron efectos de perfil.",
+        "save": "Guardar efecto de perfil",
+        "message": "¡Probando mi nuevo efecto de perfil!",
+        "none": "Sin efecto de perfil"
+      },
+      "profileFrame": {
+        "mine": "Tus marcos de perfil",
+        "saved": "Marcos de perfil guardados",
+        "empty": "Aún no has creado marcos de perfil.",
+        "noneHere": "Sin marco de perfil en este espacio",
+        "new": "Nuevo marco de perfil",
+        "newHint": "Empieza con un marco vacío o una plantilla. Rodea toda tu tarjeta de perfil.",
+        "blankDetail": "Un borde alrededor de la tarjeta",
+        "search": "Buscar marcos de perfil",
+        "libraryEmpty": "No se encontraron marcos de perfil.",
+        "save": "Guardar marco de perfil",
+        "message": "¡Probando mi nuevo marco de perfil!",
+        "none": "Sin marco de perfil"
+      }
+    },
+    "kinds": {
+      "decoration": "Decoración",
+      "nameplate": "Placa de nombre",
+      "profileEffect": "Efecto de perfil",
+      "profileFrame": "Marco de perfil"
+    }
+  },
   "title": "Ajustes",
   "voice": {
     "autoSensitivity": "Determinar automáticamente la sensibilidad de entrada",
@@ -2019,5 +2265,23 @@
     "empty": "Aún no hay novedades",
     "loadMore": "Cargar novedades anteriores",
     "new": "Nuevo"
+  },
+  "overlay": {
+    "enable": "Activar overlay en el juego",
+    "enableDescription": "Muestra tu canal de voz y las notificaciones de mensajes sobre los juegos. Funciona en modo ventana o ventana sin bordes, no en pantalla completa exclusiva",
+    "hotkey": "Atajo del modo interactivo",
+    "hotkeyDescription": "Púlsalo en un juego para hacer clic en el overlay y mover sus widgets. Pulsa Escape para volver al juego",
+    "opacity": "Opacidad del overlay",
+    "toasts": "Notificaciones en el overlay",
+    "toastsDescription": "Usa las mismas reglas que tus notificaciones de escritorio",
+    "toastFilters": {
+      "all": "Mensajes directos y menciones",
+      "dms": "Solo mensajes directos",
+      "mentions": "Solo menciones",
+      "off": "Desactivadas"
+    },
+    "positions": "Posición de los widgets",
+    "positionsDescription": "Devuelve el widget de voz y las notificaciones a sus esquinas",
+    "resetPositions": "Restablecer posiciones"
   }
 }

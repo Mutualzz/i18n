@@ -281,7 +281,8 @@
     "unreadMentions_one": "{{count}} menção não lida",
     "unreadMentions_other": "{{count}} menções não lidas",
     "unreads": "Não lidas",
-    "youWereMentioned": "Você foi mencionado"
+    "youWereMentioned": "Você foi mencionado",
+    "cosmeticRemoved": "{{name}} foi removido pela equipe do Mutualzz e não aparece mais em lugar nenhum"
   },
   "open": "Abrir",
   "proceed": "Continuar",

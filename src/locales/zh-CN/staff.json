@@ -167,7 +167,12 @@
       "messageContext": "消息上下文",
       "noText": "（无文字内容）",
       "reported": "已举报",
-      "unknown": "未知"
+      "unknown": "未知",
+      "cosmeticKinds": {
+        "decoration": "头像装饰",
+        "nameplate": "名牌",
+        "profileEffect": "个人资料特效"
+      }
     },
     "detailsTitle": "举报详情",
     "dismiss": "驳回",
@@ -201,7 +206,8 @@
       "post": "帖子",
       "space": "空间",
       "theme": "主题",
-      "user": "用户"
+      "user": "用户",
+      "cosmetic": "装扮"
     },
     "toasts": {
       "actionCompleted": "操作已完成",

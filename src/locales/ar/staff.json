@@ -171,7 +171,12 @@
       "messageContext": "سياق الرسالة",
       "noText": "(لا محتوى نصي)",
       "reported": "مُبلَغ عنه",
-      "unknown": "غير معروف"
+      "unknown": "غير معروف",
+      "cosmeticKinds": {
+        "decoration": "زينة الصورة الرمزية",
+        "nameplate": "لوحة الاسم",
+        "profileEffect": "تأثير الملف الشخصي"
+      }
     },
     "detailsTitle": "تفاصيل البلاغ",
     "dismiss": "رفض",
@@ -205,7 +210,8 @@
       "post": "منشور",
       "space": "مساحة",
       "theme": "سمة",
-      "user": "مستخدم"
+      "user": "مستخدم",
+      "cosmetic": "مظهر تجميلي"
     },
     "toasts": {
       "actionCompleted": "اكتمل الإجراء",

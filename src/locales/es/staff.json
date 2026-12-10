@@ -167,7 +167,12 @@
       "messageContext": "Contexto del mensaje",
       "noText": "(sin contenido de texto)",
       "reported": "REPORTADO",
-      "unknown": "Desconocido"
+      "unknown": "Desconocido",
+      "cosmeticKinds": {
+        "decoration": "Decoración de avatar",
+        "nameplate": "Placa de nombre",
+        "profileEffect": "Efecto de perfil"
+      }
     },
     "detailsTitle": "Detalles del reporte",
     "dismiss": "Descartar",
@@ -201,7 +206,8 @@
       "post": "Publicación",
       "space": "Espacio",
       "theme": "Tema",
-      "user": "Usuario"
+      "user": "Usuario",
+      "cosmetic": "Cosmético"
     },
     "toasts": {
       "actionCompleted": "Acción completada",

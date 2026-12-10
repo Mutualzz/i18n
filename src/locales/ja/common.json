@@ -281,7 +281,8 @@
     "unreadMentions_one": "未読のメンション {{count}} 件",
     "unreadMentions_other": "未読のメンション {{count}} 件",
     "unreads": "未読",
-    "youWereMentioned": "メンションされました"
+    "youWereMentioned": "メンションされました",
+    "cosmeticRemoved": "{{name}} は Mutualzz スタッフによって削除され、どこにも表示されなくなりました"
   },
   "open": "開く",
   "proceed": "続行",

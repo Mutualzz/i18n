@@ -4,6 +4,13 @@
     "highContrastDescription": "Augmenter le contraste pour le texte et les éléments de l'interface utilisateur",
     "reducedMotion": "Mouvement réduit",
     "reducedMotionDescription": "Minimisez les animations et les effets de mouvement dans toute l'application",
+    "cosmeticAnimation": "Animations cosmétiques",
+    "cosmeticAnimationDescription": "Quand les décorations d’avatar, effets et cadres de profil bougent. Les plaques de nom ne bougent qu’au survol. Les animations réduites les arrêtent tous.",
+    "cosmeticAnimationModes": {
+      "always": "Toujours",
+      "hover": "Au survol",
+      "never": "Jamais"
+    },
     "title": "Accessibilité"
   },
   "account": {
@@ -915,7 +922,8 @@
     "registeredGames": "Jeux enregistrés",
     "sessions": "Séances actives",
     "textAndChat": "Envoyer des SMS et discuter",
-    "voiceAndVideo": "Voix et vidéo"
+    "voiceAndVideo": "Voix et vidéo",
+    "overlay": "Overlay en jeu"
   },
   "privacy": {
     "blockedUsers": "Utilisateurs bloqués",
@@ -1241,6 +1249,7 @@
         "nameStyle": "Style du nom d'affichage",
         "noTheme": "Aucun thème (thème du visiteur)",
         "noThemesFound": "Aucun thème ne correspond à votre recherche",
+        "openCosmeticCreator": "Ouvrir le créateur de cosmétiques",
         "resetEffectColor": "Réinitialiser la couleur de l'effet",
         "resetNameColor": "Réinitialiser la couleur du nom",
         "searchThemes": "Rechercher des thèmes",
@@ -1259,7 +1268,13 @@
         "typingEmojisHint": "Choisis 3 emojis qui rebondissent à la place des points quand tu écris.",
         "typingEmojisReset": "Utiliser les points",
         "typingEmojisSlot": "Emoji {{number}}",
-        "yourThemes": "Vos thèmes"
+        "yourThemes": "Vos thèmes",
+        "avatarDecoration": "Décoration d’avatar",
+        "nameplate": "Plaque de nom",
+        "profileEffect": "Effet de profil",
+        "profileFrame": "Cadre de profil",
+        "cosmetics": "Cosmétiques",
+        "cosmeticsHint": "Ce que tu portes autour de ton avatar et de ta carte de profil, derrière ton nom et par-dessus ton profil. Clique sur un élément pour le changer. Les modifications dans le créateur s’appliquent tout de suite, indépendamment de ce profil."
       },
       "arrange": {
         "bottom": "Aligner en bas",
@@ -1672,7 +1687,10 @@
     "remove": "Supprimer le jeu",
     "scanning": "Processus de numérisation…",
     "selectProcess": "Sélectionner",
-    "toggleShare": "Afficher dans le statut"
+    "toggleShare": "Afficher dans le statut",
+    "toggleOverlay": "Afficher l'overlay dans ce jeu",
+    "overlayOn": "Overlay activé",
+    "overlayOff": "Overlay désactivé"
   },
   "staffPanel": "Panneau du personnel",
   "syncFailed": "Impossible d'enregistrer les paramètres. Vos modifications ont été annulées.",
@@ -1948,6 +1966,233 @@
       "saturationDescription": "Intensité des couleurs de l'image"
     }
   },
+  "cosmeticCreator": {
+    "title": "Créateur de cosmétiques",
+    "close": "Fermer",
+    "preview": "Aperçu",
+    "actionFailed": "Une erreur est survenue. Veuillez réessayer.",
+    "pages": {
+      "yours": "Les vôtres",
+      "details": "Détails",
+      "layers": "Calques",
+      "new": "Nouveau",
+      "library": "Bibliothèque"
+    },
+    "actions": {
+      "create": "Créer",
+      "save": "Enregistrer",
+      "reset": "Réinitialiser",
+      "equip": "Équiper",
+      "unequip": "Retirer",
+      "useMain": "Utiliser le profil principal",
+      "noneHere": "Aucun ici",
+      "publish": "Publier",
+      "unpublish": "Dépublier",
+      "delete": "Supprimer",
+      "unsave": "Retirer des enregistrés",
+      "use": "Utiliser",
+      "remix": "Remixer"
+    },
+    "delete": {
+      "title": "Supprimer la décoration",
+      "description": "Supprimer « {{name}} » ? Les personnes qui l’ont enregistré gardent leur propre copie."
+    },
+    "yours": {
+      "wearingMain": "Porté sur votre profil principal",
+      "wearingSpace": "Porté dans {{space}}",
+      "nothing": "Rien d’équipé",
+      "equipped": "Équipé",
+      "public": "Public",
+      "private": "Privé",
+      "removed": "Retiré par le staff"
+    },
+    "details": {
+      "name": "Nom",
+      "nameHint": "Affiché dans la bibliothèque et aux personnes qui l’enregistrent.",
+      "description": "Description",
+      "descriptionHint": "Facultatif, jusqu’à 500 caractères."
+    },
+    "layers": {
+      "empty": "Ajoutez un calque pour commencer.",
+      "selectLayer": "Sélectionnez un calque pour le modifier.",
+      "moveUp": "Monter",
+      "moveDown": "Descendre",
+      "remove": "Supprimer le calque",
+      "colors": "Couleurs",
+      "color": "Couleur",
+      "addColor": "Ajouter une couleur",
+      "removeColor": "Retirer la couleur",
+      "thickness": "Épaisseur",
+      "glowSize": "Taille de la lueur",
+      "animation": "Animation",
+      "duration": "Durée",
+      "rotateNeedsColors": "La rotation nécessite au moins deux couleurs.",
+      "types": {
+        "ring": "Anneau",
+        "glow": "Lueur",
+        "image": "Image",
+        "fill": "Dégradé",
+        "sparkles": "Étincelles",
+        "orbit": "Orbite",
+        "shimmer": "Reflet"
+      },
+      "animations": {
+        "none": "Aucune",
+        "rotate": "Rotation",
+        "pulse": "Pulsation",
+        "shift": "Décaler",
+        "flow": "Flux",
+        "twinkle": "Scintillement"
+      },
+      "style": "Style",
+      "styles": {
+        "smooth": "Fondu",
+        "bands": "Bandes",
+        "dashed": "Pointillé"
+      },
+      "offset": "Décalage",
+      "offsetHint": "Déplace l’anneau vers l’intérieur (négatif) ou l’extérieur (positif).",
+      "drag": "Faire glisser pour réorganiser",
+      "replaceImage": "Remplacer l’image",
+      "angle": "Angle",
+      "lowContrast": "Les noms risquent d’être difficiles à lire sur ces couleurs (contraste {{ratio}}, objectif {{target}}). Le fondu derrière les noms aide un peu.",
+      "shiftNeedsColors": "Décaler et Flux nécessitent au moins deux couleurs.",
+      "nameplateAnimationHint": "Les animations de la plaque se jouent quand on survole la ligne.",
+      "dashes": "Tirets",
+      "cardRadius": "Coins de la carte",
+      "count": "Nombre",
+      "sparkleSize": "Taille des étincelles",
+      "dotSize": "Taille des points",
+      "shuffle": "Mélanger",
+      "bandWidth": "Largeur de la bande",
+      "shimmerHint": "Le reflet passe encore et encore ; avec les animations réduites, il est masqué.",
+      "add": "Ajouter un calque",
+      "chooseImage": "Choisir une image",
+      "usage": "{{count}} calques sur {{max}}",
+      "hints": {
+        "ring": "Un anneau autour de l’avatar",
+        "glow": "Une douce lueur derrière l’avatar",
+        "fill": "Un fond de couleur ou en dégradé",
+        "image": "Importe ton propre PNG, GIF ou WebP",
+        "sparkles": "Des étoiles qui scintillent",
+        "orbit": "Des points qui tournent autour de l’avatar",
+        "shimmer": "Une lumière qui passe"
+      }
+    },
+    "templates": {
+      "blank": "Vierge",
+      "pride": "Fierté",
+      "rainbow": "Arc-en-ciel",
+      "philadelphia": "Fierté de Philadelphie",
+      "transgender": "Transgenre",
+      "bisexual": "Bisexuel",
+      "pansexual": "Pansexuel",
+      "nonbinary": "Non-binaire",
+      "lesbian": "Lesbien",
+      "asexual": "Asexuel",
+      "aromantic": "Aromantique",
+      "aroace": "Aroace",
+      "genderfluid": "Genderfluid",
+      "agender": "Agenre",
+      "genderqueer": "Genderqueer",
+      "intersex": "Intersexe"
+    },
+    "new": {},
+    "previewPlaces": {
+      "chat": "Discussion",
+      "memberList": "Liste des membres",
+      "sizes": "Tailles",
+      "profile": "Profil",
+      "dmList": "Liste des MP",
+      "hoverHint": "Survole une ligne pour lire les images animées.",
+      "addEffectImage": "Ajoute un calque pour voir ton effet sur le profil."
+    },
+    "library": {
+      "yours": "À toi",
+      "previewing": "Aperçu de {{name}}",
+      "previewingBy": "Aperçu de {{name}} par {{author}}"
+    },
+    "upload": {
+      "title": "Avant d’importer",
+      "formats": "PNG, GIF ou WebP, jusqu’à {{megabytes}} Mo. Les GIF et WebP animés sont lus ; le PNG reste fixe.",
+      "size": "Utilise {{size}} px ou une image carrée d’au moins {{minimum}} px de large. Elle est redimensionnée.",
+      "decorationLayout": "Ton avatar occupe les {{avatar}} px du centre. Laisse cette zone transparente pour que ton avatar reste visible ; le dessin peut dépasser du bord.",
+      "decorationSmallAvatars": "Sur les avatars de moins de {{minimum}} px, ce qui dépasse du bord est masqué.",
+      "sizeNameplate": "Utilise {{size}} px ou une image au même format 5:1 d’au moins {{minimum}} px de large. Elle est redimensionnée.",
+      "nameplateLayout": "Ton avatar et ton nom sont à gauche. Garde les détails chargés vers la droite pour que les noms restent lisibles.",
+      "nameplateAnimation": "Les plaques animées ne bougent que lorsqu’on survole la ligne.",
+      "sizeProfileEffect": "Utilise {{width}} px de large et jusqu’à {{maxHeight}} px de haut, ou une image de même format d’au moins {{minimum}} px de large. Elle est redimensionnée à {{width}} de large.",
+      "profileEffectLayout": "Il est dessiné depuis le haut sur toute la carte de profil ; ce qui est plus haut est coupé en bas. Garde le centre transparent pour que le profil reste lisible.",
+      "profileEffectAnimation": "Les effets animés tournent en boucle tant que le profil est ouvert ; avec les animations réduites, la première image s’affiche.",
+      "sizeProfileFrame": "Utilise {{size}} px, ou une image carrée d’au moins {{minimum}} px de large. Elle est redimensionnée.",
+      "profileFrameLayout": "Le bord de la carte est à {{outset}} px de chaque côté. Seuls les {{slice}} px extérieurs servent : les coins restent tels quels et les bords se répètent selon la hauteur de la carte, laisse donc le centre vide.",
+      "profileFrameAnimation": "Les cadres animés tournent en boucle tant que le profil est ouvert ; avec les animations réduites, la première image s’affiche."
+    },
+    "kindText": {
+      "decoration": {
+        "mine": "Tes décorations",
+        "saved": "Décorations enregistrées",
+        "empty": "Tu n’as encore créé aucune décoration.",
+        "noneHere": "Aucune décoration dans cet espace",
+        "new": "Nouvelle décoration",
+        "newHint": "Commence avec une décoration vierge ou un modèle. Tu pourras tout modifier ensuite.",
+        "blankDetail": "Un anneau pour commencer",
+        "search": "Rechercher des décorations",
+        "libraryEmpty": "Aucune décoration trouvée.",
+        "save": "Enregistrer la décoration",
+        "message": "J’essaie ma nouvelle décoration !",
+        "none": "Aucune décoration"
+      },
+      "nameplate": {
+        "mine": "Tes plaques de nom",
+        "saved": "Plaques de nom enregistrées",
+        "empty": "Tu n’as encore créé aucune plaque de nom.",
+        "noneHere": "Aucune plaque de nom dans cet espace",
+        "new": "Nouvelle plaque de nom",
+        "newHint": "Commence avec une plaque de nom vierge ou un modèle. Tu pourras tout modifier ensuite.",
+        "blankDetail": "Un dégradé pour commencer",
+        "search": "Rechercher des plaques de nom",
+        "libraryEmpty": "Aucune plaque de nom trouvée.",
+        "save": "Enregistrer la plaque de nom",
+        "message": "J’essaie ma nouvelle plaque de nom !",
+        "none": "Aucune plaque de nom"
+      },
+      "profileEffect": {
+        "mine": "Tes effets de profil",
+        "saved": "Effets de profil enregistrés",
+        "empty": "Tu n’as encore créé aucun effet de profil.",
+        "noneHere": "Aucun effet de profil dans cet espace",
+        "new": "Nouvel effet de profil",
+        "newHint": "Commence avec un effet de profil vierge ou un modèle, puis ajoute un dégradé ou une image dans la page Calques.",
+        "blankDetail": "Vide : ajoute un dégradé ou une image",
+        "search": "Rechercher des effets de profil",
+        "libraryEmpty": "Aucun effet de profil trouvé.",
+        "save": "Enregistrer l’effet de profil",
+        "message": "J’essaie mon nouvel effet de profil !",
+        "none": "Aucun effet de profil"
+      },
+      "profileFrame": {
+        "mine": "Tes cadres de profil",
+        "saved": "Cadres de profil enregistrés",
+        "empty": "Tu n’as encore créé aucun cadre de profil.",
+        "noneHere": "Aucun cadre de profil dans cet espace",
+        "new": "Nouveau cadre de profil",
+        "newHint": "Pars d’un cadre vide ou d’un modèle. Il entoure toute ta carte de profil.",
+        "blankDetail": "Une bordure autour de la carte",
+        "search": "Rechercher des cadres de profil",
+        "libraryEmpty": "Aucun cadre de profil trouvé.",
+        "save": "Enregistrer le cadre de profil",
+        "message": "J’essaie mon nouveau cadre de profil !",
+        "none": "Aucun cadre de profil"
+      }
+    },
+    "kinds": {
+      "decoration": "Décoration",
+      "nameplate": "Plaque de nom",
+      "profileEffect": "Effet de profil",
+      "profileFrame": "Cadre de profil"
+    }
+  },
   "title": "Paramètres",
   "voice": {
     "autoSensitivity": "Déterminer automatiquement la sensibilité d'entrée",
@@ -2019,5 +2264,23 @@
     "empty": "Aucune nouveauté pour l'instant",
     "loadMore": "Charger les nouveautés précédentes",
     "new": "Nouveau"
+  },
+  "overlay": {
+    "enable": "Activer l'overlay en jeu",
+    "enableDescription": "Affiche ton salon vocal et les notifications de messages par-dessus les jeux. Fonctionne en mode fenêtré ou fenêtré sans bordure, pas en plein écran exclusif",
+    "hotkey": "Raccourci du mode interactif",
+    "hotkeyDescription": "Appuie dessus en jeu pour cliquer sur l'overlay et déplacer ses widgets. Appuie sur Échap pour revenir au jeu",
+    "opacity": "Opacité de l'overlay",
+    "toasts": "Notifications dans l'overlay",
+    "toastsDescription": "Utilise les mêmes règles que tes notifications de bureau",
+    "toastFilters": {
+      "all": "Messages privés et mentions",
+      "dms": "Messages privés uniquement",
+      "mentions": "Mentions uniquement",
+      "off": "Désactivées"
+    },
+    "positions": "Position des widgets",
+    "positionsDescription": "Remet le widget vocal et les notifications dans leurs coins",
+    "resetPositions": "Réinitialiser les positions"
   }
 }

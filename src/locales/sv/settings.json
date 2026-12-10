@@ -4,6 +4,13 @@
     "highContrastDescription": "Öka kontrasten för text och UI-element",
     "reducedMotion": "Minskad rörelse",
     "reducedMotionDescription": "Minimera animationer och rörelseeffekter i hela appen",
+    "cosmeticAnimation": "Kosmetiska animationer",
+    "cosmeticAnimationDescription": "När avatardekorationer, profileffekter och profilramar rör sig. Namnskyltar rör sig bara vid hovring. Minskad rörelse stoppar alla.",
+    "cosmeticAnimationModes": {
+      "always": "Alltid",
+      "hover": "Vid hovring",
+      "never": "Aldrig"
+    },
     "title": "Tillgänglighet"
   },
   "account": {
@@ -913,7 +920,8 @@
     "registeredGames": "Registrerade spel",
     "sessions": "Aktiva sessioner",
     "textAndChat": "Text & chatt",
-    "voiceAndVideo": "Röst och video"
+    "voiceAndVideo": "Röst och video",
+    "overlay": "Spelöverlägg"
   },
   "privacy": {
     "blockedUsers": "Blockerade användare",
@@ -1239,6 +1247,7 @@
         "nameStyle": "Stil på visningsnamn",
         "noTheme": "Inget tema (använd besökarens tema)",
         "noThemesFound": "Inga teman matchar din sökning",
+        "openCosmeticCreator": "Öppna kosmetikskaparen",
         "resetEffectColor": "Återställ effektfärg",
         "resetNameColor": "Återställ namnfärg",
         "searchThemes": "Sök teman",
@@ -1257,7 +1266,13 @@
         "typingEmojisHint": "Välj 3 emojis som studsar i stället för prickar när du skriver.",
         "typingEmojisReset": "Använd prickar",
         "typingEmojisSlot": "Emoji {{number}}",
-        "yourThemes": "Dina teman"
+        "yourThemes": "Dina teman",
+        "avatarDecoration": "Avatardekoration",
+        "nameplate": "Namnskylt",
+        "profileEffect": "Profileffekt",
+        "profileFrame": "Profilram",
+        "cosmetics": "Kosmetika",
+        "cosmeticsHint": "Det du bär runt din avatar och ditt profilkort, bakom ditt namn och över din profil. Klicka på en för att ändra den. Ändringar i skaparen gäller direkt, separat från den här profilen."
       },
       "arrange": {
         "bottom": "Justera nederkant",
@@ -1670,7 +1685,10 @@
     "remove": "Ta bort spel",
     "scanning": "Skannar processer…",
     "selectProcess": "Välj",
-    "toggleShare": "Visa i status"
+    "toggleShare": "Visa i status",
+    "toggleOverlay": "Visa överlägg i det här spelet",
+    "overlayOn": "Överlägg på",
+    "overlayOff": "Överlägg av"
   },
   "staffPanel": "Personalpanel",
   "syncFailed": "Det gick inte att spara inställningarna. Dina ändringar återställdes.",
@@ -1946,6 +1964,233 @@
       "saturationDescription": "Hur färgstark bilden är"
     }
   },
+  "cosmeticCreator": {
+    "title": "Kosmetikskapare",
+    "close": "Stäng",
+    "preview": "Förhandsvisning",
+    "actionFailed": "Något gick fel. Försök igen.",
+    "pages": {
+      "yours": "Dina",
+      "details": "Detaljer",
+      "layers": "Lager",
+      "new": "Ny",
+      "library": "Bibliotek"
+    },
+    "actions": {
+      "create": "Skapa",
+      "save": "Spara",
+      "reset": "Återställ",
+      "equip": "Använd",
+      "unequip": "Ta av",
+      "useMain": "Använd huvudprofil",
+      "noneHere": "Ingen här",
+      "publish": "Publicera",
+      "unpublish": "Avpublicera",
+      "delete": "Radera",
+      "unsave": "Ta bort från sparade",
+      "use": "Använd",
+      "remix": "Remixa"
+    },
+    "delete": {
+      "title": "Ta bort dekoration",
+      "description": "Radera ”{{name}}”? De som sparat den behåller en egen kopia."
+    },
+    "yours": {
+      "wearingMain": "Används på din huvudprofil",
+      "wearingSpace": "Används i {{space}}",
+      "nothing": "Inget används",
+      "equipped": "Används",
+      "public": "Offentlig",
+      "private": "Privat",
+      "removed": "Borttagen av personal"
+    },
+    "details": {
+      "name": "Namn",
+      "nameHint": "Visas i biblioteket och för de som sparar den.",
+      "description": "Beskrivning",
+      "descriptionHint": "Valfritt, upp till 500 tecken."
+    },
+    "layers": {
+      "empty": "Lägg till ett lager för att börja.",
+      "selectLayer": "Välj ett lager för att redigera det.",
+      "moveUp": "Flytta upp",
+      "moveDown": "Flytta ner",
+      "remove": "Ta bort lager",
+      "colors": "Färger",
+      "color": "Färg",
+      "addColor": "Lägg till färg",
+      "removeColor": "Ta bort färg",
+      "thickness": "Tjocklek",
+      "glowSize": "Glödstorlek",
+      "animation": "Animation",
+      "duration": "Längd",
+      "rotateNeedsColors": "Rotera kräver minst två färger.",
+      "types": {
+        "ring": "Ring",
+        "glow": "Glöd",
+        "image": "Bild",
+        "fill": "Gradient",
+        "sparkles": "Gnistor",
+        "orbit": "Omloppsbana",
+        "shimmer": "Skimmer"
+      },
+      "animations": {
+        "none": "Ingen",
+        "rotate": "Rotera",
+        "pulse": "Pulsera",
+        "shift": "Skifta",
+        "flow": "Flöde",
+        "twinkle": "Tindra"
+      },
+      "style": "Stil",
+      "styles": {
+        "smooth": "Mjuk",
+        "bands": "Ränder",
+        "dashed": "Streckad"
+      },
+      "offset": "Förskjutning",
+      "offsetHint": "Flyttar ringen inåt (negativt) eller utåt (positivt).",
+      "drag": "Dra för att ändra ordning",
+      "replaceImage": "Byt bild",
+      "angle": "Vinkel",
+      "lowContrast": "Namn kan vara svåra att läsa på de här färgerna (kontrast {{ratio}}, sikta på {{target}}). Toningen bakom namn hjälper lite.",
+      "shiftNeedsColors": "Skifta och Flöde behöver minst två färger.",
+      "nameplateAnimationHint": "Namnskyltens animationer spelas medan någon hovrar över raden.",
+      "dashes": "Streck",
+      "cardRadius": "Korthörn",
+      "count": "Antal",
+      "sparkleSize": "Gnistornas storlek",
+      "dotSize": "Punktstorlek",
+      "shuffle": "Blanda",
+      "bandWidth": "Bandbredd",
+      "shimmerHint": "Skimret sveper förbi om och om igen; med minskad rörelse döljs det.",
+      "add": "Lägg till lager",
+      "chooseImage": "Välj bild",
+      "usage": "{{count}} av {{max}} lager",
+      "hints": {
+        "ring": "En ring runt avataren",
+        "glow": "Ett mjukt sken bakom avataren",
+        "fill": "En färg eller gradient som bakgrund",
+        "image": "Ladda upp din egen PNG, GIF eller WebP",
+        "sparkles": "Tindrande stjärnor",
+        "orbit": "Prickar som snurrar runt avataren",
+        "shimmer": "Ett ljus som sveper förbi"
+      }
+    },
+    "templates": {
+      "blank": "Tom",
+      "pride": "Pride",
+      "rainbow": "Regnbåge",
+      "philadelphia": "Philadelphia Pride",
+      "transgender": "Transperson",
+      "bisexual": "Bisexuell",
+      "pansexual": "Pansexuell",
+      "nonbinary": "Ickebinär",
+      "lesbian": "Lesbisk",
+      "asexual": "Asexuell",
+      "aromantic": "Aromantisk",
+      "aroace": "Aroace",
+      "genderfluid": "Genderfluid",
+      "agender": "Agender",
+      "genderqueer": "Genderqueer",
+      "intersex": "Intersex"
+    },
+    "new": {},
+    "previewPlaces": {
+      "chat": "Chatt",
+      "memberList": "Medlemslista",
+      "sizes": "Storlekar",
+      "profile": "Profil",
+      "dmList": "DM-lista",
+      "hoverHint": "Hovra över en rad för att spela upp animerade bilder.",
+      "addEffectImage": "Lägg till ett lager för att se effekten på profilen."
+    },
+    "library": {
+      "yours": "Din",
+      "previewing": "Förhandsvisar {{name}}",
+      "previewingBy": "Förhandsvisar {{name}} av {{author}}"
+    },
+    "upload": {
+      "title": "Innan du laddar upp",
+      "formats": "PNG, GIF eller WebP, upp till {{megabytes}} MB. Animerade GIF och WebP spelas upp; PNG står still.",
+      "size": "Använd {{size}} px eller en kvadratisk bild som är minst {{minimum}} px bred. Den skalas om.",
+      "decorationLayout": "Din avatar sitter i de mittersta {{avatar}} px. Låt den delen vara genomskinlig så att avataren syns; bilden får gå utanför kanten.",
+      "decorationSmallAvatars": "På avatarer mindre än {{minimum}} px döljs det som går utanför kanten.",
+      "sizeNameplate": "Använd {{size}} px eller en bild med samma 5:1-form som är minst {{minimum}} px bred. Den skalas om.",
+      "nameplateLayout": "Din avatar och ditt namn sitter till vänster. Håll livliga detaljer åt höger så att namn går att läsa.",
+      "nameplateAnimation": "Animerade namnskyltar spelas bara upp medan någon hovrar över raden.",
+      "sizeProfileEffect": "Använd {{width}} px bredd och upp till {{maxHeight}} px höjd, eller en bild med samma form som är minst {{minimum}} px bred. Den skalas till {{width}} bred.",
+      "profileEffectLayout": "Den ritas uppifrån över hela profilkortet; det som är högre beskärs nedtill. Låt mitten vara genomskinlig så att profilen går att läsa.",
+      "profileEffectAnimation": "Animerade effekter loopar medan profilen är öppen; med minskad rörelse visas första bildrutan.",
+      "sizeProfileFrame": "Använd {{size}} px, eller en kvadratisk bild som är minst {{minimum}} px bred. Den skalas om.",
+      "profileFrameLayout": "Kortets kant ligger {{outset}} px in från varje sida. Bara de yttre {{slice}} px används: hörnen blir som de är ritade och kanterna upprepas för alla korthöjder, så håll mitten tom.",
+      "profileFrameAnimation": "Animerade ramar spelas i loop medan profilen är öppen; med minskad rörelse visas första bildrutan."
+    },
+    "kindText": {
+      "decoration": {
+        "mine": "Dina dekorationer",
+        "saved": "Sparade dekorationer",
+        "empty": "Du har inte gjort några dekorationer än.",
+        "noneHere": "Ingen dekoration i det här spacet",
+        "new": "Ny dekoration",
+        "newHint": "Börja med en tom dekoration eller en mall. Du kan ändra allt efteråt.",
+        "blankDetail": "En ring att börja med",
+        "search": "Sök dekorationer",
+        "libraryEmpty": "Inga dekorationer hittades.",
+        "save": "Spara dekoration",
+        "message": "Testar min nya dekoration!",
+        "none": "Ingen dekoration"
+      },
+      "nameplate": {
+        "mine": "Dina namnskyltar",
+        "saved": "Sparade namnskyltar",
+        "empty": "Du har inte gjort några namnskyltar än.",
+        "noneHere": "Ingen namnskylt i det här spacet",
+        "new": "Ny namnskylt",
+        "newHint": "Börja med en tom namnskylt eller en mall. Du kan ändra allt efteråt.",
+        "blankDetail": "En gradient att börja med",
+        "search": "Sök namnskyltar",
+        "libraryEmpty": "Inga namnskyltar hittades.",
+        "save": "Spara namnskylt",
+        "message": "Testar min nya namnskylt!",
+        "none": "Ingen namnskylt"
+      },
+      "profileEffect": {
+        "mine": "Dina profileffekter",
+        "saved": "Sparade profileffekter",
+        "empty": "Du har inte gjort några profileffekter än.",
+        "noneHere": "Ingen profileffekt i det här spacet",
+        "new": "Ny profileffekt",
+        "newHint": "Börja med en tom profileffekt eller en mall och lägg sedan till en gradient eller en bild på sidan Lager.",
+        "blankDetail": "Tom: lägg till en gradient eller en bild",
+        "search": "Sök profileffekter",
+        "libraryEmpty": "Inga profileffekter hittades.",
+        "save": "Spara profileffekt",
+        "message": "Testar min nya profileffekt!",
+        "none": "Ingen profileffekt"
+      },
+      "profileFrame": {
+        "mine": "Dina profilramar",
+        "saved": "Sparade profilramar",
+        "empty": "Du har inte gjort några profilramar än.",
+        "noneHere": "Ingen profilram i det här spacet",
+        "new": "Ny profilram",
+        "newHint": "Börja med en tom ram eller en mall. Den sitter runt hela ditt profilkort.",
+        "blankDetail": "En kant runt kortet",
+        "search": "Sök profilramar",
+        "libraryEmpty": "Inga profilramar hittades.",
+        "save": "Spara profilram",
+        "message": "Testar min nya profilram!",
+        "none": "Ingen profilram"
+      }
+    },
+    "kinds": {
+      "decoration": "Dekoration",
+      "nameplate": "Namnskylt",
+      "profileEffect": "Profileffekt",
+      "profileFrame": "Profilram"
+    }
+  },
   "title": "Inställningar",
   "voice": {
     "autoSensitivity": "Bestäm inmatningskänslighet automatiskt",
@@ -2017,5 +2262,23 @@
     "empty": "Inga uppdateringar än",
     "loadMore": "Läs in äldre uppdateringar",
     "new": "Nytt"
+  },
+  "overlay": {
+    "enable": "Aktivera överlägg i spel",
+    "enableDescription": "Visar din röstkanal och meddelandeaviseringar ovanpå spel. Fungerar i kantlöst fönster eller fönsterläge, inte i exklusiv helskärm",
+    "hotkey": "Kortkommando för interaktivt läge",
+    "hotkeyDescription": "Tryck på det i ett spel för att klicka på överlägget och flytta dess widgetar. Tryck på Escape för att gå tillbaka till spelet",
+    "opacity": "Överläggets opacitet",
+    "toasts": "Aviseringar i överlägget",
+    "toastsDescription": "Följer samma regler som dina skrivbordsaviseringar",
+    "toastFilters": {
+      "all": "Direktmeddelanden och omnämnanden",
+      "dms": "Bara direktmeddelanden",
+      "mentions": "Bara omnämnanden",
+      "off": "Av"
+    },
+    "positions": "Widgetpositioner",
+    "positionsDescription": "Flyttar tillbaka röstwidgeten och aviseringarna till sina hörn",
+    "resetPositions": "Återställ positioner"
   }
 }

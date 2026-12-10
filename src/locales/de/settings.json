@@ -4,6 +4,13 @@
     "highContrastDescription": "Kontrast für Text und UI-Elemente erhöhen",
     "reducedMotion": "Reduzierte Bewegung",
     "reducedMotionDescription": "Animationen und Bewegungseffekte in der gesamten App minimieren",
+    "cosmeticAnimation": "Kosmetik-Animationen",
+    "cosmeticAnimationDescription": "Wann sich Avatar-Dekorationen, Profileffekte und Profilrahmen bewegen. Namensschilder bewegen sich nur beim Hovern. Reduzierte Bewegung stoppt alle.",
+    "cosmeticAnimationModes": {
+      "always": "Immer",
+      "hover": "Beim Hovern",
+      "never": "Nie"
+    },
     "title": "Barrierefreiheit"
   },
   "account": {
@@ -913,7 +920,8 @@
     "registeredGames": "Registrierte Spiele",
     "sessions": "Aktive Sitzungen",
     "textAndChat": "Text & Chat",
-    "voiceAndVideo": "Sprache & Video"
+    "voiceAndVideo": "Sprache & Video",
+    "overlay": "Spiel-Overlay"
   },
   "privacy": {
     "blockedUsers": "Blockierte Nutzer",
@@ -1239,6 +1247,7 @@
         "nameStyle": "Stil des Anzeigenamens",
         "noTheme": "Kein Theme (Theme des Betrachters verwenden)",
         "noThemesFound": "Keine Themes entsprechen deiner Suche",
+        "openCosmeticCreator": "Kosmetik-Editor öffnen",
         "resetEffectColor": "Effektfarbe zurücksetzen",
         "resetNameColor": "Namensfarbe zurücksetzen",
         "searchThemes": "Themes suchen",
@@ -1257,7 +1266,13 @@
         "typingEmojisHint": "Wähle 3 Emojis, die beim Tippen statt Punkten hüpfen.",
         "typingEmojisReset": "Punkte verwenden",
         "typingEmojisSlot": "Emoji {{number}}",
-        "yourThemes": "Deine Themes"
+        "yourThemes": "Deine Themes",
+        "avatarDecoration": "Avatar-Deko",
+        "nameplate": "Namensschild",
+        "profileEffect": "Profileffekt",
+        "profileFrame": "Profilrahmen",
+        "cosmetics": "Kosmetik",
+        "cosmeticsHint": "Was du um deinen Avatar und deine Profilkarte, hinter deinem Namen und über deinem Profil trägst. Klicke auf einen Eintrag, um ihn zu ändern. Änderungen im Editor gelten sofort, unabhängig von diesem Profil."
       },
       "arrange": {
         "bottom": "Unten ausrichten",
@@ -1670,7 +1685,10 @@
     "remove": "Spiel entfernen",
     "scanning": "Prozesse werden gescannt…",
     "selectProcess": "Auswählen",
-    "toggleShare": "Im Status anzeigen"
+    "toggleShare": "Im Status anzeigen",
+    "toggleOverlay": "Overlay in diesem Spiel anzeigen",
+    "overlayOn": "Overlay an",
+    "overlayOff": "Overlay aus"
   },
   "staffPanel": "Mitarbeiterbereich",
   "syncFailed": "Einstellungen konnten nicht gespeichert werden. Deine Änderungen wurden rückgängig gemacht.",
@@ -1946,6 +1964,234 @@
       "saturationDescription": "Wie farbintensiv das Bild ist"
     }
   },
+  "cosmeticCreator": {
+    "title": "Kosmetik-Editor",
+    "close": "Schließen",
+    "preview": "Vorschau",
+    "actionFailed": "Etwas ist schiefgelaufen. Bitte versuche es erneut.",
+    "pages": {
+      "yours": "Deine",
+      "details": "Details",
+      "layers": "Ebenen",
+      "new": "Neu",
+      "library": "Bibliothek"
+    },
+    "actions": {
+      "create": "Erstellen",
+      "save": "Speichern",
+      "reset": "Zurücksetzen",
+      "equip": "Anlegen",
+      "unequip": "Ablegen",
+      "useMain": "Hauptprofil verwenden",
+      "noneHere": "Hier keiner",
+      "publish": "Veröffentlichen",
+      "unpublish": "Veröffentlichung aufheben",
+      "delete": "Löschen",
+      "unsave": "Aus Gespeichert entfernen",
+      "use": "Verwenden",
+      "remix": "Remixen"
+    },
+    "delete": {
+      "title": "Deko löschen",
+      "description": "„{{name}}“ löschen? Wer ihn gespeichert hat, behält eine eigene Kopie."
+    },
+    "yours": {
+      "wearingMain": "Getragen auf deinem Hauptprofil",
+      "wearingSpace": "Getragen in {{space}}",
+      "nothing": "Nichts angelegt",
+      "equipped": "Angelegt",
+      "public": "Öffentlich",
+      "private": "Privat",
+      "removed": "Vom Team entfernt"
+    },
+    "details": {
+      "name": "Name",
+      "nameHint": "Wird in der Bibliothek und Leuten angezeigt, die ihn speichern.",
+      "description": "Beschreibung",
+      "descriptionHint": "Optional, bis zu 500 Zeichen."
+    },
+    "layers": {
+      "empty": "Füge eine Ebene hinzu, um zu beginnen.",
+      "selectLayer": "Wähle eine Ebene aus, um sie zu bearbeiten.",
+      "moveUp": "Nach oben",
+      "moveDown": "Nach unten",
+      "remove": "Ebene entfernen",
+      "colors": "Farben",
+      "color": "Farbe",
+      "addColor": "Farbe hinzufügen",
+      "removeColor": "Farbe entfernen",
+      "thickness": "Dicke",
+      "glowSize": "Leuchtgröße",
+      "animation": "Animation",
+      "duration": "Dauer",
+      "rotateNeedsColors": "Drehen braucht mindestens zwei Farben.",
+      "types": {
+        "ring": "Ring",
+        "glow": "Leuchten",
+        "image": "Bild",
+        "fill": "Verlauf",
+        "sparkles": "Funkeln",
+        "orbit": "Umlaufbahn",
+        "shimmer": "Schimmer"
+      },
+      "animations": {
+        "none": "Keine",
+        "rotate": "Drehen",
+        "pulse": "Pulsieren",
+        "shift": "Verschieben",
+        "flow": "Fließen",
+        "twinkle": "Funkeln"
+      },
+      "style": "Stil",
+      "styles": {
+        "smooth": "Fließend",
+        "bands": "Streifen",
+        "dashed": "Gestrichelt"
+      },
+      "offset": "Versatz",
+      "offsetHint": "Verschiebt den Ring nach innen (negativ) oder außen (positiv).",
+      "drag": "Zum Sortieren ziehen",
+      "replaceImage": "Bild ersetzen",
+      "angle": "Winkel",
+      "lowContrast": "Namen sind auf diesen Farben eventuell schwer lesbar (Kontrast {{ratio}}, Ziel {{target}}). Die Abblendung hinter Namen hilft etwas.",
+      "shiftNeedsColors": "Verschieben und Fließen brauchen mindestens zwei Farben.",
+      "nameplateAnimationHint": "Namensschild-Animationen laufen, solange jemand mit der Maus über der Zeile ist.",
+      "dashes": "Striche",
+      "cardRadius": "Kartenecken",
+      "count": "Anzahl",
+      "sparkleSize": "Funkelgröße",
+      "dotSize": "Punktgröße",
+      "shuffle": "Mischen",
+      "bandWidth": "Streifenbreite",
+      "shimmerHint": "Der Schimmer zieht immer wieder darüber; mit reduzierter Bewegung wird er ausgeblendet.",
+      "add": "Ebene hinzufügen",
+      "chooseImage": "Bild auswählen",
+      "usage": "{{count}} von {{max}} Ebenen",
+      "hints": {
+        "ring": "Ein Ring um den Avatar",
+        "glow": "Ein sanftes Leuchten hinter dem Avatar",
+        "fill": "Eine Farbe oder ein Verlauf als Hintergrund",
+        "image": "Lade dein eigenes PNG, GIF oder WebP hoch",
+        "sparkles": "Funkelnde Sterne",
+        "orbit": "Punkte, die um den Avatar kreisen",
+        "shimmer": "Ein Lichtstreif, der darüber zieht"
+      }
+    },
+    "templates": {
+      "blank": "Leer",
+      "pride": "Pride",
+      "rainbow": "Regenbogen",
+      "philadelphia": "Philadelphia Pride",
+      "transgender": "Trans",
+      "bisexual": "Bisexuell",
+      "pansexual": "Pansexuell",
+      "nonbinary": "Nichtbinär",
+      "lesbian": "Lesbisch",
+      "asexual": "Asexuell",
+      "aromantic": "Aromantisch",
+      "aroace": "Aroace",
+      "genderfluid": "Genderfluid",
+      "agender": "Agender",
+      "genderqueer": "Genderqueer",
+      "intersex": "Intergeschlechtlich"
+    },
+    "new": {},
+    "previewPlaces": {
+      "chat": "Chat",
+      "memberList": "Mitgliederliste",
+      "sizes": "Größen",
+      "profile": "Profil",
+      "dmList": "DM-Liste",
+      "hoverHint": "Fahre über eine Zeile, um animierte Bilder abzuspielen.",
+      "pressHint": "Halte eine Zeile gedrückt, um animierte Bilder abzuspielen.",
+      "addEffectImage": "Füge eine Ebene hinzu, um deinen Effekt auf dem Profil zu sehen."
+    },
+    "library": {
+      "yours": "Deiner",
+      "previewing": "Vorschau: {{name}}",
+      "previewingBy": "Vorschau: {{name}} von {{author}}"
+    },
+    "upload": {
+      "title": "Vor dem Hochladen",
+      "formats": "PNG, GIF oder WebP, bis {{megabytes}} MB. Animierte GIFs und WebPs laufen ab, PNG bleibt statisch.",
+      "size": "Nutze {{size}} px oder ein quadratisches Bild mit mindestens {{minimum}} px Breite. Es wird passend skaliert.",
+      "decorationLayout": "Dein Avatar liegt in den mittleren {{avatar}} px. Lass diesen Bereich transparent, damit dein Avatar sichtbar bleibt; die Grafik darf über den Rand hinausragen.",
+      "decorationSmallAvatars": "Bei Avataren unter {{minimum}} px wird Grafik außerhalb des Rands ausgeblendet.",
+      "sizeNameplate": "Nutze {{size}} px oder ein Bild im gleichen 5:1-Format mit mindestens {{minimum}} px Breite. Es wird passend skaliert.",
+      "nameplateLayout": "Avatar und Name stehen links. Halte unruhige Details rechts, damit Namen lesbar bleiben.",
+      "nameplateAnimation": "Animierte Namensschilder laufen nur, solange jemand mit der Maus über der Zeile ist.",
+      "sizeProfileEffect": "Nutze {{width}} px Breite und bis zu {{maxHeight}} px Höhe oder ein Bild im gleichen Format mit mindestens {{minimum}} px Breite. Es wird auf {{width}} px Breite skaliert.",
+      "profileEffectLayout": "Er wird von oben über die ganze Profilkarte gelegt; höhere Grafik wird unten abgeschnitten. Lass die Mitte durchsichtig, damit das Profil lesbar bleibt.",
+      "profileEffectAnimation": "Animierte Effekte laufen in Schleife, solange das Profil offen ist; mit reduzierter Bewegung wird das erste Bild gezeigt.",
+      "sizeProfileFrame": "Nutze {{size}} px oder ein quadratisches Bild mit mindestens {{minimum}} px Breite. Es wird passend skaliert.",
+      "profileFrameLayout": "Der Kartenrand liegt {{outset}} px innerhalb jeder Seite. Nur die äußeren {{slice}} px werden genutzt: Ecken bleiben wie gezeichnet, Kanten wiederholen sich für jede Kartenhöhe. Lass die Mitte leer.",
+      "profileFrameAnimation": "Animierte Rahmen laufen in Schleife, solange das Profil offen ist; mit reduzierter Bewegung wird das erste Bild gezeigt."
+    },
+    "kindText": {
+      "decoration": {
+        "mine": "Deine Dekos",
+        "saved": "Gespeicherte Dekos",
+        "empty": "Du hast noch keine Dekos erstellt.",
+        "noneHere": "Keine Deko in diesem Space",
+        "new": "Neue Deko",
+        "newHint": "Starte mit einer leeren Deko oder einer Vorlage. Danach kannst du alles ändern.",
+        "blankDetail": "Ein Ring zum Start",
+        "search": "Dekos suchen",
+        "libraryEmpty": "Keine Dekos gefunden.",
+        "save": "Deko speichern",
+        "message": "Ich probiere meine neue Deko aus!",
+        "none": "Keine Deko"
+      },
+      "nameplate": {
+        "mine": "Deine Namensschilder",
+        "saved": "Gespeicherte Namensschilder",
+        "empty": "Du hast noch keine Namensschilder erstellt.",
+        "noneHere": "Kein Namensschild in diesem Space",
+        "new": "Neues Namensschild",
+        "newHint": "Starte mit einem leeren Namensschild oder einer Vorlage. Danach kannst du alles ändern.",
+        "blankDetail": "Ein Verlauf zum Start",
+        "search": "Namensschilder suchen",
+        "libraryEmpty": "Keine Namensschilder gefunden.",
+        "save": "Namensschild speichern",
+        "message": "Ich probiere mein neues Namensschild aus!",
+        "none": "Kein Namensschild"
+      },
+      "profileEffect": {
+        "mine": "Deine Profileffekte",
+        "saved": "Gespeicherte Profileffekte",
+        "empty": "Du hast noch keine Profileffekte erstellt.",
+        "noneHere": "Kein Profileffekt in diesem Space",
+        "new": "Neuer Profileffekt",
+        "newHint": "Starte mit einem leeren Profileffekt oder einer Vorlage und füge dann auf der Ebenen-Seite einen Verlauf oder ein Bild hinzu.",
+        "blankDetail": "Leer: füge einen Verlauf oder ein Bild hinzu",
+        "search": "Profileffekte suchen",
+        "libraryEmpty": "Keine Profileffekte gefunden.",
+        "save": "Profileffekt speichern",
+        "message": "Ich probiere meinen neuen Profileffekt aus!",
+        "none": "Kein Profileffekt"
+      },
+      "profileFrame": {
+        "mine": "Deine Profilrahmen",
+        "saved": "Gespeicherte Profilrahmen",
+        "empty": "Du hast noch keine Profilrahmen erstellt.",
+        "noneHere": "Kein Profilrahmen in diesem Space",
+        "new": "Neuer Profilrahmen",
+        "newHint": "Starte mit einem leeren Rahmen oder einer Vorlage. Er liegt um deine ganze Profilkarte.",
+        "blankDetail": "Ein Rand um die Karte",
+        "search": "Profilrahmen suchen",
+        "libraryEmpty": "Keine Profilrahmen gefunden.",
+        "save": "Profilrahmen speichern",
+        "message": "Ich teste meinen neuen Profilrahmen!",
+        "none": "Kein Profilrahmen"
+      }
+    },
+    "kinds": {
+      "decoration": "Deko",
+      "nameplate": "Namensschild",
+      "profileEffect": "Profileffekt",
+      "profileFrame": "Profilrahmen"
+    }
+  },
   "title": "Einstellungen",
   "voice": {
     "autoSensitivity": "Eingabeempfindlichkeit automatisch bestimmen",
@@ -2017,5 +2263,23 @@
     "empty": "Noch keine Updates",
     "loadMore": "Ältere Updates laden",
     "new": "Neu"
+  },
+  "overlay": {
+    "enable": "In-Game-Overlay aktivieren",
+    "enableDescription": "Zeigt deinen Sprachkanal und Nachrichtenbenachrichtigungen über Spielen an. Funktioniert im randlosen Fenster- oder Fenstermodus, nicht im exklusiven Vollbild",
+    "hotkey": "Tastenkürzel für den interaktiven Modus",
+    "hotkeyDescription": "Drücke es im Spiel, um das Overlay anzuklicken und seine Widgets zu verschieben. Drücke Escape, um zum Spiel zurückzukehren",
+    "opacity": "Overlay-Deckkraft",
+    "toasts": "Benachrichtigungen im Overlay",
+    "toastsDescription": "Verwendet dieselben Regeln wie deine Desktop-Benachrichtigungen",
+    "toastFilters": {
+      "all": "Direktnachrichten und Erwähnungen",
+      "dms": "Nur Direktnachrichten",
+      "mentions": "Nur Erwähnungen",
+      "off": "Aus"
+    },
+    "positions": "Widget-Positionen",
+    "positionsDescription": "Setzt das Sprach-Widget und die Benachrichtigungen in ihre Ecken zurück",
+    "resetPositions": "Positionen zurücksetzen"
   }
 }

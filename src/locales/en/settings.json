@@ -4,6 +4,13 @@
     "highContrastDescription": "Increase contrast for text and UI elements",
     "reducedMotion": "Reduced Motion",
     "reducedMotionDescription": "Minimize animations and motion effects throughout the app",
+    "cosmeticAnimation": "Cosmetic Animations",
+    "cosmeticAnimationDescription": "When avatar decorations, profile effects and profile frames move. Nameplates only move on hover. Reduced Motion stops them all.",
+    "cosmeticAnimationModes": {
+      "always": "Always",
+      "hover": "On Hover",
+      "never": "Never"
+    },
     "title": "Accessibility"
   },
   "account": {
@@ -928,7 +935,8 @@
     "registeredGames": "Registered Games",
     "sessions": "Active Sessions",
     "textAndChat": "Text & Chat",
-    "voiceAndVideo": "Voice & Video"
+    "voiceAndVideo": "Voice & Video",
+    "overlay": "Game Overlay"
   },
   "privacy": {
     "blockedUsers": "Blocked Users",
@@ -1267,6 +1275,7 @@
         "nameStyle": "Display Name Style",
         "noTheme": "No Theme (Use the Viewer's Theme)",
         "noThemesFound": "No Themes Match Your Search",
+        "openCosmeticCreator": "Open Cosmetic Creator",
         "resetEffectColor": "Reset Effect Color",
         "resetNameColor": "Reset Name Color",
         "searchThemes": "Search Themes",
@@ -1285,7 +1294,13 @@
         "typingEmojisHint": "Pick 3 emojis that bounce instead of dots when you type.",
         "typingEmojisReset": "Use Dots",
         "typingEmojisSlot": "Emoji {{number}}",
-        "yourThemes": "Your Themes"
+        "yourThemes": "Your Themes",
+        "avatarDecoration": "Avatar Decoration",
+        "nameplate": "Nameplate",
+        "profileEffect": "Profile Effect",
+        "profileFrame": "Profile Frame",
+        "cosmetics": "Cosmetics",
+        "cosmeticsHint": "What you wear around your avatar and profile card, behind your name and over your profile. Click one to change it. Changes in the creator apply right away, separate from this profile."
       },
       "arrange": {
         "bottom": "Align Bottom",
@@ -1700,7 +1715,10 @@
     "remove": "Remove Game",
     "scanning": "Scanning Processes…",
     "selectProcess": "Select",
-    "toggleShare": "Show in Status"
+    "toggleShare": "Show in Status",
+    "toggleOverlay": "Show Overlay in This Game",
+    "overlayOn": "Overlay On",
+    "overlayOff": "Overlay Off"
   },
   "staffPanel": "Staff Panel",
   "syncFailed": "Could not save settings. Your changes were reverted.",
@@ -1976,6 +1994,234 @@
       "saturationDescription": "How colorful the image is"
     }
   },
+  "cosmeticCreator": {
+    "title": "Cosmetic Creator",
+    "close": "Close",
+    "preview": "Preview",
+    "actionFailed": "Something went wrong. Please try again.",
+    "pages": {
+      "yours": "Yours",
+      "details": "Details",
+      "layers": "Layers",
+      "new": "New",
+      "library": "Library"
+    },
+    "actions": {
+      "create": "Create",
+      "save": "Save",
+      "reset": "Reset",
+      "equip": "Equip",
+      "unequip": "Unequip",
+      "useMain": "Use Main Profile",
+      "noneHere": "None Here",
+      "publish": "Publish",
+      "unpublish": "Unpublish",
+      "delete": "Delete",
+      "unsave": "Remove from Saved",
+      "use": "Use",
+      "remix": "Remix"
+    },
+    "delete": {
+      "title": "Delete Decoration",
+      "description": "Delete \"{{name}}\"? People who saved it keep their own copy."
+    },
+    "yours": {
+      "wearingMain": "Wearing on your main profile",
+      "wearingSpace": "Wearing in {{space}}",
+      "nothing": "Nothing equipped",
+      "equipped": "Equipped",
+      "public": "Public",
+      "private": "Private",
+      "removed": "Removed by Staff"
+    },
+    "details": {
+      "name": "Name",
+      "nameHint": "Shown in the library and to people who save it.",
+      "description": "Description",
+      "descriptionHint": "Optional, up to 500 characters."
+    },
+    "layers": {
+      "empty": "Add a layer to start.",
+      "selectLayer": "Select a layer to edit it.",
+      "moveUp": "Move Up",
+      "moveDown": "Move Down",
+      "remove": "Remove Layer",
+      "colors": "Colors",
+      "color": "Color",
+      "addColor": "Add Color",
+      "removeColor": "Remove Color",
+      "thickness": "Thickness",
+      "glowSize": "Glow Size",
+      "animation": "Animation",
+      "duration": "Duration",
+      "rotateNeedsColors": "Rotate needs at least two colors.",
+      "types": {
+        "ring": "Ring",
+        "glow": "Glow",
+        "image": "Image",
+        "fill": "Gradient",
+        "sparkles": "Sparkles",
+        "orbit": "Orbit",
+        "shimmer": "Shimmer"
+      },
+      "animations": {
+        "none": "None",
+        "rotate": "Rotate",
+        "pulse": "Pulse",
+        "shift": "Shift",
+        "flow": "Flow",
+        "twinkle": "Twinkle"
+      },
+      "style": "Style",
+      "styles": {
+        "smooth": "Smooth",
+        "bands": "Bands",
+        "dashed": "Dashed"
+      },
+      "offset": "Offset",
+      "offsetHint": "Moves the ring inward (negative) or outward (positive).",
+      "drag": "Drag to reorder",
+      "replaceImage": "Replace Image",
+      "angle": "Angle",
+      "lowContrast": "Names may be hard to read on these colors (contrast {{ratio}}, aim for {{target}}). The fade behind names helps a little.",
+      "shiftNeedsColors": "Shift and Flow need at least two colors.",
+      "nameplateAnimationHint": "Nameplate animations play while someone hovers the row.",
+      "dashes": "Dashes",
+      "cardRadius": "Card Corners",
+      "count": "Count",
+      "sparkleSize": "Sparkle Size",
+      "dotSize": "Dot Size",
+      "shuffle": "Shuffle",
+      "bandWidth": "Band Width",
+      "shimmerHint": "The shimmer sweeps across over and over; with reduced motion it's hidden.",
+      "add": "Add Layer",
+      "chooseImage": "Choose Image",
+      "usage": "{{count}} of {{max}} layers",
+      "hints": {
+        "ring": "A ring around the avatar",
+        "glow": "A soft glow behind the avatar",
+        "fill": "A color or gradient background",
+        "image": "Upload your own PNG, GIF or WebP",
+        "sparkles": "Twinkling stars",
+        "orbit": "Dots circling the avatar",
+        "shimmer": "A light that sweeps across"
+      }
+    },
+    "templates": {
+      "blank": "Blank",
+      "pride": "Pride",
+      "rainbow": "Rainbow",
+      "philadelphia": "Philadelphia Pride",
+      "transgender": "Transgender",
+      "bisexual": "Bisexual",
+      "pansexual": "Pansexual",
+      "nonbinary": "Nonbinary",
+      "lesbian": "Lesbian",
+      "asexual": "Asexual",
+      "aromantic": "Aromantic",
+      "aroace": "Aroace",
+      "genderfluid": "Genderfluid",
+      "agender": "Agender",
+      "genderqueer": "Genderqueer",
+      "intersex": "Intersex"
+    },
+    "new": {},
+    "previewPlaces": {
+      "chat": "Chat",
+      "memberList": "Member List",
+      "sizes": "Sizes",
+      "profile": "Profile",
+      "dmList": "DM List",
+      "hoverHint": "Hover a row to play animated images.",
+      "pressHint": "Press and hold a row to play animated images.",
+      "addEffectImage": "Add a layer to see your effect on the profile."
+    },
+    "library": {
+      "yours": "Yours",
+      "previewing": "Previewing {{name}}",
+      "previewingBy": "Previewing {{name}} by {{author}}"
+    },
+    "upload": {
+      "title": "Before you upload",
+      "formats": "PNG, GIF or WebP, up to {{megabytes}} MB. Animated GIF and WebP play; PNG stays still.",
+      "size": "Use {{size}} px, or any square image at least {{minimum}} px wide. It's resized to fit.",
+      "decorationLayout": "Your avatar sits in the middle {{avatar}} px. Keep that area transparent so your avatar shows through; art can reach past its edge.",
+      "decorationSmallAvatars": "On avatars smaller than {{minimum}} px, art that reaches past the edge is hidden.",
+      "sizeNameplate": "Use {{size}} px, or any image with the same 5:1 shape at least {{minimum}} px wide. It's resized to fit.",
+      "nameplateLayout": "Your avatar and name sit on the left. Keep busy detail toward the right so names stay readable.",
+      "nameplateAnimation": "Animated nameplates only play while someone hovers the row.",
+      "sizeProfileEffect": "Use {{width}} px wide and up to {{maxHeight}} px tall, or any image at least {{minimum}} px wide with the same shape. It's resized to {{width}} wide.",
+      "profileEffectLayout": "It's drawn from the top across the whole profile card; taller art is cropped at the bottom. Keep the middle see-through so the profile stays readable.",
+      "profileEffectAnimation": "Animated effects loop while the profile is open; with reduced motion they show the first frame.",
+      "sizeProfileFrame": "Use {{size}} px, or any square image at least {{minimum}} px wide. It's resized to fit.",
+      "profileFrameLayout": "The card's edge sits {{outset}} px in from each side. Only the outer {{slice}} px are used: corners stay as drawn and edges repeat to fit any card height, so keep the middle empty.",
+      "profileFrameAnimation": "Animated frames loop while the profile is open; with reduced motion they show the first frame."
+    },
+    "kindText": {
+      "decoration": {
+        "mine": "Your Decorations",
+        "saved": "Saved Decorations",
+        "empty": "You haven't made any decorations yet.",
+        "noneHere": "No decoration in this space",
+        "new": "New Decoration",
+        "newHint": "Start from a blank decoration or a template. You can change everything after.",
+        "blankDetail": "One ring to start with",
+        "search": "Search decorations",
+        "libraryEmpty": "No decorations found.",
+        "save": "Save Decoration",
+        "message": "Trying out my new decoration!",
+        "none": "No decoration"
+      },
+      "nameplate": {
+        "mine": "Your Nameplates",
+        "saved": "Saved Nameplates",
+        "empty": "You haven't made any nameplates yet.",
+        "noneHere": "No nameplate in this space",
+        "new": "New Nameplate",
+        "newHint": "Start from a blank nameplate or a template. You can change everything after.",
+        "blankDetail": "One gradient to start with",
+        "search": "Search nameplates",
+        "libraryEmpty": "No nameplates found.",
+        "save": "Save Nameplate",
+        "message": "Trying out my new nameplate!",
+        "none": "No nameplate"
+      },
+      "profileEffect": {
+        "mine": "Your Profile Effects",
+        "saved": "Saved Profile Effects",
+        "empty": "You haven't made any profile effects yet.",
+        "noneHere": "No profile effect in this space",
+        "new": "New Profile Effect",
+        "newHint": "Start from a blank profile effect or a template, then add a gradient or an image on the Layers page.",
+        "blankDetail": "Empty: add a gradient or an image",
+        "search": "Search profile effects",
+        "libraryEmpty": "No profile effects found.",
+        "save": "Save Profile Effect",
+        "message": "Trying out my new profile effect!",
+        "none": "No profile effect"
+      },
+      "profileFrame": {
+        "mine": "Your Profile Frames",
+        "saved": "Saved Profile Frames",
+        "empty": "You haven't made any profile frames yet.",
+        "noneHere": "No profile frame in this space",
+        "new": "New Profile Frame",
+        "newHint": "Start from a blank frame or a template. It goes around your whole profile card.",
+        "blankDetail": "One border around the card",
+        "search": "Search profile frames",
+        "libraryEmpty": "No profile frames found.",
+        "save": "Save Profile Frame",
+        "message": "Trying out my new profile frame!",
+        "none": "No profile frame"
+      }
+    },
+    "kinds": {
+      "decoration": "Decoration",
+      "nameplate": "Nameplate",
+      "profileEffect": "Profile Effect",
+      "profileFrame": "Profile Frame"
+    }
+  },
   "title": "Settings",
   "voice": {
     "autoSensitivity": "Automatically Determine Input Sensitivity",
@@ -2047,5 +2293,23 @@
     "empty": "No Updates Yet",
     "loadMore": "Load Older Updates",
     "new": "New"
+  },
+  "overlay": {
+    "enable": "Enable In-Game Overlay",
+    "enableDescription": "Shows your voice channel and message notifications on top of games. Works in borderless or windowed mode, not in exclusive fullscreen",
+    "hotkey": "Interactive Mode Shortcut",
+    "hotkeyDescription": "Press it in a game to click the overlay and move its widgets. Press Escape to go back to your game",
+    "opacity": "Overlay Opacity",
+    "toasts": "Notifications in the Overlay",
+    "toastsDescription": "Uses the same rules as your desktop notifications",
+    "toastFilters": {
+      "all": "Direct Messages and Mentions",
+      "dms": "Only Direct Messages",
+      "mentions": "Only Mentions",
+      "off": "Off"
+    },
+    "positions": "Widget Positions",
+    "positionsDescription": "Move the voice widget and notifications back to their corners",
+    "resetPositions": "Reset Positions"
   }
 }

@@ -4,6 +4,13 @@
     "highContrastDescription": "Zwiększ kontrast tekstu i elementów interfejsu",
     "reducedMotion": "Ograniczone animacje",
     "reducedMotionDescription": "Minimalizuj animacje i efekty ruchu w całej aplikacji",
+    "cosmeticAnimation": "Animacje kosmetyków",
+    "cosmeticAnimationDescription": "Kiedy ruszają się dekoracje awatara, efekty i ramki profilu. Tabliczki z nazwą ruszają się tylko po najechaniu. Ograniczony ruch zatrzymuje wszystkie.",
+    "cosmeticAnimationModes": {
+      "always": "Zawsze",
+      "hover": "Po najechaniu",
+      "never": "Nigdy"
+    },
     "title": "Dostępność"
   },
   "account": {
@@ -939,7 +946,8 @@
     "registeredGames": "Zarejestrowane gry",
     "sessions": "Aktywne sesje",
     "textAndChat": "Tekst i czat",
-    "voiceAndVideo": "Głos i wideo"
+    "voiceAndVideo": "Głos i wideo",
+    "overlay": "Nakładka w grze"
   },
   "privacy": {
     "blockedUsers": "Zablokowani użytkownicy",
@@ -1281,6 +1289,7 @@
         "nameStyle": "Styl wyświetlanej nazwy",
         "noTheme": "Bez motywu (motyw odwiedzającego)",
         "noThemesFound": "Żaden motyw nie pasuje do wyszukiwania",
+        "openCosmeticCreator": "Otwórz kreator kosmetyków",
         "resetEffectColor": "Resetuj kolor efektu",
         "resetNameColor": "Resetuj kolor nazwy",
         "searchThemes": "Szukaj motywów",
@@ -1299,7 +1308,13 @@
         "typingEmojisHint": "Wybierz 3 emoji, które podskakują zamiast kropek, gdy piszesz.",
         "typingEmojisReset": "Używaj kropek",
         "typingEmojisSlot": "Emoji {{number}}",
-        "yourThemes": "Twoje motywy"
+        "yourThemes": "Twoje motywy",
+        "avatarDecoration": "Dekoracja awatara",
+        "nameplate": "Tabliczka",
+        "profileEffect": "Efekt profilu",
+        "profileFrame": "Ramka profilu",
+        "cosmetics": "Kosmetyki",
+        "cosmeticsHint": "To, co nosisz wokół awatara i karty profilu, za nazwą i na profilu. Kliknij, aby zmienić. Zmiany w kreatorze działają od razu, niezależnie od tego profilu."
       },
       "arrange": {
         "bottom": "Wyrównaj do dołu",
@@ -1732,7 +1747,10 @@
     "remove": "Usuń grę",
     "scanning": "Skanowanie procesów…",
     "selectProcess": "Wybierz",
-    "toggleShare": "Pokazuj w statusie"
+    "toggleShare": "Pokazuj w statusie",
+    "toggleOverlay": "Pokazuj nakładkę w tej grze",
+    "overlayOn": "Nakładka włączona",
+    "overlayOff": "Nakładka wyłączona"
   },
   "staffPanel": "Panel personelu",
   "syncFailed": "Nie udało się zapisać ustawień. Twoje zmiany zostały cofnięte.",
@@ -2008,6 +2026,233 @@
       "saturationDescription": "Jak kolorowy jest obraz"
     }
   },
+  "cosmeticCreator": {
+    "title": "Kreator kosmetyków",
+    "close": "Zamknij",
+    "preview": "Podgląd",
+    "actionFailed": "Coś poszło nie tak. Spróbuj ponownie.",
+    "pages": {
+      "yours": "Twoje",
+      "details": "Szczegóły",
+      "layers": "Warstwy",
+      "new": "Nowa",
+      "library": "Biblioteka"
+    },
+    "actions": {
+      "create": "Utwórz",
+      "save": "Zapisz",
+      "reset": "Resetuj",
+      "equip": "Załóż",
+      "unequip": "Zdejmij",
+      "useMain": "Użyj profilu głównego",
+      "noneHere": "Brak tutaj",
+      "publish": "Opublikuj",
+      "unpublish": "Cofnij publikację",
+      "delete": "Usuń",
+      "unsave": "Usuń z zapisanych",
+      "use": "Użyj",
+      "remix": "Remiks"
+    },
+    "delete": {
+      "title": "Usuń dekorację",
+      "description": "Usunąć „{{name}}”? Osoby, które ją zapisały, zachowają własną kopię."
+    },
+    "yours": {
+      "wearingMain": "Noszona na profilu głównym",
+      "wearingSpace": "Noszona w {{space}}",
+      "nothing": "Nic nie założono",
+      "equipped": "Założona",
+      "public": "Publiczna",
+      "private": "Prywatna",
+      "removed": "Usunięta przez zespół"
+    },
+    "details": {
+      "name": "Nazwa",
+      "nameHint": "Widoczna w bibliotece i dla osób, które ją zapiszą.",
+      "description": "Opis",
+      "descriptionHint": "Opcjonalnie, do 500 znaków."
+    },
+    "layers": {
+      "empty": "Dodaj warstwę, aby zacząć.",
+      "selectLayer": "Wybierz warstwę, aby ją edytować.",
+      "moveUp": "W górę",
+      "moveDown": "W dół",
+      "remove": "Usuń warstwę",
+      "colors": "Kolory",
+      "color": "Kolor",
+      "addColor": "Dodaj kolor",
+      "removeColor": "Usuń kolor",
+      "thickness": "Grubość",
+      "glowSize": "Rozmiar poświaty",
+      "animation": "Animacja",
+      "duration": "Czas trwania",
+      "rotateNeedsColors": "Obrót wymaga co najmniej dwóch kolorów.",
+      "types": {
+        "ring": "Pierścień",
+        "glow": "Poświata",
+        "image": "Obraz",
+        "fill": "Gradient",
+        "sparkles": "Iskry",
+        "orbit": "Orbita",
+        "shimmer": "Połysk"
+      },
+      "animations": {
+        "none": "Brak",
+        "rotate": "Obrót",
+        "pulse": "Pulsowanie",
+        "shift": "Przesunięcie",
+        "flow": "Przepływ",
+        "twinkle": "Migotanie"
+      },
+      "style": "Styl",
+      "styles": {
+        "smooth": "Płynny",
+        "bands": "Pasy",
+        "dashed": "Przerywany"
+      },
+      "offset": "Przesunięcie",
+      "offsetHint": "Przesuwa pierścień do środka (ujemne) lub na zewnątrz (dodatnie).",
+      "drag": "Przeciągnij, aby zmienić kolejność",
+      "replaceImage": "Zmień obraz",
+      "angle": "Kąt",
+      "lowContrast": "Nazwy mogą być słabo czytelne na tych kolorach (kontrast {{ratio}}, cel {{target}}). Przyciemnienie za nazwami trochę pomaga.",
+      "shiftNeedsColors": "Przesunięcie i Przepływ wymagają co najmniej dwóch kolorów.",
+      "nameplateAnimationHint": "Animacje tabliczki działają, gdy ktoś najedzie na wiersz.",
+      "dashes": "Kreski",
+      "cardRadius": "Rogi karty",
+      "count": "Liczba",
+      "sparkleSize": "Rozmiar iskier",
+      "dotSize": "Rozmiar kropek",
+      "shuffle": "Wymieszaj",
+      "bandWidth": "Szerokość pasa",
+      "shimmerHint": "Połysk przesuwa się w kółko; przy ograniczonym ruchu jest ukryty.",
+      "add": "Dodaj warstwę",
+      "chooseImage": "Wybierz obraz",
+      "usage": "{{count}} z {{max}} warstw",
+      "hints": {
+        "ring": "Pierścień wokół awatara",
+        "glow": "Delikatna poświata za awatarem",
+        "fill": "Tło w kolorze lub gradiencie",
+        "image": "Prześlij własny PNG, GIF lub WebP",
+        "sparkles": "Migoczące gwiazdy",
+        "orbit": "Kropki krążące wokół awatara",
+        "shimmer": "Przesuwające się światło"
+      }
+    },
+    "templates": {
+      "blank": "Pusta",
+      "pride": "Duma",
+      "rainbow": "Tęcza",
+      "philadelphia": "Duma Filadelfii",
+      "transgender": "Transpłciowość",
+      "bisexual": "Biseksualność",
+      "pansexual": "Panseksualność",
+      "nonbinary": "Niebinarność",
+      "lesbian": "Lesbijki",
+      "asexual": "Aseksualność",
+      "aromantic": "Aromantyczność",
+      "aroace": "Aroace",
+      "genderfluid": "Płynność płciowa",
+      "agender": "Apłciowość",
+      "genderqueer": "Genderqueer",
+      "intersex": "Interpłciowość"
+    },
+    "new": {},
+    "previewPlaces": {
+      "chat": "Czat",
+      "memberList": "Lista członków",
+      "sizes": "Rozmiary",
+      "profile": "Profil",
+      "dmList": "Lista DM",
+      "hoverHint": "Najedź na wiersz, aby odtworzyć animowane obrazy.",
+      "addEffectImage": "Dodaj warstwę, aby zobaczyć efekt na profilu."
+    },
+    "library": {
+      "yours": "Twoja",
+      "previewing": "Podgląd: {{name}}",
+      "previewingBy": "Podgląd: {{name}} od {{author}}"
+    },
+    "upload": {
+      "title": "Zanim prześlesz",
+      "formats": "PNG, GIF lub WebP, do {{megabytes}} MB. Animowane GIF i WebP się ruszają, PNG jest nieruchomy.",
+      "size": "Użyj {{size}} px lub dowolnego kwadratowego obrazu o szerokości co najmniej {{minimum}} px. Zostanie dopasowany.",
+      "decorationLayout": "Awatar zajmuje środkowe {{avatar}} px. Zostaw ten obszar przezroczysty, żeby awatar był widoczny; grafika może wychodzić poza krawędź.",
+      "decorationSmallAvatars": "Na awatarach mniejszych niż {{minimum}} px grafika wychodząca poza krawędź jest ukryta.",
+      "sizeNameplate": "Użyj {{size}} px lub obrazu o tych samych proporcjach 5:1 i szerokości co najmniej {{minimum}} px. Zostanie dopasowany.",
+      "nameplateLayout": "Awatar i nazwa są po lewej. Trzymaj gęste detale po prawej, żeby nazwy były czytelne.",
+      "nameplateAnimation": "Animowane tabliczki ruszają się tylko, gdy ktoś najedzie na wiersz.",
+      "sizeProfileEffect": "Użyj {{width}} px szerokości i do {{maxHeight}} px wysokości lub obrazu o tych samych proporcjach i szerokości co najmniej {{minimum}} px. Zostanie przeskalowany do {{width}} szerokości.",
+      "profileEffectLayout": "Jest rysowany od góry na całej karcie profilu; wyższa grafika jest ucinana na dole. Zostaw środek przezroczysty, żeby profil był czytelny.",
+      "profileEffectAnimation": "Animowane efekty zapętlają się, dopóki profil jest otwarty; przy ograniczonym ruchu widać pierwszą klatkę.",
+      "sizeProfileFrame": "Użyj {{size}} px lub kwadratowego obrazu o szerokości co najmniej {{minimum}} px. Zostanie dopasowany.",
+      "profileFrameLayout": "Krawędź karty leży {{outset}} px od każdego boku. Używane jest tylko zewnętrzne {{slice}} px: rogi zostają jak narysowane, a boki powtarzają się do każdej wysokości karty, więc zostaw środek pusty.",
+      "profileFrameAnimation": "Animowane ramki zapętlają się, gdy profil jest otwarty; przy ograniczonym ruchu widać pierwszą klatkę."
+    },
+    "kindText": {
+      "decoration": {
+        "mine": "Twoje dekoracje",
+        "saved": "Zapisane dekoracje",
+        "empty": "Nie masz jeszcze żadnych dekoracji.",
+        "noneHere": "Brak dekoracji w tej przestrzeni",
+        "new": "Nowa dekoracja",
+        "newHint": "Zacznij od pustej dekoracji lub szablonu. Potem możesz wszystko zmienić.",
+        "blankDetail": "Jeden pierścień na start",
+        "search": "Szukaj dekoracji",
+        "libraryEmpty": "Nie znaleziono dekoracji.",
+        "save": "Zapisz dekorację",
+        "message": "Testuję moją nową dekorację!",
+        "none": "Brak dekoracji"
+      },
+      "nameplate": {
+        "mine": "Twoje tabliczki",
+        "saved": "Zapisane tabliczki",
+        "empty": "Nie masz jeszcze żadnych tabliczek.",
+        "noneHere": "Brak tabliczki w tej przestrzeni",
+        "new": "Nowa tabliczka",
+        "newHint": "Zacznij od pustej tabliczki lub szablonu. Potem możesz wszystko zmienić.",
+        "blankDetail": "Jeden gradient na start",
+        "search": "Szukaj tabliczek",
+        "libraryEmpty": "Nie znaleziono tabliczek.",
+        "save": "Zapisz tabliczkę",
+        "message": "Testuję moją nową tabliczkę!",
+        "none": "Brak tabliczki"
+      },
+      "profileEffect": {
+        "mine": "Twoje efekty profilu",
+        "saved": "Zapisane efekty profilu",
+        "empty": "Nie masz jeszcze żadnych efektów profilu.",
+        "noneHere": "Brak efektu profilu w tej przestrzeni",
+        "new": "Nowy efekt profilu",
+        "newHint": "Zacznij od pustego efektu profilu lub szablonu, a potem dodaj gradient lub obraz na stronie Warstwy.",
+        "blankDetail": "Pusty: dodaj gradient lub obraz",
+        "search": "Szukaj efektów profilu",
+        "libraryEmpty": "Nie znaleziono efektów profilu.",
+        "save": "Zapisz efekt profilu",
+        "message": "Testuję mój nowy efekt profilu!",
+        "none": "Brak efektu profilu"
+      },
+      "profileFrame": {
+        "mine": "Twoje ramki profilu",
+        "saved": "Zapisane ramki profilu",
+        "empty": "Nie masz jeszcze żadnych ramek profilu.",
+        "noneHere": "Brak ramki profilu w tej przestrzeni",
+        "new": "Nowa ramka profilu",
+        "newHint": "Zacznij od pustej ramki lub szablonu. Otacza całą kartę profilu.",
+        "blankDetail": "Jedna obwódka wokół karty",
+        "search": "Szukaj ramek profilu",
+        "libraryEmpty": "Nie znaleziono ramek profilu.",
+        "save": "Zapisz ramkę profilu",
+        "message": "Testuję moją nową ramkę profilu!",
+        "none": "Brak ramki profilu"
+      }
+    },
+    "kinds": {
+      "decoration": "Dekoracja",
+      "nameplate": "Tabliczka",
+      "profileEffect": "Efekt profilu",
+      "profileFrame": "Ramka profilu"
+    }
+  },
   "title": "Ustawienia",
   "voice": {
     "autoSensitivity": "Automatycznie określ czułość wejściową",
@@ -2079,5 +2324,23 @@
     "empty": "Brak aktualizacji",
     "loadMore": "Wczytaj starsze aktualizacje",
     "new": "Nowe"
+  },
+  "overlay": {
+    "enable": "Włącz nakładkę w grze",
+    "enableDescription": "Pokazuje kanał głosowy i powiadomienia o wiadomościach nad grami. Działa w trybie okna lub okna bez ramki, nie w wyłącznym pełnym ekranie",
+    "hotkey": "Skrót trybu interaktywnego",
+    "hotkeyDescription": "Naciśnij go w grze, aby klikać nakładkę i przesuwać jej widżety. Naciśnij Escape, aby wrócić do gry",
+    "opacity": "Przezroczystość nakładki",
+    "toasts": "Powiadomienia w nakładce",
+    "toastsDescription": "Używa tych samych zasad co powiadomienia na pulpicie",
+    "toastFilters": {
+      "all": "Wiadomości prywatne i wzmianki",
+      "dms": "Tylko wiadomości prywatne",
+      "mentions": "Tylko wzmianki",
+      "off": "Wyłączone"
+    },
+    "positions": "Położenie widżetów",
+    "positionsDescription": "Przenosi widżet głosowy i powiadomienia z powrotem do ich rogów",
+    "resetPositions": "Resetuj położenie"
   }
 }

@@ -291,7 +291,8 @@
     "unreadMentions_one": "{{count}} непрочитанное упоминание",
     "unreadMentions_other": "{{count}} непрочитанного упоминания",
     "unreads": "Непрочитанные",
-    "youWereMentioned": "Вас упомянули"
+    "youWereMentioned": "Вас упомянули",
+    "cosmeticRemoved": "{{name}} удалено сотрудниками Mutualzz и больше нигде не отображается"
   },
   "open": "Открыть",
   "proceed": "Продолжить",

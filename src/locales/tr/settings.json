@@ -4,6 +4,13 @@
     "highContrastDescription": "Metin ve kullanıcı arayüzü öğelerinin kontrastını artırın",
     "reducedMotion": "Azaltılmış hareket",
     "reducedMotionDescription": "Uygulama genelinde animasyonları ve hareket efektlerini en aza indirin",
+    "cosmeticAnimation": "Kozmetik animasyonları",
+    "cosmeticAnimationDescription": "Avatar süslemeleri, profil efektleri ve profil çerçevelerinin ne zaman hareket edeceği. İsim plakaları yalnızca üzerine gelince hareket eder. Azaltılmış hareket hepsini durdurur.",
+    "cosmeticAnimationModes": {
+      "always": "Her zaman",
+      "hover": "Üzerine gelince",
+      "never": "Asla"
+    },
     "title": "Erişilebilirlik"
   },
   "account": {
@@ -913,7 +920,8 @@
     "registeredGames": "Kayıtlı Oyunlar",
     "sessions": "Aktif Oturumlar",
     "textAndChat": "Metin ve Sohbet",
-    "voiceAndVideo": "Ses ve Video"
+    "voiceAndVideo": "Ses ve Video",
+    "overlay": "Oyun İçi Arayüz"
   },
   "privacy": {
     "blockedUsers": "Engellenen kullanıcılar",
@@ -1239,6 +1247,7 @@
         "nameStyle": "Görünen ad stili",
         "noTheme": "Tema yok (izleyicinin temasını kullan)",
         "noThemesFound": "Aramanla eşleşen tema yok",
+        "openCosmeticCreator": "Kozmetik Oluşturucuyu Aç",
         "resetEffectColor": "Efekt rengini sıfırla",
         "resetNameColor": "Ad rengini sıfırla",
         "searchThemes": "Tema ara",
@@ -1257,7 +1266,13 @@
         "typingEmojisHint": "Yazarken noktalar yerine zıplayan 3 emoji seç.",
         "typingEmojisReset": "Noktaları kullan",
         "typingEmojisSlot": "Emoji {{number}}",
-        "yourThemes": "Temaların"
+        "yourThemes": "Temaların",
+        "avatarDecoration": "Avatar süsü",
+        "nameplate": "İsim plakası",
+        "profileEffect": "Profil efekti",
+        "profileFrame": "Profil çerçevesi",
+        "cosmetics": "Kozmetikler",
+        "cosmeticsHint": "Avatarının ve profil kartının çevresinde, adının arkasında ve profilinin üzerinde görünenler. Değiştirmek için birine tıkla. Oluşturucudaki değişiklikler bu profilden bağımsız olarak hemen uygulanır."
       },
       "arrange": {
         "bottom": "Alta hizala",
@@ -1670,7 +1685,10 @@
     "remove": "Oyunu kaldır",
     "scanning": "Tarama işlemleri…",
     "selectProcess": "Seçme",
-    "toggleShare": "Durumda göster"
+    "toggleShare": "Durumda göster",
+    "toggleOverlay": "Bu Oyunda Arayüzü Göster",
+    "overlayOn": "Arayüz Açık",
+    "overlayOff": "Arayüz Kapalı"
   },
   "staffPanel": "Personel Paneli",
   "syncFailed": "Ayarlar kaydedilemedi. Değişiklikleriniz geri alındı.",
@@ -1946,6 +1964,233 @@
       "saturationDescription": "Görselin ne kadar renkli olduğu"
     }
   },
+  "cosmeticCreator": {
+    "title": "Kozmetik Oluşturucu",
+    "close": "Kapat",
+    "preview": "Önizleme",
+    "actionFailed": "Bir şeyler ters gitti. Lütfen tekrar dene.",
+    "pages": {
+      "yours": "Seninkiler",
+      "details": "Ayrıntılar",
+      "layers": "Katmanlar",
+      "new": "Yeni",
+      "library": "Kütüphane"
+    },
+    "actions": {
+      "create": "Oluştur",
+      "save": "Kaydet",
+      "reset": "Sıfırla",
+      "equip": "Kuşan",
+      "unequip": "Çıkar",
+      "useMain": "Ana Profili Kullan",
+      "noneHere": "Burada Yok",
+      "publish": "Yayınla",
+      "unpublish": "Yayından Kaldır",
+      "delete": "Sil",
+      "unsave": "Kaydedilenlerden kaldır",
+      "use": "Kullan",
+      "remix": "Remiksle"
+    },
+    "delete": {
+      "title": "Süsü sil",
+      "description": "\"{{name}}\" silinsin mi? Kaydedenler kendi kopyalarını tutar."
+    },
+    "yours": {
+      "wearingMain": "Ana profilinde kuşanılıyor",
+      "wearingSpace": "{{space}} içinde kuşanılıyor",
+      "nothing": "Hiçbir şey kuşanılmadı",
+      "equipped": "Kuşanıldı",
+      "public": "Herkese Açık",
+      "private": "Özel",
+      "removed": "Ekip tarafından kaldırıldı"
+    },
+    "details": {
+      "name": "Ad",
+      "nameHint": "Kütüphanede ve kaydedenlere gösterilir.",
+      "description": "Açıklama",
+      "descriptionHint": "İsteğe bağlı, en fazla 500 karakter."
+    },
+    "layers": {
+      "empty": "Başlamak için bir katman ekle.",
+      "selectLayer": "Düzenlemek için bir katman seç.",
+      "moveUp": "Yukarı Taşı",
+      "moveDown": "Aşağı Taşı",
+      "remove": "Katmanı Kaldır",
+      "colors": "Renkler",
+      "color": "Renk",
+      "addColor": "Renk Ekle",
+      "removeColor": "Rengi Kaldır",
+      "thickness": "Kalınlık",
+      "glowSize": "Parıltı Boyutu",
+      "animation": "Animasyon",
+      "duration": "Süre",
+      "rotateNeedsColors": "Döndürme için en az iki renk gerekir.",
+      "types": {
+        "ring": "Halka",
+        "glow": "Parıltı",
+        "image": "Görsel",
+        "fill": "Gradyan",
+        "sparkles": "Pırıltılar",
+        "orbit": "Yörünge",
+        "shimmer": "Parıltı"
+      },
+      "animations": {
+        "none": "Yok",
+        "rotate": "Döndür",
+        "pulse": "Nabız",
+        "shift": "Kaydır",
+        "flow": "Akış",
+        "twinkle": "Parlama"
+      },
+      "style": "Stil",
+      "styles": {
+        "smooth": "Yumuşak",
+        "bands": "Şeritler",
+        "dashed": "Kesikli"
+      },
+      "offset": "Kaydırma",
+      "offsetHint": "Halkayı içeri (negatif) veya dışarı (pozitif) kaydırır.",
+      "drag": "Sıralamak için sürükle",
+      "replaceImage": "Görseli değiştir",
+      "angle": "Açı",
+      "lowContrast": "İsimler bu renklerde zor okunabilir (kontrast {{ratio}}, hedef {{target}}). İsimlerin arkasındaki solma biraz yardımcı olur.",
+      "shiftNeedsColors": "Kaydırma ve Akış için en az iki renk gerekir.",
+      "nameplateAnimationHint": "İsim plakası animasyonları biri satırın üzerine geldiğinde oynar.",
+      "dashes": "Çizgiler",
+      "cardRadius": "Kart köşeleri",
+      "count": "Sayı",
+      "sparkleSize": "Pırıltı boyutu",
+      "dotSize": "Nokta boyutu",
+      "shuffle": "Karıştır",
+      "bandWidth": "Bant genişliği",
+      "shimmerHint": "Parıltı sürekli geçer; azaltılmış hareket açıkken gizlenir.",
+      "add": "Katman ekle",
+      "chooseImage": "Görsel seç",
+      "usage": "{{count}} / {{max}} katman",
+      "hints": {
+        "ring": "Avatarın çevresinde bir halka",
+        "glow": "Avatarın arkasında yumuşak bir parıltı",
+        "fill": "Renk veya gradyan arka plan",
+        "image": "Kendi PNG, GIF veya WebP dosyanı yükle",
+        "sparkles": "Parlayan yıldızlar",
+        "orbit": "Avatarın çevresinde dönen noktalar",
+        "shimmer": "Üzerinden geçen bir ışık"
+      }
+    },
+    "templates": {
+      "blank": "Boş",
+      "pride": "Onur",
+      "rainbow": "Gökkuşağı",
+      "philadelphia": "Philadelphia Onur",
+      "transgender": "Trans",
+      "bisexual": "Biseksüel",
+      "pansexual": "Panseksüel",
+      "nonbinary": "Non-binary",
+      "lesbian": "Lezbiyen",
+      "asexual": "Aseksüel",
+      "aromantic": "Aromantik",
+      "aroace": "Aroace",
+      "genderfluid": "Genderfluid",
+      "agender": "Agender",
+      "genderqueer": "Genderqueer",
+      "intersex": "İnterseks"
+    },
+    "new": {},
+    "previewPlaces": {
+      "chat": "Sohbet",
+      "memberList": "Üye listesi",
+      "sizes": "Boyutlar",
+      "profile": "Profil",
+      "dmList": "DM listesi",
+      "hoverHint": "Animasyonlu görselleri oynatmak için bir satırın üzerine gel.",
+      "addEffectImage": "Efektini profilde görmek için bir katman ekle."
+    },
+    "library": {
+      "yours": "Senin",
+      "previewing": "{{name}} önizleniyor",
+      "previewingBy": "{{author}} tarafından {{name}} önizleniyor"
+    },
+    "upload": {
+      "title": "Yüklemeden önce",
+      "formats": "PNG, GIF veya WebP, en fazla {{megabytes}} MB. Animasyonlu GIF ve WebP oynar; PNG sabit kalır.",
+      "size": "{{size}} px ya da en az {{minimum}} px genişliğinde kare bir görsel kullan. Sığacak şekilde boyutlandırılır.",
+      "decorationLayout": "Avatarın ortadaki {{avatar}} px'te durur. Avatarın görünsün diye orayı şeffaf bırak; çizim kenardan taşabilir.",
+      "decorationSmallAvatars": "{{minimum}} px'ten küçük avatarlarda kenardan taşan kısım gizlenir.",
+      "sizeNameplate": "{{size}} px ya da en az {{minimum}} px genişliğinde aynı 5:1 oranlı bir görsel kullan. Sığacak şekilde boyutlandırılır.",
+      "nameplateLayout": "Avatarın ve adın solda durur. İsimler okunabilsin diye yoğun detayları sağa koy.",
+      "nameplateAnimation": "Animasyonlu isim plakaları yalnızca biri satırın üzerine geldiğinde oynar.",
+      "sizeProfileEffect": "{{width}} px genişlik ve en fazla {{maxHeight}} px yükseklik ya da aynı oranda en az {{minimum}} px genişliğinde bir görsel kullan. {{width}} genişliğe boyutlandırılır.",
+      "profileEffectLayout": "Tüm profil kartının üzerine yukarıdan çizilir; daha uzun kısım alttan kırpılır. Profil okunabilsin diye ortayı şeffaf bırak.",
+      "profileEffectAnimation": "Animasyonlu efektler profil açıkken döngüde oynar; azaltılmış hareket açıkken ilk kare gösterilir.",
+      "sizeProfileFrame": "{{size}} px ya da en az {{minimum}} px genişliğinde kare bir görsel kullan. Sığacak şekilde boyutlandırılır.",
+      "profileFrameLayout": "Kartın kenarı her yandan {{outset}} px içeridedir. Yalnızca dıştaki {{slice}} px kullanılır: köşeler çizildiği gibi kalır, kenarlar her kart yüksekliğine göre tekrarlanır, bu yüzden ortayı boş bırak.",
+      "profileFrameAnimation": "Hareketli çerçeveler profil açıkken döngüde oynar; azaltılmış harekette ilk kare gösterilir."
+    },
+    "kindText": {
+      "decoration": {
+        "mine": "Süslerin",
+        "saved": "Kaydedilen süsler",
+        "empty": "Henüz hiç süs oluşturmadın.",
+        "noneHere": "Bu alanda süs yok",
+        "new": "Yeni süs",
+        "newHint": "Boş bir süsle veya bir şablonla başla. Sonra her şeyi değiştirebilirsin.",
+        "blankDetail": "Başlangıç için bir halka",
+        "search": "Süs ara",
+        "libraryEmpty": "Süs bulunamadı.",
+        "save": "Süsü kaydet",
+        "message": "Yeni süsümü deniyorum!",
+        "none": "Süs yok"
+      },
+      "nameplate": {
+        "mine": "İsim plakaların",
+        "saved": "Kaydedilen isim plakaları",
+        "empty": "Henüz hiç isim plakası oluşturmadın.",
+        "noneHere": "Bu alanda isim plakası yok",
+        "new": "Yeni isim plakası",
+        "newHint": "Boş bir isim plakasıyla veya bir şablonla başla. Sonra her şeyi değiştirebilirsin.",
+        "blankDetail": "Başlangıç için bir gradyan",
+        "search": "İsim plakası ara",
+        "libraryEmpty": "İsim plakası bulunamadı.",
+        "save": "İsim plakasını kaydet",
+        "message": "Yeni isim plakamı deniyorum!",
+        "none": "İsim plakası yok"
+      },
+      "profileEffect": {
+        "mine": "Profil efektlerin",
+        "saved": "Kaydedilen profil efektleri",
+        "empty": "Henüz hiç profil efekti oluşturmadın.",
+        "noneHere": "Bu alanda profil efekti yok",
+        "new": "Yeni profil efekti",
+        "newHint": "Boş bir profil efektiyle ya da bir şablonla başla, sonra Katmanlar sayfasında bir gradyan veya görsel ekle.",
+        "blankDetail": "Boş: bir gradyan veya görsel ekle",
+        "search": "Profil efekti ara",
+        "libraryEmpty": "Profil efekti bulunamadı.",
+        "save": "Profil efektini kaydet",
+        "message": "Yeni profil efektimi deniyorum!",
+        "none": "Profil efekti yok"
+      },
+      "profileFrame": {
+        "mine": "Profil çerçevelerin",
+        "saved": "Kaydedilen profil çerçeveleri",
+        "empty": "Henüz hiç profil çerçevesi yapmadın.",
+        "noneHere": "Bu alanda profil çerçevesi yok",
+        "new": "Yeni profil çerçevesi",
+        "newHint": "Boş bir çerçeveyle ya da şablonla başla. Tüm profil kartını çevreler.",
+        "blankDetail": "Kartın çevresinde tek kenarlık",
+        "search": "Profil çerçevelerinde ara",
+        "libraryEmpty": "Profil çerçevesi bulunamadı.",
+        "save": "Profil çerçevesini kaydet",
+        "message": "Yeni profil çerçevemi deniyorum!",
+        "none": "Profil çerçevesi yok"
+      }
+    },
+    "kinds": {
+      "decoration": "Süs",
+      "nameplate": "İsim plakası",
+      "profileEffect": "Profil efekti",
+      "profileFrame": "Profil çerçevesi"
+    }
+  },
   "title": "Ayarlar",
   "voice": {
     "autoSensitivity": "Giriş hassasiyetini otomatik belirle",
@@ -2017,5 +2262,23 @@
     "empty": "Henüz güncelleme yok",
     "loadMore": "Daha eski güncellemeleri yükle",
     "new": "Yeni"
+  },
+  "overlay": {
+    "enable": "Oyun İçi Arayüzü Etkinleştir",
+    "enableDescription": "Ses kanalını ve mesaj bildirimlerini oyunların üzerinde gösterir. Kenarlıksız pencere veya pencere modunda çalışır, özel tam ekranda çalışmaz",
+    "hotkey": "Etkileşimli Mod Kısayolu",
+    "hotkeyDescription": "Arayüze tıklamak ve bileşenlerini taşımak için oyunda bu tuşa bas. Oyuna dönmek için Escape'e bas",
+    "opacity": "Arayüz Opaklığı",
+    "toasts": "Arayüzdeki Bildirimler",
+    "toastsDescription": "Masaüstü bildirimlerinle aynı kuralları kullanır",
+    "toastFilters": {
+      "all": "Doğrudan Mesajlar ve Bahsetmeler",
+      "dms": "Yalnızca Doğrudan Mesajlar",
+      "mentions": "Yalnızca Bahsetmeler",
+      "off": "Kapalı"
+    },
+    "positions": "Bileşen Konumları",
+    "positionsDescription": "Ses bileşenini ve bildirimleri köşelerine geri taşır",
+    "resetPositions": "Konumları Sıfırla"
   }
 }

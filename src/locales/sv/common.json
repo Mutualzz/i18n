@@ -281,7 +281,8 @@
     "unreadMentions_one": "{{count}} oläst omnämnande",
     "unreadMentions_other": "{{count}} olästa omnämnanden",
     "unreads": "Olästa",
-    "youWereMentioned": "Du blev omnämnd"
+    "youWereMentioned": "Du blev omnämnd",
+    "cosmeticRemoved": "{{name}} har tagits bort av Mutualzz-personalen och visas inte längre någonstans"
   },
   "open": "Öppna",
   "proceed": "Fortsätt",

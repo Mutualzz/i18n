@@ -167,7 +167,12 @@
       "messageContext": "Berichtcontext",
       "noText": "(geen tekstinhoud)",
       "reported": "GEMELD",
-      "unknown": "Onbekend"
+      "unknown": "Onbekend",
+      "cosmeticKinds": {
+        "decoration": "Avatardecoratie",
+        "nameplate": "Naambord",
+        "profileEffect": "Profieleffect"
+      }
     },
     "detailsTitle": "Rapportdetails",
     "dismiss": "Afwijzen",
@@ -201,7 +206,8 @@
       "post": "Plaatsen",
       "space": "Ruimte",
       "theme": "Thema",
-      "user": "Gebruiker"
+      "user": "Gebruiker",
+      "cosmetic": "Cosmetisch item"
     },
     "toasts": {
       "actionCompleted": "Actie voltooid",

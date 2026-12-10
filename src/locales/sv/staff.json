@@ -167,7 +167,12 @@
       "messageContext": "Meddelandekontext",
       "noText": "(inget textinnehåll)",
       "reported": "ANMÄLD",
-      "unknown": "Okänd"
+      "unknown": "Okänd",
+      "cosmeticKinds": {
+        "decoration": "Avatardekoration",
+        "nameplate": "Namnskylt",
+        "profileEffect": "Profileffekt"
+      }
     },
     "detailsTitle": "Anmälningsdetaljer",
     "dismiss": "Avvisa",
@@ -201,7 +206,8 @@
       "post": "Inlägg",
       "space": "Utrymme",
       "theme": "Tema",
-      "user": "Användare"
+      "user": "Användare",
+      "cosmetic": "Kosmetika"
     },
     "toasts": {
       "actionCompleted": "Åtgärd slutförd",

@@ -167,7 +167,12 @@
       "messageContext": "訊息脈絡",
       "noText": "（無文字內容）",
       "reported": "已檢舉",
-      "unknown": "未知"
+      "unknown": "未知",
+      "cosmeticKinds": {
+        "decoration": "頭像裝飾",
+        "nameplate": "名牌",
+        "profileEffect": "個人檔案特效"
+      }
     },
     "detailsTitle": "檢舉詳情",
     "dismiss": "駁回",
@@ -201,7 +206,8 @@
       "post": "貼文",
       "space": "空間",
       "theme": "主題",
-      "user": "使用者"
+      "user": "使用者",
+      "cosmetic": "裝扮"
     },
     "toasts": {
       "actionCompleted": "操作已完成",
