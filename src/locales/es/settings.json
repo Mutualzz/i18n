@@ -1268,6 +1268,9 @@
         "typingEmojisHint": "Elige 3 emojis que reboten en lugar de puntos cuando escribes.",
         "typingEmojisReset": "Usar puntos",
         "typingEmojisSlot": "Emoji {{number}}",
+        "typingText": "Texto de escritura",
+        "typingTextHint": "Palabras que aparecen tras tu nombre en lugar de \"escribiendo\". Déjalo vacío para mantener \"escribiendo\".",
+        "typingTextPlaceholder": "escribiendo",
         "yourThemes": "Tus temas",
         "avatarDecoration": "Decoración de avatar",
         "nameplate": "Placa de nombre",
@@ -1714,12 +1717,14 @@
     "sendTypingIndicatorsDescription": "Deja que otros sepan cuando estás escribiendo",
     "showAvatarsOnEveryMessage": "Mostrar avatares de usuario",
     "showAvatarsOnEveryMessageDescription": "Muestre avatares en modo compacto manteniendo el diseño condensado",
-    "showCustomTypingEmojis": "Mostrar emojis de escritura personalizados",
-    "showCustomTypingEmojisDescription": "Ver los emojis que otros eligen para su indicador de escritura en lugar de puntos",
+    "showCustomTypingEmojis": "Mostrar indicadores de escritura personalizados",
+    "showCustomTypingEmojisDescription": "Ver los emojis y el texto que otros eligen para su indicador de escritura",
     "showLinkEmbeds": "Mostrar enlace incrustado",
     "showLinkEmbedsDescription": "Vista previa de enlaces, imágenes y vídeos en mensajes",
     "showRoleColorsInMessages": "Mostrar colores de roles en los nombres",
     "showRoleColorsInMessagesDescription": "Nombres de autores de mensajes en color según su función más alta",
+    "showRoleIcons": "Mostrar iconos de roles",
+    "showRoleIconsDescription": "Mostrar iconos de roles junto a los nombres",
     "showTypingIndicators": "Mostrar indicadores de escritura",
     "showTypingIndicatorsDescription": "Ver cuando otros están escribiendo en un canal",
     "timestampAbsolute": "Absoluto",
@@ -2010,7 +2015,9 @@
       "name": "Nombre",
       "nameHint": "Se muestra en la biblioteca y a quienes lo guarden.",
       "description": "Descripción",
-      "descriptionHint": "Opcional, hasta 500 caracteres."
+      "descriptionHint": "Opcional, hasta 500 caracteres.",
+      "showOnProfilePage": "Mostrar en la página de perfil",
+      "showOnProfilePageHint": "También muestra este efecto en tu página de perfil completa. Las ventanas de perfil siempre lo muestran."
     },
     "layers": {
       "empty": "Añade una capa para empezar.",
@@ -2280,8 +2287,27 @@
       "mentions": "Solo menciones",
       "off": "Desactivadas"
     },
-    "positions": "Posición de los widgets",
-    "positionsDescription": "Devuelve el widget de voz y las notificaciones a sus esquinas",
-    "resetPositions": "Restablecer posiciones"
+    "voiceActivity": "Actividad del canal de voz",
+    "voiceActivityDescription": "Muestra una notificación cuando alguien entra o sale de tu canal de voz",
+    "positions": "Widgets",
+    "positionsDescription": "Devuelve todos los widgets a su posición inicial y restaura los fijados predeterminados",
+    "resetPositions": "Restablecer widgets",
+    "voiceWidget": "Widget de voz",
+    "voiceMembers": "A quién mostrar",
+    "voiceMembersOptions": {
+      "everyone": "Todos",
+      "speaking": "Solo quien habla"
+    },
+    "voiceNames": "Nombres",
+    "voiceNamesOptions": {
+      "always": "Siempre",
+      "speaking": "Al hablar",
+      "never": "Nunca"
+    },
+    "voiceAvatarSize": "Tamaño del avatar",
+    "voiceAvatarSizes": {
+      "small": "Pequeño",
+      "large": "Grande"
+    }
   }
 }

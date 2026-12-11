@@ -238,7 +238,10 @@ export default interface Resources {
         "showsAs": "Shows As",
         "time": "Time"
       },
-      "timestampPicker": "Timestamp Picker"
+      "timestampPicker": "Timestamp Picker",
+      "uploadLimitReached": "You've reached today's upload limit. It resets at {{time}}.",
+      "uploadQuotaLeft": "{{remaining}} of {{limit}} left to upload today",
+      "uploadQuotaOver": "These files are more than you can upload today ({{remaining}} left, resets at {{time}})"
     },
     "contextMenu": {
       "acceptFriendRequest": "Accept Friend Request",
@@ -735,7 +738,11 @@ export default interface Resources {
     "typing": {
       "many": "{{name1}}, {{name2}}, and others are typing…",
       "one": "{{name}} is typing…",
-      "two": "{{name1}} and {{name2}} are typing…"
+      "oneCustom": "{{name}} is {{text}}…",
+      "segment": "{{name}} is typing",
+      "segmentCustom": "{{name}} is {{text}}",
+      "two": "{{name1}} and {{name2}} are typing…",
+      "twoCustom": "{{first}}, {{second}}…"
     },
     "unknown": "Unknown",
     "unknownError": "Unknown Error",
@@ -1057,6 +1064,14 @@ export default interface Resources {
     },
     "logout": "Sign Out",
     "markdown": {
+      "animation": "Animation",
+      "animations": {
+        "bounce": "Bounce",
+        "jelly": "Jelly",
+        "pulse": "Pulse",
+        "shake": "Shake",
+        "wave": "Wave"
+      },
       "blockquote": "Blockquote",
       "bold": "Bold",
       "code": "Code",
@@ -1075,6 +1090,8 @@ export default interface Resources {
       "spoiler": "Spoiler",
       "strikethrough": "Strikethrough",
       "tagSuggestions": {
+        "animDescription": "Animate Text",
+        "animations": "Animations",
         "colorDescription": "Color Text",
         "colors": "Colors",
         "effectDescription": "Add a Text Effect",
@@ -1240,6 +1257,63 @@ export default interface Resources {
       "invisibleDescription": "Appear Offline",
       "offline": "Offline",
       "online": "Online"
+    },
+    "statusPage": {
+      "affects": "Affects {{services}}",
+      "daysAgo": "{{days}} days ago",
+      "groups": {
+        "core": "Core",
+        "media": "Media",
+        "other": "Other"
+      },
+      "impact": {
+        "major": "Major",
+        "minor": "Minor"
+      },
+      "incidentStatus": {
+        "identified": "Identified",
+        "investigating": "Investigating",
+        "monitoring": "Monitoring",
+        "resolved": "Resolved"
+      },
+      "latency": "{{latency}} ms",
+      "maintenanceUntil": "Until {{time}}",
+      "monitorStatus": {
+        "down": "Down",
+        "maintenance": "Maintenance",
+        "unknown": "No data",
+        "up": "Operational"
+      },
+      "monitors": {
+        "api": "API",
+        "app": "App",
+        "bridge": "Minecraft bridge",
+        "cdn": "CDN",
+        "certificates": "Certificates",
+        "gateway": "Gateway",
+        "gatewayWebsocket": "Gateway connection",
+        "git": "Git",
+        "processes": "Server processes",
+        "updates": "Updates",
+        "voice": "Voice"
+      },
+      "noData": "No data",
+      "noPastIncidents": "No incidents in the last {{days}} days",
+      "overall": {
+        "degraded": "Some systems are having problems",
+        "maintenance": "Maintenance in progress",
+        "operational": "All systems operational",
+        "outage": "Major outage"
+      },
+      "pastIncidents": "Past incidents",
+      "title": "Mutualzz Status",
+      "today": "Today",
+      "unreachable": "Can't reach the status service",
+      "unreachableBody": "The status service might be down. Trying again automatically.",
+      "upcoming": "Planned maintenance",
+      "updated": "Updated {{time}}",
+      "uptime": "{{uptime}} uptime",
+      "window": "{{start}} to {{end}}"
     },
     "support": {
       "categories": {
@@ -1587,7 +1661,9 @@ export default interface Resources {
         "description": "Description",
         "descriptionHint": "Optional, up to 500 characters.",
         "name": "Name",
-        "nameHint": "Shown in the library and to people who save it."
+        "nameHint": "Shown in the library and to people who save it.",
+        "showOnProfilePage": "Show on profile page",
+        "showOnProfilePageHint": "Also draw this effect over your full profile page. Popouts always show it."
       },
       "kindText": {
         "decoration": {
@@ -2503,7 +2579,24 @@ export default interface Resources {
         "off": "Off"
       },
       "toasts": "Notifications in the Overlay",
-      "toastsDescription": "Uses the same rules as your desktop notifications"
+      "toastsDescription": "Uses the same rules as your desktop notifications",
+      "voiceAvatarSize": "Avatar Size",
+      "voiceAvatarSizes": {
+        "large": "Large",
+        "small": "Small"
+      },
+      "voiceMembers": "Who to Show",
+      "voiceMembersOptions": {
+        "everyone": "Everyone",
+        "speaking": "Only Who's Speaking"
+      },
+      "voiceNames": "Names",
+      "voiceNamesOptions": {
+        "always": "Always",
+        "never": "Never",
+        "speaking": "While Speaking"
+      },
+      "voiceWidget": "Voice Widget"
     },
     "pages": {
       "accessibility": "Accessibility",
@@ -2847,6 +2940,9 @@ export default interface Resources {
           "typingEmojisHint": "Pick 3 emojis that bounce instead of dots when you type.",
           "typingEmojisReset": "Use Dots",
           "typingEmojisSlot": "Emoji {{number}}",
+          "typingText": "Typing Text",
+          "typingTextHint": "Words shown after your name instead of \"typing\". Leave empty to keep \"typing\".",
+          "typingTextPlaceholder": "typing",
           "yourThemes": "Your Themes"
         },
         "arrange": {
@@ -3316,12 +3412,14 @@ export default interface Resources {
       "sendTypingIndicatorsDescription": "Let others know when you are typing",
       "showAvatarsOnEveryMessage": "Show User Avatars",
       "showAvatarsOnEveryMessageDescription": "Show avatars in compact mode while keeping the condensed layout",
-      "showCustomTypingEmojis": "Show Custom Typing Emojis",
-      "showCustomTypingEmojisDescription": "Show the emojis people pick for their typing indicator instead of dots",
+      "showCustomTypingEmojis": "Show Custom Typing Indicators",
+      "showCustomTypingEmojisDescription": "Show the emojis and text people pick for their typing indicator",
       "showLinkEmbeds": "Show Link Embeds",
       "showLinkEmbedsDescription": "Preview links, images, and videos in messages",
       "showRoleColorsInMessages": "Show Role Colors on Names",
       "showRoleColorsInMessagesDescription": "Color message author names by their highest role",
+      "showRoleIcons": "Show Role Icons",
+      "showRoleIconsDescription": "Show role icons next to names",
       "showTypingIndicators": "Show Typing Indicators",
       "showTypingIndicatorsDescription": "See when others are typing in a channel",
       "timestampAbsolute": "Absolute",
@@ -3992,11 +4090,21 @@ export default interface Resources {
         "title": "Delete Role"
       },
       "display": {
+        "chooseEmoji": "Choose Emoji",
         "hoist": "Display Role Members Separately from Online Members",
         "mentionable": "Allow Anyone to @mention This Role",
         "mentionableHint": "Members with the \"Mention @everyone, @here, and All Roles\" permission can mention this role regardless of this setting",
+        "nameStyle": "Name Style",
+        "nameStyleHint": "Color, gradient and effect for this role's name and for the names of its members",
+        "overrideMemberStyle": "Override Members' Own Name Styles",
+        "overrideMemberStyleHint": "Use this role's color and effect even for members who styled their own name",
+        "removeIcon": "Remove Icon",
         "roleColor": "Role Color",
-        "roleName": "Role Name"
+        "roleIcon": "Role Icon",
+        "roleIconHint": "Shown next to the names of members whose highest role with an icon is this one",
+        "roleIconSize": "Use an image of at least 64×64 px, or pick an emoji",
+        "roleName": "Role Name",
+        "uploadIcon": "Upload Image"
       },
       "editTitle": "Edit Role - {{name}}",
       "empty": "No Roles Have Been Created for This Space Yet",
@@ -4265,8 +4373,10 @@ export default interface Resources {
         "addedNote": "{{actor}} added a staff note on {{target}}",
         "changedSpaceVanity": "{{actor}} changed a space's vanity URL",
         "deletedChangelog": "{{actor}} deleted a changelog",
+        "deletedIncident": "{{actor}} deleted an incident",
         "disabled": "{{actor}} disabled {{target}}",
         "enabled": "{{actor}} enabled {{target}}",
+        "endedMaintenance": "{{actor}} ended maintenance",
         "forcedLogout": "{{actor}} forced a logout for {{target}}",
         "grantedFlag": "{{actor}} granted the {{flag}} flag to {{target}}",
         "grantedSpaceFlag": "{{actor}} granted the {{flag}} flag to a space",
@@ -4274,6 +4384,7 @@ export default interface Resources {
         "liftedRestriction": "{{actor}} lifted the restriction on {{target}}",
         "liftedSpaceLockdown": "{{actor}} lifted the lockdown on a space",
         "lockedDownSpace": "{{actor}} locked down a space",
+        "postedIncident": "{{actor}} posted an incident",
         "publishedChangelog": "{{actor}} published a changelog",
         "rejectedApplication": "{{actor}} declined a partner application",
         "restricted": "{{actor}} restricted {{target}}",
@@ -4282,7 +4393,9 @@ export default interface Resources {
         "revokedSpaceFlag": "{{actor}} revoked the {{flag}} flag from a space",
         "shutDownSpace": "{{actor}} shut down a reported space",
         "softDeleted": "{{actor}} soft deleted {{target}}",
+        "startedMaintenance": "{{actor}} started maintenance",
         "tookDownContent": "{{actor}} took down a reported {{type}}",
+        "updatedIncident": "{{actor}} updated an incident",
         "updatedProfile": "{{actor}} updated {{target}}'s profile",
         "warned": "{{actor}} warned {{target}}"
       },
@@ -4366,6 +4479,7 @@ export default interface Resources {
       "playground": "UI Playground",
       "reports": "Reports",
       "spaces": "Spaces",
+      "status": "Status",
       "support": "Support",
       "users": "Users"
     },
@@ -4373,7 +4487,8 @@ export default interface Resources {
       "activity": "Staff Activity",
       "changelogs": "Changelogs",
       "playground": "UI Playground",
-      "reportDetails": "Report Details"
+      "reportDetails": "Report Details",
+      "status": "Status page"
     },
     "report": {
       "actionedShort": "Actioned",
@@ -4488,6 +4603,45 @@ export default interface Resources {
       "searchPlaceholder": "Search by Name, Vanity Code or Space ID",
       "updateError": "Failed to Update Space"
     },
+    "statusAdmin": {
+      "errors": {
+        "generic": "Couldn't reach the status monitor",
+        "load": "Couldn't load the status page data"
+      },
+      "incidents": {
+        "affected": "Affected services",
+        "delete": "Delete",
+        "deleteConfirm": "Delete \"{{title}}\"? It disappears from the status page.",
+        "deleteTitle": "Delete Incident",
+        "deleted": "Incident deleted",
+        "impact": "Impact",
+        "message": "Message",
+        "new": "New Incident",
+        "newDescription": "Shows on the status page until it's resolved.",
+        "none": "No ongoing incidents",
+        "ongoing": "Ongoing Incidents",
+        "post": "Post Incident",
+        "postUpdate": "Post Update",
+        "posted": "Incident posted",
+        "recent": "Resolved in the Last {{days}} Days",
+        "status": "Status",
+        "title": "Title",
+        "updated": "Update posted"
+      },
+      "maintenance": {
+        "description": "Pauses alerts and keeps uptime unaffected while you deploy.",
+        "end": "End Maintenance",
+        "ended": "Maintenance ended",
+        "minutes": "Minutes",
+        "reason": "Reason",
+        "reasonPlaceholder": "Server deploy",
+        "running": "Running until {{time}}",
+        "start": "Start Maintenance",
+        "started": "Maintenance started",
+        "title": "Maintenance"
+      },
+      "openPage": "Open status page"
+    },
     "support": {
       "anyCategory": "Any Category",
       "anyStatus": "Any Status",
@@ -4570,6 +4724,9 @@ export default interface Resources {
         "restrictedUntil": "Restricted Until",
         "saveChanges": "Save Changes",
         "sendReminder": "Send Reminder",
+        "uploadedToday": "Uploaded Today",
+        "uploadedTodayExempt": "{{used}} (not limited)",
+        "uploadedTodayValue": "{{used}} of {{limit}}",
         "userId": "User ID",
         "username": "Username",
         "verifyReminderSent": "Verification Reminder Sent",

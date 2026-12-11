@@ -107,6 +107,8 @@
     "timestampPicker": "Выбор метки времени"
   },
   "contextMenu": {
+    "pinToOverlay": "Закрепить в оверлее",
+    "unpinFromOverlay": "Открепить из оверлея",
     "acceptFriendRequest": "Принять запрос в друзья",
     "addFriend": "Добавить в друзья",
     "banMember": "Забанить {{username}}",
@@ -630,12 +632,24 @@
   },
   "toast": {
     "onlyMentioned": "Вас только упомянули в этом сообщении",
-    "openChannel": "Открыть канал"
+    "openChannel": "Открыть канал",
+    "joinedVoice": "Подключился к вашему голосовому каналу",
+    "leftVoice": "Покинул ваш голосовой канал"
+  },
+  "overlay": {
+    "messagePlaceholder": "Сообщение в {{channel}}",
+    "attachment": "Отправил(а) вложение",
+    "pin": "Закрепить",
+    "unpin": "Открепить"
   },
   "typing": {
     "many": "{{name1}}, {{name2}} и другие печатают…",
     "one": "{{name}} печатает…",
-    "two": "{{name1}} и {{name2}} печатают…"
+    "oneCustom": "{{name}} {{text}}…",
+    "segment": "{{name}} печатает",
+    "segmentCustom": "{{name}} {{text}}",
+    "two": "{{name1}} и {{name2}} печатают…",
+    "twoCustom": "{{first}}, {{second}}…"
   },
   "unknown": "Неизвестно",
   "unknownError": "Неизвестная ошибка",

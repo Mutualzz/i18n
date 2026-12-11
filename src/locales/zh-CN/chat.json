@@ -105,6 +105,8 @@
     "timestampPicker": "时间戳选择器"
   },
   "contextMenu": {
+    "pinToOverlay": "固定到游戏内覆盖",
+    "unpinFromOverlay": "从游戏内覆盖取消固定",
     "acceptFriendRequest": "接受好友请求",
     "addFriend": "添加好友",
     "banMember": "封禁 {{username}}",
@@ -602,12 +604,24 @@
   },
   "toast": {
     "onlyMentioned": "你仅在此消息中被提及",
-    "openChannel": "打开频道"
+    "openChannel": "打开频道",
+    "joinedVoice": "加入了你的语音频道",
+    "leftVoice": "离开了你的语音频道"
+  },
+  "overlay": {
+    "messagePlaceholder": "发送消息到 {{channel}}",
+    "attachment": "发送了一个附件",
+    "pin": "固定",
+    "unpin": "取消固定"
   },
   "typing": {
     "many": "{{name1}}、{{name2}} 和其他人正在输入…",
     "one": "{{name}} 正在输入…",
-    "two": "{{name1}} 和 {{name2}} 正在输入…"
+    "oneCustom": "{{name}} 正在{{text}}…",
+    "segment": "{{name}} 正在输入",
+    "segmentCustom": "{{name}} 正在{{text}}",
+    "two": "{{name1}} 和 {{name2}} 正在输入…",
+    "twoCustom": "{{first}}，{{second}}…"
   },
   "unknown": "未知",
   "unknownError": "未知错误",

@@ -353,7 +353,17 @@
       "mentionable": "Permitir que qualquer pessoa @mencione este cargo",
       "mentionableHint": "Membros com a permissão \"Mencionar @everyone, @here e todos os cargos\" podem mencionar este cargo independentemente desta configuração",
       "roleColor": "Cor do cargo",
-      "roleName": "Nome do cargo"
+      "roleName": "Nome do cargo",
+      "nameStyle": "Estilo do nome",
+      "nameStyleHint": "Cor, degradê e efeito para o nome deste cargo e os nomes dos seus membros",
+      "overrideMemberStyle": "Substituir estilos de nome dos membros",
+      "overrideMemberStyleHint": "Usar a cor e o efeito deste cargo mesmo para membros que personalizaram o próprio nome",
+      "roleIcon": "Ícone do cargo",
+      "roleIconHint": "Exibido ao lado do nome dos membros cujo cargo mais alto com ícone é este",
+      "uploadIcon": "Enviar imagem",
+      "chooseEmoji": "Escolher emoji",
+      "removeIcon": "Remover ícone",
+      "roleIconSize": "Use uma imagem de pelo menos 64×64 px ou escolha um emoji"
     },
     "editTitle": "Editar cargo - {{name}}",
     "empty": "Nenhum cargo foi criado para este espaço ainda",

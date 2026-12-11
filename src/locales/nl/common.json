@@ -174,6 +174,14 @@
   },
   "logout": "Afmelden",
   "markdown": {
+    "animation": "Animatie",
+    "animations": {
+      "bounce": "Stuiteren",
+      "jelly": "Gelei",
+      "pulse": "Pulseren",
+      "shake": "Schudden",
+      "wave": "Golf"
+    },
     "blockquote": "Citaatblok",
     "bold": "Vet",
     "code": "Code",
@@ -191,6 +199,8 @@
     "spoiler": "Spoiler",
     "strikethrough": "Doorhalen",
     "tagSuggestions": {
+      "animDescription": "Tekst animeren",
+      "animations": "Animaties",
       "colorDescription": "Tekst kleuren",
       "colors": "Kleuren",
       "effectDescription": "Teksteffect toevoegen",

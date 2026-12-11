@@ -190,6 +190,14 @@
   },
   "logout": "تسجيل الخروج",
   "markdown": {
+    "animation": "حركة",
+    "animations": {
+      "bounce": "قفز",
+      "jelly": "هلام",
+      "pulse": "نبض",
+      "shake": "اهتزاز",
+      "wave": "موجة"
+    },
     "blockquote": "اقتباس",
     "bold": "عريض",
     "code": "رمز",
@@ -207,6 +215,8 @@
     "spoiler": "حرق",
     "strikethrough": "يتوسطه خط",
     "tagSuggestions": {
+      "animDescription": "تحريك النص",
+      "animations": "الحركات",
       "colorDescription": "تلوين النص",
       "colors": "الألوان",
       "effectDescription": "إضافة تأثير للنص",

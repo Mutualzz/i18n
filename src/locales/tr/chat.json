@@ -105,6 +105,8 @@
     "timestampPicker": "Zaman Damgası Seçici"
   },
   "contextMenu": {
+    "pinToOverlay": "Kaplamaya sabitle",
+    "unpinFromOverlay": "Kaplamadan kaldır",
     "acceptFriendRequest": "Arkadaşlık İsteğini Kabul Et",
     "addFriend": "Arkadaş Ekle",
     "banMember": "{{username}} adlı kişiyi yasakla",
@@ -602,12 +604,24 @@
   },
   "toast": {
     "onlyMentioned": "Bu mesajda yalnızca senden bahsedildi",
-    "openChannel": "Kanalı aç"
+    "openChannel": "Kanalı aç",
+    "joinedVoice": "Ses kanalına katıldı",
+    "leftVoice": "Ses kanalından ayrıldı"
+  },
+  "overlay": {
+    "messagePlaceholder": "{{channel}} kanalına mesaj gönder",
+    "attachment": "Bir ek gönderdi",
+    "pin": "Sabitle",
+    "unpin": "Sabitlemeyi kaldır"
   },
   "typing": {
     "many": "{{name1}}, {{name2}} ve diğerleri yazıyor…",
     "one": "{{name}} yazıyor…",
-    "two": "{{name1}} ve {{name2}} yazıyor…"
+    "oneCustom": "{{name}} {{text}}…",
+    "segment": "{{name}} yazıyor",
+    "segmentCustom": "{{name}} {{text}}",
+    "two": "{{name1}} ve {{name2}} yazıyor…",
+    "twoCustom": "{{first}}, {{second}}…"
   },
   "unknown": "Bilinmiyor",
   "unknownError": "Bilinmeyen hata",

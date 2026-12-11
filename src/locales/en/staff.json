@@ -38,8 +38,10 @@
       "addedNote": "{{actor}} added a staff note on {{target}}",
       "changedSpaceVanity": "{{actor}} changed a space's vanity URL",
       "deletedChangelog": "{{actor}} deleted a changelog",
+      "deletedIncident": "{{actor}} deleted an incident",
       "disabled": "{{actor}} disabled {{target}}",
       "enabled": "{{actor}} enabled {{target}}",
+      "endedMaintenance": "{{actor}} ended maintenance",
       "forcedLogout": "{{actor}} forced a logout for {{target}}",
       "grantedFlag": "{{actor}} granted the {{flag}} flag to {{target}}",
       "grantedSpaceFlag": "{{actor}} granted the {{flag}} flag to a space",
@@ -47,6 +49,7 @@
       "liftedRestriction": "{{actor}} lifted the restriction on {{target}}",
       "liftedSpaceLockdown": "{{actor}} lifted the lockdown on a space",
       "lockedDownSpace": "{{actor}} locked down a space",
+      "postedIncident": "{{actor}} posted an incident",
       "publishedChangelog": "{{actor}} published a changelog",
       "rejectedApplication": "{{actor}} declined a partner application",
       "restricted": "{{actor}} restricted {{target}}",
@@ -55,7 +58,9 @@
       "revokedSpaceFlag": "{{actor}} revoked the {{flag}} flag from a space",
       "shutDownSpace": "{{actor}} shut down a reported space",
       "softDeleted": "{{actor}} soft deleted {{target}}",
+      "startedMaintenance": "{{actor}} started maintenance",
       "tookDownContent": "{{actor}} took down a reported {{type}}",
+      "updatedIncident": "{{actor}} updated an incident",
       "updatedProfile": "{{actor}} updated {{target}}'s profile",
       "warned": "{{actor}} warned {{target}}"
     },
@@ -139,6 +144,7 @@
     "playground": "UI Playground",
     "reports": "Reports",
     "spaces": "Spaces",
+    "status": "Status",
     "support": "Support",
     "users": "Users"
   },
@@ -146,7 +152,8 @@
     "activity": "Staff Activity",
     "changelogs": "Changelogs",
     "playground": "UI Playground",
-    "reportDetails": "Report Details"
+    "reportDetails": "Report Details",
+    "status": "Status page"
   },
   "report": {
     "actionedShort": "Actioned",
@@ -262,6 +269,45 @@
     "searchPlaceholder": "Search by Name, Vanity Code or Space ID",
     "updateError": "Failed to Update Space"
   },
+  "statusAdmin": {
+    "openPage": "Open status page",
+    "maintenance": {
+      "title": "Maintenance",
+      "description": "Pauses alerts and keeps uptime unaffected while you deploy.",
+      "minutes": "Minutes",
+      "reason": "Reason",
+      "reasonPlaceholder": "Server deploy",
+      "start": "Start Maintenance",
+      "end": "End Maintenance",
+      "running": "Running until {{time}}",
+      "started": "Maintenance started",
+      "ended": "Maintenance ended"
+    },
+    "incidents": {
+      "new": "New Incident",
+      "newDescription": "Shows on the status page until it's resolved.",
+      "title": "Title",
+      "impact": "Impact",
+      "status": "Status",
+      "message": "Message",
+      "affected": "Affected services",
+      "post": "Post Incident",
+      "posted": "Incident posted",
+      "ongoing": "Ongoing Incidents",
+      "recent": "Resolved in the Last {{days}} Days",
+      "none": "No ongoing incidents",
+      "postUpdate": "Post Update",
+      "updated": "Update posted",
+      "delete": "Delete",
+      "deleteTitle": "Delete Incident",
+      "deleteConfirm": "Delete \"{{title}}\"? It disappears from the status page.",
+      "deleted": "Incident deleted"
+    },
+    "errors": {
+      "generic": "Couldn't reach the status monitor",
+      "load": "Couldn't load the status page data"
+    }
+  },
   "support": {
     "anyCategory": "Any Category",
     "anyStatus": "Any Status",
@@ -344,6 +390,9 @@
       "restrictedUntil": "Restricted Until",
       "saveChanges": "Save Changes",
       "sendReminder": "Send Reminder",
+      "uploadedToday": "Uploaded Today",
+      "uploadedTodayExempt": "{{used}} (not limited)",
+      "uploadedTodayValue": "{{used}} of {{limit}}",
       "userId": "User ID",
       "username": "Username",
       "verifyReminderSent": "Verification Reminder Sent",

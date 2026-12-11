@@ -182,6 +182,14 @@
   },
   "logout": "Вийти",
   "markdown": {
+    "animation": "Анімація",
+    "animations": {
+      "bounce": "Стрибки",
+      "jelly": "Желе",
+      "pulse": "Пульс",
+      "shake": "Тремтіння",
+      "wave": "Хвиля"
+    },
     "blockquote": "Цитата",
     "bold": "Жирний",
     "code": "Код",
@@ -199,6 +207,8 @@
     "spoiler": "Спойлер",
     "strikethrough": "Закреслення",
     "tagSuggestions": {
+      "animDescription": "Анімувати текст",
+      "animations": "Анімації",
       "colorDescription": "Змінити колір тексту",
       "colors": "Кольори",
       "effectDescription": "Додати ефект тексту",

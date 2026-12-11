@@ -353,7 +353,17 @@
       "mentionable": "Tillåt alla att @mention denna roll",
       "mentionableHint": "Medlemmar med behörigheten \"Nämn @everyone, @here och alla roller\" kan nämna denna roll oavsett denna inställning",
       "roleColor": "Rollfärg",
-      "roleName": "Rollnamn"
+      "roleName": "Rollnamn",
+      "nameStyle": "Namnstil",
+      "nameStyleHint": "Färg, toning och effekt för rollens namn och medlemmarnas namn",
+      "overrideMemberStyle": "Åsidosätt medlemmars egna namnstilar",
+      "overrideMemberStyleHint": "Använd rollens färg och effekt även för medlemmar som har stylat sitt eget namn",
+      "roleIcon": "Rollikon",
+      "roleIconHint": "Visas bredvid namnen på medlemmar vars högsta roll med ikon är den här",
+      "uploadIcon": "Ladda upp bild",
+      "chooseEmoji": "Välj emoji",
+      "removeIcon": "Ta bort ikon",
+      "roleIconSize": "Använd en bild på minst 64×64 px eller välj en emoji"
     },
     "editTitle": "Redigera roll – {{name}}",
     "empty": "Inga roller har skapats för detta utrymme ännu",

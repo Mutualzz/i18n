@@ -1268,6 +1268,9 @@
         "typingEmojisHint": "Choisis 3 emojis qui rebondissent à la place des points quand tu écris.",
         "typingEmojisReset": "Utiliser les points",
         "typingEmojisSlot": "Emoji {{number}}",
+        "typingText": "Texte de saisie",
+        "typingTextHint": "Mots affichés après ton nom à la place de \"en train d'écrire\". Laisse vide pour garder \"en train d'écrire\".",
+        "typingTextPlaceholder": "en train d'écrire",
         "yourThemes": "Vos thèmes",
         "avatarDecoration": "Décoration d’avatar",
         "nameplate": "Plaque de nom",
@@ -1714,12 +1717,14 @@
     "sendTypingIndicatorsDescription": "Faites savoir aux autres lorsque vous tapez",
     "showAvatarsOnEveryMessage": "Afficher les avatars des utilisateurs",
     "showAvatarsOnEveryMessageDescription": "Afficher les avatars en mode compact tout en conservant la mise en page condensée",
-    "showCustomTypingEmojis": "Afficher les emojis de saisie personnalisés",
-    "showCustomTypingEmojisDescription": "Afficher les emojis choisis par les autres pour leur indicateur de saisie au lieu des points",
+    "showCustomTypingEmojis": "Afficher les indicateurs de saisie personnalisés",
+    "showCustomTypingEmojisDescription": "Afficher les emojis et le texte choisis par les autres pour leur indicateur de saisie",
     "showLinkEmbeds": "Afficher les intégrations de liens",
     "showLinkEmbedsDescription": "Aperçu des liens, des images et des vidéos dans les messages",
     "showRoleColorsInMessages": "Afficher les couleurs des rôles sur les noms",
     "showRoleColorsInMessagesDescription": "Noms des auteurs de messages en couleur selon leur rôle le plus élevé",
+    "showRoleIcons": "Afficher les icônes de rôle",
+    "showRoleIconsDescription": "Afficher les icônes de rôle à côté des noms",
     "showTypingIndicators": "Afficher les indicateurs de saisie",
     "showTypingIndicatorsDescription": "Voir quand d'autres écrivent sur une chaîne",
     "timestampAbsolute": "Absolu",
@@ -2010,7 +2015,9 @@
       "name": "Nom",
       "nameHint": "Affiché dans la bibliothèque et aux personnes qui l’enregistrent.",
       "description": "Description",
-      "descriptionHint": "Facultatif, jusqu’à 500 caractères."
+      "descriptionHint": "Facultatif, jusqu’à 500 caractères.",
+      "showOnProfilePage": "Afficher sur la page de profil",
+      "showOnProfilePageHint": "Affiche aussi cet effet sur ta page de profil complète. Les aperçus de profil l'affichent toujours."
     },
     "layers": {
       "empty": "Ajoutez un calque pour commencer.",
@@ -2279,8 +2286,27 @@
       "mentions": "Mentions uniquement",
       "off": "Désactivées"
     },
-    "positions": "Position des widgets",
-    "positionsDescription": "Remet le widget vocal et les notifications dans leurs coins",
-    "resetPositions": "Réinitialiser les positions"
+    "voiceActivity": "Activité du salon vocal",
+    "voiceActivityDescription": "Affiche une notification quand quelqu'un rejoint ou quitte ton salon vocal",
+    "positions": "Widgets",
+    "positionsDescription": "Remet tous les widgets à leur position de départ et rétablit les épingles par défaut",
+    "resetPositions": "Réinitialiser les widgets",
+    "voiceWidget": "Widget vocal",
+    "voiceMembers": "Qui afficher",
+    "voiceMembersOptions": {
+      "everyone": "Tout le monde",
+      "speaking": "Seulement qui parle"
+    },
+    "voiceNames": "Noms",
+    "voiceNamesOptions": {
+      "always": "Toujours",
+      "speaking": "En parlant",
+      "never": "Jamais"
+    },
+    "voiceAvatarSize": "Taille de l'avatar",
+    "voiceAvatarSizes": {
+      "small": "Petit",
+      "large": "Grand"
+    }
   }
 }

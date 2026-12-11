@@ -357,7 +357,17 @@
       "mentionable": "Zezwalaj każdemu na @mention tę rolę",
       "mentionableHint": "Członkowie z uprawnieniem „Wspomnij o @everyone, @here i wszystkich rolach” mogą wspomnieć o tej roli niezależnie od tego ustawienia",
       "roleColor": "Kolor roli",
-      "roleName": "Nazwa roli"
+      "roleName": "Nazwa roli",
+      "nameStyle": "Styl nazwy",
+      "nameStyleHint": "Kolor, gradient i efekt nazwy tej roli oraz nazw jej członków",
+      "overrideMemberStyle": "Zastąp własne style nazw członków",
+      "overrideMemberStyleHint": "Używaj koloru i efektu tej roli także dla członków, którzy ustawili własny styl nazwy",
+      "roleIcon": "Ikona roli",
+      "roleIconHint": "Wyświetlana obok nazw członków, dla których jest to najwyższa rola z ikoną",
+      "uploadIcon": "Prześlij obraz",
+      "chooseEmoji": "Wybierz emoji",
+      "removeIcon": "Usuń ikonę",
+      "roleIconSize": "Użyj obrazu o rozmiarze co najmniej 64×64 px lub wybierz emoji"
     },
     "editTitle": "Edytuj rolę — {{name}}",
     "empty": "Dla tego pokoju nie utworzono jeszcze żadnych ról",

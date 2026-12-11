@@ -1308,6 +1308,9 @@
         "typingEmojisHint": "Выберите 3 эмодзи, которые прыгают вместо точек, когда вы печатаете.",
         "typingEmojisReset": "Использовать точки",
         "typingEmojisSlot": "Эмодзи {{number}}",
+        "typingText": "Текст набора",
+        "typingTextHint": "Слова после вашего имени вместо «печатает». Оставьте пустым, чтобы было «печатает».",
+        "typingTextPlaceholder": "печатает",
         "yourThemes": "Ваши темы",
         "avatarDecoration": "Украшение аватара",
         "nameplate": "Табличка",
@@ -1774,12 +1777,14 @@
     "sendTypingIndicatorsDescription": "Показывать другим, когда вы печатаете",
     "showAvatarsOnEveryMessage": "Показывать аватары пользователей",
     "showAvatarsOnEveryMessageDescription": "Показывать аватары в компактном режиме, сохраняя сжатый макет",
-    "showCustomTypingEmojis": "Показывать пользовательские эмодзи набора",
-    "showCustomTypingEmojisDescription": "Показывать эмодзи, выбранные другими для индикатора набора, вместо точек",
+    "showCustomTypingEmojis": "Показывать пользовательские индикаторы набора",
+    "showCustomTypingEmojisDescription": "Показывать эмодзи и текст, выбранные другими для индикатора набора",
     "showLinkEmbeds": "Показывать встроенные ссылки",
     "showLinkEmbedsDescription": "Предпросмотр ссылок, изображений и видео в сообщениях",
     "showRoleColorsInMessages": "Показывать цвета ролей на именах",
     "showRoleColorsInMessagesDescription": "Окрашивать имена авторов сообщений по их высшей роли",
+    "showRoleIcons": "Показывать значки ролей",
+    "showRoleIconsDescription": "Показывать значки ролей рядом с именами",
     "showTypingIndicators": "Показывать индикаторы набора",
     "showTypingIndicatorsDescription": "Видеть, когда другие печатают в канале",
     "timestampAbsolute": "Абсолютный",
@@ -2070,7 +2075,9 @@
       "name": "Название",
       "nameHint": "Показывается в библиотеке и тем, кто её сохранит.",
       "description": "Описание",
-      "descriptionHint": "Необязательно, до 500 символов."
+      "descriptionHint": "Необязательно, до 500 символов.",
+      "showOnProfilePage": "Показывать на странице профиля",
+      "showOnProfilePageHint": "Показывать этот эффект и на полной странице профиля. Во всплывающих окнах он виден всегда."
     },
     "layers": {
       "empty": "Добавьте слой, чтобы начать.",
@@ -2339,8 +2346,27 @@
       "mentions": "Только упоминания",
       "off": "Выключены"
     },
-    "positions": "Положение виджетов",
-    "positionsDescription": "Возвращает голосовой виджет и уведомления в их углы",
-    "resetPositions": "Сбросить положение"
+    "voiceActivity": "Активность в голосовом канале",
+    "voiceActivityDescription": "Показывает уведомление, когда кто-то подключается к вашему голосовому каналу или покидает его",
+    "positions": "Виджеты",
+    "positionsDescription": "Возвращает все виджеты на исходные места и восстанавливает закрепление по умолчанию",
+    "resetPositions": "Сбросить виджеты",
+    "voiceWidget": "Голосовой виджет",
+    "voiceMembers": "Кого показывать",
+    "voiceMembersOptions": {
+      "everyone": "Всех",
+      "speaking": "Только говорящих"
+    },
+    "voiceNames": "Имена",
+    "voiceNamesOptions": {
+      "always": "Всегда",
+      "speaking": "Во время речи",
+      "never": "Никогда"
+    },
+    "voiceAvatarSize": "Размер аватара",
+    "voiceAvatarSizes": {
+      "small": "Маленький",
+      "large": "Большой"
+    }
   }
 }

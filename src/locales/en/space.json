@@ -355,7 +355,17 @@
       "mentionable": "Allow Anyone to @mention This Role",
       "mentionableHint": "Members with the \"Mention @everyone, @here, and All Roles\" permission can mention this role regardless of this setting",
       "roleColor": "Role Color",
-      "roleName": "Role Name"
+      "roleName": "Role Name",
+      "nameStyle": "Name Style",
+      "nameStyleHint": "Color, gradient and effect for this role's name and for the names of its members",
+      "overrideMemberStyle": "Override Members' Own Name Styles",
+      "overrideMemberStyleHint": "Use this role's color and effect even for members who styled their own name",
+      "roleIcon": "Role Icon",
+      "roleIconHint": "Shown next to the names of members whose highest role with an icon is this one",
+      "uploadIcon": "Upload Image",
+      "chooseEmoji": "Choose Emoji",
+      "removeIcon": "Remove Icon",
+      "roleIconSize": "Use an image of at least 64×64 px, or pick an emoji"
     },
     "editTitle": "Edit Role - {{name}}",
     "empty": "No Roles Have Been Created for This Space Yet",

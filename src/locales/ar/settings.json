@@ -1350,6 +1350,9 @@
         "typingEmojisHint": "اختر 3 رموز تعبيرية تتحرك بدلاً من النقاط عندما تكتب.",
         "typingEmojisReset": "استخدام النقاط",
         "typingEmojisSlot": "الرمز {{number}}",
+        "typingText": "نص الكتابة",
+        "typingTextHint": "كلمات تظهر بعد اسمك بدلاً من \"يكتب\". اتركه فارغاً لإبقاء \"يكتب\".",
+        "typingTextPlaceholder": "يكتب",
         "yourThemes": "سماتك",
         "avatarDecoration": "زينة الصورة الرمزية",
         "nameplate": "لوحة الاسم",
@@ -1836,12 +1839,14 @@
     "sendTypingIndicatorsDescription": "أخبر الآخرين عندما تكتب",
     "showAvatarsOnEveryMessage": "الصور الرمزية للأعضاء",
     "showAvatarsOnEveryMessageDescription": "عرض الصور الرمزية في الوضع المضغوط مع الحفاظ على التخطيط المكثف",
-    "showCustomTypingEmojis": "إظهار رموز الكتابة المخصصة",
-    "showCustomTypingEmojisDescription": "عرض الرموز التعبيرية التي يختارها الأشخاص لمؤشر الكتابة بدلاً من النقاط",
+    "showCustomTypingEmojis": "إظهار مؤشرات الكتابة المخصصة",
+    "showCustomTypingEmojisDescription": "عرض الرموز التعبيرية والنص الذي يختاره الأشخاص لمؤشر الكتابة",
     "showLinkEmbeds": "عرض تضمينات الرابط",
     "showLinkEmbedsDescription": "معاينة الروابط والصور ومقاطع الفيديو في الرسائل",
     "showRoleColorsInMessages": "إظهار ألوان الدور على الأسماء",
     "showRoleColorsInMessagesDescription": "أسماء مؤلفي الرسائل الملونة حسب دورهم الأعلى",
+    "showRoleIcons": "إظهار أيقونات الأدوار",
+    "showRoleIconsDescription": "إظهار أيقونات الأدوار بجانب الأسماء",
     "showTypingIndicators": "عرض مؤشرات الكتابة",
     "showTypingIndicatorsDescription": "معرفة متى يكتب الآخرون في قناة",
     "timestampAbsolute": "مطلق",
@@ -2132,7 +2137,9 @@
       "name": "الاسم",
       "nameHint": "يظهر في المكتبة ولمن يحفظه.",
       "description": "الوصف",
-      "descriptionHint": "اختياري، حتى 500 حرف."
+      "descriptionHint": "اختياري، حتى 500 حرف.",
+      "showOnProfilePage": "إظهار في صفحة الملف الشخصي",
+      "showOnProfilePageHint": "اعرض هذا التأثير أيضًا على صفحة ملفك الشخصي الكاملة. النوافذ المنبثقة تعرضه دائمًا."
     },
     "layers": {
       "empty": "أضف طبقة للبدء.",
@@ -2401,8 +2408,27 @@
       "mentions": "الإشارات فقط",
       "off": "إيقاف"
     },
-    "positions": "مواضع العناصر",
-    "positionsDescription": "تعيد عنصر الصوت والإشعارات إلى زواياها",
-    "resetPositions": "إعادة تعيين المواضع"
+    "voiceActivity": "نشاط القناة الصوتية",
+    "voiceActivityDescription": "يعرض إشعارًا عندما ينضم شخص ما إلى قناتك الصوتية أو يغادرها",
+    "positions": "الأدوات",
+    "positionsDescription": "يعيد كل الأدوات إلى مواضعها الأولى ويستعيد التثبيت الافتراضي",
+    "resetPositions": "إعادة تعيين الأدوات",
+    "voiceWidget": "أداة الصوت",
+    "voiceMembers": "من يظهر",
+    "voiceMembersOptions": {
+      "everyone": "الجميع",
+      "speaking": "المتحدثون فقط"
+    },
+    "voiceNames": "الأسماء",
+    "voiceNamesOptions": {
+      "always": "دائمًا",
+      "speaking": "أثناء التحدث",
+      "never": "أبدًا"
+    },
+    "voiceAvatarSize": "حجم الصورة الرمزية",
+    "voiceAvatarSizes": {
+      "small": "صغير",
+      "large": "كبير"
+    }
   }
 }

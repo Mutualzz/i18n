@@ -353,7 +353,17 @@
       "mentionable": "Herkesin bu role @mention yapmasına izin ver",
       "mentionableHint": "\"@everyone, @here ve Tüm Rollerden Bahset\" iznine sahip üyeler bu ayardan bağımsız olarak bu rolden bahsedebilir",
       "roleColor": "Rol rengi",
-      "roleName": "Rol adı"
+      "roleName": "Rol adı",
+      "nameStyle": "Ad stili",
+      "nameStyleHint": "Bu rolün adı ve üyelerinin adları için renk, geçiş ve efekt",
+      "overrideMemberStyle": "Üyelerin kendi ad stillerini geçersiz kıl",
+      "overrideMemberStyleHint": "Adını kendisi biçimlendiren üyeler için de bu rolün rengini ve efektini kullan",
+      "roleIcon": "Rol simgesi",
+      "roleIconHint": "Simgeli en yüksek rolü bu olan üyelerin adlarının yanında gösterilir",
+      "uploadIcon": "Görsel yükle",
+      "chooseEmoji": "Emoji seç",
+      "removeIcon": "Simgeyi kaldır",
+      "roleIconSize": "En az 64×64 px boyutunda bir görsel kullan veya bir emoji seç"
     },
     "editTitle": "Rolü düzenle - {{name}}",
     "empty": "Bu alan için henüz rol oluşturulmadı",

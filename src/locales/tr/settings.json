@@ -1266,6 +1266,9 @@
         "typingEmojisHint": "Yazarken noktalar yerine zıplayan 3 emoji seç.",
         "typingEmojisReset": "Noktaları kullan",
         "typingEmojisSlot": "Emoji {{number}}",
+        "typingText": "Yazma metni",
+        "typingTextHint": "Yazarken adından sonra \"yazıyor\" yerine gösterilen sözcükler. \"yazıyor\" kalsın istiyorsan boş bırak.",
+        "typingTextPlaceholder": "yazıyor",
         "yourThemes": "Temaların",
         "avatarDecoration": "Avatar süsü",
         "nameplate": "İsim plakası",
@@ -1712,12 +1715,14 @@
     "sendTypingIndicatorsDescription": "Yazarken başkalarına haber verin",
     "showAvatarsOnEveryMessage": "Kullanıcı avatarlarını göster",
     "showAvatarsOnEveryMessageDescription": "Yoğunlaştırılmış düzeni korurken avatarları kompakt modda gösterin",
-    "showCustomTypingEmojis": "Özel yazma emojilerini göster",
-    "showCustomTypingEmojisDescription": "Yazma göstergesinde noktalar yerine başkalarının seçtiği emojileri göster",
+    "showCustomTypingEmojis": "Özel yazma göstergelerini göster",
+    "showCustomTypingEmojisDescription": "Başkalarının yazma göstergesi için seçtiği emojileri ve metni göster",
     "showLinkEmbeds": "Bağlantı yerleştirmelerini göster",
     "showLinkEmbedsDescription": "Mesajlardaki bağlantıları, resimleri ve videoları önizleyin",
     "showRoleColorsInMessages": "Adlarda rol renklerini göster",
     "showRoleColorsInMessagesDescription": "Mesaj yazarlarının adlarını en yüksek rollerine göre renklendirin",
+    "showRoleIcons": "Rol simgelerini göster",
+    "showRoleIconsDescription": "Adların yanında rol simgelerini göster",
     "showTypingIndicators": "Yazma göstergelerini göster",
     "showTypingIndicatorsDescription": "Başkalarının bir kanala ne zaman yazı yazdığını görün",
     "timestampAbsolute": "Mutlak",
@@ -2008,7 +2013,9 @@
       "name": "Ad",
       "nameHint": "Kütüphanede ve kaydedenlere gösterilir.",
       "description": "Açıklama",
-      "descriptionHint": "İsteğe bağlı, en fazla 500 karakter."
+      "descriptionHint": "İsteğe bağlı, en fazla 500 karakter.",
+      "showOnProfilePage": "Profil sayfasında göster",
+      "showOnProfilePageHint": "Bu efekti tam profil sayfanda da göster. Açılır pencereler onu her zaman gösterir."
     },
     "layers": {
       "empty": "Başlamak için bir katman ekle.",
@@ -2277,8 +2284,27 @@
       "mentions": "Yalnızca Bahsetmeler",
       "off": "Kapalı"
     },
-    "positions": "Bileşen Konumları",
-    "positionsDescription": "Ses bileşenini ve bildirimleri köşelerine geri taşır",
-    "resetPositions": "Konumları Sıfırla"
+    "voiceActivity": "Ses kanalı etkinliği",
+    "voiceActivityDescription": "Biri ses kanalına katıldığında veya ayrıldığında bildirim gösterir",
+    "positions": "Widget'lar",
+    "positionsDescription": "Tüm widget'ları başlangıç konumuna döndürür ve varsayılan sabitlemeleri geri yükler",
+    "resetPositions": "Widget'ları sıfırla",
+    "voiceWidget": "Ses widget'ı",
+    "voiceMembers": "Kimler gösterilsin",
+    "voiceMembersOptions": {
+      "everyone": "Herkes",
+      "speaking": "Yalnızca konuşanlar"
+    },
+    "voiceNames": "İsimler",
+    "voiceNamesOptions": {
+      "always": "Her zaman",
+      "speaking": "Konuşurken",
+      "never": "Asla"
+    },
+    "voiceAvatarSize": "Avatar boyutu",
+    "voiceAvatarSizes": {
+      "small": "Küçük",
+      "large": "Büyük"
+    }
   }
 }

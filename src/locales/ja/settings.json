@@ -1264,6 +1264,9 @@
         "typingEmojisHint": "入力中に点の代わりに弾む絵文字を3つ選んでください。",
         "typingEmojisReset": "点を使う",
         "typingEmojisSlot": "絵文字 {{number}}",
+        "typingText": "入力中テキスト",
+        "typingTextHint": "入力中に「入力中」の代わりに名前の後に表示される言葉です。空欄のままにすると「入力中」のままになります。",
+        "typingTextPlaceholder": "入力中",
         "yourThemes": "あなたのテーマ",
         "avatarDecoration": "アバターデコレーション",
         "nameplate": "ネームプレート",
@@ -1710,12 +1713,14 @@
     "sendTypingIndicatorsDescription": "入力していることを他の人に知らせる",
     "showAvatarsOnEveryMessage": "ユーザーのアバターを表示する",
     "showAvatarsOnEveryMessageDescription": "凝縮されたレイアウトを維持しながら、アバターをコンパクト モードで表示します",
-    "showCustomTypingEmojis": "カスタム入力中絵文字を表示",
-    "showCustomTypingEmojisDescription": "入力中インジケーターに、点の代わりに相手が選んだ絵文字を表示します",
+    "showCustomTypingEmojis": "カスタム入力中表示を表示",
+    "showCustomTypingEmojisDescription": "相手が入力中インジケーターに選んだ絵文字とテキストを表示します",
     "showLinkEmbeds": "リンクの埋め込みを表示",
     "showLinkEmbedsDescription": "メッセージ内のリンク、画像、ビデオをプレビューする",
     "showRoleColorsInMessages": "名前に役割の色を表示する",
     "showRoleColorsInMessagesDescription": "メッセージ作成者名をその最高の役割ごとに色分けする",
+    "showRoleIcons": "ロールアイコンを表示",
+    "showRoleIconsDescription": "名前の横にロールアイコンを表示する",
     "showTypingIndicators": "入力インジケーターを表示する",
     "showTypingIndicatorsDescription": "他の人がチャンネルに入力しているときを確認する",
     "timestampAbsolute": "絶対",
@@ -2006,7 +2011,9 @@
       "name": "名前",
       "nameHint": "ライブラリと保存した人に表示されます。",
       "description": "説明",
-      "descriptionHint": "任意、500文字まで。"
+      "descriptionHint": "任意、500文字まで。",
+      "showOnProfilePage": "プロフィールページに表示",
+      "showOnProfilePageHint": "このエフェクトをプロフィールページ全体にも表示します。ポップアウトには常に表示されます。"
     },
     "layers": {
       "empty": "レイヤーを追加して始めましょう。",
@@ -2275,8 +2282,27 @@
       "mentions": "メンションのみ",
       "off": "オフ"
     },
-    "positions": "ウィジェットの位置",
-    "positionsDescription": "ボイスウィジェットと通知を元の隅に戻します",
-    "resetPositions": "位置をリセット"
+    "voiceActivity": "ボイスチャンネルのアクティビティ",
+    "voiceActivityDescription": "誰かがボイスチャンネルに参加・退出したときに通知を表示します",
+    "positions": "ウィジェット",
+    "positionsDescription": "すべてのウィジェットを初期位置に戻し、ピン留めを初期設定に戻します",
+    "resetPositions": "ウィジェットをリセット",
+    "voiceWidget": "ボイスウィジェット",
+    "voiceMembers": "表示する人",
+    "voiceMembersOptions": {
+      "everyone": "全員",
+      "speaking": "話している人のみ"
+    },
+    "voiceNames": "名前",
+    "voiceNamesOptions": {
+      "always": "常に表示",
+      "speaking": "話している間",
+      "never": "表示しない"
+    },
+    "voiceAvatarSize": "アバターのサイズ",
+    "voiceAvatarSizes": {
+      "small": "小",
+      "large": "大"
+    }
   }
 }

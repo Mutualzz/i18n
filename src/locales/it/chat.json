@@ -105,6 +105,8 @@
     "timestampPicker": "Selettore di data e ora"
   },
   "contextMenu": {
+    "pinToOverlay": "Fissa nell'overlay",
+    "unpinFromOverlay": "Rimuovi dall'overlay",
     "acceptFriendRequest": "Accetta la richiesta di amicizia",
     "addFriend": "Aggiungi amico",
     "banMember": "Banna {{username}}",
@@ -602,12 +604,24 @@
   },
   "toast": {
     "onlyMentioned": "Sei stato menzionato solo in questo messaggio",
-    "openChannel": "Canale aperto"
+    "openChannel": "Canale aperto",
+    "joinedVoice": "È entrato nel tuo canale vocale",
+    "leftVoice": "È uscito dal tuo canale vocale"
+  },
+  "overlay": {
+    "messagePlaceholder": "Messaggio in {{channel}}",
+    "attachment": "Ha inviato un allegato",
+    "pin": "Fissa",
+    "unpin": "Non fissare"
   },
   "typing": {
     "many": "{{name1}}, {{name2}} e altri stanno digitando…",
     "one": "{{name}} sta scrivendo…",
-    "two": "{{name1}} e {{name2}} stanno scrivendo…"
+    "oneCustom": "{{name}} sta {{text}}…",
+    "segment": "{{name}} sta scrivendo",
+    "segmentCustom": "{{name}} sta {{text}}",
+    "two": "{{name1}} e {{name2}} stanno scrivendo…",
+    "twoCustom": "{{first}}, {{second}}…"
   },
   "unknown": "Sconosciuto",
   "unknownError": "Errore sconosciuto",

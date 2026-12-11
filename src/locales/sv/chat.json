@@ -105,6 +105,8 @@
     "timestampPicker": "Tidsstämpelväljare"
   },
   "contextMenu": {
+    "pinToOverlay": "Fäst i överlägget",
+    "unpinFromOverlay": "Lossa från överlägget",
     "acceptFriendRequest": "Acceptera vänförfrågan",
     "addFriend": "Lägg till vän",
     "banMember": "Bannlys {{username}}",
@@ -602,12 +604,24 @@
   },
   "toast": {
     "onlyMentioned": "Du nämndes bara i det här meddelandet",
-    "openChannel": "Öppna kanal"
+    "openChannel": "Öppna kanal",
+    "joinedVoice": "Gick med i din röstkanal",
+    "leftVoice": "Lämnade din röstkanal"
+  },
+  "overlay": {
+    "messagePlaceholder": "Meddelande i {{channel}}",
+    "attachment": "Skickade en bilaga",
+    "pin": "Fäst",
+    "unpin": "Lossa"
   },
   "typing": {
     "many": "{{name1}}, {{name2}} och andra skriver…",
     "one": "{{name}} skriver…",
-    "two": "{{name1}} och {{name2}} skriver…"
+    "oneCustom": "{{name}} är {{text}}…",
+    "segment": "{{name}} skriver",
+    "segmentCustom": "{{name}} är {{text}}",
+    "two": "{{name1}} och {{name2}} skriver…",
+    "twoCustom": "{{first}}, {{second}}…"
   },
   "unknown": "Okänd",
   "unknownError": "Okänt fel",

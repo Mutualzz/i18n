@@ -105,6 +105,8 @@
     "timestampPicker": "Tijdstempelkiezer"
   },
   "contextMenu": {
+    "pinToOverlay": "Vastzetten in overlay",
+    "unpinFromOverlay": "Losmaken uit overlay",
     "acceptFriendRequest": "Accepteer vriendschapsverzoek",
     "addFriend": "Vriend toevoegen",
     "banMember": "Verbied {{username}}",
@@ -602,12 +604,24 @@
   },
   "toast": {
     "onlyMentioned": "Je werd alleen genoemd in dit bericht",
-    "openChannel": "Kanaal openen"
+    "openChannel": "Kanaal openen",
+    "joinedVoice": "Is je spraakkanaal binnengekomen",
+    "leftVoice": "Heeft je spraakkanaal verlaten"
+  },
+  "overlay": {
+    "messagePlaceholder": "Bericht in {{channel}}",
+    "attachment": "Heeft een bijlage gestuurd",
+    "pin": "Vastzetten",
+    "unpin": "Losmaken"
   },
   "typing": {
     "many": "{{name1}}, {{name2}} en anderen typen…",
     "one": "{{name}} is aan het typen…",
-    "two": "{{name1}} en {{name2}} zijn aan het typen…"
+    "oneCustom": "{{name}} is {{text}}…",
+    "segment": "{{name}} is aan het typen",
+    "segmentCustom": "{{name}} is {{text}}",
+    "two": "{{name1}} en {{name2}} zijn aan het typen…",
+    "twoCustom": "{{first}}, {{second}}…"
   },
   "unknown": "Onbekend",
   "unknownError": "Onbekende fout",

@@ -107,6 +107,8 @@
     "timestampPicker": "Wybór znacznika czasu"
   },
   "contextMenu": {
+    "pinToOverlay": "Przypnij do nakładki",
+    "unpinFromOverlay": "Odepnij od nakładki",
     "acceptFriendRequest": "Zaakceptuj zaproszenie do znajomych",
     "addFriend": "Dodaj znajomego",
     "banMember": "Zablokuj {{username}}",
@@ -630,12 +632,24 @@
   },
   "toast": {
     "onlyMentioned": "Wspomniano o Tobie jedynie w tej wiadomości",
-    "openChannel": "Otwórz kanał"
+    "openChannel": "Otwórz kanał",
+    "joinedVoice": "Dołączył(a) do twojego kanału głosowego",
+    "leftVoice": "Opuścił(a) twój kanał głosowy"
+  },
+  "overlay": {
+    "messagePlaceholder": "Wiadomość na {{channel}}",
+    "attachment": "Wysłał(a) załącznik",
+    "pin": "Przypnij",
+    "unpin": "Odepnij"
   },
   "typing": {
     "many": "{{name1}}, {{name2}} i inni piszą…",
     "one": "{{name}} pisze…",
-    "two": "{{name1}} i {{name2}} piszą…"
+    "oneCustom": "{{name}} {{text}}…",
+    "segment": "{{name}} pisze",
+    "segmentCustom": "{{name}} {{text}}",
+    "two": "{{name1}} i {{name2}} piszą…",
+    "twoCustom": "{{first}}, {{second}}…"
   },
   "unknown": "Nieznany",
   "unknownError": "Nieznany błąd",

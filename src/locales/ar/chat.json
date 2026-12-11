@@ -109,6 +109,8 @@
     "timestampPicker": "محدد الطابع الزمني"
   },
   "contextMenu": {
+    "pinToOverlay": "تثبيت في الواجهة",
+    "unpinFromOverlay": "إلغاء التثبيت من الواجهة",
     "acceptFriendRequest": "قبول طلب الصداقة",
     "addFriend": "إضافة صديق",
     "banMember": "حظر {{username}}",
@@ -658,12 +660,24 @@
   },
   "toast": {
     "onlyMentioned": "تمت الإشارة إليك فقط في هذه الرسالة",
-    "openChannel": "فتح القناة"
+    "openChannel": "فتح القناة",
+    "joinedVoice": "انضم إلى قناتك الصوتية",
+    "leftVoice": "غادر قناتك الصوتية"
+  },
+  "overlay": {
+    "messagePlaceholder": "رسالة إلى {{channel}}",
+    "attachment": "أرسل مرفقًا",
+    "pin": "تثبيت",
+    "unpin": "إلغاء التثبيت"
   },
   "typing": {
     "many": "{{name1}} و{{name2}} وآخرون يكتبون…",
     "one": "{{name}} يكتب…",
-    "two": "{{name1}} و{{name2}} يكتبان…"
+    "oneCustom": "{{name}} {{text}}…",
+    "segment": "{{name}} يكتب",
+    "segmentCustom": "{{name}} {{text}}",
+    "two": "{{name1}} و{{name2}} يكتبان…",
+    "twoCustom": "{{first}}، {{second}}…"
   },
   "unknown": "غير معروف",
   "unknownError": "خطأ غير معروف",

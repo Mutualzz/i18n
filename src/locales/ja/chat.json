@@ -105,6 +105,8 @@
     "timestampPicker": "タイムスタンプピッカー"
   },
   "contextMenu": {
+    "pinToOverlay": "オーバーレイにピン留め",
+    "unpinFromOverlay": "オーバーレイのピン留めを解除",
     "acceptFriendRequest": "フレンドリクエストを承認",
     "addFriend": "フレンドを追加",
     "banMember": "{{username}} をBAN",
@@ -602,12 +604,24 @@
   },
   "toast": {
     "onlyMentioned": "このメッセージではメンションされただけです",
-    "openChannel": "チャンネルを開く"
+    "openChannel": "チャンネルを開く",
+    "joinedVoice": "ボイスチャンネルに参加しました",
+    "leftVoice": "ボイスチャンネルから退出しました"
+  },
+  "overlay": {
+    "messagePlaceholder": "{{channel}}へメッセージを送信",
+    "attachment": "添付ファイルを送信しました",
+    "pin": "ピン留め",
+    "unpin": "ピン留めを解除"
   },
   "typing": {
     "many": "{{name1}}、{{name2}} などが入力中…",
     "one": "{{name}} が入力中…",
-    "two": "{{name1}} と {{name2}} が入力中…"
+    "oneCustom": "{{name}}：{{text}}…",
+    "segment": "{{name}} が入力中",
+    "segmentCustom": "{{name}}：{{text}}",
+    "two": "{{name1}} と {{name2}} が入力中…",
+    "twoCustom": "{{first}}、{{second}}…"
   },
   "unknown": "不明",
   "unknownError": "不明なエラー",

@@ -1266,6 +1266,9 @@
         "typingEmojisHint": "Wähle 3 Emojis, die beim Tippen statt Punkten hüpfen.",
         "typingEmojisReset": "Punkte verwenden",
         "typingEmojisSlot": "Emoji {{number}}",
+        "typingText": "Tipptext",
+        "typingTextHint": "Wörter, die beim Tippen statt \"tippt\" nach deinem Namen stehen. Leer lassen für \"tippt\".",
+        "typingTextPlaceholder": "tippt",
         "yourThemes": "Deine Themes",
         "avatarDecoration": "Avatar-Deko",
         "nameplate": "Namensschild",
@@ -1712,12 +1715,14 @@
     "sendTypingIndicatorsDescription": "Andere wissen lassen, wenn du gerade tippst",
     "showAvatarsOnEveryMessage": "Nutzeravatare anzeigen",
     "showAvatarsOnEveryMessageDescription": "Avatare im kompakten Modus anzeigen und dabei das verdichtete Layout beibehalten",
-    "showCustomTypingEmojis": "Eigene Tipp-Emojis anzeigen",
-    "showCustomTypingEmojisDescription": "Die Emojis anzeigen, die andere für ihre Tippanzeige ausgewählt haben, statt Punkten",
+    "showCustomTypingEmojis": "Eigene Tippanzeigen anzeigen",
+    "showCustomTypingEmojisDescription": "Die Emojis und den Text anzeigen, die andere für ihre Tippanzeige ausgewählt haben",
     "showLinkEmbeds": "Link-Einbettungen anzeigen",
     "showLinkEmbedsDescription": "Vorschau für Links, Bilder und Videos in Nachrichten anzeigen",
     "showRoleColorsInMessages": "Rollenfarben bei Namen anzeigen",
     "showRoleColorsInMessagesDescription": "Namen der Nachrichtenautoren nach ihrer höchsten Rolle einfärben",
+    "showRoleIcons": "Rollensymbole anzeigen",
+    "showRoleIconsDescription": "Rollensymbole neben Namen anzeigen",
     "showTypingIndicators": "Tippindikatoren anzeigen",
     "showTypingIndicatorsDescription": "Sehen, wenn andere in einem Kanal tippen",
     "timestampAbsolute": "Absolut",
@@ -2008,7 +2013,9 @@
       "name": "Name",
       "nameHint": "Wird in der Bibliothek und Leuten angezeigt, die ihn speichern.",
       "description": "Beschreibung",
-      "descriptionHint": "Optional, bis zu 500 Zeichen."
+      "descriptionHint": "Optional, bis zu 500 Zeichen.",
+      "showOnProfilePage": "Auf der Profilseite zeigen",
+      "showOnProfilePageHint": "Zeigt diesen Effekt auch auf deiner ganzen Profilseite. Popouts zeigen ihn immer."
     },
     "layers": {
       "empty": "Füge eine Ebene hinzu, um zu beginnen.",
@@ -2278,8 +2285,27 @@
       "mentions": "Nur Erwähnungen",
       "off": "Aus"
     },
-    "positions": "Widget-Positionen",
-    "positionsDescription": "Setzt das Sprach-Widget und die Benachrichtigungen in ihre Ecken zurück",
-    "resetPositions": "Positionen zurücksetzen"
+    "voiceActivity": "Aktivität im Sprachkanal",
+    "voiceActivityDescription": "Zeigt eine Benachrichtigung, wenn jemand deinem Sprachkanal beitritt oder ihn verlässt",
+    "positions": "Widgets",
+    "positionsDescription": "Setzt alle Widgets auf ihre Startposition und die Standard-Anheftungen zurück",
+    "resetPositions": "Widgets zurücksetzen",
+    "voiceWidget": "Sprach-Widget",
+    "voiceMembers": "Angezeigte Personen",
+    "voiceMembersOptions": {
+      "everyone": "Alle",
+      "speaking": "Nur wer spricht"
+    },
+    "voiceNames": "Namen",
+    "voiceNamesOptions": {
+      "always": "Immer",
+      "speaking": "Beim Sprechen",
+      "never": "Nie"
+    },
+    "voiceAvatarSize": "Avatargröße",
+    "voiceAvatarSizes": {
+      "small": "Klein",
+      "large": "Groß"
+    }
   }
 }

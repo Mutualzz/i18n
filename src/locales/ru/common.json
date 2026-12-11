@@ -182,6 +182,14 @@
   },
   "logout": "Выйти",
   "markdown": {
+    "animation": "Анимация",
+    "animations": {
+      "bounce": "Прыжки",
+      "jelly": "Желе",
+      "pulse": "Пульс",
+      "shake": "Тряска",
+      "wave": "Волна"
+    },
     "blockquote": "Цитата",
     "bold": "Жирный",
     "code": "Код",
@@ -199,6 +207,8 @@
     "spoiler": "Спойлер",
     "strikethrough": "Зачёркивание",
     "tagSuggestions": {
+      "animDescription": "Анимировать текст",
+      "animations": "Анимации",
       "colorDescription": "Изменить цвет текста",
       "colors": "Цвета",
       "effectDescription": "Добавить эффект текста",

@@ -1266,6 +1266,9 @@
         "typingEmojisHint": "Välj 3 emojis som studsar i stället för prickar när du skriver.",
         "typingEmojisReset": "Använd prickar",
         "typingEmojisSlot": "Emoji {{number}}",
+        "typingText": "Skrivtext",
+        "typingTextHint": "Ord som visas efter ditt namn i stället för \"skriver\". Lämna tomt för att behålla \"skriver\".",
+        "typingTextPlaceholder": "skriver",
         "yourThemes": "Dina teman",
         "avatarDecoration": "Avatardekoration",
         "nameplate": "Namnskylt",
@@ -1712,12 +1715,14 @@
     "sendTypingIndicatorsDescription": "Låt andra veta när du skriver",
     "showAvatarsOnEveryMessage": "Visa användaravatarer",
     "showAvatarsOnEveryMessageDescription": "Visa avatarer i kompakt läge samtidigt som den förtätade layouten behålls",
-    "showCustomTypingEmojis": "Visa anpassade skriv-emojis",
-    "showCustomTypingEmojisDescription": "Visa de emojis som andra väljer för sin skrivindikator i stället för prickar",
+    "showCustomTypingEmojis": "Visa anpassade skrivindikatorer",
+    "showCustomTypingEmojisDescription": "Visa de emojis och den text som andra väljer för sin skrivindikator",
     "showLinkEmbeds": "Visa länkinbäddningar",
     "showLinkEmbedsDescription": "Förhandsvisa länkar, bilder och videor i meddelanden",
     "showRoleColorsInMessages": "Visa rollfärger på namn",
     "showRoleColorsInMessagesDescription": "Färga meddelandeförfattarnas namn efter deras högsta roll",
+    "showRoleIcons": "Visa rollikoner",
+    "showRoleIconsDescription": "Visa rollikoner bredvid namn",
     "showTypingIndicators": "Visa skrivindikatorer",
     "showTypingIndicatorsDescription": "Se när andra skriver i en kanal",
     "timestampAbsolute": "Absolut",
@@ -2008,7 +2013,9 @@
       "name": "Namn",
       "nameHint": "Visas i biblioteket och för de som sparar den.",
       "description": "Beskrivning",
-      "descriptionHint": "Valfritt, upp till 500 tecken."
+      "descriptionHint": "Valfritt, upp till 500 tecken.",
+      "showOnProfilePage": "Visa på profilsidan",
+      "showOnProfilePageHint": "Visa även den här effekten på din fullständiga profilsida. Popupfönster visar den alltid."
     },
     "layers": {
       "empty": "Lägg till ett lager för att börja.",
@@ -2277,8 +2284,27 @@
       "mentions": "Bara omnämnanden",
       "off": "Av"
     },
-    "positions": "Widgetpositioner",
-    "positionsDescription": "Flyttar tillbaka röstwidgeten och aviseringarna till sina hörn",
-    "resetPositions": "Återställ positioner"
+    "voiceActivity": "Aktivitet i röstkanalen",
+    "voiceActivityDescription": "Visar en avisering när någon går med i eller lämnar din röstkanal",
+    "positions": "Widgetar",
+    "positionsDescription": "Flyttar tillbaka alla widgetar till startpositionen och återställer standardfästningen",
+    "resetPositions": "Återställ widgetar",
+    "voiceWidget": "Röstwidget",
+    "voiceMembers": "Vilka som visas",
+    "voiceMembersOptions": {
+      "everyone": "Alla",
+      "speaking": "Bara den som pratar"
+    },
+    "voiceNames": "Namn",
+    "voiceNamesOptions": {
+      "always": "Alltid",
+      "speaking": "När de pratar",
+      "never": "Aldrig"
+    },
+    "voiceAvatarSize": "Avatarstorlek",
+    "voiceAvatarSizes": {
+      "small": "Liten",
+      "large": "Stor"
+    }
   }
 }

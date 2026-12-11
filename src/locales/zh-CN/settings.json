@@ -1264,6 +1264,9 @@
         "typingEmojisHint": "选择 3 个表情，在你输入时代替圆点跳动。",
         "typingEmojisReset": "使用圆点",
         "typingEmojisSlot": "表情 {{number}}",
+        "typingText": "输入文字",
+        "typingTextHint": "输入时显示在你名字后面、代替“输入”的文字。留空则保持“输入”。",
+        "typingTextPlaceholder": "输入",
         "yourThemes": "你的主题",
         "avatarDecoration": "头像装饰",
         "nameplate": "名牌",
@@ -1710,12 +1713,14 @@
     "sendTypingIndicatorsDescription": "让其他人知道您何时打字",
     "showAvatarsOnEveryMessage": "显示用户头像",
     "showAvatarsOnEveryMessageDescription": "以紧凑模式显示头像，同时保持简洁布局",
-    "showCustomTypingEmojis": "显示自定义输入表情",
-    "showCustomTypingEmojisDescription": "在输入提示中显示对方选择的表情，而不是圆点",
+    "showCustomTypingEmojis": "显示自定义输入提示",
+    "showCustomTypingEmojisDescription": "显示对方为输入提示选择的表情和文字",
     "showLinkEmbeds": "显示链接嵌入",
     "showLinkEmbedsDescription": "预览消息中的链接、图像和视频",
     "showRoleColorsInMessages": "在名称上显示角色颜色",
     "showRoleColorsInMessagesDescription": "按最高角色对作者姓名进行颜色标注",
+    "showRoleIcons": "显示角色图标",
+    "showRoleIconsDescription": "在名称旁显示角色图标",
     "showTypingIndicators": "显示打字指示器",
     "showTypingIndicatorsDescription": "查看其他人何时在频道中输入内容",
     "timestampAbsolute": "绝对",
@@ -2006,7 +2011,9 @@
       "name": "名称",
       "nameHint": "会显示在库中，也会显示给保存它的人。",
       "description": "描述",
-      "descriptionHint": "可选，最多 500 个字符。"
+      "descriptionHint": "可选，最多 500 个字符。",
+      "showOnProfilePage": "在个人资料页显示",
+      "showOnProfilePageHint": "同时在完整的个人资料页上显示此效果。弹出窗口始终会显示。"
     },
     "layers": {
       "empty": "添加一个图层开始吧。",
@@ -2275,8 +2282,27 @@
       "mentions": "仅提及",
       "off": "关闭"
     },
-    "positions": "小组件位置",
-    "positionsDescription": "将语音小组件和通知移回原来的角落",
-    "resetPositions": "重置位置"
+    "voiceActivity": "语音频道动态",
+    "voiceActivityDescription": "有人加入或离开你的语音频道时显示通知",
+    "positions": "小组件",
+    "positionsDescription": "将所有小组件移回初始位置并恢复默认固定",
+    "resetPositions": "重置小组件",
+    "voiceWidget": "语音小组件",
+    "voiceMembers": "显示谁",
+    "voiceMembersOptions": {
+      "everyone": "所有人",
+      "speaking": "仅显示正在说话的人"
+    },
+    "voiceNames": "名字",
+    "voiceNamesOptions": {
+      "always": "始终",
+      "speaking": "说话时",
+      "never": "从不"
+    },
+    "voiceAvatarSize": "头像大小",
+    "voiceAvatarSizes": {
+      "small": "小",
+      "large": "大"
+    }
   }
 }

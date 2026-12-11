@@ -1294,6 +1294,9 @@
         "typingEmojisHint": "Pick 3 emojis that bounce instead of dots when you type.",
         "typingEmojisReset": "Use Dots",
         "typingEmojisSlot": "Emoji {{number}}",
+        "typingText": "Typing Text",
+        "typingTextHint": "Words shown after your name instead of \"typing\". Leave empty to keep \"typing\".",
+        "typingTextPlaceholder": "typing",
         "yourThemes": "Your Themes",
         "avatarDecoration": "Avatar Decoration",
         "nameplate": "Nameplate",
@@ -1742,12 +1745,14 @@
     "sendTypingIndicatorsDescription": "Let others know when you are typing",
     "showAvatarsOnEveryMessage": "Show User Avatars",
     "showAvatarsOnEveryMessageDescription": "Show avatars in compact mode while keeping the condensed layout",
-    "showCustomTypingEmojis": "Show Custom Typing Emojis",
-    "showCustomTypingEmojisDescription": "Show the emojis people pick for their typing indicator instead of dots",
+    "showCustomTypingEmojis": "Show Custom Typing Indicators",
+    "showCustomTypingEmojisDescription": "Show the emojis and text people pick for their typing indicator",
     "showLinkEmbeds": "Show Link Embeds",
     "showLinkEmbedsDescription": "Preview links, images, and videos in messages",
     "showRoleColorsInMessages": "Show Role Colors on Names",
     "showRoleColorsInMessagesDescription": "Color message author names by their highest role",
+    "showRoleIcons": "Show Role Icons",
+    "showRoleIconsDescription": "Show role icons next to names",
     "showTypingIndicators": "Show Typing Indicators",
     "showTypingIndicatorsDescription": "See when others are typing in a channel",
     "timestampAbsolute": "Absolute",
@@ -2038,7 +2043,9 @@
       "name": "Name",
       "nameHint": "Shown in the library and to people who save it.",
       "description": "Description",
-      "descriptionHint": "Optional, up to 500 characters."
+      "descriptionHint": "Optional, up to 500 characters.",
+      "showOnProfilePage": "Show on profile page",
+      "showOnProfilePageHint": "Also draw this effect over your full profile page. Popouts always show it."
     },
     "layers": {
       "empty": "Add a layer to start.",
@@ -2308,8 +2315,27 @@
       "mentions": "Only Mentions",
       "off": "Off"
     },
-    "positions": "Widget Positions",
-    "positionsDescription": "Move the voice widget and notifications back to their corners",
-    "resetPositions": "Reset Positions"
+    "voiceActivity": "Voice Channel Activity",
+    "voiceActivityDescription": "Shows a notification when someone joins or leaves your voice channel",
+    "positions": "Widgets",
+    "positionsDescription": "Moves every widget back to where it started and restores the default pins",
+    "resetPositions": "Reset Widgets",
+    "voiceWidget": "Voice Widget",
+    "voiceMembers": "Who to Show",
+    "voiceMembersOptions": {
+      "everyone": "Everyone",
+      "speaking": "Only Who's Speaking"
+    },
+    "voiceNames": "Names",
+    "voiceNamesOptions": {
+      "always": "Always",
+      "speaking": "While Speaking",
+      "never": "Never"
+    },
+    "voiceAvatarSize": "Avatar Size",
+    "voiceAvatarSizes": {
+      "small": "Small",
+      "large": "Large"
+    }
   }
 }

@@ -353,7 +353,17 @@
       "mentionable": "Permitir que cualquiera @mencione este rol",
       "mentionableHint": "Los miembros con el permiso \"Mencionar @everyone, @here y todos los roles\" pueden mencionar este rol independientemente de esta configuración",
       "roleColor": "Color del rol",
-      "roleName": "Nombre del rol"
+      "roleName": "Nombre del rol",
+      "nameStyle": "Estilo del nombre",
+      "nameStyleHint": "Color, degradado y efecto para el nombre de este rol y los nombres de sus miembros",
+      "overrideMemberStyle": "Anular estilos de nombre de los miembros",
+      "overrideMemberStyleHint": "Usar el color y el efecto de este rol incluso para miembros que personalizaron su nombre",
+      "roleIcon": "Icono del rol",
+      "roleIconHint": "Se muestra junto a los nombres de los miembros cuyo rol más alto con icono es este",
+      "uploadIcon": "Subir imagen",
+      "chooseEmoji": "Elegir emoji",
+      "removeIcon": "Quitar icono",
+      "roleIconSize": "Usa una imagen de al menos 64×64 px o elige un emoji"
     },
     "editTitle": "Editar rol - {{name}}",
     "empty": "Aún no se han creado roles para este espacio",

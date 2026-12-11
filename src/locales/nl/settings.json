@@ -1266,6 +1266,9 @@
         "typingEmojisHint": "Kies 3 emoji's die stuiteren in plaats van puntjes terwijl je typt.",
         "typingEmojisReset": "Puntjes gebruiken",
         "typingEmojisSlot": "Emoji {{number}}",
+        "typingText": "Typtekst",
+        "typingTextHint": "Woorden achter je naam in plaats van \"aan het typen\". Laat leeg om \"aan het typen\" te houden.",
+        "typingTextPlaceholder": "aan het typen",
         "yourThemes": "Jouw thema's",
         "avatarDecoration": "Avatardecoratie",
         "nameplate": "Naambord",
@@ -1712,12 +1715,14 @@
     "sendTypingIndicatorsDescription": "Laat anderen weten wanneer je aan het typen bent",
     "showAvatarsOnEveryMessage": "Gebruikersavatars tonen",
     "showAvatarsOnEveryMessageDescription": "Toon avatars in compacte modus met behoud van de verdichte lay-out",
-    "showCustomTypingEmojis": "Aangepaste typ-emoji's tonen",
-    "showCustomTypingEmojisDescription": "Toon de emoji's die anderen voor hun typindicator kiezen in plaats van puntjes",
+    "showCustomTypingEmojis": "Aangepaste typindicatoren tonen",
+    "showCustomTypingEmojisDescription": "Toon de emoji's en tekst die anderen voor hun typindicator kiezen",
     "showLinkEmbeds": "Linkinsluitingen tonen",
     "showLinkEmbedsDescription": "Voorbeeld tonen van links, afbeeldingen en video's in berichten",
     "showRoleColorsInMessages": "Toon rolkleuren bij namen",
     "showRoleColorsInMessagesDescription": "Kleur de namen van berichtauteurs op basis van hun hoogste rol",
+    "showRoleIcons": "Rolpictogrammen tonen",
+    "showRoleIconsDescription": "Rolpictogrammen naast namen tonen",
     "showTypingIndicators": "Typindicatoren tonen",
     "showTypingIndicatorsDescription": "Zien wanneer anderen aan het typen zijn in een kanaal",
     "timestampAbsolute": "Absoluut",
@@ -2008,7 +2013,9 @@
       "name": "Naam",
       "nameHint": "Wordt getoond in de bibliotheek en aan wie het opslaat.",
       "description": "Beschrijving",
-      "descriptionHint": "Optioneel, tot 500 tekens."
+      "descriptionHint": "Optioneel, tot 500 tekens.",
+      "showOnProfilePage": "Tonen op profielpagina",
+      "showOnProfilePageHint": "Toon dit effect ook op je volledige profielpagina. Pop-ups tonen het altijd."
     },
     "layers": {
       "empty": "Voeg een laag toe om te beginnen.",
@@ -2277,8 +2284,27 @@
       "mentions": "Alleen vermeldingen",
       "off": "Uit"
     },
-    "positions": "Widgetposities",
-    "positionsDescription": "Zet de spraakwidget en meldingen terug in hun hoeken",
-    "resetPositions": "Posities herstellen"
+    "voiceActivity": "Activiteit in spraakkanaal",
+    "voiceActivityDescription": "Toont een melding wanneer iemand je spraakkanaal binnenkomt of verlaat",
+    "positions": "Widgets",
+    "positionsDescription": "Zet alle widgets terug op hun beginpositie en herstelt de standaard vastgezette widgets",
+    "resetPositions": "Widgets herstellen",
+    "voiceWidget": "Spraakwidget",
+    "voiceMembers": "Wie tonen",
+    "voiceMembersOptions": {
+      "everyone": "Iedereen",
+      "speaking": "Alleen wie praat"
+    },
+    "voiceNames": "Namen",
+    "voiceNamesOptions": {
+      "always": "Altijd",
+      "speaking": "Tijdens praten",
+      "never": "Nooit"
+    },
+    "voiceAvatarSize": "Avatargrootte",
+    "voiceAvatarSizes": {
+      "small": "Klein",
+      "large": "Groot"
+    }
   }
 }

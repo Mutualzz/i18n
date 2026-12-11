@@ -1308,6 +1308,9 @@
         "typingEmojisHint": "Wybierz 3 emoji, które podskakują zamiast kropek, gdy piszesz.",
         "typingEmojisReset": "Używaj kropek",
         "typingEmojisSlot": "Emoji {{number}}",
+        "typingText": "Tekst pisania",
+        "typingTextHint": "Słowa pokazywane po twojej nazwie zamiast \"pisze\". Zostaw puste, aby zachować \"pisze\".",
+        "typingTextPlaceholder": "pisze",
         "yourThemes": "Twoje motywy",
         "avatarDecoration": "Dekoracja awatara",
         "nameplate": "Tabliczka",
@@ -1774,12 +1777,14 @@
     "sendTypingIndicatorsDescription": "Informuj innych, gdy piszesz",
     "showAvatarsOnEveryMessage": "Pokazuj awatary użytkowników",
     "showAvatarsOnEveryMessageDescription": "Pokazuj awatary w trybie kompaktowym, zachowując skondensowany układ",
-    "showCustomTypingEmojis": "Pokazuj niestandardowe emoji pisania",
-    "showCustomTypingEmojisDescription": "Pokazuj emoji wybrane przez innych we wskaźniku pisania zamiast kropek",
+    "showCustomTypingEmojis": "Pokazuj niestandardowe wskaźniki pisania",
+    "showCustomTypingEmojisDescription": "Pokazuj emoji i tekst wybrane przez innych we wskaźniku pisania",
     "showLinkEmbeds": "Pokazuj osadzenia linków",
     "showLinkEmbedsDescription": "Podgląd linków, obrazów i filmów w wiadomościach",
     "showRoleColorsInMessages": "Pokazuj kolory ról na nazwach",
     "showRoleColorsInMessagesDescription": "Koloruj nazwy autorów wiadomości według ich najwyższej roli",
+    "showRoleIcons": "Pokazuj ikony ról",
+    "showRoleIconsDescription": "Pokazuj ikony ról obok nazw",
     "showTypingIndicators": "Pokazuj wskaźniki pisania",
     "showTypingIndicatorsDescription": "Pokazuj wskaźnik pisania innych na kanale",
     "timestampAbsolute": "Bezwzględny",
@@ -2070,7 +2075,9 @@
       "name": "Nazwa",
       "nameHint": "Widoczna w bibliotece i dla osób, które ją zapiszą.",
       "description": "Opis",
-      "descriptionHint": "Opcjonalnie, do 500 znaków."
+      "descriptionHint": "Opcjonalnie, do 500 znaków.",
+      "showOnProfilePage": "Pokaż na stronie profilu",
+      "showOnProfilePageHint": "Pokazuj ten efekt także na pełnej stronie profilu. Okienka profilu zawsze go pokazują."
     },
     "layers": {
       "empty": "Dodaj warstwę, aby zacząć.",
@@ -2339,8 +2346,27 @@
       "mentions": "Tylko wzmianki",
       "off": "Wyłączone"
     },
-    "positions": "Położenie widżetów",
-    "positionsDescription": "Przenosi widżet głosowy i powiadomienia z powrotem do ich rogów",
-    "resetPositions": "Resetuj położenie"
+    "voiceActivity": "Aktywność na kanale głosowym",
+    "voiceActivityDescription": "Pokazuje powiadomienie, gdy ktoś dołącza do twojego kanału głosowego lub go opuszcza",
+    "positions": "Widżety",
+    "positionsDescription": "Przywraca wszystkie widżety na pozycje początkowe i domyślne przypięcia",
+    "resetPositions": "Resetuj widżety",
+    "voiceWidget": "Widżet głosowy",
+    "voiceMembers": "Kogo pokazywać",
+    "voiceMembersOptions": {
+      "everyone": "Wszystkich",
+      "speaking": "Tylko mówiących"
+    },
+    "voiceNames": "Nazwy",
+    "voiceNamesOptions": {
+      "always": "Zawsze",
+      "speaking": "Podczas mówienia",
+      "never": "Nigdy"
+    },
+    "voiceAvatarSize": "Rozmiar awatara",
+    "voiceAvatarSizes": {
+      "small": "Mały",
+      "large": "Duży"
+    }
   }
 }

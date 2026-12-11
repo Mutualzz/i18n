@@ -92,6 +92,9 @@
     },
     "remove": "Remove",
     "removeAttachment": "Remove Attachment",
+    "uploadLimitReached": "You've reached today's upload limit. It resets at {{time}}.",
+    "uploadQuotaLeft": "{{remaining}} of {{limit}} left to upload today",
+    "uploadQuotaOver": "These files are more than you can upload today ({{remaining}} left, resets at {{time}})",
     "removeSticker": "Remove Sticker",
     "stickerPicker": "Sticker Picker",
     "timestamp": {
@@ -105,6 +108,8 @@
     "timestampPicker": "Timestamp Picker"
   },
   "contextMenu": {
+    "pinToOverlay": "Pin to Overlay",
+    "unpinFromOverlay": "Unpin from Overlay",
     "acceptFriendRequest": "Accept Friend Request",
     "addFriend": "Add Friend",
     "banMember": "Ban {{username}}",
@@ -610,12 +615,24 @@
   },
   "toast": {
     "onlyMentioned": "You were only mentioned in this message",
-    "openChannel": "Open Channel"
+    "openChannel": "Open Channel",
+    "joinedVoice": "Joined your voice channel",
+    "leftVoice": "Left your voice channel"
+  },
+  "overlay": {
+    "messagePlaceholder": "Message {{channel}}",
+    "attachment": "Sent an attachment",
+    "pin": "Pin",
+    "unpin": "Unpin"
   },
   "typing": {
     "many": "{{name1}}, {{name2}}, and others are typing…",
     "one": "{{name}} is typing…",
-    "two": "{{name1}} and {{name2}} are typing…"
+    "oneCustom": "{{name}} is {{text}}…",
+    "segment": "{{name}} is typing",
+    "segmentCustom": "{{name}} is {{text}}",
+    "two": "{{name1}} and {{name2}} are typing…",
+    "twoCustom": "{{first}}, {{second}}…"
   },
   "unknown": "Unknown",
   "unknownError": "Unknown Error",

@@ -105,6 +105,8 @@
     "timestampPicker": "Zeitstempel-Auswahl"
   },
   "contextMenu": {
+    "pinToOverlay": "Im Overlay anheften",
+    "unpinFromOverlay": "Aus dem Overlay lösen",
     "acceptFriendRequest": "Freundschaftsanfrage annehmen",
     "addFriend": "Freund hinzufügen",
     "banMember": "{{username}} bannen",
@@ -602,12 +604,24 @@
   },
   "toast": {
     "onlyMentioned": "Du wurdest in dieser Nachricht nur erwähnt",
-    "openChannel": "Kanal öffnen"
+    "openChannel": "Kanal öffnen",
+    "joinedVoice": "Ist deinem Sprachkanal beigetreten",
+    "leftVoice": "Hat deinen Sprachkanal verlassen"
+  },
+  "overlay": {
+    "messagePlaceholder": "Nachricht an {{channel}}",
+    "attachment": "Hat einen Anhang gesendet",
+    "pin": "Anheften",
+    "unpin": "Lösen"
   },
   "typing": {
     "many": "{{name1}}, {{name2}} und andere tippen…",
     "one": "{{name}} tippt…",
-    "two": "{{name1}} und {{name2}} tippen…"
+    "oneCustom": "{{name}} ist {{text}}…",
+    "segment": "{{name}} tippt",
+    "segmentCustom": "{{name}} ist {{text}}",
+    "two": "{{name1}} und {{name2}} tippen…",
+    "twoCustom": "{{first}}, {{second}}…"
   },
   "unknown": "Unbekannt",
   "unknownError": "Unbekannter Fehler",

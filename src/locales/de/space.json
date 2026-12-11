@@ -353,7 +353,17 @@
       "mentionable": "Allen erlauben, diese Rolle zu @erwähnen",
       "mentionableHint": "Mitglieder mit der Berechtigung „@everyone, @here und alle Rollen erwähnen“ können diese Rolle unabhängig von dieser Einstellung erwähnen",
       "roleColor": "Rollenfarbe",
-      "roleName": "Rollenname"
+      "roleName": "Rollenname",
+      "nameStyle": "Namensstil",
+      "nameStyleHint": "Farbe, Verlauf und Effekt für den Namen dieser Rolle und die Namen ihrer Mitglieder",
+      "overrideMemberStyle": "Eigene Namensstile überschreiben",
+      "overrideMemberStyleHint": "Farbe und Effekt dieser Rolle auch für Mitglieder verwenden, die ihren Namen selbst gestaltet haben",
+      "roleIcon": "Rollensymbol",
+      "roleIconHint": "Wird neben den Namen von Mitgliedern angezeigt, deren höchste Rolle mit Symbol diese ist",
+      "uploadIcon": "Bild hochladen",
+      "chooseEmoji": "Emoji auswählen",
+      "removeIcon": "Symbol entfernen",
+      "roleIconSize": "Verwende ein Bild mit mindestens 64×64 px oder wähle ein Emoji"
     },
     "editTitle": "Rolle bearbeiten - {{name}}",
     "empty": "Für diesen Space wurden noch keine Rollen erstellt",

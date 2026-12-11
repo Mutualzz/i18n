@@ -353,7 +353,17 @@
       "mentionable": "誰でもこのロールを @メンションできるようにする",
       "mentionableHint": "「@everyone、@here、すべてのロールをメンション」権限を持つメンバーは、この設定に関係なくこのロールをメンションできます",
       "roleColor": "ロールの色",
-      "roleName": "ロール名"
+      "roleName": "ロール名",
+      "nameStyle": "名前のスタイル",
+      "nameStyleHint": "このロール名とメンバー名に使う色、グラデーション、エフェクト",
+      "overrideMemberStyle": "メンバー独自の名前スタイルを上書き",
+      "overrideMemberStyleHint": "名前をカスタマイズしたメンバーにもこのロールの色とエフェクトを使用する",
+      "roleIcon": "ロールアイコン",
+      "roleIconHint": "アイコン付きの最上位ロールがこのロールのメンバーの名前の横に表示されます",
+      "uploadIcon": "画像をアップロード",
+      "chooseEmoji": "絵文字を選択",
+      "removeIcon": "アイコンを削除",
+      "roleIconSize": "64×64 px以上の画像を使うか、絵文字を選んでください"
     },
     "editTitle": "ロールを編集 - {{name}}",
     "empty": "このスペースにはまだロールが作成されていません",

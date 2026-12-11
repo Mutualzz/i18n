@@ -353,7 +353,17 @@
       "mentionable": "允许任何人 @提及此角色",
       "mentionableHint": "拥有「提及 @everyone、@here 和所有角色」权限的成员仍可提及此角色，不受此设置影响",
       "roleColor": "角色颜色",
-      "roleName": "角色名称"
+      "roleName": "角色名称",
+      "nameStyle": "名称样式",
+      "nameStyleHint": "此角色名称及其成员名称的颜色、渐变和效果",
+      "overrideMemberStyle": "覆盖成员自己的名称样式",
+      "overrideMemberStyleHint": "即使成员自定义了名称样式，也使用此角色的颜色和效果",
+      "roleIcon": "角色图标",
+      "roleIconHint": "显示在以此角色为最高带图标角色的成员名称旁",
+      "uploadIcon": "上传图片",
+      "chooseEmoji": "选择表情",
+      "removeIcon": "移除图标",
+      "roleIconSize": "使用至少 64×64 像素的图片，或选择一个表情"
     },
     "editTitle": "编辑角色 — {{name}}",
     "empty": "此空间尚未创建任何角色",

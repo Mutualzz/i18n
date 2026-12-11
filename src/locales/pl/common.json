@@ -182,6 +182,14 @@
   },
   "logout": "Wyloguj się",
   "markdown": {
+    "animation": "Animacja",
+    "animations": {
+      "bounce": "Podskok",
+      "jelly": "Galaretka",
+      "pulse": "Puls",
+      "shake": "Drżenie",
+      "wave": "Fala"
+    },
     "blockquote": "Cytat",
     "bold": "Pogrubienie",
     "code": "Kod",
@@ -199,6 +207,8 @@
     "spoiler": "Spoiler",
     "strikethrough": "Przekreślenie",
     "tagSuggestions": {
+      "animDescription": "Animuj tekst",
+      "animations": "Animacje",
       "colorDescription": "Pokoloruj tekst",
       "colors": "Kolory",
       "effectDescription": "Dodaj efekt tekstu",

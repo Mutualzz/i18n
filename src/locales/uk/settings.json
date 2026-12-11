@@ -1308,6 +1308,9 @@
         "typingEmojisHint": "Виберіть 3 емодзі, які стрибають замість крапок, коли ви друкуєте.",
         "typingEmojisReset": "Використовувати крапки",
         "typingEmojisSlot": "Емодзі {{number}}",
+        "typingText": "Текст набору",
+        "typingTextHint": "Слова після вашого імені замість «друкує». Залиште порожнім, щоб було «друкує».",
+        "typingTextPlaceholder": "друкує",
         "yourThemes": "Ваші теми",
         "avatarDecoration": "Прикраса аватара",
         "nameplate": "Табличка",
@@ -1774,12 +1777,14 @@
     "sendTypingIndicatorsDescription": "Повідомляти інших, коли ви друкуєте",
     "showAvatarsOnEveryMessage": "Показувати аватари користувачів",
     "showAvatarsOnEveryMessageDescription": "Показувати аватари в компактному режимі, зберігаючи стислий макет",
-    "showCustomTypingEmojis": "Показувати користувацькі емодзі набору",
-    "showCustomTypingEmojisDescription": "Показувати емодзі, обрані іншими для індикатора набору, замість крапок",
+    "showCustomTypingEmojis": "Показувати користувацькі індикатори набору",
+    "showCustomTypingEmojisDescription": "Показувати емодзі й текст, обрані іншими для індикатора набору",
     "showLinkEmbeds": "Показувати вбудовані посилання",
     "showLinkEmbedsDescription": "Попередній перегляд посилань, зображень і відео в повідомленнях",
     "showRoleColorsInMessages": "Показувати кольори ролей на іменах",
     "showRoleColorsInMessagesDescription": "Розфарбовувати імена авторів повідомлень за їхньою найвищою роллю",
+    "showRoleIcons": "Показувати значки ролей",
+    "showRoleIconsDescription": "Показувати значки ролей поруч з іменами",
     "showTypingIndicators": "Показувати індикатори набору",
     "showTypingIndicatorsDescription": "Бачити, коли інші друкують у каналі",
     "timestampAbsolute": "Абсолютний",
@@ -2070,7 +2075,9 @@
       "name": "Назва",
       "nameHint": "Показується в бібліотеці та тим, хто її збереже.",
       "description": "Опис",
-      "descriptionHint": "Необов’язково, до 500 символів."
+      "descriptionHint": "Необов’язково, до 500 символів.",
+      "showOnProfilePage": "Показувати на сторінці профілю",
+      "showOnProfilePageHint": "Показувати цей ефект і на повній сторінці профілю. У спливних вікнах він видимий завжди."
     },
     "layers": {
       "empty": "Додайте шар, щоб почати.",
@@ -2339,8 +2346,27 @@
       "mentions": "Лише згадки",
       "off": "Вимкнено"
     },
-    "positions": "Розташування віджетів",
-    "positionsDescription": "Повертає голосовий віджет і сповіщення в їхні кути",
-    "resetPositions": "Скинути розташування"
+    "voiceActivity": "Активність у голосовому каналі",
+    "voiceActivityDescription": "Показує сповіщення, коли хтось приєднується до вашого голосового каналу або залишає його",
+    "positions": "Віджети",
+    "positionsDescription": "Повертає всі віджети на початкові місця й відновлює закріплення за замовчуванням",
+    "resetPositions": "Скинути віджети",
+    "voiceWidget": "Голосовий віджет",
+    "voiceMembers": "Кого показувати",
+    "voiceMembersOptions": {
+      "everyone": "Усіх",
+      "speaking": "Лише тих, хто говорить"
+    },
+    "voiceNames": "Імена",
+    "voiceNamesOptions": {
+      "always": "Завжди",
+      "speaking": "Під час розмови",
+      "never": "Ніколи"
+    },
+    "voiceAvatarSize": "Розмір аватара",
+    "voiceAvatarSizes": {
+      "small": "Малий",
+      "large": "Великий"
+    }
   }
 }

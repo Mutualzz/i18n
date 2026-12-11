@@ -105,6 +105,8 @@
     "timestampPicker": "타임스탬프 선택기"
   },
   "contextMenu": {
+    "pinToOverlay": "오버레이에 고정",
+    "unpinFromOverlay": "오버레이에서 고정 해제",
     "acceptFriendRequest": "친구 요청 수락",
     "addFriend": "친구 추가",
     "banMember": "{{username}} 밴",
@@ -602,12 +604,24 @@
   },
   "toast": {
     "onlyMentioned": "이 메시지에서 멘션만 되었습니다",
-    "openChannel": "채널 열기"
+    "openChannel": "채널 열기",
+    "joinedVoice": "음성 채널에 참여했어요",
+    "leftVoice": "음성 채널에서 나갔어요"
+  },
+  "overlay": {
+    "messagePlaceholder": "{{channel}}에 메시지 보내기",
+    "attachment": "첨부 파일을 보냈어요",
+    "pin": "고정",
+    "unpin": "고정 해제"
   },
   "typing": {
     "many": "{{name1}}님, {{name2}}님 외 다른 사람들이 입력 중…",
     "one": "{{name}}님이 입력 중…",
-    "two": "{{name1}}님과 {{name2}}님이 입력 중…"
+    "oneCustom": "{{name}}님: {{text}}…",
+    "segment": "{{name}}님이 입력 중",
+    "segmentCustom": "{{name}}님: {{text}}",
+    "two": "{{name1}}님과 {{name2}}님이 입력 중…",
+    "twoCustom": "{{first}}, {{second}}…"
   },
   "unknown": "알 수 없음",
   "unknownError": "알 수 없는 오류",

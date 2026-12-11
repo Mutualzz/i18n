@@ -1268,6 +1268,9 @@
         "typingEmojisHint": "Scegli 3 emoji che rimbalzano al posto dei puntini mentre scrivi.",
         "typingEmojisReset": "Usa i puntini",
         "typingEmojisSlot": "Emoji {{number}}",
+        "typingText": "Testo di digitazione",
+        "typingTextHint": "Parole mostrate dopo il tuo nome al posto di \"scrivendo\". Lascia vuoto per mantenere \"scrivendo\".",
+        "typingTextPlaceholder": "scrivendo",
         "yourThemes": "I tuoi temi",
         "avatarDecoration": "Decorazione avatar",
         "nameplate": "Targhetta",
@@ -1714,12 +1717,14 @@
     "sendTypingIndicatorsDescription": "Fai sapere agli altri quando stai digitando",
     "showAvatarsOnEveryMessage": "Mostra gli avatar degli utenti",
     "showAvatarsOnEveryMessageDescription": "Mostra gli avatar in modalità compatta mantenendo il layout ridotto",
-    "showCustomTypingEmojis": "Mostra emoji di digitazione personalizzate",
-    "showCustomTypingEmojisDescription": "Mostra le emoji scelte dagli altri per l'indicatore di digitazione al posto dei puntini",
+    "showCustomTypingEmojis": "Mostra indicatori di digitazione personalizzati",
+    "showCustomTypingEmojisDescription": "Mostra le emoji e il testo scelti dagli altri per l'indicatore di digitazione",
     "showLinkEmbeds": "Mostra gli incorporamenti dei collegamenti",
     "showLinkEmbedsDescription": "Anteprima di collegamenti, immagini e video nei messaggi",
     "showRoleColorsInMessages": "Mostra i colori dei ruoli sui nomi",
     "showRoleColorsInMessagesDescription": "Colora i nomi degli autori dei messaggi in base al ruolo più alto",
+    "showRoleIcons": "Mostra icone dei ruoli",
+    "showRoleIconsDescription": "Mostra le icone dei ruoli accanto ai nomi",
     "showTypingIndicators": "Mostra indicatori di digitazione",
     "showTypingIndicatorsDescription": "Scopri quando gli altri stanno digitando in un canale",
     "timestampAbsolute": "Assoluto",
@@ -2010,7 +2015,9 @@
       "name": "Nome",
       "nameHint": "Mostrato nella libreria e a chi la salva.",
       "description": "Descrizione",
-      "descriptionHint": "Facoltativa, fino a 500 caratteri."
+      "descriptionHint": "Facoltativa, fino a 500 caratteri.",
+      "showOnProfilePage": "Mostra nella pagina del profilo",
+      "showOnProfilePageHint": "Mostra questo effetto anche sulla tua pagina del profilo completa. I popup lo mostrano sempre."
     },
     "layers": {
       "empty": "Aggiungi un livello per iniziare.",
@@ -2279,8 +2286,27 @@
       "mentions": "Solo menzioni",
       "off": "Disattivate"
     },
-    "positions": "Posizione dei widget",
-    "positionsDescription": "Riporta il widget vocale e le notifiche nei loro angoli",
-    "resetPositions": "Ripristina posizioni"
+    "voiceActivity": "Attività del canale vocale",
+    "voiceActivityDescription": "Mostra una notifica quando qualcuno entra o esce dal tuo canale vocale",
+    "positions": "Widget",
+    "positionsDescription": "Riporta tutti i widget alla posizione iniziale e ripristina quelli fissati predefiniti",
+    "resetPositions": "Ripristina widget",
+    "voiceWidget": "Widget vocale",
+    "voiceMembers": "Chi mostrare",
+    "voiceMembersOptions": {
+      "everyone": "Tutti",
+      "speaking": "Solo chi parla"
+    },
+    "voiceNames": "Nomi",
+    "voiceNamesOptions": {
+      "always": "Sempre",
+      "speaking": "Mentre parla",
+      "never": "Mai"
+    },
+    "voiceAvatarSize": "Dimensione avatar",
+    "voiceAvatarSizes": {
+      "small": "Piccolo",
+      "large": "Grande"
+    }
   }
 }

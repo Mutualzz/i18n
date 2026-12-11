@@ -353,7 +353,17 @@
       "mentionable": "Sta iedereen toe deze rol @mention te gebruiken",
       "mentionableHint": "Leden met de machtiging \"Noem @everyone, @here en alle rollen\" kunnen deze rol vermelden, ongeacht deze instelling",
       "roleColor": "Kleur van de rol",
-      "roleName": "Rolnaam"
+      "roleName": "Rolnaam",
+      "nameStyle": "Naamstijl",
+      "nameStyleHint": "Kleur, verloop en effect voor de naam van deze rol en de namen van de leden",
+      "overrideMemberStyle": "Eigen naamstijlen van leden overschrijven",
+      "overrideMemberStyleHint": "Gebruik de kleur en het effect van deze rol ook voor leden die hun eigen naam hebben opgemaakt",
+      "roleIcon": "Rolpictogram",
+      "roleIconHint": "Wordt getoond naast de namen van leden van wie dit de hoogste rol met een pictogram is",
+      "uploadIcon": "Afbeelding uploaden",
+      "chooseEmoji": "Emoji kiezen",
+      "removeIcon": "Pictogram verwijderen",
+      "roleIconSize": "Gebruik een afbeelding van minstens 64×64 px of kies een emoji"
     },
     "editTitle": "Rol bewerken - {{name}}",
     "empty": "Er zijn nog geen rollen gemaakt voor deze ruimte",

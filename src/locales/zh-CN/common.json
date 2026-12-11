@@ -174,6 +174,14 @@
   },
   "logout": "登出",
   "markdown": {
+    "animation": "动画",
+    "animations": {
+      "bounce": "弹跳",
+      "jelly": "果冻",
+      "pulse": "脉冲",
+      "shake": "抖动",
+      "wave": "波浪"
+    },
     "blockquote": "引用",
     "bold": "粗体",
     "code": "代码",
@@ -191,6 +199,8 @@
     "spoiler": "剧透",
     "strikethrough": "删除线",
     "tagSuggestions": {
+      "animDescription": "为文字添加动画",
+      "animations": "动画",
       "colorDescription": "为文字着色",
       "colors": "颜色",
       "effectDescription": "添加文字效果",

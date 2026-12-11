@@ -174,6 +174,14 @@
   },
   "logout": "サインアウト",
   "markdown": {
+    "animation": "アニメーション",
+    "animations": {
+      "bounce": "バウンス",
+      "jelly": "ゼリー",
+      "pulse": "パルス",
+      "shake": "シェイク",
+      "wave": "ウェーブ"
+    },
     "blockquote": "引用",
     "bold": "太字",
     "code": "コード",
@@ -191,6 +199,8 @@
     "spoiler": "スポイラー",
     "strikethrough": "取り消し線",
     "tagSuggestions": {
+      "animDescription": "テキストをアニメーション",
+      "animations": "アニメーション",
       "colorDescription": "テキストに色を付ける",
       "colors": "カラー",
       "effectDescription": "テキストエフェクトを追加",

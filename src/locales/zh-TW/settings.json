@@ -1264,6 +1264,9 @@
         "typingEmojisHint": "選擇 3 個表情符號，在你輸入時代替圓點跳動。",
         "typingEmojisReset": "使用圓點",
         "typingEmojisSlot": "表情符號 {{number}}",
+        "typingText": "輸入文字",
+        "typingTextHint": "輸入時顯示在你名字後面、代替「輸入」的文字。留空則保持「輸入」。",
+        "typingTextPlaceholder": "輸入",
         "yourThemes": "你的主題",
         "avatarDecoration": "頭像裝飾",
         "nameplate": "名牌",
@@ -1710,12 +1713,14 @@
     "sendTypingIndicatorsDescription": "讓其他人知道您何時打字",
     "showAvatarsOnEveryMessage": "顯示使用者頭像",
     "showAvatarsOnEveryMessageDescription": "以緊湊模式顯示頭像，同時保持簡潔佈局",
-    "showCustomTypingEmojis": "顯示自訂輸入表情",
-    "showCustomTypingEmojisDescription": "在輸入提示中顯示對方選擇的表情符號，而不是圓點",
+    "showCustomTypingEmojis": "顯示自訂輸入提示",
+    "showCustomTypingEmojisDescription": "顯示對方為輸入提示選擇的表情符號和文字",
     "showLinkEmbeds": "顯示連結嵌入",
     "showLinkEmbedsDescription": "預覽訊息中的連結、圖像和視頻",
     "showRoleColorsInMessages": "在名稱上顯示角色顏色",
     "showRoleColorsInMessagesDescription": "依最高角色對作者姓名進行顏色標註",
+    "showRoleIcons": "顯示角色圖示",
+    "showRoleIconsDescription": "在名稱旁顯示角色圖示",
     "showTypingIndicators": "顯示打字指示器",
     "showTypingIndicatorsDescription": "查看其他人何時在頻道中輸入內容",
     "timestampAbsolute": "絕對",
@@ -2006,7 +2011,9 @@
       "name": "名稱",
       "nameHint": "會顯示在資料庫中，也會顯示給儲存它的人。",
       "description": "描述",
-      "descriptionHint": "選填，最多 500 個字元。"
+      "descriptionHint": "選填，最多 500 個字元。",
+      "showOnProfilePage": "在個人檔案頁面顯示",
+      "showOnProfilePageHint": "同時在完整的個人檔案頁面上顯示此效果。彈出視窗一律會顯示。"
     },
     "layers": {
       "empty": "新增一個圖層開始吧。",
@@ -2275,8 +2282,27 @@
       "mentions": "僅提及",
       "off": "關閉"
     },
-    "positions": "小工具位置",
-    "positionsDescription": "將語音小工具和通知移回原本的角落",
-    "resetPositions": "重設位置"
+    "voiceActivity": "語音頻道動態",
+    "voiceActivityDescription": "有人加入或離開你的語音頻道時顯示通知",
+    "positions": "小工具",
+    "positionsDescription": "將所有小工具移回初始位置並還原預設釘選",
+    "resetPositions": "重設小工具",
+    "voiceWidget": "語音小工具",
+    "voiceMembers": "顯示誰",
+    "voiceMembersOptions": {
+      "everyone": "所有人",
+      "speaking": "僅顯示正在說話的人"
+    },
+    "voiceNames": "名稱",
+    "voiceNamesOptions": {
+      "always": "一律顯示",
+      "speaking": "說話時",
+      "never": "永不"
+    },
+    "voiceAvatarSize": "頭像大小",
+    "voiceAvatarSizes": {
+      "small": "小",
+      "large": "大"
+    }
   }
 }
