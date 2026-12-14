@@ -102,7 +102,9 @@
       "showsAs": "表示例",
       "time": "時刻"
     },
-    "timestampPicker": "タイムスタンプピッカー"
+    "timestampPicker": "タイムスタンプピッカー",
+    "slowmodeOn": "低速モードが有効です",
+    "slowmodeWait": "低速モードが有効です。{{time}}後に次のメッセージを送信できます。"
   },
   "contextMenu": {
     "pinToOverlay": "オーバーレイにピン留め",
@@ -210,6 +212,9 @@
     "dm": {
       "beginning": "{{conversation}} の始まりへようこそ",
       "firstMessage": "{{name}} に最初のメッセージを送信しましょう"
+    },
+    "thread": {
+      "start": "このスレッドの始まりです"
     }
   },
   "expressionPreview": {
@@ -238,7 +243,9 @@
       "reportPost": "投稿を報告",
       "savePost": "投稿を保存",
       "unlike": "いいねを取り消す",
-      "unsavePost": "保存を解除"
+      "unsavePost": "保存を解除",
+      "markNsfw": "NSFW に設定",
+      "unmarkNsfw": "NSFW を解除"
     },
     "comments": {
       "close": "コメントを閉じる",
@@ -267,7 +274,9 @@
       "post": "投稿",
       "schedule": "予約",
       "schedulePost": "投稿を予約",
-      "viewScheduled": "予約投稿を表示"
+      "viewScheduled": "予約投稿を表示",
+      "markNsfw": "NSFW に設定",
+      "markedNsfw": "NSFW に設定済み"
     },
     "deleteCommentConfirm": "このコメントを削除してもよろしいですか？この操作は元に戻せません。",
     "deletePostConfirm": "この投稿を削除してもよろしいですか？この操作は元に戻せません。",
@@ -612,7 +621,18 @@
     "messagePlaceholder": "{{channel}}へメッセージを送信",
     "attachment": "添付ファイルを送信しました",
     "pin": "ピン留め",
-    "unpin": "ピン留めを解除"
+    "unpin": "ピン留めを解除",
+    "widgets": {
+      "voice": "ボイス",
+      "status": "ボイスステータス",
+      "chat": "チャット",
+      "notifications": "通知"
+    },
+    "widgetSettings": "ウィジェット設定",
+    "opacity": "不透明度",
+    "moveWidget": "ウィジェットを移動",
+    "openApp": "Mutualzzを開く",
+    "close": "オーバーレイを閉じる"
   },
   "typing": {
     "many": "{{name1}}、{{name2}} などが入力中…",
@@ -771,5 +791,109 @@
       "hidePlayer": "プレーヤーを隠す"
     }
   },
-  "you": "あなた"
+  "you": "あなた",
+  "nsfwMedia": {
+    "label": "NSFW",
+    "reveal": "クリックして表示"
+  },
+  "safetyFilter": {
+    "removed": "安全フィルターにより削除されました",
+    "checking": "ファイルを確認中…",
+    "checkingOwn": "確認が終わるまであなたにだけ表示されます",
+    "underReview": "確認中",
+    "underReviewHidden": "チームが確認するまで非表示です"
+  },
+  "threads": {
+    "title": "スレッド",
+    "create": "スレッドを作成",
+    "createTitle": "スレッドを作成",
+    "name": "スレッド名",
+    "namePlaceholder": "新しいスレッド",
+    "private": "プライベートスレッド",
+    "privateHint": "メンションした人とモデレーターだけが見られます。",
+    "autoArchive": "非アクティブ後に非表示",
+    "autoArchive60": "1時間",
+    "autoArchive1440": "24時間",
+    "autoArchive4320": "3日",
+    "autoArchive10080": "1週間",
+    "active": "アクティブ",
+    "archived": "アーカイブ済み",
+    "emptyActive": "アクティブなスレッドはまだありません。",
+    "emptyArchived": "アーカイブされたスレッドはありません。",
+    "loadMore": "さらに読み込む",
+    "join": "参加",
+    "leave": "スレッドから退出",
+    "settings": "スレッド設定",
+    "archive": "スレッドをアーカイブ",
+    "unarchive": "アーカイブを解除",
+    "lock": "スレッドをロック",
+    "unlock": "スレッドのロックを解除",
+    "delete": "スレッドを削除",
+    "deleteTitle": "スレッドを削除",
+    "deleteBody": "{{name}}を削除しますか？すべてのメッセージも削除されます。",
+    "close": "スレッドを閉じる",
+    "archivedNotice": "このスレッドはアーカイブされています。メッセージを送ると再開されます。",
+    "lockedNotice": "このスレッドはロックされています。モデレーターのみメッセージを送れます。",
+    "lockedBadge": "ロック中",
+    "privateBadge": "プライベート",
+    "invitable": "誰でも招待可能",
+    "invitableHint": "スレッドメンバーはメンションで人を追加できます。",
+    "failed": "問題が発生しました。もう一度お試しください。",
+    "open": "スレッドを開く",
+    "messages_other": "{{count}} 件のメッセージ",
+    "openFullView": "フルビューで開く"
+  },
+  "forum": {
+    "pinPost": "トピックをピン留め",
+    "unpinPost": "トピックのピン留めを外す",
+    "pinHint": "ピン留めしたトピックはフォーラムの一番上に表示されます。",
+    "pinned": "ピン留め",
+    "moderatedTag": "このタグはモデレーターのみ使用できます",
+    "firstMessageDeleted": "元のメッセージは削除されました",
+    "newPost": "新しいトピック",
+    "postFailed": "トピックを作成できませんでした",
+    "guidelines": "フォーラムのガイドライン",
+    "postTitle": "タイトル",
+    "postTitlePlaceholder": "トピックにタイトルを付けてください",
+    "tagsRequired": "タグ（1つ以上選択）",
+    "tags": "タグ",
+    "postMessage": "メッセージ",
+    "postMessagePlaceholder": "メッセージを入力…",
+    "spoiler": "スポイラー",
+    "removeFile": "ファイルを削除",
+    "attachFiles": "ファイルを添付",
+    "post": "投稿する",
+    "loadFailed": "トピックを読み込めませんでした",
+    "searchPosts": "トピックを検索",
+    "sortBy": "並べ替え",
+    "sortLatestActivity": "最近のアクティビティ",
+    "sortCreationDate": "作成日",
+    "layoutList": "リスト",
+    "layoutGallery": "ギャラリー",
+    "emptyTitle": "まだトピックはありません",
+    "noMatches": "一致するトピックはありません",
+    "emptyBody": "このフォーラムで最初の会話を始めましょう。",
+    "searchOrCreate": "トピックを検索または作成…",
+    "sortAndView": "並べ替えと表示",
+    "viewAs": "表示形式",
+    "originalPoster": "トピック作成者",
+    "originalPosterShort": "OP",
+    "topic": {
+      "name": "タイトル",
+      "settings": "トピック設定",
+      "archive": "トピックをアーカイブ",
+      "unarchive": "トピックのアーカイブを解除",
+      "lock": "トピックをロック",
+      "unlock": "トピックのロックを解除",
+      "delete": "トピックを削除",
+      "deleteTitle": "トピックを削除",
+      "deleteBody": "{{name}}を削除しますか？すべてのメッセージも削除されます。",
+      "close": "トピックを閉じる",
+      "leave": "トピックから退出",
+      "archivedNotice": "このトピックはアーカイブされています。メッセージを送ると再開されます。",
+      "lockedNotice": "このトピックはロックされています。モデレーターのみメッセージを送信できます。",
+      "open": "トピックを開く"
+    },
+    "postingTo": "{{channel}} へ"
+  }
 }

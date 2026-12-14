@@ -106,7 +106,9 @@
       "showsAs": "يظهر كـ",
       "time": "الوقت"
     },
-    "timestampPicker": "محدد الطابع الزمني"
+    "timestampPicker": "محدد الطابع الزمني",
+    "slowmodeOn": "الوضع البطيء مفعّل",
+    "slowmodeWait": "الوضع البطيء مفعّل. يمكنك إرسال رسالة أخرى بعد {{time}}."
   },
   "contextMenu": {
     "pinToOverlay": "تثبيت في الواجهة",
@@ -218,6 +220,9 @@
     "dm": {
       "beginning": "مرحبًا بك في بداية {{conversation}}",
       "firstMessage": "أرسل أول رسالة إلى {{name}}"
+    },
+    "thread": {
+      "start": "هذه بداية هذا الموضوع"
     }
   },
   "expressionPreview": {
@@ -246,7 +251,9 @@
       "reportPost": "الإبلاغ عن المنشور",
       "savePost": "حفظ المنشور",
       "unlike": "إلغاء الإعجاب",
-      "unsavePost": "إلغاء حفظ المنشور"
+      "unsavePost": "إلغاء حفظ المنشور",
+      "markNsfw": "وضع علامة NSFW",
+      "unmarkNsfw": "إزالة علامة NSFW"
     },
     "comments": {
       "close": "إغلاق التعليقات",
@@ -279,7 +286,9 @@
       "post": "نشر",
       "schedule": "جدولة",
       "schedulePost": "جدولة المنشور",
-      "viewScheduled": "عرض المنشورات المجدولة"
+      "viewScheduled": "عرض المنشورات المجدولة",
+      "markNsfw": "وضع علامة NSFW",
+      "markedNsfw": "عليه علامة NSFW"
     },
     "deleteCommentConfirm": "هل تريد بالتأكيد حذف هذا التعليق؟ لا يمكن التراجع عن ذلك.",
     "deletePostConfirm": "هل تريد بالتأكيد حذف هذا المنشور؟ لا يمكن التراجع عن ذلك.",
@@ -668,7 +677,18 @@
     "messagePlaceholder": "رسالة إلى {{channel}}",
     "attachment": "أرسل مرفقًا",
     "pin": "تثبيت",
-    "unpin": "إلغاء التثبيت"
+    "unpin": "إلغاء التثبيت",
+    "widgets": {
+      "voice": "الصوت",
+      "status": "حالة الصوت",
+      "chat": "الدردشة",
+      "notifications": "الإشعارات"
+    },
+    "widgetSettings": "إعدادات الأداة",
+    "opacity": "الشفافية",
+    "moveWidget": "نقل الأداة",
+    "openApp": "فتح Mutualzz",
+    "close": "إغلاق الواجهة"
   },
   "typing": {
     "many": "{{name1}} و{{name2}} وآخرون يكتبون…",
@@ -839,5 +859,114 @@
       "hidePlayer": "إخفاء المشغّل"
     }
   },
-  "you": "أنت"
+  "you": "أنت",
+  "nsfwMedia": {
+    "label": "NSFW",
+    "reveal": "انقر للعرض"
+  },
+  "safetyFilter": {
+    "removed": "أزاله فلتر الأمان",
+    "checking": "جارٍ فحص هذا الملف…",
+    "checkingOwn": "أنت وحدك ترى هذا حتى ينتهي الفحص",
+    "underReview": "قيد المراجعة",
+    "underReviewHidden": "مخفي حتى يراجعه فريقنا"
+  },
+  "threads": {
+    "title": "المواضيع",
+    "create": "إنشاء موضوع",
+    "createTitle": "إنشاء موضوع",
+    "name": "اسم الموضوع",
+    "namePlaceholder": "موضوع جديد",
+    "private": "موضوع خاص",
+    "privateHint": "لا يراه إلا من تذكرهم والمشرفون.",
+    "autoArchive": "الإخفاء بعد عدم النشاط",
+    "autoArchive60": "ساعة واحدة",
+    "autoArchive1440": "24 ساعة",
+    "autoArchive4320": "3 أيام",
+    "autoArchive10080": "أسبوع واحد",
+    "active": "النشطة",
+    "archived": "المؤرشفة",
+    "emptyActive": "لا توجد مواضيع نشطة بعد.",
+    "emptyArchived": "لا توجد مواضيع مؤرشفة.",
+    "loadMore": "تحميل المزيد",
+    "join": "انضمام",
+    "leave": "مغادرة الموضوع",
+    "settings": "إعدادات الموضوع",
+    "archive": "أرشفة الموضوع",
+    "unarchive": "إلغاء الأرشفة",
+    "lock": "قفل الموضوع",
+    "unlock": "إلغاء قفل الموضوع",
+    "delete": "حذف الموضوع",
+    "deleteTitle": "حذف الموضوع",
+    "deleteBody": "حذف {{name}}؟ سيتم حذف جميع رسائله أيضًا.",
+    "close": "إغلاق الموضوع",
+    "archivedNotice": "هذا الموضوع مؤرشف. إرسال رسالة سيعيد فتحه.",
+    "lockedNotice": "هذا الموضوع مقفل. يمكن للمشرفين فقط إرسال الرسائل.",
+    "lockedBadge": "مقفل",
+    "privateBadge": "خاص",
+    "invitable": "يمكن للجميع الدعوة",
+    "invitableHint": "يمكن لأعضاء الموضوع إضافة أشخاص بذكرهم.",
+    "failed": "حدث خطأ ما. حاول مرة أخرى.",
+    "open": "فتح الموضوع",
+    "messages_zero": "لا رسائل",
+    "messages_one": "رسالة واحدة",
+    "messages_two": "رسالتان",
+    "messages_few": "{{count}} رسائل",
+    "messages_many": "{{count}} رسالة",
+    "messages_other": "{{count}} رسالة",
+    "openFullView": "فتح في عرض كامل"
+  },
+  "forum": {
+    "pinPost": "تثبيت الموضوع",
+    "unpinPost": "إلغاء تثبيت الموضوع",
+    "pinHint": "تبقى المواضيع المثبتة في أعلى المنتدى.",
+    "pinned": "مثبت",
+    "moderatedTag": "يمكن للمشرفين فقط استخدام هذا الوسم",
+    "firstMessageDeleted": "تم حذف الرسالة الأصلية",
+    "newPost": "موضوع جديد",
+    "postFailed": "تعذر إنشاء الموضوع",
+    "guidelines": "إرشادات المنتدى",
+    "postTitle": "العنوان",
+    "postTitlePlaceholder": "أعطِ موضوعك عنوانًا",
+    "tagsRequired": "الوسوم (اختر وسمًا واحدًا على الأقل)",
+    "tags": "الوسوم",
+    "postMessage": "الرسالة",
+    "postMessagePlaceholder": "اكتب رسالة…",
+    "spoiler": "حرق الأحداث",
+    "removeFile": "إزالة الملف",
+    "attachFiles": "إرفاق ملفات",
+    "post": "نشر",
+    "loadFailed": "تعذر تحميل المواضيع",
+    "searchPosts": "البحث في المواضيع",
+    "sortBy": "الترتيب حسب",
+    "sortLatestActivity": "آخر نشاط",
+    "sortCreationDate": "تاريخ الإنشاء",
+    "layoutList": "قائمة",
+    "layoutGallery": "معرض",
+    "emptyTitle": "لا توجد مواضيع بعد",
+    "noMatches": "لا توجد مواضيع مطابقة",
+    "emptyBody": "ابدأ أول محادثة في هذا المنتدى.",
+    "searchOrCreate": "ابحث عن موضوع أو ابدأ واحدًا…",
+    "sortAndView": "الترتيب والعرض",
+    "viewAs": "العرض كـ",
+    "originalPoster": "صاحب الموضوع",
+    "originalPosterShort": "OP",
+    "topic": {
+      "name": "العنوان",
+      "settings": "إعدادات الموضوع",
+      "archive": "أرشفة الموضوع",
+      "unarchive": "إلغاء أرشفة الموضوع",
+      "lock": "قفل الموضوع",
+      "unlock": "إلغاء قفل الموضوع",
+      "delete": "حذف الموضوع",
+      "deleteTitle": "حذف الموضوع",
+      "deleteBody": "حذف {{name}}؟ سيتم حذف كل رسائله أيضًا.",
+      "close": "إغلاق الموضوع",
+      "leave": "مغادرة الموضوع",
+      "archivedNotice": "هذا الموضوع مؤرشف. إرسال رسالة سيعيد فتحه.",
+      "lockedNotice": "هذا الموضوع مقفل. يمكن للمشرفين فقط إرسال الرسائل.",
+      "open": "فتح الموضوع"
+    },
+    "postingTo": "إلى {{channel}}"
+  }
 }

@@ -102,7 +102,9 @@
       "showsAs": "Appare come",
       "time": "Ora"
     },
-    "timestampPicker": "Selettore di data e ora"
+    "timestampPicker": "Selettore di data e ora",
+    "slowmodeOn": "La modalità lenta è attiva",
+    "slowmodeWait": "La modalità lenta è attiva. Potrai inviare un altro messaggio tra {{time}}."
   },
   "contextMenu": {
     "pinToOverlay": "Fissa nell'overlay",
@@ -210,6 +212,9 @@
     "dm": {
       "beginning": "Benvenuti all'inizio dell'{{conversation}}",
       "firstMessage": "Invia il tuo primo messaggio a {{name}}"
+    },
+    "thread": {
+      "start": "Questo è l'inizio di questo thread"
     }
   },
   "expressionPreview": {
@@ -238,7 +243,9 @@
       "reportPost": "Segnala il messaggio",
       "savePost": "Salva messaggio",
       "unlike": "Non mi piace più",
-      "unsavePost": "Annulla salvataggio messaggio"
+      "unsavePost": "Annulla salvataggio messaggio",
+      "markNsfw": "Segna come NSFW",
+      "unmarkNsfw": "Rimuovi segno NSFW"
     },
     "comments": {
       "close": "Chiudi commenti",
@@ -267,7 +274,9 @@
       "post": "Pubblica",
       "schedule": "Programma",
       "schedulePost": "Pianifica il post",
-      "viewScheduled": "Visualizza i post programmati"
+      "viewScheduled": "Visualizza i post programmati",
+      "markNsfw": "Segna come NSFW",
+      "markedNsfw": "Segnato come NSFW"
     },
     "deleteCommentConfirm": "Vuoi davvero eliminare questo commento? L'operazione non può essere annullata.",
     "deletePostConfirm": "Vuoi davvero eliminare questo post? L'operazione non può essere annullata.",
@@ -612,7 +621,18 @@
     "messagePlaceholder": "Messaggio in {{channel}}",
     "attachment": "Ha inviato un allegato",
     "pin": "Fissa",
-    "unpin": "Non fissare"
+    "unpin": "Non fissare",
+    "widgets": {
+      "voice": "Voce",
+      "status": "Stato voce",
+      "chat": "Chat",
+      "notifications": "Notifiche"
+    },
+    "widgetSettings": "Impostazioni widget",
+    "opacity": "Opacità",
+    "moveWidget": "Sposta widget",
+    "openApp": "Apri Mutualzz",
+    "close": "Chiudi overlay"
   },
   "typing": {
     "many": "{{name1}}, {{name2}} e altri stanno digitando…",
@@ -771,5 +791,110 @@
       "hidePlayer": "Nascondi lettore"
     }
   },
-  "you": "Tu"
+  "you": "Tu",
+  "nsfwMedia": {
+    "label": "NSFW",
+    "reveal": "Clicca per vedere"
+  },
+  "safetyFilter": {
+    "removed": "Rimosso dal filtro di sicurezza",
+    "checking": "Controllo del file…",
+    "checkingOwn": "Solo tu lo vedi finché il controllo non è finito",
+    "underReview": "In revisione",
+    "underReviewHidden": "Nascosto finché il nostro team non lo verifica"
+  },
+  "threads": {
+    "title": "Thread",
+    "create": "Crea thread",
+    "createTitle": "Crea thread",
+    "name": "Nome del thread",
+    "namePlaceholder": "Nuovo thread",
+    "private": "Thread privato",
+    "privateHint": "Solo le persone menzionate e i moderatori possono vederlo.",
+    "autoArchive": "Nascondi dopo inattività",
+    "autoArchive60": "1 ora",
+    "autoArchive1440": "24 ore",
+    "autoArchive4320": "3 giorni",
+    "autoArchive10080": "1 settimana",
+    "active": "Attivi",
+    "archived": "Archiviati",
+    "emptyActive": "Ancora nessun thread attivo.",
+    "emptyArchived": "Nessun thread archiviato.",
+    "loadMore": "Carica altro",
+    "join": "Partecipa",
+    "leave": "Esci dal thread",
+    "settings": "Impostazioni thread",
+    "archive": "Archivia thread",
+    "unarchive": "Ripristina thread",
+    "lock": "Blocca thread",
+    "unlock": "Sblocca thread",
+    "delete": "Elimina thread",
+    "deleteTitle": "Elimina thread",
+    "deleteBody": "Eliminare {{name}}? Verranno eliminati anche tutti i suoi messaggi.",
+    "close": "Chiudi thread",
+    "archivedNotice": "Questo thread è archiviato. Inviare un messaggio lo riaprirà.",
+    "lockedNotice": "Questo thread è bloccato. Solo i moderatori possono inviare messaggi.",
+    "lockedBadge": "Bloccato",
+    "privateBadge": "Privato",
+    "invitable": "Tutti possono invitare",
+    "invitableHint": "I membri del thread possono aggiungere persone menzionandole.",
+    "failed": "Qualcosa è andato storto. Riprova.",
+    "open": "Apri thread",
+    "messages_one": "{{count}} messaggio",
+    "messages_other": "{{count}} messaggi",
+    "openFullView": "Apri a schermo intero"
+  },
+  "forum": {
+    "pinPost": "Fissa discussione",
+    "unpinPost": "Sblocca discussione",
+    "pinHint": "Le discussioni fissate restano in cima al forum.",
+    "pinned": "Fissato",
+    "moderatedTag": "Solo i moderatori possono usare questo tag",
+    "firstMessageDeleted": "Il messaggio originale è stato eliminato",
+    "newPost": "Nuova discussione",
+    "postFailed": "Impossibile creare la discussione",
+    "guidelines": "Linee guida del forum",
+    "postTitle": "Titolo",
+    "postTitlePlaceholder": "Dai un titolo alla tua discussione",
+    "tagsRequired": "Tag (scegline almeno uno)",
+    "tags": "Tag",
+    "postMessage": "Messaggio",
+    "postMessagePlaceholder": "Scrivi un messaggio…",
+    "spoiler": "Spoiler",
+    "removeFile": "Rimuovi file",
+    "attachFiles": "Allega file",
+    "post": "Pubblica",
+    "loadFailed": "Impossibile caricare le discussioni",
+    "searchPosts": "Cerca discussioni",
+    "sortBy": "Ordina per",
+    "sortLatestActivity": "Attività recente",
+    "sortCreationDate": "Data di creazione",
+    "layoutList": "Elenco",
+    "layoutGallery": "Galleria",
+    "emptyTitle": "Ancora nessuna discussione",
+    "noMatches": "Nessuna discussione corrisponde",
+    "emptyBody": "Avvia la prima conversazione in questo forum.",
+    "searchOrCreate": "Cerca o avvia una discussione…",
+    "sortAndView": "Ordina e visualizza",
+    "viewAs": "Visualizza come",
+    "originalPoster": "Autore della discussione",
+    "originalPosterShort": "OP",
+    "topic": {
+      "name": "Titolo",
+      "settings": "Impostazioni discussione",
+      "archive": "Archivia discussione",
+      "unarchive": "Ripristina discussione",
+      "lock": "Blocca discussione",
+      "unlock": "Sblocca discussione",
+      "delete": "Elimina discussione",
+      "deleteTitle": "Elimina discussione",
+      "deleteBody": "Eliminare {{name}}? Verranno eliminati anche tutti i suoi messaggi.",
+      "close": "Chiudi discussione",
+      "leave": "Abbandona discussione",
+      "archivedNotice": "Questa discussione è archiviata. Inviare un messaggio la riaprirà.",
+      "lockedNotice": "Questa discussione è bloccata. Solo i moderatori possono inviare messaggi.",
+      "open": "Apri discussione"
+    },
+    "postingTo": "in {{channel}}"
+  }
 }

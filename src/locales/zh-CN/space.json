@@ -49,7 +49,11 @@
       "type": "频道类型",
       "upload": "上传",
       "voice": "语音频道",
-      "voiceDescription": "通过语音和视频一起聊天"
+      "voiceDescription": "通过语音和视频一起聊天",
+      "forum": "论坛",
+      "forumDescription": "带标题和标签的主题，每个主题都有自己的回复",
+      "inCategory": "位于 {{name}}",
+      "iconHint": "可选。显示在频道名称旁边。"
     },
     "createCategory": {
       "name": "分类名称",
@@ -78,7 +82,8 @@
     "pages": {
       "invites": "邀请",
       "overview": "概览",
-      "permissions": "权限"
+      "permissions": "权限",
+      "forum": "论坛"
     },
     "permissions": {
       "addOverwrite": "添加权限覆盖",
@@ -90,6 +95,10 @@
         "AttachFiles": {
           "description": "允许成员附加文件",
           "label": "附加文件"
+        },
+        "BypassSlowmode": {
+          "description": "允许成员在此频道发送消息时无需等待慢速模式",
+          "label": "绕过慢速模式"
         },
         "Connect": {
           "description": "允许成员连接此语音频道",
@@ -173,6 +182,9 @@
     "restoreIcon": "恢复图标",
     "searchTargets": "搜索角色或成员…",
     "settingsTitle": "频道设置",
+    "slowmode": "慢速模式",
+    "slowmodeHint": "成员每个间隔只能发送一条消息。拥有“绕过慢速模式”权限的成员不受限制。",
+    "slowmodeOff": "关闭",
     "topic": "频道主题",
     "topicHint": "显示在频道顶部供成员查看",
     "uploadEmoji": "上传表情",
@@ -191,6 +203,72 @@
     "deleteSpaceTitle": "删除「{{name}}」？",
     "leaveSpaceBody": "确定要离开 {{name}} 吗？此操作无法撤销。",
     "leaveSpaceTitle": "离开「{{name}}」？"
+  },
+  "discovery": {
+    "applyDescription": "介绍一下你的空间以及面向的人群。",
+    "applyTitle": "申请",
+    "delisted": "Mutualzz 工作人员已将你的空间从发现中移除。你可以再次申请。",
+    "description": "展示的空间会出现在发现页，任何人都能找到并无需邀请直接加入。Mutualzz 工作人员会审核每份申请。",
+    "listed": "你的空间已在发现中展示。",
+    "pending": "你的申请正在审核中。",
+    "placeholder": "描述你的空间和社区",
+    "progress": "({{current}}/{{required}})",
+    "rejected": "你上次的申请被拒绝了。",
+    "rejectedUntil": "你上次的申请被拒绝了。你可以在 {{date}} 再次申请。",
+    "requirements": {
+      "category": "空间资料中至少有一个游戏或特色",
+      "description_one": "简介至少 {{count}} 个字符",
+      "description_other": "简介至少 {{count}} 个字符",
+      "icon": "空间有图标",
+      "memberCount_one": "至少 {{count}} 名成员",
+      "memberCount_other": "至少 {{count}} 名成员",
+      "ownerAccountAge_one": "你的账号已注册至少 {{count}} 天",
+      "ownerAccountAge_other": "你的账号已注册至少 {{count}} 天",
+      "ownerStanding": "你的账号近期没有限制",
+      "ownerVerified": "你的邮箱已验证",
+      "spaceAge_one": "空间已创建至少 {{count}} 天",
+      "spaceAge_other": "空间已创建至少 {{count}} 天",
+      "spaceStanding": "空间未被锁定、归档或封锁"
+    },
+    "requirementsDescription": "你的空间需要满足以下所有条件才能申请。",
+    "requirementsTitle": "要求",
+    "response": "工作人员回复：{{text}}",
+    "submit": "申请",
+    "submitted": "申请已发送",
+    "title": "在发现中展示",
+    "unlist": "从发现中移除",
+    "withdraw": "撤回申请"
+  },
+  "explore": {
+    "anyLanguage": "任何语言",
+    "clearFilter": "清除筛选",
+    "description": "寻找可以加入的社区。",
+    "empty": "暂无空间",
+    "emptyHint": "空间在发现中展示后会出现在这里。",
+    "featuredDescription": "官方、已验证和合作伙伴空间。",
+    "featuredTitle": "精选空间",
+    "goToSpace": "前往空间",
+    "join": "加入",
+    "languageLabel": "语言",
+    "loadMore": "加载更多",
+    "loading": "加载中…",
+    "noResults": "未找到空间",
+    "noResultsHint": "试试其他搜索或筛选。",
+    "nsfw": "NSFW",
+    "onlineCount_one": "{{count}} 人在线",
+    "onlineCount_other": "{{count}} 人在线",
+    "search": "搜索空间",
+    "sidebar": {
+      "all": "所有空间",
+      "featured": "精选"
+    },
+    "sort": {
+      "members": "成员最多",
+      "newest": "最新",
+      "online": "在线最多"
+    },
+    "sortLabel": "排序方式",
+    "title": "发现空间"
   },
   "expressions": {
     "emojiLimit": "很抱歉，目前每个账户最多可上传 100 个表情，因为应用仍在测试阶段且存储有限",
@@ -267,6 +345,7 @@
   "menu": {
     "deleteSpace": "删除空间",
     "leaveSpace": "离开空间",
+    "links": "链接",
     "reportSpace": "举报空间",
     "spaceSettings": "空间设置"
   },
@@ -311,14 +390,30 @@
     },
     "pages": {
       "bans": "封禁",
+      "explore": "发现",
       "expressions": "表情与贴纸",
       "invites": "邀请",
       "minecraftBridge": "Minecraft 桥",
+      "overview": "概览",
       "partner": "合作伙伴",
       "profile": "资料",
       "roles": "角色",
       "theme": "主题"
     }
+  },
+  "nsfwLock": {
+    "body": "请在设置中开启 NSFW 内容才能查看。年龄只需确认一次。",
+    "channelTitle": "此频道为 NSFW",
+    "openSettings": "打开设置",
+    "spaceTitle": "此空间为 NSFW"
+  },
+  "nsfwSetting": {
+    "channelDescription": "只有开启 NSFW 内容的成员才能在这里阅读或发送消息。",
+    "channelTitle": "NSFW 频道",
+    "lockedByStaff": "Mutualzz 团队已将此标记为 NSFW。只有团队可以更改。",
+    "needsNsfw": "请先在自己的设置中开启 NSFW 内容，才能将此标记为 NSFW。",
+    "spaceDescription": "此空间的所有频道都视为 NSFW。未开启 NSFW 内容的成员将无法进入，新成员也需要开启才能加入。",
+    "spaceTitle": "NSFW 空间"
   },
   "overviewDescription": "管理角色、邀请、表情与贴纸以及审核",
   "partner": {
@@ -334,12 +429,47 @@
     "title": "成为合作伙伴"
   },
   "profile": {
+    "addGame": "添加游戏",
+    "addLink": "添加链接",
+    "banner": "横幅",
+    "bannerColor": "横幅颜色",
+    "bannerColorHint": "未设置横幅图片时使用",
+    "bannerHint": "显示在频道列表顶部和邀请中",
+    "cancelImage": "取消",
+    "changeImage": "更换图片",
     "description": "描述",
     "descriptionPlaceholder": "写点关于你的空间的内容…",
+    "gameSearchPlaceholder": "搜索游戏",
+    "games": "游戏",
+    "gamesHint": "你的社区在玩的游戏",
     "genericError": "发生错误",
+    "httpsOnly": "链接必须以 https:// 开头",
+    "inviteBackground": "邀请背景",
+    "inviteBackgroundHint": "显示在邀请页面和加入界面的背后",
+    "language": "语言",
+    "languageHint": "空间中主要使用的语言",
+    "links": "链接",
+    "linksHint": "你的网站和社交账号。名称和图标来自链接本身",
     "name": "名称",
+    "noGamesFound": "未找到游戏",
+    "noLanguage": "未设置",
+    "preview": "预览",
+    "removeGame": "移除 {{name}}",
+    "removeImage": "移除图片",
+    "removeLink": "移除链接",
+    "removeTrait": "移除 {{text}}",
+    "resetColor": "重置颜色",
+    "restoreImage": "撤销移除",
+    "showLinks": "显示链接",
+    "showLinksHint": "在空间卡片和空间菜单中显示这些链接",
     "spaceIcon": "空间图标",
-    "updatedSuccess": "空间已成功更新"
+    "traitDuplicate": "此特征已添加",
+    "traitEmoji": "特征表情",
+    "traitPlaceholder": "添加特征",
+    "traits": "特征",
+    "traitsHint": "描述你的空间的标签，例如音乐类型或兴趣",
+    "updatedSuccess": "空间已成功更新",
+    "uploadImage": "上传图片"
   },
   "roles": {
     "actionsColumn": "操作",
@@ -417,6 +547,10 @@
         "BanMembers": {
           "description": "封禁将把成员移出此空间，并在解封前阻止其重新加入",
           "label": "封禁成员"
+        },
+        "BypassSlowmode": {
+          "description": "允许成员发送消息时无需等待慢速模式",
+          "label": "绕过慢速模式"
         },
         "Connect": {
           "description": "允许成员连接语音频道",
@@ -539,6 +673,7 @@
     "directMessages": "私信",
     "doneReordering": "完毕",
     "doneReorderingA11y": "完成空间重新排序",
+    "explore": "发现空间",
     "friends": "好友",
     "moreOptions": "更多选择",
     "reorder": "重新排序",
@@ -584,5 +719,28 @@
     "save": "保存",
     "title": "自定义链接",
     "updated": "自定义链接已更新"
+  },
+  "forum": {
+    "tags": "标签",
+    "tagsHint": "标签可以帮助大家整理主题。一个论坛最多可以有 {{count}} 个标签。",
+    "tagEmoji": "标签表情",
+    "tagName": "标签名称",
+    "moderated": "仅限管理员",
+    "moderatedHint": "只有拥有“管理子区”权限的成员可以添加或移除此标签。",
+    "removeTag": "移除标签",
+    "addTag": "添加标签",
+    "requireTag": "必须选择标签",
+    "requireTagHint": "新主题至少需要一个标签。",
+    "defaultReaction": "默认反应",
+    "defaultReactionHint": "在每个主题上显示为一键回应。",
+    "clearDefaultReaction": "移除默认反应",
+    "defaultSort": "默认排序",
+    "defaultLayout": "默认布局",
+    "defaultLayoutHint": "画廊会将每个主题的第一张图片显示为大卡片。",
+    "defaultPostSlowmode": "主题默认慢速模式",
+    "defaultPostSlowmodeHint": "创建新主题时会自动套用。",
+    "guidelines": "论坛指南",
+    "guidelinesHint": "显示在论坛顶部以及有人发起主题时。",
+    "postCreationSlowmodeHint": "限制成员发起主题的频率。"
   }
 }

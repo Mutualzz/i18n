@@ -102,7 +102,9 @@
       "showsAs": "Visas som",
       "time": "Tid"
     },
-    "timestampPicker": "Tidsstämpelväljare"
+    "timestampPicker": "Tidsstämpelväljare",
+    "slowmodeOn": "Långsamt läge är på",
+    "slowmodeWait": "Långsamt läge är på. Du kan skicka ett nytt meddelande om {{time}}."
   },
   "contextMenu": {
     "pinToOverlay": "Fäst i överlägget",
@@ -210,6 +212,9 @@
     "dm": {
       "beginning": "Välkommen till början av {{conversation}}",
       "firstMessage": "Skicka ditt första meddelande till {{name}}"
+    },
+    "thread": {
+      "start": "Det här är början på den här tråden"
     }
   },
   "expressionPreview": {
@@ -238,7 +243,9 @@
       "reportPost": "Anmäl inlägg",
       "savePost": "Spara inlägg",
       "unlike": "Sluta gilla",
-      "unsavePost": "Ta bort sparat inlägg"
+      "unsavePost": "Ta bort sparat inlägg",
+      "markNsfw": "Markera som NSFW",
+      "unmarkNsfw": "Ta bort NSFW-markering"
     },
     "comments": {
       "close": "Stäng kommentarer",
@@ -267,7 +274,9 @@
       "post": "Publicera",
       "schedule": "Schemalägg",
       "schedulePost": "Schemalägg inlägg",
-      "viewScheduled": "Visa schemalagda inlägg"
+      "viewScheduled": "Visa schemalagda inlägg",
+      "markNsfw": "Markera som NSFW",
+      "markedNsfw": "Markerad som NSFW"
     },
     "deleteCommentConfirm": "Är du säker på att du vill ta bort den här kommentaren? Det går inte att ångra.",
     "deletePostConfirm": "Är du säker på att du vill ta bort det här inlägget? Det går inte att ångra.",
@@ -612,7 +621,18 @@
     "messagePlaceholder": "Meddelande i {{channel}}",
     "attachment": "Skickade en bilaga",
     "pin": "Fäst",
-    "unpin": "Lossa"
+    "unpin": "Lossa",
+    "widgets": {
+      "voice": "Röst",
+      "status": "Röststatus",
+      "chat": "Chatt",
+      "notifications": "Aviseringar"
+    },
+    "widgetSettings": "Widgetinställningar",
+    "opacity": "Opacitet",
+    "moveWidget": "Flytta widget",
+    "openApp": "Öppna Mutualzz",
+    "close": "Stäng overlay"
   },
   "typing": {
     "many": "{{name1}}, {{name2}} och andra skriver…",
@@ -771,5 +791,110 @@
       "hidePlayer": "Dölj spelaren"
     }
   },
-  "you": "Du"
+  "you": "Du",
+  "nsfwMedia": {
+    "label": "NSFW",
+    "reveal": "Klicka för att visa"
+  },
+  "safetyFilter": {
+    "removed": "Borttagen av säkerhetsfiltret",
+    "checking": "Kontrollerar filen…",
+    "checkingOwn": "Bara du ser detta tills kontrollen är klar",
+    "underReview": "Granskas",
+    "underReviewHidden": "Dold tills vårt team har granskat den"
+  },
+  "threads": {
+    "title": "Trådar",
+    "create": "Skapa tråd",
+    "createTitle": "Skapa tråd",
+    "name": "Trådnamn",
+    "namePlaceholder": "Ny tråd",
+    "private": "Privat tråd",
+    "privateHint": "Bara personer du nämner och moderatorer kan se den.",
+    "autoArchive": "Dölj efter inaktivitet",
+    "autoArchive60": "1 timme",
+    "autoArchive1440": "24 timmar",
+    "autoArchive4320": "3 dagar",
+    "autoArchive10080": "1 vecka",
+    "active": "Aktiva",
+    "archived": "Arkiverade",
+    "emptyActive": "Inga aktiva trådar än.",
+    "emptyArchived": "Inga arkiverade trådar.",
+    "loadMore": "Läs in fler",
+    "join": "Gå med",
+    "leave": "Lämna tråd",
+    "settings": "Trådinställningar",
+    "archive": "Arkivera tråd",
+    "unarchive": "Återställ tråd",
+    "lock": "Lås tråd",
+    "unlock": "Lås upp tråd",
+    "delete": "Ta bort tråd",
+    "deleteTitle": "Ta bort tråd",
+    "deleteBody": "Ta bort {{name}}? Alla meddelanden i den tas också bort.",
+    "close": "Stäng tråd",
+    "archivedNotice": "Den här tråden är arkiverad. Ett nytt meddelande öppnar den igen.",
+    "lockedNotice": "Den här tråden är låst. Bara moderatorer kan skicka meddelanden.",
+    "lockedBadge": "Låst",
+    "privateBadge": "Privat",
+    "invitable": "Alla kan bjuda in",
+    "invitableHint": "Trådmedlemmar kan lägga till personer genom att nämna dem.",
+    "failed": "Något gick fel. Försök igen.",
+    "open": "Öppna tråd",
+    "messages_one": "{{count}} meddelande",
+    "messages_other": "{{count}} meddelanden",
+    "openFullView": "Öppna i helvy"
+  },
+  "forum": {
+    "pinPost": "Fäst ämne",
+    "unpinPost": "Lossa ämne",
+    "pinHint": "Fästa ämnen stannar högst upp i forumet.",
+    "pinned": "Fäst",
+    "moderatedTag": "Bara moderatorer kan använda den här taggen",
+    "firstMessageDeleted": "Det ursprungliga meddelandet har tagits bort",
+    "newPost": "Nytt ämne",
+    "postFailed": "Det gick inte att skapa ämnet",
+    "guidelines": "Forumregler",
+    "postTitle": "Titel",
+    "postTitlePlaceholder": "Ge ditt ämne en titel",
+    "tagsRequired": "Taggar (välj minst en)",
+    "tags": "Taggar",
+    "postMessage": "Meddelande",
+    "postMessagePlaceholder": "Skriv ett meddelande…",
+    "spoiler": "Spoiler",
+    "removeFile": "Ta bort fil",
+    "attachFiles": "Bifoga filer",
+    "post": "Publicera",
+    "loadFailed": "Det gick inte att läsa in ämnen",
+    "searchPosts": "Sök ämnen",
+    "sortBy": "Sortera efter",
+    "sortLatestActivity": "Senaste aktivitet",
+    "sortCreationDate": "Skapat datum",
+    "layoutList": "Lista",
+    "layoutGallery": "Galleri",
+    "emptyTitle": "Inga ämnen ännu",
+    "noMatches": "Inga ämnen matchar",
+    "emptyBody": "Starta den första konversationen i det här forumet.",
+    "searchOrCreate": "Sök eller starta ett ämne…",
+    "sortAndView": "Sortera och visa",
+    "viewAs": "Visa som",
+    "originalPoster": "Trådskapare",
+    "originalPosterShort": "TS",
+    "topic": {
+      "name": "Titel",
+      "settings": "Ämnesinställningar",
+      "archive": "Arkivera ämne",
+      "unarchive": "Avarkivera ämne",
+      "lock": "Lås ämne",
+      "unlock": "Lås upp ämne",
+      "delete": "Ta bort ämne",
+      "deleteTitle": "Ta bort ämne",
+      "deleteBody": "Ta bort {{name}}? Alla meddelanden tas också bort.",
+      "close": "Stäng ämne",
+      "leave": "Lämna ämne",
+      "archivedNotice": "Det här ämnet är arkiverat. Ett nytt meddelande öppnar det igen.",
+      "lockedNotice": "Det här ämnet är låst. Bara moderatorer kan skicka meddelanden.",
+      "open": "Öppna ämne"
+    },
+    "postingTo": "till {{channel}}"
+  }
 }

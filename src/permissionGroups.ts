@@ -122,6 +122,11 @@ export const spacePermissionGroups: PermissionGroupDef[] = [
         descriptionKey: "roles.permissions.flags.ManageMessages.description",
       },
       {
+        flag: "BypassSlowmode",
+        labelKey: "roles.permissions.flags.BypassSlowmode.label",
+        descriptionKey: "roles.permissions.flags.BypassSlowmode.description",
+      },
+      {
         flag: "ReadMessageHistory",
         labelKey: "roles.permissions.flags.ReadMessageHistory.label",
         descriptionKey:
@@ -249,6 +254,11 @@ export const channelPermissionGroups: ChannelPermissionGroupDef[] = [
         flag: "ManageMessages",
         labelKey: "channels.permissions.flags.ManageMessages.label",
         descriptionKey: "channels.permissions.flags.ManageMessages.description",
+      },
+      {
+        flag: "BypassSlowmode",
+        labelKey: "channels.permissions.flags.BypassSlowmode.label",
+        descriptionKey: "channels.permissions.flags.BypassSlowmode.description",
       },
       {
         flag: "ReadMessageHistory",

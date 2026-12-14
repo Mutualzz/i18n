@@ -102,7 +102,9 @@
       "showsAs": "S'affiche comme",
       "time": "Heure"
     },
-    "timestampPicker": "Sélecteur d'horodatage"
+    "timestampPicker": "Sélecteur d'horodatage",
+    "slowmodeOn": "Le mode lent est activé",
+    "slowmodeWait": "Le mode lent est activé. Vous pourrez envoyer un autre message dans {{time}}."
   },
   "contextMenu": {
     "pinToOverlay": "Épingler dans l'overlay",
@@ -210,6 +212,9 @@
     "dm": {
       "beginning": "Bienvenue au début de {{conversation}}",
       "firstMessage": "Envoyez votre premier message à {{name}}"
+    },
+    "thread": {
+      "start": "C'est le début de ce fil"
     }
   },
   "expressionPreview": {
@@ -238,7 +243,9 @@
       "reportPost": "Signaler la publication",
       "savePost": "Enregistrer la publication",
       "unlike": "Je n'aime plus",
-      "unsavePost": "Retirer des enregistrés"
+      "unsavePost": "Retirer des enregistrés",
+      "markNsfw": "Marquer comme NSFW",
+      "unmarkNsfw": "Retirer la marque NSFW"
     },
     "comments": {
       "close": "Fermer les commentaires",
@@ -267,7 +274,9 @@
       "post": "Publier",
       "schedule": "Programmer",
       "schedulePost": "Programmer la publication",
-      "viewScheduled": "Voir les publications programmées"
+      "viewScheduled": "Voir les publications programmées",
+      "markNsfw": "Marquer comme NSFW",
+      "markedNsfw": "Marqué comme NSFW"
     },
     "deleteCommentConfirm": "Voulez-vous vraiment supprimer ce commentaire ? Cette action est irréversible.",
     "deletePostConfirm": "Voulez-vous vraiment supprimer cette publication ? Cette action est irréversible.",
@@ -612,7 +621,18 @@
     "messagePlaceholder": "Message dans {{channel}}",
     "attachment": "A envoyé une pièce jointe",
     "pin": "Épingler",
-    "unpin": "Désépingler"
+    "unpin": "Désépingler",
+    "widgets": {
+      "voice": "Vocal",
+      "status": "Statut vocal",
+      "chat": "Chat",
+      "notifications": "Notifications"
+    },
+    "widgetSettings": "Paramètres du widget",
+    "opacity": "Opacité",
+    "moveWidget": "Déplacer le widget",
+    "openApp": "Ouvrir Mutualzz",
+    "close": "Fermer l'overlay"
   },
   "typing": {
     "many": "{{name1}}, {{name2}} et d'autres sont en train d'écrire…",
@@ -771,5 +791,110 @@
       "hidePlayer": "Masquer le lecteur"
     }
   },
-  "you": "Vous"
+  "you": "Vous",
+  "nsfwMedia": {
+    "label": "NSFW",
+    "reveal": "Clique pour voir"
+  },
+  "safetyFilter": {
+    "removed": "Supprimé par le filtre de sécurité",
+    "checking": "Vérification du fichier…",
+    "checkingOwn": "Toi seul le vois jusqu'à la fin de la vérification",
+    "underReview": "En cours d'examen",
+    "underReviewHidden": "Masqué jusqu'à l'examen par notre équipe"
+  },
+  "threads": {
+    "title": "Fils",
+    "create": "Créer un fil",
+    "createTitle": "Créer un fil",
+    "name": "Nom du fil",
+    "namePlaceholder": "Nouveau fil",
+    "private": "Fil privé",
+    "privateHint": "Seules les personnes mentionnées et les modérateurs peuvent le voir.",
+    "autoArchive": "Masquer après inactivité",
+    "autoArchive60": "1 heure",
+    "autoArchive1440": "24 heures",
+    "autoArchive4320": "3 jours",
+    "autoArchive10080": "1 semaine",
+    "active": "Actifs",
+    "archived": "Archivés",
+    "emptyActive": "Aucun fil actif pour le moment.",
+    "emptyArchived": "Aucun fil archivé.",
+    "loadMore": "Charger plus",
+    "join": "Rejoindre",
+    "leave": "Quitter le fil",
+    "settings": "Paramètres du fil",
+    "archive": "Archiver le fil",
+    "unarchive": "Désarchiver le fil",
+    "lock": "Verrouiller le fil",
+    "unlock": "Déverrouiller le fil",
+    "delete": "Supprimer le fil",
+    "deleteTitle": "Supprimer le fil",
+    "deleteBody": "Supprimer {{name}} ? Tous ses messages seront aussi supprimés.",
+    "close": "Fermer le fil",
+    "archivedNotice": "Ce fil est archivé. Envoyer un message le rouvrira.",
+    "lockedNotice": "Ce fil est verrouillé. Seuls les modérateurs peuvent envoyer des messages.",
+    "lockedBadge": "Verrouillé",
+    "privateBadge": "Privé",
+    "invitable": "Tout le monde peut inviter",
+    "invitableHint": "Les membres du fil peuvent ajouter des personnes en les mentionnant.",
+    "failed": "Une erreur s'est produite. Réessayez.",
+    "open": "Ouvrir le fil",
+    "messages_one": "{{count}} message",
+    "messages_other": "{{count}} messages",
+    "openFullView": "Ouvrir en plein écran"
+  },
+  "forum": {
+    "pinPost": "Épingler le sujet",
+    "unpinPost": "Désépingler le sujet",
+    "pinHint": "Les sujets épinglés restent en haut du forum.",
+    "pinned": "Épinglée",
+    "moderatedTag": "Seuls les modérateurs peuvent utiliser ce tag",
+    "firstMessageDeleted": "Le message d'origine a été supprimé",
+    "newPost": "Nouveau sujet",
+    "postFailed": "Impossible de créer le sujet",
+    "guidelines": "Règles du forum",
+    "postTitle": "Titre",
+    "postTitlePlaceholder": "Donne un titre à ton sujet",
+    "tagsRequired": "Tags (choisis-en au moins un)",
+    "tags": "Tags",
+    "postMessage": "Message",
+    "postMessagePlaceholder": "Écris un message…",
+    "spoiler": "Spoiler",
+    "removeFile": "Retirer le fichier",
+    "attachFiles": "Joindre des fichiers",
+    "post": "Publier",
+    "loadFailed": "Impossible de charger les sujets",
+    "searchPosts": "Rechercher des sujets",
+    "sortBy": "Trier par",
+    "sortLatestActivity": "Activité récente",
+    "sortCreationDate": "Date de création",
+    "layoutList": "Liste",
+    "layoutGallery": "Galerie",
+    "emptyTitle": "Aucun sujet pour l'instant",
+    "noMatches": "Aucun sujet ne correspond",
+    "emptyBody": "Lance la première conversation de ce forum.",
+    "searchOrCreate": "Rechercher ou lancer un sujet…",
+    "sortAndView": "Trier et afficher",
+    "viewAs": "Afficher en",
+    "originalPoster": "Auteur du sujet",
+    "originalPosterShort": "OP",
+    "topic": {
+      "name": "Titre",
+      "settings": "Paramètres du sujet",
+      "archive": "Archiver le sujet",
+      "unarchive": "Désarchiver le sujet",
+      "lock": "Verrouiller le sujet",
+      "unlock": "Déverrouiller le sujet",
+      "delete": "Supprimer le sujet",
+      "deleteTitle": "Supprimer le sujet",
+      "deleteBody": "Supprimer {{name}} ? Tous ses messages seront aussi supprimés.",
+      "close": "Fermer le sujet",
+      "leave": "Quitter le sujet",
+      "archivedNotice": "Ce sujet est archivé. Envoyer un message le rouvrira.",
+      "lockedNotice": "Ce sujet est verrouillé. Seuls les modérateurs peuvent envoyer des messages.",
+      "open": "Ouvrir le sujet"
+    },
+    "postingTo": "dans {{channel}}"
+  }
 }

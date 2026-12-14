@@ -49,7 +49,11 @@
       "type": "Kanaltyp",
       "upload": "Ladda upp",
       "voice": "Röstkanal",
-      "voiceDescription": "Häng med röst och video"
+      "voiceDescription": "Häng med röst och video",
+      "forum": "Forum",
+      "forumDescription": "Ämnen med titel och taggar, vart och ett med egna svar",
+      "inCategory": "i {{name}}",
+      "iconHint": "Valfritt. Visas bredvid kanalnamnet."
     },
     "createCategory": {
       "name": "Kategorinamn",
@@ -78,7 +82,8 @@
     "pages": {
       "invites": "Inbjudningar",
       "overview": "Översikt",
-      "permissions": "Behörigheter"
+      "permissions": "Behörigheter",
+      "forum": "Forum"
     },
     "permissions": {
       "addOverwrite": "Lägg till behörighetsöverskrivning",
@@ -90,6 +95,10 @@
         "AttachFiles": {
           "description": "Tillåt medlemmar att bifoga filer",
           "label": "Bifoga filer"
+        },
+        "BypassSlowmode": {
+          "description": "Låter medlemmar skicka meddelanden i den här kanalen utan att vänta på långsamt läge",
+          "label": "Kringgå långsamt läge"
         },
         "Connect": {
           "description": "Tillåt medlemmar att ansluta till denna röstkanal",
@@ -173,6 +182,9 @@
     "restoreIcon": "Återställ ikon",
     "searchTargets": "Sök roller eller medlemmar…",
     "settingsTitle": "Kanalinställningar",
+    "slowmode": "Långsamt läge",
+    "slowmodeHint": "Medlemmar kan skicka ett meddelande per intervall. Medlemmar med Kringgå långsamt läge begränsas inte.",
+    "slowmodeOff": "Av",
     "topic": "Kanalämne",
     "topicHint": "Visas för medlemmar högst upp i kanalen",
     "uploadEmoji": "Ladda upp emoji",
@@ -191,6 +203,72 @@
     "deleteSpaceTitle": "Ta bort \"{{name}}\"?",
     "leaveSpaceBody": "Är du säker på att du vill lämna {{name}}? Denna åtgärd kan inte ångras.",
     "leaveSpaceTitle": "Lämna \"{{name}}\"?"
+  },
+  "discovery": {
+    "applyDescription": "Berätta om ditt space och vem det är för.",
+    "applyTitle": "Ansök",
+    "delisted": "Mutualzz-teamet tog bort ditt space från Utforska. Du kan ansöka igen.",
+    "description": "Listade spaces visas i Utforska, där vem som helst kan hitta dem och gå med utan inbjudan. Mutualzz-teamet granskar varje ansökan.",
+    "listed": "Ditt space är listat i Utforska.",
+    "pending": "Din ansökan granskas.",
+    "placeholder": "Beskriv ditt space och dess community",
+    "progress": "({{current}}/{{required}})",
+    "rejected": "Din senaste ansökan avslogs.",
+    "rejectedUntil": "Din senaste ansökan avslogs. Du kan ansöka igen den {{date}}.",
+    "requirements": {
+      "category": "Minst ett spel eller en egenskap i space-profilen",
+      "description_one": "Beskrivningen är minst {{count}} tecken lång",
+      "description_other": "Beskrivningen är minst {{count}} tecken lång",
+      "icon": "Space har en ikon",
+      "memberCount_one": "Minst {{count}} medlem",
+      "memberCount_other": "Minst {{count}} medlemmar",
+      "ownerAccountAge_one": "Ditt konto är minst {{count}} dag gammalt",
+      "ownerAccountAge_other": "Ditt konto är minst {{count}} dagar gammalt",
+      "ownerStanding": "Ditt konto har inga nya begränsningar",
+      "ownerVerified": "Din e-post är verifierad",
+      "spaceAge_one": "Space är minst {{count}} dag gammalt",
+      "spaceAge_other": "Space är minst {{count}} dagar gammalt",
+      "spaceStanding": "Space är inte låst, arkiverat eller i lockdown"
+    },
+    "requirementsDescription": "Ditt space måste uppfylla allt detta innan du kan ansöka.",
+    "requirementsTitle": "Krav",
+    "response": "Svar från teamet: {{text}}",
+    "submit": "Ansök",
+    "submitted": "Ansökan skickad",
+    "title": "Lista i Utforska",
+    "unlist": "Ta bort från Utforska",
+    "withdraw": "Dra tillbaka ansökan"
+  },
+  "explore": {
+    "anyLanguage": "Alla språk",
+    "clearFilter": "Rensa filter",
+    "description": "Hitta communities att gå med i.",
+    "empty": "Inga spaces än",
+    "emptyHint": "Spaces visas här när de listas i Utforska.",
+    "featuredDescription": "Officiella, verifierade och partner-spaces.",
+    "featuredTitle": "Utvalda spaces",
+    "goToSpace": "Gå till space",
+    "join": "Gå med",
+    "languageLabel": "Språk",
+    "loadMore": "Ladda fler",
+    "loading": "Laddar…",
+    "noResults": "Inga spaces hittades",
+    "noResultsHint": "Prova en annan sökning eller ett annat filter.",
+    "nsfw": "NSFW",
+    "onlineCount_one": "{{count}} online",
+    "onlineCount_other": "{{count}} online",
+    "search": "Sök spaces",
+    "sidebar": {
+      "all": "Alla spaces",
+      "featured": "Utvalda"
+    },
+    "sort": {
+      "members": "Flest medlemmar",
+      "newest": "Nyast",
+      "online": "Flest online"
+    },
+    "sortLabel": "Sortera efter",
+    "title": "Utforska spaces"
   },
   "expressions": {
     "emojiLimit": "Tyvärr är den nuvarande gränsen för emojis du kan ladda upp 100, eftersom appen är i beta och lagring är ett problem just nu",
@@ -267,6 +345,7 @@
   "menu": {
     "deleteSpace": "Ta bort utrymme",
     "leaveSpace": "Lämna utrymme",
+    "links": "Länkar",
     "reportSpace": "Rapportera utrymme",
     "spaceSettings": "Utrymmesinställningar"
   },
@@ -311,14 +390,30 @@
     },
     "pages": {
       "bans": "Bannlysningar",
+      "explore": "Utforska",
       "expressions": "Uttryck",
       "invites": "Inbjudningar",
       "minecraftBridge": "Minecraft-bridge",
+      "overview": "Översikt",
       "partner": "Partner",
       "profile": "Profil",
       "roles": "Roller",
       "theme": "Tema"
     }
+  },
+  "nsfwLock": {
+    "body": "Slå på NSFW-innehåll i Inställningar för att se det. Du bekräftar din ålder bara en gång.",
+    "channelTitle": "Den här kanalen är NSFW",
+    "openSettings": "Öppna inställningar",
+    "spaceTitle": "Det här spacet är NSFW"
+  },
+  "nsfwSetting": {
+    "channelDescription": "Bara medlemmar som har slagit på NSFW-innehåll kan läsa eller skicka meddelanden här.",
+    "channelTitle": "NSFW-kanal",
+    "lockedByStaff": "Mutualzz-teamet markerade detta som NSFW. Bara teamet kan ändra det.",
+    "needsNsfw": "Slå på NSFW-innehåll i dina egna inställningar innan du markerar detta som NSFW.",
+    "spaceDescription": "Alla kanaler i det här spacet räknas som NSFW. Medlemmar som inte har slagit på NSFW-innehåll stängs ute, och nya medlemmar behöver ha det på för att gå med.",
+    "spaceTitle": "NSFW-space"
   },
   "overviewDescription": "Hantera roller, inbjudningar, uttryck och moderering",
   "partner": {
@@ -334,12 +429,47 @@
     "title": "Bli partner"
   },
   "profile": {
+    "addGame": "Lägg till spel",
+    "addLink": "Lägg till länk",
+    "banner": "Banner",
+    "bannerColor": "Bannerfärg",
+    "bannerColorHint": "Används när ingen bannerbild är vald",
+    "bannerHint": "Visas överst i din kanallista och i inbjudningar",
+    "cancelImage": "Avbryt",
+    "changeImage": "Byt bild",
     "description": "Beskrivning",
     "descriptionPlaceholder": "Skriv något om ditt utrymme…",
+    "gameSearchPlaceholder": "Sök spel",
+    "games": "Spel",
+    "gamesHint": "Spel som din community spelar",
     "genericError": "Ett fel uppstod",
+    "httpsOnly": "Länkar måste börja med https://",
+    "inviteBackground": "Inbjudningsbakgrund",
+    "inviteBackgroundHint": "Visas bakom din inbjudningssida och anslutningsskärmen",
+    "language": "Språk",
+    "languageHint": "Huvudspråket som talas i din space",
+    "links": "Länkar",
+    "linksHint": "Din webbplats och sociala medier. Namnet och ikonen kommer från själva länken",
     "name": "Namn",
+    "noGamesFound": "Inga spel hittades",
+    "noLanguage": "Inte valt",
+    "preview": "Förhandsvisning",
+    "removeGame": "Ta bort {{name}}",
+    "removeImage": "Ta bort bild",
+    "removeLink": "Ta bort länk",
+    "removeTrait": "Ta bort {{text}}",
+    "resetColor": "Återställ färg",
+    "restoreImage": "Ångra borttagning",
+    "showLinks": "Visa länkar",
+    "showLinksHint": "Visa de här länkarna på ditt space-kort och i space-menyn",
     "spaceIcon": "Utrymmesikon",
-    "updatedSuccess": "Utrymmet har uppdaterats"
+    "traitDuplicate": "Den här egenskapen är redan tillagd",
+    "traitEmoji": "Egenskapens emoji",
+    "traitPlaceholder": "Lägg till en egenskap",
+    "traits": "Egenskaper",
+    "traitsHint": "Taggar som beskriver din space, som musikgenrer eller intressen",
+    "updatedSuccess": "Utrymmet har uppdaterats",
+    "uploadImage": "Ladda upp bild"
   },
   "roles": {
     "actionsColumn": "Åtgärder",
@@ -417,6 +547,10 @@
         "BanMembers": {
           "description": "Bannlysning tar bort medlemmar från detta utrymme och förhindrar dem från att gå med igen tills bannlysningen hävs",
           "label": "Bannlys medlemmar"
+        },
+        "BypassSlowmode": {
+          "description": "Låter medlemmar skicka meddelanden utan att vänta på långsamt läge",
+          "label": "Kringgå långsamt läge"
         },
         "Connect": {
           "description": "Tillåt medlemmar att ansluta till röstkanaler",
@@ -539,6 +673,7 @@
     "directMessages": "Direktmeddelanden",
     "doneReordering": "Klar",
     "doneReorderingA11y": "Klar med omordning av Spaces",
+    "explore": "Utforska spaces",
     "friends": "Vänner",
     "moreOptions": "Fler alternativ",
     "reorder": "Ordna om",
@@ -584,5 +719,28 @@
     "save": "Spara",
     "title": "Egen URL",
     "updated": "Egen URL uppdaterad"
+  },
+  "forum": {
+    "tags": "Taggar",
+    "tagsHint": "Taggar hjälper till att sortera ämnen. Ett forum kan ha upp till {{count}} taggar.",
+    "tagEmoji": "Taggens emoji",
+    "tagName": "Taggnamn",
+    "moderated": "Bara moderatorer",
+    "moderatedHint": "Bara medlemmar med Hantera trådar kan lägga till eller ta bort den här taggen.",
+    "removeTag": "Ta bort tagg",
+    "addTag": "Lägg till tagg",
+    "requireTag": "Kräv en tagg",
+    "requireTagHint": "Nya ämnen behöver minst en tagg.",
+    "defaultReaction": "Standardreaktion",
+    "defaultReactionHint": "Visas som en reaktion med ett klick på varje ämne.",
+    "clearDefaultReaction": "Ta bort standardreaktion",
+    "defaultSort": "Standardsortering",
+    "defaultLayout": "Standardlayout",
+    "defaultLayoutHint": "Galleriet visar varje ämnes första bild som ett stort kort.",
+    "defaultPostSlowmode": "Standardläge för långsamma ämnen",
+    "defaultPostSlowmodeHint": "Kopieras till varje nytt ämne när det skapas.",
+    "guidelines": "Forumregler",
+    "guidelinesHint": "Visas högst upp i forumet och när någon startar ett ämne.",
+    "postCreationSlowmodeHint": "Begränsar hur ofta medlemmar kan starta ämnen."
   }
 }

@@ -139,7 +139,9 @@
     "hours_one": "{{count}} 小時",
     "hours_other": "{{count}} 小時",
     "minutes_one": "{{count}} 分鐘",
-    "minutes_other": "{{count}} 分鐘"
+    "minutes_other": "{{count}} 分鐘",
+    "seconds_one": "{{count}} 秒",
+    "seconds_other": "{{count}} 秒"
   },
   "editable": {
     "addToDictionary": "加入辭典",
@@ -151,6 +153,11 @@
   "errors": {
     "requestFailed": "請求失敗",
     "requestFailedWithStatus": "請求失敗 ({{status}})",
+    "safetyFilter": {
+      "blocked": "此圖片已被安全過濾器封鎖。",
+      "review": "我們的團隊正在審核此圖片，通過後會通知你。",
+      "unavailable": "圖片上傳暫時無法使用，請稍後再試。"
+    },
     "sessionExpired": "你的工作階段已過期。請重新登入。",
     "unknown": "未知錯誤"
   },
@@ -292,7 +299,31 @@
     "unreadMentions_other": "{{count}} 則未讀提及",
     "unreads": "未讀",
     "youWereMentioned": "有人提到了你",
-    "cosmeticRemoved": "{{name}} 已被 Mutualzz 工作人員移除，不會再顯示在任何地方"
+    "cosmeticRemoved": "{{name}} 已被 Mutualzz 工作人員移除，不會再顯示在任何地方",
+    "childSafetyLinkSignalSpace": "兒童安全：某個空間最近的訊息大多是匿名檔案代管連結。",
+    "childSafetyLinkSignalUser": "兒童安全：某個帳號最近的貼文大多是匿名檔案代管連結。",
+    "childSafetyMatch": "兒童安全：一個上傳檔案與已知雜湊相符。上傳該檔案的帳號已停用。",
+    "childSafetyMatchSpace": "兒童安全：一個上傳檔案與已知雜湊相符。上傳該檔案的帳號已停用，空間已鎖定。",
+    "childSafetyNcmecFailed": "兒童安全：一份 CyberTipline 報告在所有重試後仍然失敗。",
+    "childSafetyRecordFailed": "兒童安全：一起事件未能完整記錄。請查看伺服器日誌。",
+    "childSafetyReport": "兒童安全：有人提交了一份兒童安全檢舉。",
+    "childSafetyScannerDown": "兒童安全：圖片掃描失敗，因此媒體上傳已被封鎖。",
+    "safetyMediaClearedAttachment": "{{name}} 已通過審核，現在重新可見。",
+    "safetyMediaClearedUpload": "你的圖片已通過審核，現在可以重新設定。",
+    "safetyMediaRemoved": "{{name}} 已被安全過濾器移除。如果你認為這是誤判，請聯絡支援。",
+    "safetyMediaRemovedReview": "{{name}} 經審核後已被 Mutualzz 工作人員移除。如果你認為這是誤判，請聯絡支援。",
+    "safetyMediaReview": "{{name}} 在團隊審核前會保持隱藏。",
+    "safetyPostMarkedNsfw": "安全過濾器已將你的貼文標記為 NSFW，只有能檢視 NSFW 內容的人才看得到。",
+    "safetyPostMarkedNsfwReview": "經審核，Mutualzz 工作人員已將你的貼文標記為 NSFW，只有能檢視 NSFW 內容的人才看得到。",
+    "safetyStaffFailed": "一個上傳無法掃描，已被暫扣。打開工作人員面板進行審核。",
+    "safetyStaffRemoved": "安全過濾器移除了一個上傳。打開工作人員面板查看。",
+    "safetyStaffScannerDown": "上傳掃描器已停止運作。恢復前，新媒體會被暫扣。",
+    "safetyUnnamedUpload": "你的上傳",
+    "spaceDiscoveryApplication": "{{space}} 申請在探索中展示。",
+    "spaceDiscoveryApproved": "{{space}} 現已在探索中展示。",
+    "spaceDiscoveryDelisted": "Mutualzz 工作人員已將 {{space}} 從探索中移除：{{reason}}",
+    "spaceDiscoveryRejected": "你為 {{space}} 提交的探索申請被拒絕了。",
+    "spaceDiscoveryRejectedReason": "你為 {{space}} 提交的探索申請被拒絕了：{{reason}}"
   },
   "open": "開啟",
   "proceed": "繼續",
@@ -330,6 +361,7 @@
     "description": "檢舉由工作人員審核。請選擇最符合的原因。",
     "detailsPlaceholder": "補充更多詳情（選填）",
     "reasons": {
+      "child_safety": "兒童安全",
       "copyright": "侵犯著作權或違反授權",
       "harassment": "騷擾或虐待",
       "hate_speech": "仇恨言論",

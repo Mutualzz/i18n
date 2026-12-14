@@ -139,7 +139,9 @@
     "hours_one": "{{count}} hora",
     "hours_other": "{{count}} horas",
     "minutes_one": "{{count}} minuto",
-    "minutes_other": "{{count}} minutos"
+    "minutes_other": "{{count}} minutos",
+    "seconds_one": "{{count}} segundo",
+    "seconds_other": "{{count}} segundos"
   },
   "editable": {
     "addToDictionary": "Adicionar ao dicionário",
@@ -151,6 +153,11 @@
   "errors": {
     "requestFailed": "Falha na solicitação",
     "requestFailedWithStatus": "Falha na solicitação ({{status}})",
+    "safetyFilter": {
+      "blocked": "Esta imagem foi bloqueada pelo filtro de segurança.",
+      "review": "Nossa equipe está analisando esta imagem. Você vai receber um aviso quando ela for aprovada.",
+      "unavailable": "O envio de imagens está temporariamente indisponível. Tente de novo em instantes."
+    },
     "sessionExpired": "Sua sessão expirou. Entre novamente.",
     "unknown": "Erro desconhecido"
   },
@@ -292,7 +299,31 @@
     "unreadMentions_other": "{{count}} menções não lidas",
     "unreads": "Não lidas",
     "youWereMentioned": "Você foi mencionado",
-    "cosmeticRemoved": "{{name}} foi removido pela equipe do Mutualzz e não aparece mais em lugar nenhum"
+    "cosmeticRemoved": "{{name}} foi removido pela equipe do Mutualzz e não aparece mais em lugar nenhum",
+    "childSafetyLinkSignalSpace": "Segurança infantil: as mensagens recentes de um espaço são em sua maioria links para serviços anônimos de arquivos.",
+    "childSafetyLinkSignalUser": "Segurança infantil: as publicações recentes de uma conta são em sua maioria links para serviços anônimos de arquivos.",
+    "childSafetyMatch": "Segurança infantil: um envio correspondeu a um hash conhecido. A conta que enviou foi desativada.",
+    "childSafetyMatchSpace": "Segurança infantil: um envio correspondeu a um hash conhecido. A conta que enviou foi desativada e o espaço bloqueado.",
+    "childSafetyNcmecFailed": "Segurança infantil: uma denúncia ao CyberTipline falhou após todas as tentativas.",
+    "childSafetyRecordFailed": "Segurança infantil: um incidente não pôde ser registrado por completo. Verifique os logs do servidor.",
+    "childSafetyReport": "Segurança infantil: alguém enviou uma denúncia de segurança infantil.",
+    "childSafetyScannerDown": "Segurança infantil: a verificação de imagens está falhando, então os envios de mídia estão bloqueados.",
+    "safetyMediaClearedAttachment": "{{name}} foi aprovado e está visível de novo.",
+    "safetyMediaClearedUpload": "Sua imagem foi aprovada. Você já pode defini-la de novo.",
+    "safetyMediaRemoved": "{{name}} foi removido pelo filtro de segurança. Se achar que é um erro, fale com o suporte.",
+    "safetyMediaRemovedReview": "{{name}} foi removido pela equipe do Mutualzz após uma análise. Se achar que é um erro, fale com o suporte.",
+    "safetyMediaReview": "{{name}} fica oculto até nossa equipe analisar.",
+    "safetyPostMarkedNsfw": "O filtro de segurança marcou sua publicação como NSFW, então só quem pode ver conteúdo NSFW a vê.",
+    "safetyPostMarkedNsfwReview": "A equipe do Mutualzz marcou sua publicação como NSFW após uma análise, então só quem pode ver conteúdo NSFW a vê.",
+    "safetyStaffFailed": "Um arquivo não pôde ser analisado e está retido. Abra o painel da staff para analisar.",
+    "safetyStaffRemoved": "O filtro de segurança removeu um arquivo. Abra o painel da staff para ver.",
+    "safetyStaffScannerDown": "O analisador de arquivos está fora do ar. Mídias novas ficam retidas até ele voltar.",
+    "safetyUnnamedUpload": "Seu arquivo",
+    "spaceDiscoveryApplication": "{{space}} pediu para aparecer no Explorar.",
+    "spaceDiscoveryApproved": "{{space}} agora está listado no Explorar.",
+    "spaceDiscoveryDelisted": "A equipe do Mutualzz removeu {{space}} do Explorar: {{reason}}",
+    "spaceDiscoveryRejected": "Sua inscrição no Explorar para {{space}} foi recusada.",
+    "spaceDiscoveryRejectedReason": "Sua inscrição no Explorar para {{space}} foi recusada: {{reason}}"
   },
   "open": "Abrir",
   "proceed": "Continuar",
@@ -331,6 +362,7 @@
     "description": "As denúncias são analisadas pela equipe. Escolha o motivo que melhor se encaixa.",
     "detailsPlaceholder": "Adicione mais detalhes (opcional)",
     "reasons": {
+      "child_safety": "Segurança infantil",
       "copyright": "Violação de direitos autorais ou licença",
       "harassment": "Assédio ou abuso",
       "hate_speech": "Discurso de ódio",

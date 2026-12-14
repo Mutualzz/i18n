@@ -49,7 +49,11 @@
       "type": "Kanaaltype",
       "upload": "Uploaden",
       "voice": "Spraakkanaal",
-      "voiceDescription": "Hang rond met spraak en video"
+      "voiceDescription": "Hang rond met spraak en video",
+      "forum": "Forum",
+      "forumDescription": "Onderwerpen met titel en tags, elk met eigen reacties",
+      "inCategory": "in {{name}}",
+      "iconHint": "Optioneel. Wordt naast de kanaalnaam getoond."
     },
     "createCategory": {
       "name": "Categorienaam",
@@ -78,7 +82,8 @@
     "pages": {
       "invites": "Uitnodigingen",
       "overview": "Overzicht",
-      "permissions": "Machtigingen"
+      "permissions": "Machtigingen",
+      "forum": "Forum"
     },
     "permissions": {
       "addOverwrite": "Toestemming overschrijven toevoegen",
@@ -90,6 +95,10 @@
         "AttachFiles": {
           "description": "Sta leden toe bestanden bij te voegen",
           "label": "Bestanden bijvoegen"
+        },
+        "BypassSlowmode": {
+          "description": "Staat leden toe berichten in dit kanaal te sturen zonder op slowmode te wachten",
+          "label": "Slowmode omzeilen"
         },
         "Connect": {
           "description": "Sta leden toe verbinding te maken met dit spraakkanaal",
@@ -173,6 +182,9 @@
     "restoreIcon": "Icoon herstellen",
     "searchTargets": "Zoek rollen of leden…",
     "settingsTitle": "Kanaalinstellingen",
+    "slowmode": "Slowmode",
+    "slowmodeHint": "Leden kunnen één bericht per interval sturen. Leden met Slowmode omzeilen zijn niet beperkt.",
+    "slowmodeOff": "Uit",
     "topic": "Kanaalonderwerp",
     "topicHint": "Wordt bovenaan het kanaal getoond aan leden",
     "uploadEmoji": "Emoji uploaden",
@@ -191,6 +203,72 @@
     "deleteSpaceTitle": "'{{name}}' verwijderen?",
     "leaveSpaceBody": "Weet u zeker dat u {{name}} wilt verlaten? Deze actie kan niet ongedaan worden gemaakt.",
     "leaveSpaceTitle": "'{{name}}' verlaten?"
+  },
+  "discovery": {
+    "applyDescription": "Vertel ons over je space en voor wie die is.",
+    "applyTitle": "Aanvragen",
+    "delisted": "Het Mutualzz-team heeft je space uit Ontdekken gehaald. Je kunt opnieuw aanvragen.",
+    "description": "Vermelde spaces verschijnen in Ontdekken, waar iedereen ze kan vinden en zonder uitnodiging kan joinen. Het Mutualzz-team beoordeelt elke aanvraag.",
+    "listed": "Je space staat in Ontdekken.",
+    "pending": "Je aanvraag wordt beoordeeld.",
+    "placeholder": "Beschrijf je space en de community",
+    "progress": "({{current}}/{{required}})",
+    "rejected": "Je laatste aanvraag is afgewezen.",
+    "rejectedUntil": "Je laatste aanvraag is afgewezen. Je kunt op {{date}} opnieuw aanvragen.",
+    "requirements": {
+      "category": "Minstens één game of eigenschap op het spaceprofiel",
+      "description_one": "Beschrijving is minstens {{count}} teken lang",
+      "description_other": "Beschrijving is minstens {{count}} tekens lang",
+      "icon": "Space heeft een pictogram",
+      "memberCount_one": "Minstens {{count}} lid",
+      "memberCount_other": "Minstens {{count}} leden",
+      "ownerAccountAge_one": "Je account is minstens {{count}} dag oud",
+      "ownerAccountAge_other": "Je account is minstens {{count}} dagen oud",
+      "ownerStanding": "Je account heeft geen recente beperkingen",
+      "ownerVerified": "Je e-mail is geverifieerd",
+      "spaceAge_one": "Space is minstens {{count}} dag oud",
+      "spaceAge_other": "Space is minstens {{count}} dagen oud",
+      "spaceStanding": "Space is niet vergrendeld, gearchiveerd of in lockdown"
+    },
+    "requirementsDescription": "Je space moet aan al deze eisen voldoen voordat je kunt aanvragen.",
+    "requirementsTitle": "Vereisten",
+    "response": "Reactie van het team: {{text}}",
+    "submit": "Aanvragen",
+    "submitted": "Aanvraag verzonden",
+    "title": "Vermelden in Ontdekken",
+    "unlist": "Uit Ontdekken halen",
+    "withdraw": "Aanvraag intrekken"
+  },
+  "explore": {
+    "anyLanguage": "Elke taal",
+    "clearFilter": "Filter wissen",
+    "description": "Vind communities om te joinen.",
+    "empty": "Nog geen spaces",
+    "emptyHint": "Spaces verschijnen hier zodra ze in Ontdekken staan.",
+    "featuredDescription": "Officiële, geverifieerde en partnerspaces.",
+    "featuredTitle": "Uitgelichte spaces",
+    "goToSpace": "Naar space",
+    "join": "Joinen",
+    "languageLabel": "Taal",
+    "loadMore": "Meer laden",
+    "loading": "Laden…",
+    "noResults": "Geen spaces gevonden",
+    "noResultsHint": "Probeer een andere zoekopdracht of filter.",
+    "nsfw": "NSFW",
+    "onlineCount_one": "{{count}} online",
+    "onlineCount_other": "{{count}} online",
+    "search": "Spaces zoeken",
+    "sidebar": {
+      "all": "Alle spaces",
+      "featured": "Uitgelicht"
+    },
+    "sort": {
+      "members": "Meeste leden",
+      "newest": "Nieuwste",
+      "online": "Meeste online"
+    },
+    "sortLabel": "Sorteren op",
+    "title": "Spaces ontdekken"
   },
   "expressions": {
     "emojiLimit": "Helaas is de huidige limiet van emoji's die je kunt uploaden 100, omdat de app zich in de bètafase bevindt en opslag voorlopig een probleem is",
@@ -267,6 +345,7 @@
   "menu": {
     "deleteSpace": "Ruimte verwijderen",
     "leaveSpace": "Laat ruimte over",
+    "links": "Links",
     "reportSpace": "Rapporteer ruimte",
     "spaceSettings": "Ruimte-instellingen"
   },
@@ -311,14 +390,30 @@
     },
     "pages": {
       "bans": "Verbanningen",
+      "explore": "Ontdekken",
       "expressions": "Expressies",
       "invites": "Uitnodigingen",
       "minecraftBridge": "Minecraft-bridge",
+      "overview": "Overzicht",
       "partner": "Partner",
       "profile": "Profiel",
       "roles": "Rollen",
       "theme": "Thema"
     }
+  },
+  "nsfwLock": {
+    "body": "Zet NSFW-inhoud aan in Instellingen om het te zien. Je bevestigt je leeftijd maar één keer.",
+    "channelTitle": "Dit kanaal is NSFW",
+    "openSettings": "Instellingen openen",
+    "spaceTitle": "Deze space is NSFW"
+  },
+  "nsfwSetting": {
+    "channelDescription": "Alleen leden die NSFW-inhoud hebben aangezet, kunnen hier berichten lezen of sturen.",
+    "channelTitle": "NSFW-kanaal",
+    "lockedByStaff": "Het Mutualzz-team heeft dit als NSFW gemarkeerd. Alleen het team kan dit wijzigen.",
+    "needsNsfw": "Zet NSFW-inhoud aan in je eigen instellingen voordat je dit als NSFW markeert.",
+    "spaceDescription": "Elk kanaal in deze space geldt als NSFW. Leden die NSFW-inhoud niet hebben aangezet, worden buitengesloten, en nieuwe leden hebben het nodig om lid te worden.",
+    "spaceTitle": "NSFW-space"
   },
   "overviewDescription": "Beheer rollen, uitnodigingen, uitdrukkingen en moderatie",
   "partner": {
@@ -334,12 +429,47 @@
     "title": "Word partner"
   },
   "profile": {
+    "addGame": "Game toevoegen",
+    "addLink": "Link toevoegen",
+    "banner": "Banner",
+    "bannerColor": "Bannerkleur",
+    "bannerColorHint": "Gebruikt als er geen bannerafbeelding is ingesteld",
+    "bannerHint": "Getoond bovenaan je kanaallijst en bij uitnodigingen",
+    "cancelImage": "Annuleren",
+    "changeImage": "Afbeelding wijzigen",
     "description": "Beschrijving",
     "descriptionPlaceholder": "Schrijf iets over je ruimte…",
+    "gameSearchPlaceholder": "Games zoeken",
+    "games": "Games",
+    "gamesHint": "Games die je community speelt",
     "genericError": "Er is een fout opgetreden",
+    "httpsOnly": "Links moeten beginnen met https://",
+    "inviteBackground": "Uitnodigingsachtergrond",
+    "inviteBackgroundHint": "Getoond achter je uitnodigingspagina en het deelnamescherm",
+    "language": "Taal",
+    "languageHint": "De hoofdtaal die in je space wordt gesproken",
+    "links": "Links",
+    "linksHint": "Je website en socials. De naam en het pictogram komen uit de link zelf",
     "name": "Naam",
+    "noGamesFound": "Geen games gevonden",
+    "noLanguage": "Niet ingesteld",
+    "preview": "Voorbeeld",
+    "removeGame": "{{name}} verwijderen",
+    "removeImage": "Afbeelding verwijderen",
+    "removeLink": "Link verwijderen",
+    "removeTrait": "{{text}} verwijderen",
+    "resetColor": "Kleur herstellen",
+    "restoreImage": "Verwijderen ongedaan maken",
+    "showLinks": "Links tonen",
+    "showLinksHint": "Toon deze links op je spacekaart en in het spacemenu",
     "spaceIcon": "Ruimtepictogram",
-    "updatedSuccess": "Ruimte succesvol bijgewerkt"
+    "traitDuplicate": "Deze eigenschap is al toegevoegd",
+    "traitEmoji": "Emoji van eigenschap",
+    "traitPlaceholder": "Eigenschap toevoegen",
+    "traits": "Eigenschappen",
+    "traitsHint": "Tags die je space beschrijven, zoals muziekgenres of interesses",
+    "updatedSuccess": "Ruimte succesvol bijgewerkt",
+    "uploadImage": "Afbeelding uploaden"
   },
   "roles": {
     "actionsColumn": "Acties",
@@ -417,6 +547,10 @@
         "BanMembers": {
           "description": "Ban verwijdert leden uit deze ruimte en voorkomt dat ze weer lid worden totdat de verbanning is opgeheven",
           "label": "Leden verbieden"
+        },
+        "BypassSlowmode": {
+          "description": "Staat leden toe berichten te sturen zonder op slowmode te wachten",
+          "label": "Slowmode omzeilen"
         },
         "Connect": {
           "description": "Sta leden toe verbinding te maken met spraakkanalen",
@@ -539,6 +673,7 @@
     "directMessages": "Privéberichten",
     "doneReordering": "Klaar",
     "doneReorderingA11y": "Herschikken van ruimtes voltooid",
+    "explore": "Spaces ontdekken",
     "friends": "Vrienden",
     "moreOptions": "Meer opties",
     "reorder": "Herschikken",
@@ -584,5 +719,28 @@
     "save": "Opslaan",
     "title": "Aangepaste URL",
     "updated": "Aangepaste URL bijgewerkt"
+  },
+  "forum": {
+    "tags": "Tags",
+    "tagsHint": "Tags helpen onderwerpen te sorteren. Een forum kan tot {{count}} tags hebben.",
+    "tagEmoji": "Tag-emoji",
+    "tagName": "Tagnaam",
+    "moderated": "Alleen mods",
+    "moderatedHint": "Alleen leden met Threads beheren kunnen deze tag toevoegen of verwijderen.",
+    "removeTag": "Tag verwijderen",
+    "addTag": "Tag toevoegen",
+    "requireTag": "Tag verplicht",
+    "requireTagHint": "Nieuwe onderwerpen hebben minstens één tag nodig.",
+    "defaultReaction": "Standaardreactie",
+    "defaultReactionHint": "Getoond als reactie met één klik op elk onderwerp.",
+    "clearDefaultReaction": "Standaardreactie verwijderen",
+    "defaultSort": "Standaardsortering",
+    "defaultLayout": "Standaardweergave",
+    "defaultLayoutHint": "De galerij toont de eerste afbeelding van elk onderwerp als grote kaart.",
+    "defaultPostSlowmode": "Standaard slowmode voor onderwerpen",
+    "defaultPostSlowmodeHint": "Wordt bij het maken naar elk nieuw onderwerp gekopieerd.",
+    "guidelines": "Forumrichtlijnen",
+    "guidelinesHint": "Getoond bovenaan het forum en wanneer iemand een onderwerp start.",
+    "postCreationSlowmodeHint": "Beperkt hoe vaak leden onderwerpen kunnen starten."
   }
 }

@@ -53,7 +53,11 @@
       "type": "نوع القناة",
       "upload": "رفع",
       "voice": "قناة صوتية",
-      "voiceDescription": "تواصل بالصوت والفيديو"
+      "voiceDescription": "تواصل بالصوت والفيديو",
+      "forum": "منتدى",
+      "forumDescription": "مواضيع بعناوين ووسوم، لكل منها ردودها الخاصة",
+      "inCategory": "في {{name}}",
+      "iconHint": "اختياري. يظهر بجانب اسم القناة."
     },
     "createCategory": {
       "name": "اسم الفئة",
@@ -82,7 +86,8 @@
     "pages": {
       "invites": "الدعوات",
       "overview": "نظرة عامة",
-      "permissions": "الصلاحيات"
+      "permissions": "الصلاحيات",
+      "forum": "المنتدى"
     },
     "permissions": {
       "addOverwrite": "إضافة تجاوز صلاحية",
@@ -94,6 +99,10 @@
         "AttachFiles": {
           "description": "السماح للأعضاء بإرفاق ملفات",
           "label": "إرفاق ملفات"
+        },
+        "BypassSlowmode": {
+          "description": "السماح للأعضاء بإرسال الرسائل في هذه القناة دون انتظار الوضع البطيء",
+          "label": "تجاوز الوضع البطيء"
         },
         "Connect": {
           "description": "السماح للأعضاء بالاتصال بهذه القناة الصوتية",
@@ -177,6 +186,9 @@
     "restoreIcon": "استعادة الأيقونة",
     "searchTargets": "البحث عن أدوار أو أعضاء…",
     "settingsTitle": "إعدادات القناة",
+    "slowmode": "الوضع البطيء",
+    "slowmodeHint": "يمكن للأعضاء إرسال رسالة واحدة في كل فترة. الأعضاء الذين لديهم تجاوز الوضع البطيء غير مقيدين.",
+    "slowmodeOff": "إيقاف",
     "topic": "موضوع القناة",
     "topicHint": "يُعرض للأعضاء في أعلى القناة",
     "uploadEmoji": "رفع رمز تعبيري",
@@ -195,6 +207,92 @@
     "deleteSpaceTitle": "حذف \"{{name}}\"؟",
     "leaveSpaceBody": "هل أنت متأكد أنك تريد مغادرة {{name}}؟ لا يمكن التراجع عن هذا الإجراء.",
     "leaveSpaceTitle": "مغادرة \"{{name}}\"؟"
+  },
+  "discovery": {
+    "applyDescription": "أخبرنا عن مساحتك ولمن هي.",
+    "applyTitle": "تقديم",
+    "delisted": "أزال فريق Mutualzz مساحتك من الاستكشاف. يمكنك التقديم مرة أخرى.",
+    "description": "تظهر المساحات المدرجة في الاستكشاف، حيث يمكن لأي شخص العثور عليها والانضمام دون دعوة. يراجع فريق Mutualzz كل طلب.",
+    "listed": "مساحتك مدرجة في الاستكشاف.",
+    "pending": "طلبك قيد المراجعة.",
+    "placeholder": "صف مساحتك ومجتمعها",
+    "progress": "({{current}}/{{required}})",
+    "rejected": "تم رفض طلبك الأخير.",
+    "rejectedUntil": "تم رفض طلبك الأخير. يمكنك التقديم مرة أخرى في {{date}}.",
+    "requirements": {
+      "category": "لعبة أو سمة واحدة على الأقل في ملف المساحة",
+      "description_few": "الوصف {{count}} أحرف على الأقل",
+      "description_many": "الوصف {{count}} حرفًا على الأقل",
+      "description_one": "الوصف {{count}} حرف على الأقل",
+      "description_other": "الوصف {{count}} حرفًا على الأقل",
+      "description_two": "الوصف {{count}} حرف على الأقل",
+      "description_zero": "الوصف {{count}} حرف على الأقل",
+      "icon": "للمساحة أيقونة",
+      "memberCount_few": "{{count}} أعضاء على الأقل",
+      "memberCount_many": "{{count}} عضوًا على الأقل",
+      "memberCount_one": "عضو واحد على الأقل ({{count}})",
+      "memberCount_other": "{{count}} عضوًا على الأقل",
+      "memberCount_two": "عضو واحد على الأقل ({{count}})",
+      "memberCount_zero": "عضو واحد على الأقل ({{count}})",
+      "ownerAccountAge_few": "عمر حسابك {{count}} أيام على الأقل",
+      "ownerAccountAge_many": "عمر حسابك {{count}} يومًا على الأقل",
+      "ownerAccountAge_one": "عمر حسابك {{count}} يوم على الأقل",
+      "ownerAccountAge_other": "عمر حسابك {{count}} يومًا على الأقل",
+      "ownerAccountAge_two": "عمر حسابك {{count}} يوم على الأقل",
+      "ownerAccountAge_zero": "عمر حسابك {{count}} يوم على الأقل",
+      "ownerStanding": "لا توجد قيود حديثة على حسابك",
+      "ownerVerified": "بريدك الإلكتروني مُوثّق",
+      "spaceAge_few": "عمر المساحة {{count}} أيام على الأقل",
+      "spaceAge_many": "عمر المساحة {{count}} يومًا على الأقل",
+      "spaceAge_one": "عمر المساحة {{count}} يوم على الأقل",
+      "spaceAge_other": "عمر المساحة {{count}} يومًا على الأقل",
+      "spaceAge_two": "عمر المساحة {{count}} يوم على الأقل",
+      "spaceAge_zero": "عمر المساحة {{count}} يوم على الأقل",
+      "spaceStanding": "المساحة غير مقفلة أو مؤرشفة أو في وضع الإغلاق"
+    },
+    "requirementsDescription": "يجب أن تستوفي مساحتك كل ما يلي قبل التقديم.",
+    "requirementsTitle": "المتطلبات",
+    "response": "رد الفريق: {{text}}",
+    "submit": "تقديم",
+    "submitted": "تم إرسال الطلب",
+    "title": "الإدراج في الاستكشاف",
+    "unlist": "الإزالة من الاستكشاف",
+    "withdraw": "سحب الطلب"
+  },
+  "explore": {
+    "anyLanguage": "أي لغة",
+    "clearFilter": "مسح عامل التصفية",
+    "description": "اعثر على مجتمعات للانضمام إليها.",
+    "empty": "لا توجد مساحات بعد",
+    "emptyHint": "تظهر المساحات هنا بعد إدراجها في الاستكشاف.",
+    "featuredDescription": "مساحات رسمية وموثقة وشريكة.",
+    "featuredTitle": "مساحات مميزة",
+    "goToSpace": "الذهاب إلى المساحة",
+    "join": "انضمام",
+    "languageLabel": "اللغة",
+    "loadMore": "تحميل المزيد",
+    "loading": "جارٍ التحميل…",
+    "noResults": "لم يتم العثور على مساحات",
+    "noResultsHint": "جرّب بحثًا أو عامل تصفية مختلفًا.",
+    "nsfw": "NSFW",
+    "onlineCount_few": "{{count}} متصلين",
+    "onlineCount_many": "{{count}} متصلًا",
+    "onlineCount_one": "{{count}} متصل",
+    "onlineCount_other": "{{count}} متصلًا",
+    "onlineCount_two": "{{count}} متصل",
+    "onlineCount_zero": "{{count}} متصل",
+    "search": "البحث في المساحات",
+    "sidebar": {
+      "all": "كل المساحات",
+      "featured": "مميزة"
+    },
+    "sort": {
+      "members": "الأكثر أعضاءً",
+      "newest": "الأحدث",
+      "online": "الأكثر اتصالًا"
+    },
+    "sortLabel": "الترتيب حسب",
+    "title": "استكشاف المساحات"
   },
   "expressions": {
     "emojiLimit": "للأسف الحد الحالي للرموز التي يمكنك رفعها هو 100، لأن التطبيق في مرحلة تجريبية والتخزين مشكلة حاليًا",
@@ -275,6 +373,7 @@
   "menu": {
     "deleteSpace": "حذف المساحة",
     "leaveSpace": "مغادرة المساحة",
+    "links": "الروابط",
     "reportSpace": "الإبلاغ عن المساحة",
     "spaceSettings": "إعدادات المساحة"
   },
@@ -319,14 +418,30 @@
     },
     "pages": {
       "bans": "الحظر",
+      "explore": "استكشاف",
       "expressions": "التعبيرات",
       "invites": "الدعوات",
       "minecraftBridge": "جسر ماين كرافت",
+      "overview": "نظرة عامة",
       "partner": "الشراكة",
       "profile": "الملف",
       "roles": "الأدوار",
       "theme": "سمة"
     }
+  },
+  "nsfwLock": {
+    "body": "فعّل محتوى NSFW من الإعدادات لرؤيته. ستؤكد عمرك مرة واحدة فقط.",
+    "channelTitle": "هذه القناة للبالغين (NSFW)",
+    "openSettings": "فتح الإعدادات",
+    "spaceTitle": "هذه المساحة للبالغين (NSFW)"
+  },
+  "nsfwSetting": {
+    "channelDescription": "يمكن فقط للأعضاء الذين فعّلوا محتوى NSFW قراءة الرسائل أو إرسالها هنا.",
+    "channelTitle": "قناة NSFW",
+    "lockedByStaff": "علّم فريق Mutualzz هذا كـ NSFW. يمكن للفريق فقط تغييره.",
+    "needsNsfw": "فعّل محتوى NSFW في إعداداتك أولاً قبل وضع علامة NSFW على هذا.",
+    "spaceDescription": "تُعامل كل قنوات هذه المساحة كمحتوى NSFW. يُمنع الأعضاء الذين لم يفعّلوا محتوى NSFW من الدخول، ويحتاج الأعضاء الجدد إلى تفعيله للانضمام.",
+    "spaceTitle": "مساحة NSFW"
   },
   "overviewDescription": "إدارة الأدوار والدعوات والتعبيرات والإشراف",
   "partner": {
@@ -342,12 +457,47 @@
     "title": "كن شريكًا"
   },
   "profile": {
+    "addGame": "إضافة لعبة",
+    "addLink": "إضافة رابط",
+    "banner": "اللافتة",
+    "bannerColor": "لون اللافتة",
+    "bannerColorHint": "يُستخدم عند عدم تعيين صورة للافتة",
+    "bannerHint": "تظهر أعلى قائمة القنوات وفي الدعوات",
+    "cancelImage": "إلغاء",
+    "changeImage": "تغيير الصورة",
     "description": "الوصف",
     "descriptionPlaceholder": "اكتب شيئًا عن مساحتك…",
+    "gameSearchPlaceholder": "البحث عن ألعاب",
+    "games": "الألعاب",
+    "gamesHint": "الألعاب التي يلعبها مجتمعك",
     "genericError": "حدث خطأ",
+    "httpsOnly": "يجب أن تبدأ الروابط بـ https://",
+    "inviteBackground": "خلفية الدعوة",
+    "inviteBackgroundHint": "تظهر خلف صفحة الدعوة وشاشة الانضمام",
+    "language": "اللغة",
+    "languageHint": "اللغة الرئيسية المستخدمة في مساحتك",
+    "links": "الروابط",
+    "linksHint": "موقعك وحساباتك الاجتماعية. يأتي الاسم والأيقونة من الرابط نفسه",
     "name": "الاسم",
+    "noGamesFound": "لم يتم العثور على ألعاب",
+    "noLanguage": "غير محددة",
+    "preview": "معاينة",
+    "removeGame": "إزالة {{name}}",
+    "removeImage": "إزالة الصورة",
+    "removeLink": "إزالة الرابط",
+    "removeTrait": "إزالة {{text}}",
+    "resetColor": "إعادة تعيين اللون",
+    "restoreImage": "تراجع عن الإزالة",
+    "showLinks": "إظهار الروابط",
+    "showLinksHint": "إظهار هذه الروابط على بطاقة مساحتك وفي قائمة المساحة",
     "spaceIcon": "أيقونة المساحة",
-    "updatedSuccess": "تم تحديث المساحة بنجاح"
+    "traitDuplicate": "هذه السمة مضافة بالفعل",
+    "traitEmoji": "رمز السمة التعبيري",
+    "traitPlaceholder": "إضافة سمة",
+    "traits": "السمات",
+    "traitsHint": "وسوم تصف مساحتك، مثل أنواع الموسيقى أو الاهتمامات",
+    "updatedSuccess": "تم تحديث المساحة بنجاح",
+    "uploadImage": "رفع صورة"
   },
   "roles": {
     "actionsColumn": "الإجراءات",
@@ -437,6 +587,10 @@
         "BanMembers": {
           "description": "الحظر يزيل الأعضاء من هذه المساحة ويمنعهم من الانضمام مجددًا حتى يُلغى حظرهم",
           "label": "حظر الأعضاء"
+        },
+        "BypassSlowmode": {
+          "description": "السماح للأعضاء بإرسال الرسائل دون انتظار الوضع البطيء",
+          "label": "تجاوز الوضع البطيء"
         },
         "Connect": {
           "description": "السماح للأعضاء بالاتصال بقنوات الصوت",
@@ -563,6 +717,7 @@
     "directMessages": "الرسائل المباشرة",
     "doneReordering": "تم الإنتهاء",
     "doneReorderingA11y": "تم الانتهاء من إعادة ترتيب المساحات",
+    "explore": "استكشاف المساحات",
     "friends": "الأصدقاء",
     "moreOptions": "المزيد من الخيارات",
     "reorder": "إعادة الترتيب",
@@ -608,5 +763,28 @@
     "save": "حفظ",
     "title": "رابط مخصص",
     "updated": "تم تحديث الرابط المخصص"
+  },
+  "forum": {
+    "tags": "الوسوم",
+    "tagsHint": "تساعد الوسوم في ترتيب المواضيع. يمكن أن يحتوي المنتدى على {{count}} وسمًا كحد أقصى.",
+    "tagEmoji": "رمز الوسم التعبيري",
+    "tagName": "اسم الوسم",
+    "moderated": "للمشرفين فقط",
+    "moderatedHint": "يمكن فقط للأعضاء الذين لديهم صلاحية إدارة السلاسل إضافة هذا الوسم أو إزالته.",
+    "removeTag": "إزالة الوسم",
+    "addTag": "إضافة وسم",
+    "requireTag": "اشتراط وسم",
+    "requireTagHint": "تحتاج المواضيع الجديدة إلى وسم واحد على الأقل.",
+    "defaultReaction": "التفاعل الافتراضي",
+    "defaultReactionHint": "يظهر كتفاعل بنقرة واحدة على كل موضوع.",
+    "clearDefaultReaction": "إزالة التفاعل الافتراضي",
+    "defaultSort": "الترتيب الافتراضي",
+    "defaultLayout": "التخطيط الافتراضي",
+    "defaultLayoutHint": "يعرض المعرض أول صورة في كل موضوع كبطاقة كبيرة.",
+    "defaultPostSlowmode": "الوضع البطيء الافتراضي للمواضيع",
+    "defaultPostSlowmodeHint": "يُنسخ إلى كل موضوع جديد عند إنشائه.",
+    "guidelines": "إرشادات المنتدى",
+    "guidelinesHint": "تظهر في أعلى المنتدى وعندما يبدأ أحدهم موضوعًا.",
+    "postCreationSlowmodeHint": "يحدد عدد المرات التي يمكن فيها للأعضاء بدء مواضيع."
   }
 }

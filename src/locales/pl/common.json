@@ -147,7 +147,11 @@
     "minutes_one": "Minuta {{count}}",
     "minutes_few": "{{count}} minut",
     "minutes_many": "{{count}} minut",
-    "minutes_other": "{{count}} minut"
+    "minutes_other": "{{count}} minut",
+    "seconds_few": "{{count}} sekundy",
+    "seconds_many": "{{count}} sekund",
+    "seconds_one": "{{count}} sekunda",
+    "seconds_other": "{{count}} sekundy"
   },
   "editable": {
     "addToDictionary": "Dodaj do słownika",
@@ -159,6 +163,11 @@
   "errors": {
     "requestFailed": "Żądanie nie powiodło się",
     "requestFailedWithStatus": "Żądanie nie powiodło się ({{status}})",
+    "safetyFilter": {
+      "blocked": "Ten obraz został zablokowany przez filtr bezpieczeństwa.",
+      "review": "Nasz zespół sprawdza ten obraz. Dostaniesz powiadomienie, gdy zostanie zatwierdzony.",
+      "unavailable": "Przesyłanie obrazów jest chwilowo niedostępne. Spróbuj ponownie za chwilę."
+    },
     "sessionExpired": "Twoja sesja wygasła. Zaloguj się ponownie.",
     "unknown": "Nieznany błąd"
   },
@@ -302,7 +311,31 @@
     "unreadMentions_other": "{{count}} nieprzeczytanej wzmianki",
     "unreads": "Nieprzeczytane",
     "youWereMentioned": "Wspomniano o Tobie",
-    "cosmeticRemoved": "{{name}} został usunięty przez zespół Mutualzz i nie jest już nigdzie widoczny"
+    "cosmeticRemoved": "{{name}} został usunięty przez zespół Mutualzz i nie jest już nigdzie widoczny",
+    "childSafetyLinkSignalSpace": "Bezpieczeństwo dzieci: ostatnie wiadomości w przestrzeni to głównie linki do anonimowych hostingów plików.",
+    "childSafetyLinkSignalUser": "Bezpieczeństwo dzieci: ostatnie posty konta to głównie linki do anonimowych hostingów plików.",
+    "childSafetyMatch": "Bezpieczeństwo dzieci: przesłany plik pasował do znanego hasha. Konto, które go przesłało, zostało wyłączone.",
+    "childSafetyMatchSpace": "Bezpieczeństwo dzieci: przesłany plik pasował do znanego hasha. Konto, które go przesłało, zostało wyłączone, a przestrzeń zablokowana.",
+    "childSafetyNcmecFailed": "Bezpieczeństwo dzieci: zgłoszenie do CyberTipline nie powiodło się po wszystkich próbach.",
+    "childSafetyRecordFailed": "Bezpieczeństwo dzieci: nie udało się w pełni zapisać incydentu. Sprawdź logi serwera.",
+    "childSafetyReport": "Bezpieczeństwo dzieci: ktoś wysłał zgłoszenie dotyczące bezpieczeństwa dzieci.",
+    "childSafetyScannerDown": "Bezpieczeństwo dzieci: skanowanie obrazów nie działa, więc przesyłanie multimediów jest zablokowane.",
+    "safetyMediaClearedAttachment": "{{name}} został zatwierdzony i znów jest widoczny.",
+    "safetyMediaClearedUpload": "Twój obraz został zatwierdzony. Możesz go teraz ustawić ponownie.",
+    "safetyMediaRemoved": "Filtr bezpieczeństwa usunął {{name}}. Jeśli uważasz, że to pomyłka, skontaktuj się z pomocą.",
+    "safetyMediaRemovedReview": "Zespół Mutualzz usunął {{name}} po weryfikacji. Jeśli uważasz, że to pomyłka, skontaktuj się z pomocą.",
+    "safetyMediaReview": "{{name}} jest ukryty, dopóki nasz zespół go nie sprawdzi.",
+    "safetyPostMarkedNsfw": "Filtr bezpieczeństwa oznaczył twój post jako NSFW, więc widzą go tylko osoby, które mogą oglądać treści NSFW.",
+    "safetyPostMarkedNsfwReview": "Zespół Mutualzz po weryfikacji oznaczył twój post jako NSFW, więc widzą go tylko osoby, które mogą oglądać treści NSFW.",
+    "safetyStaffFailed": "Nie udało się przeskanować pliku i jest wstrzymany. Otwórz panel staff, aby go sprawdzić.",
+    "safetyStaffRemoved": "Filtr bezpieczeństwa usunął plik. Otwórz panel staff, aby go obejrzeć.",
+    "safetyStaffScannerDown": "Skaner plików nie działa. Nowe multimedia są wstrzymane, dopóki nie wróci.",
+    "safetyUnnamedUpload": "Twój plik",
+    "spaceDiscoveryApplication": "{{space}} zgłasza się do Odkrywaj.",
+    "spaceDiscoveryApproved": "{{space}} jest teraz w Odkrywaj.",
+    "spaceDiscoveryDelisted": "Zespół Mutualzz usunął {{space}} z Odkrywaj: {{reason}}",
+    "spaceDiscoveryRejected": "Twoje zgłoszenie {{space}} do Odkrywaj zostało odrzucone.",
+    "spaceDiscoveryRejectedReason": "Twoje zgłoszenie {{space}} do Odkrywaj zostało odrzucone: {{reason}}"
   },
   "open": "Otwórz",
   "proceed": "Kontynuuj",
@@ -342,6 +375,7 @@
     "description": "Raporty są przeglądane przez pracowników. Wybierz powód, który najlepiej pasuje.",
     "detailsPlaceholder": "Dodaj więcej szczegółów (opcjonalnie)",
     "reasons": {
+      "child_safety": "Bezpieczeństwo dzieci",
       "copyright": "Naruszenie praw autorskich lub licencji",
       "harassment": "Nękanie lub nadużycia",
       "hate_speech": "Mowa nienawiści",

@@ -51,7 +51,11 @@
       "type": "Typ kanału",
       "upload": "Prześlij",
       "voice": "Kanał głosowy",
-      "voiceDescription": "Spędzaj czas, korzystając z głosu i obrazu"
+      "voiceDescription": "Spędzaj czas, korzystając z głosu i obrazu",
+      "forum": "Forum",
+      "forumDescription": "Tematy z tytułem i tagami, każdy z własnymi odpowiedziami",
+      "inCategory": "w {{name}}",
+      "iconHint": "Opcjonalnie. Wyświetlana obok nazwy kanału."
     },
     "createCategory": {
       "name": "Nazwa kategorii",
@@ -80,7 +84,8 @@
     "pages": {
       "invites": "Zaproszenia",
       "overview": "Przegląd",
-      "permissions": "Uprawnienia"
+      "permissions": "Uprawnienia",
+      "forum": "Forum"
     },
     "permissions": {
       "addOverwrite": "Dodaj nadpisanie uprawnień",
@@ -92,6 +97,10 @@
         "AttachFiles": {
           "description": "Zezwalaj członkom na dołączanie plików",
           "label": "Dołącz pliki"
+        },
+        "BypassSlowmode": {
+          "description": "Pozwala członkom wysyłać wiadomości na tym kanale bez czekania na tryb powolny",
+          "label": "Pomijanie trybu powolnego"
         },
         "Connect": {
           "description": "Zezwalaj członkom na łączenie się z tym kanałem głosowym",
@@ -175,6 +184,9 @@
     "restoreIcon": "Przywróć ikonę",
     "searchTargets": "Wyszukaj role lub członków…",
     "settingsTitle": "Ustawienia kanału",
+    "slowmode": "Tryb powolny",
+    "slowmodeHint": "Członkowie mogą wysłać jedną wiadomość na interwał. Członkowie z uprawnieniem Pomijanie trybu powolnego nie są ograniczeni.",
+    "slowmodeOff": "Wyłączony",
     "topic": "Temat kanału",
     "topicHint": "Wyświetlany wspierającym na górze kanału",
     "uploadEmoji": "Prześlij emotikony",
@@ -193,6 +205,82 @@
     "deleteSpaceTitle": "Usunąć „{{name}}”?",
     "leaveSpaceBody": "Czy na pewno chcesz opuścić {{name}}? Tej akcji nie można cofnąć.",
     "leaveSpaceTitle": "Opuścić „{{name}}”?"
+  },
+  "discovery": {
+    "applyDescription": "Opowiedz nam o swojej przestrzeni i dla kogo jest.",
+    "applyTitle": "Zgłoś się",
+    "delisted": "Zespół Mutualzz usunął twoją przestrzeń z Odkrywaj. Możesz zgłosić się ponownie.",
+    "description": "Wymienione przestrzenie pojawiają się w Odkrywaj, gdzie każdy może je znaleźć i dołączyć bez zaproszenia. Zespół Mutualzz sprawdza każde zgłoszenie.",
+    "listed": "Twoja przestrzeń jest w Odkrywaj.",
+    "pending": "Twoje zgłoszenie jest sprawdzane.",
+    "placeholder": "Opisz przestrzeń i jej społeczność",
+    "progress": "({{current}}/{{required}})",
+    "rejected": "Twoje ostatnie zgłoszenie zostało odrzucone.",
+    "rejectedUntil": "Twoje ostatnie zgłoszenie zostało odrzucone. Możesz zgłosić się ponownie {{date}}.",
+    "requirements": {
+      "category": "Co najmniej jedna gra lub cecha w profilu przestrzeni",
+      "description_few": "Opis ma co najmniej {{count}} znaki",
+      "description_many": "Opis ma co najmniej {{count}} znaków",
+      "description_one": "Opis ma co najmniej {{count}} znak",
+      "description_other": "Opis ma co najmniej {{count}} znaków",
+      "icon": "Przestrzeń ma ikonę",
+      "memberCount_few": "Co najmniej {{count}} członków",
+      "memberCount_many": "Co najmniej {{count}} członków",
+      "memberCount_one": "Co najmniej {{count}} członek",
+      "memberCount_other": "Co najmniej {{count}} członków",
+      "ownerAccountAge_few": "Twoje konto ma co najmniej {{count}} dni",
+      "ownerAccountAge_many": "Twoje konto ma co najmniej {{count}} dni",
+      "ownerAccountAge_one": "Twoje konto ma co najmniej {{count}} dzień",
+      "ownerAccountAge_other": "Twoje konto ma co najmniej {{count}} dni",
+      "ownerStanding": "Twoje konto nie ma niedawnych ograniczeń",
+      "ownerVerified": "Twój e-mail jest zweryfikowany",
+      "spaceAge_few": "Przestrzeń ma co najmniej {{count}} dni",
+      "spaceAge_many": "Przestrzeń ma co najmniej {{count}} dni",
+      "spaceAge_one": "Przestrzeń ma co najmniej {{count}} dzień",
+      "spaceAge_other": "Przestrzeń ma co najmniej {{count}} dni",
+      "spaceStanding": "Przestrzeń nie jest zablokowana, zarchiwizowana ani w lockdownie"
+    },
+    "requirementsDescription": "Zanim się zgłosisz, przestrzeń musi spełniać wszystkie wymagania.",
+    "requirementsTitle": "Wymagania",
+    "response": "Odpowiedź zespołu: {{text}}",
+    "submit": "Zgłoś się",
+    "submitted": "Zgłoszenie wysłane",
+    "title": "Pokaż w Odkrywaj",
+    "unlist": "Usuń z Odkrywaj",
+    "withdraw": "Wycofaj zgłoszenie"
+  },
+  "explore": {
+    "anyLanguage": "Dowolny język",
+    "clearFilter": "Wyczyść filtr",
+    "description": "Znajdź społeczności, do których możesz dołączyć.",
+    "empty": "Jeszcze nie ma przestrzeni",
+    "emptyHint": "Przestrzenie pojawią się tutaj, gdy trafią do Odkrywaj.",
+    "featuredDescription": "Oficjalne, zweryfikowane i partnerskie przestrzenie.",
+    "featuredTitle": "Polecane przestrzenie",
+    "goToSpace": "Przejdź do przestrzeni",
+    "join": "Dołącz",
+    "languageLabel": "Język",
+    "loadMore": "Wczytaj więcej",
+    "loading": "Ładowanie…",
+    "noResults": "Nie znaleziono przestrzeni",
+    "noResultsHint": "Spróbuj innego wyszukiwania lub filtra.",
+    "nsfw": "NSFW",
+    "onlineCount_few": "{{count}} online",
+    "onlineCount_many": "{{count}} online",
+    "onlineCount_one": "{{count}} online",
+    "onlineCount_other": "{{count}} online",
+    "search": "Szukaj przestrzeni",
+    "sidebar": {
+      "all": "Wszystkie przestrzenie",
+      "featured": "Polecane"
+    },
+    "sort": {
+      "members": "Najwięcej członków",
+      "newest": "Najnowsze",
+      "online": "Najwięcej online"
+    },
+    "sortLabel": "Sortuj według",
+    "title": "Odkrywaj przestrzenie"
   },
   "expressions": {
     "emojiLimit": "Niestety obecny limit emotikonów, które można przesłać, wynosi 100, ponieważ aplikacja jest w wersji beta i na razie problemem jest miejsce na dane",
@@ -271,6 +359,7 @@
   "menu": {
     "deleteSpace": "Usuń spację",
     "leaveSpace": "Zostaw miejsce",
+    "links": "Linki",
     "reportSpace": "Zgłoś miejsce",
     "spaceSettings": "Ustawienia przestrzeni"
   },
@@ -315,14 +404,30 @@
     },
     "pages": {
       "bans": "Bany",
+      "explore": "Odkrywaj",
       "expressions": "Wyrażenia",
       "invites": "Zaproszenia",
       "minecraftBridge": "Most Minecraft",
+      "overview": "Przegląd",
       "partner": "Partnerstwo",
       "profile": "Profil",
       "roles": "Role",
       "theme": "Motyw"
     }
+  },
+  "nsfwLock": {
+    "body": "Włącz treści NSFW w Ustawieniach, aby je zobaczyć. Wiek potwierdzasz tylko raz.",
+    "channelTitle": "Ten kanał jest NSFW",
+    "openSettings": "Otwórz ustawienia",
+    "spaceTitle": "Ta przestrzeń jest NSFW"
+  },
+  "nsfwSetting": {
+    "channelDescription": "Tylko członkowie z włączonymi treściami NSFW mogą tu czytać i wysyłać wiadomości.",
+    "channelTitle": "Kanał NSFW",
+    "lockedByStaff": "Zespół Mutualzz oznaczył to jako NSFW. Tylko zespół może to zmienić.",
+    "needsNsfw": "Włącz treści NSFW we własnych ustawieniach, zanim oznaczysz to jako NSFW.",
+    "spaceDescription": "Każdy kanał w tej przestrzeni jest traktowany jako NSFW. Członkowie bez włączonych treści NSFW tracą dostęp, a nowi członkowie muszą je włączyć, aby dołączyć.",
+    "spaceTitle": "Przestrzeń NSFW"
   },
   "overviewDescription": "Zarządzaj rolami, zaproszeniami, wyrażeniami i moderacją",
   "partner": {
@@ -338,12 +443,47 @@
     "title": "Zostań partnerem"
   },
   "profile": {
+    "addGame": "Dodaj grę",
+    "addLink": "Dodaj link",
+    "banner": "Baner",
+    "bannerColor": "Kolor banera",
+    "bannerColorHint": "Używany, gdy nie ustawiono obrazu banera",
+    "bannerHint": "Wyświetlany na górze listy kanałów i w zaproszeniach",
+    "cancelImage": "Anuluj",
+    "changeImage": "Zmień obraz",
     "description": "Opis",
     "descriptionPlaceholder": "Napisz coś o swojej przestrzeni…",
+    "gameSearchPlaceholder": "Szukaj gier",
+    "games": "Gry",
+    "gamesHint": "Gry, w które gra twoja społeczność",
     "genericError": "Wystąpił błąd",
+    "httpsOnly": "Linki muszą zaczynać się od https://",
+    "inviteBackground": "Tło zaproszenia",
+    "inviteBackgroundHint": "Wyświetlane za stroną zaproszenia i ekranem dołączania",
+    "language": "Język",
+    "languageHint": "Główny język używany w twojej przestrzeni",
+    "links": "Linki",
+    "linksHint": "Twoja strona i media społecznościowe. Nazwa i ikona pochodzą z samego linku",
     "name": "Nazwa",
+    "noGamesFound": "Nie znaleziono gier",
+    "noLanguage": "Nie ustawiono",
+    "preview": "Podgląd",
+    "removeGame": "Usuń {{name}}",
+    "removeImage": "Usuń obraz",
+    "removeLink": "Usuń link",
+    "removeTrait": "Usuń {{text}}",
+    "resetColor": "Resetuj kolor",
+    "restoreImage": "Cofnij usunięcie",
+    "showLinks": "Pokaż linki",
+    "showLinksHint": "Pokazuj te linki na karcie przestrzeni i w menu przestrzeni",
     "spaceIcon": "Ikona przestrzeni",
-    "updatedSuccess": "Przestrzeń została pomyślnie zaktualizowana"
+    "traitDuplicate": "Ta cecha jest już dodana",
+    "traitEmoji": "Emoji cechy",
+    "traitPlaceholder": "Dodaj cechę",
+    "traits": "Cechy",
+    "traitsHint": "Tagi opisujące twoją przestrzeń, np. gatunki muzyczne lub zainteresowania",
+    "updatedSuccess": "Przestrzeń została pomyślnie zaktualizowana",
+    "uploadImage": "Prześlij obraz"
   },
   "roles": {
     "actionsColumn": "Akcje",
@@ -427,6 +567,10 @@
         "BanMembers": {
           "description": "Zablokowanie usunie członków z tego obszaru i uniemożliwi im ponowne dołączenie, dopóki nie zostaną odbanowani",
           "label": "Zablokuj członków"
+        },
+        "BypassSlowmode": {
+          "description": "Pozwala członkom wysyłać wiadomości bez czekania na tryb powolny",
+          "label": "Pomijanie trybu powolnego"
         },
         "Connect": {
           "description": "Zezwalaj członkom na łączenie się z kanałami głosowymi",
@@ -551,6 +695,7 @@
     "directMessages": "Wiadomości bezpośrednie",
     "doneReordering": "Gotowe",
     "doneReorderingA11y": "Zakończono zmianę kolejności przestrzeni",
+    "explore": "Odkrywaj przestrzenie",
     "friends": "Znajomi",
     "moreOptions": "Więcej opcji",
     "reorder": "Zmień kolejność",
@@ -596,5 +741,28 @@
     "save": "Zapisz",
     "title": "Własny adres URL",
     "updated": "Zaktualizowano własny adres URL"
+  },
+  "forum": {
+    "tags": "Tagi",
+    "tagsHint": "Tagi pomagają sortować tematy. Forum może mieć do {{count}} tagów.",
+    "tagEmoji": "Emoji tagu",
+    "tagName": "Nazwa tagu",
+    "moderated": "Tylko moderatorzy",
+    "moderatedHint": "Tylko członkowie z uprawnieniem Zarządzanie wątkami mogą dodać lub usunąć ten tag.",
+    "removeTag": "Usuń tag",
+    "addTag": "Dodaj tag",
+    "requireTag": "Wymagaj tagu",
+    "requireTagHint": "Nowe tematy muszą mieć co najmniej jeden tag.",
+    "defaultReaction": "Domyślna reakcja",
+    "defaultReactionHint": "Wyświetlana jako reakcja jednym kliknięciem przy każdym temacie.",
+    "clearDefaultReaction": "Usuń domyślną reakcję",
+    "defaultSort": "Domyślne sortowanie",
+    "defaultLayout": "Domyślny układ",
+    "defaultLayoutHint": "Galeria pokazuje pierwszy obraz każdego tematu jako dużą kartę.",
+    "defaultPostSlowmode": "Domyślny tryb powolny tematów",
+    "defaultPostSlowmodeHint": "Kopiowany do każdego nowego tematu przy tworzeniu.",
+    "guidelines": "Zasady forum",
+    "guidelinesHint": "Wyświetlane na górze forum i podczas zakładania tematu.",
+    "postCreationSlowmodeHint": "Ogranicza, jak często członkowie mogą zakładać tematy."
   }
 }

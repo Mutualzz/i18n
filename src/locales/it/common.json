@@ -139,7 +139,9 @@
     "hours_one": "{{count}} ora",
     "hours_other": "{{count}} ore",
     "minutes_one": "{{count}} minuto",
-    "minutes_other": "{{count}} minuti"
+    "minutes_other": "{{count}} minuti",
+    "seconds_one": "{{count}} secondo",
+    "seconds_other": "{{count}} secondi"
   },
   "editable": {
     "addToDictionary": "Aggiungi al dizionario",
@@ -151,6 +153,11 @@
   "errors": {
     "requestFailed": "Richiesta non riuscita",
     "requestFailedWithStatus": "Richiesta non riuscita ({{status}})",
+    "safetyFilter": {
+      "blocked": "Questa immagine è stata bloccata dal filtro di sicurezza.",
+      "review": "Il nostro team sta esaminando questa immagine. Riceverai un avviso quando verrà approvata.",
+      "unavailable": "Il caricamento delle immagini non è al momento disponibile. Riprova tra poco."
+    },
     "sessionExpired": "La tua sessione è scaduta. Accedi di nuovo.",
     "unknown": "Errore sconosciuto"
   },
@@ -292,7 +299,31 @@
     "unreadMentions_other": "{{count}} menzioni non lette",
     "unreads": "Non letti",
     "youWereMentioned": "Sei stato menzionato",
-    "cosmeticRemoved": "{{name}} è stato rimosso dallo staff di Mutualzz e non viene più mostrato"
+    "cosmeticRemoved": "{{name}} è stato rimosso dallo staff di Mutualzz e non viene più mostrato",
+    "childSafetyLinkSignalSpace": "Sicurezza dei minori: i messaggi recenti di uno spazio sono per lo più link a servizi di file hosting anonimi.",
+    "childSafetyLinkSignalUser": "Sicurezza dei minori: i post recenti di un account sono per lo più link a servizi di file hosting anonimi.",
+    "childSafetyMatch": "Sicurezza dei minori: un caricamento corrisponde a un hash noto. L'account che l'ha caricato è stato disattivato.",
+    "childSafetyMatchSpace": "Sicurezza dei minori: un caricamento corrisponde a un hash noto. L'account che l'ha caricato è stato disattivato e lo spazio bloccato.",
+    "childSafetyNcmecFailed": "Sicurezza dei minori: una segnalazione a CyberTipline non è riuscita dopo tutti i tentativi.",
+    "childSafetyRecordFailed": "Sicurezza dei minori: un incidente non è stato registrato completamente. Controlla i log del server.",
+    "childSafetyReport": "Sicurezza dei minori: qualcuno ha inviato una segnalazione per la sicurezza dei minori.",
+    "childSafetyScannerDown": "Sicurezza dei minori: l'analisi delle immagini non funziona, quindi i caricamenti multimediali sono bloccati.",
+    "safetyMediaClearedAttachment": "{{name}} è stato approvato ed è di nuovo visibile.",
+    "safetyMediaClearedUpload": "La tua immagine è stata approvata. Ora puoi impostarla di nuovo.",
+    "safetyMediaRemoved": "{{name}} è stato rimosso dal filtro di sicurezza. Se pensi che sia un errore, contatta il supporto.",
+    "safetyMediaRemovedReview": "{{name}} è stato rimosso dallo staff di Mutualzz dopo una verifica. Se pensi che sia un errore, contatta il supporto.",
+    "safetyMediaReview": "{{name}} è nascosto finché il nostro team non lo verifica.",
+    "safetyPostMarkedNsfw": "Il filtro di sicurezza ha segnato il tuo post come NSFW, quindi lo vede solo chi può vedere contenuti NSFW.",
+    "safetyPostMarkedNsfwReview": "Lo staff di Mutualzz ha segnato il tuo post come NSFW dopo una verifica, quindi lo vede solo chi può vedere contenuti NSFW.",
+    "safetyStaffFailed": "Un file non è stato analizzato ed è trattenuto. Apri il pannello staff per verificarlo.",
+    "safetyStaffRemoved": "Il filtro di sicurezza ha rimosso un file. Apri il pannello staff per vederlo.",
+    "safetyStaffScannerDown": "Lo scanner dei file non funziona. I nuovi contenuti sono trattenuti finché non torna.",
+    "safetyUnnamedUpload": "Il tuo file",
+    "spaceDiscoveryApplication": "{{space}} ha chiesto di comparire in Esplora.",
+    "spaceDiscoveryApproved": "{{space}} ora è elencato in Esplora.",
+    "spaceDiscoveryDelisted": "Lo staff di Mutualzz ha rimosso {{space}} da Esplora: {{reason}}",
+    "spaceDiscoveryRejected": "La tua candidatura a Esplora per {{space}} è stata rifiutata.",
+    "spaceDiscoveryRejectedReason": "La tua candidatura a Esplora per {{space}} è stata rifiutata: {{reason}}"
   },
   "open": "Apri",
   "proceed": "Procedi",
@@ -331,6 +362,7 @@
     "description": "I rapporti vengono esaminati dal personale. Scegli il motivo che meglio si adatta.",
     "detailsPlaceholder": "Aggiungi ulteriori dettagli (facoltativo)",
     "reasons": {
+      "child_safety": "Sicurezza dei minori",
       "copyright": "Violazione di copyright o licenza",
       "harassment": "Molestie o abusi",
       "hate_speech": "Incitamento all'odio",

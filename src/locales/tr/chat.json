@@ -102,7 +102,9 @@
       "showsAs": "Görünüm",
       "time": "Saat"
     },
-    "timestampPicker": "Zaman Damgası Seçici"
+    "timestampPicker": "Zaman Damgası Seçici",
+    "slowmodeOn": "Yavaş mod açık",
+    "slowmodeWait": "Yavaş mod açık. {{time}} sonra yeni bir mesaj gönderebilirsin."
   },
   "contextMenu": {
     "pinToOverlay": "Kaplamaya sabitle",
@@ -210,6 +212,9 @@
     "dm": {
       "beginning": "{{conversation}} konuşmasının başlangıcına hoş geldin",
       "firstMessage": "{{name}} adlı kişiye ilk mesajını gönder"
+    },
+    "thread": {
+      "start": "Bu, bu alt başlığın başlangıcı"
     }
   },
   "expressionPreview": {
@@ -238,7 +243,9 @@
       "reportPost": "Gönderiyi bildir",
       "savePost": "Gönderiyi kaydet",
       "unlike": "Beğenmekten vazgeç",
-      "unsavePost": "Gönderiyi kayıttan çıkar"
+      "unsavePost": "Gönderiyi kayıttan çıkar",
+      "markNsfw": "NSFW Olarak İşaretle",
+      "unmarkNsfw": "NSFW İşaretini Kaldır"
     },
     "comments": {
       "close": "Yorumları kapat",
@@ -267,7 +274,9 @@
       "post": "Paylaş",
       "schedule": "Zamanla",
       "schedulePost": "Gönderiyi zamanla",
-      "viewScheduled": "Zamanlanmış gönderileri görüntüle"
+      "viewScheduled": "Zamanlanmış gönderileri görüntüle",
+      "markNsfw": "NSFW Olarak İşaretle",
+      "markedNsfw": "NSFW Olarak İşaretlendi"
     },
     "deleteCommentConfirm": "Bu yorumu silmek istediğinden emin misin? Bu işlem geri alınamaz.",
     "deletePostConfirm": "Bu gönderiyi silmek istediğinden emin misin? Bu işlem geri alınamaz.",
@@ -612,7 +621,18 @@
     "messagePlaceholder": "{{channel}} kanalına mesaj gönder",
     "attachment": "Bir ek gönderdi",
     "pin": "Sabitle",
-    "unpin": "Sabitlemeyi kaldır"
+    "unpin": "Sabitlemeyi kaldır",
+    "widgets": {
+      "voice": "Ses",
+      "status": "Ses durumu",
+      "chat": "Sohbet",
+      "notifications": "Bildirimler"
+    },
+    "widgetSettings": "Widget ayarları",
+    "opacity": "Opaklık",
+    "moveWidget": "Widget'ı taşı",
+    "openApp": "Mutualzz'ı aç",
+    "close": "Katmanı kapat"
   },
   "typing": {
     "many": "{{name1}}, {{name2}} ve diğerleri yazıyor…",
@@ -771,5 +791,109 @@
       "hidePlayer": "Oynatıcıyı gizle"
     }
   },
-  "you": "Sen"
+  "you": "Sen",
+  "nsfwMedia": {
+    "label": "NSFW",
+    "reveal": "Görmek için tıkla"
+  },
+  "safetyFilter": {
+    "removed": "Güvenlik filtresi tarafından kaldırıldı",
+    "checking": "Dosya kontrol ediliyor…",
+    "checkingOwn": "Kontrol bitene kadar bunu yalnızca sen görebilirsin",
+    "underReview": "İnceleniyor",
+    "underReviewHidden": "Ekibimiz inceleyene kadar gizli"
+  },
+  "threads": {
+    "title": "Akışlar",
+    "create": "Akış Oluştur",
+    "createTitle": "Akış Oluştur",
+    "name": "Akış Adı",
+    "namePlaceholder": "Yeni Akış",
+    "private": "Özel Akış",
+    "privateHint": "Yalnızca bahsettiğin kişiler ve moderatörler görebilir.",
+    "autoArchive": "Hareketsizlikten Sonra Gizle",
+    "autoArchive60": "1 Saat",
+    "autoArchive1440": "24 Saat",
+    "autoArchive4320": "3 Gün",
+    "autoArchive10080": "1 Hafta",
+    "active": "Aktif",
+    "archived": "Arşivlenmiş",
+    "emptyActive": "Henüz aktif akış yok.",
+    "emptyArchived": "Arşivlenmiş akış yok.",
+    "loadMore": "Daha Fazla Yükle",
+    "join": "Katıl",
+    "leave": "Akıştan Ayrıl",
+    "settings": "Akış Ayarları",
+    "archive": "Akışı Arşivle",
+    "unarchive": "Arşivden Çıkar",
+    "lock": "Akışı Kilitle",
+    "unlock": "Akışın Kilidini Aç",
+    "delete": "Akışı Sil",
+    "deleteTitle": "Akışı Sil",
+    "deleteBody": "{{name}} silinsin mi? Tüm mesajları da silinecek.",
+    "close": "Akışı Kapat",
+    "archivedNotice": "Bu akış arşivlendi. Mesaj göndermek onu yeniden açar.",
+    "lockedNotice": "Bu akış kilitli. Yalnızca moderatörler mesaj gönderebilir.",
+    "lockedBadge": "Kilitli",
+    "privateBadge": "Özel",
+    "invitable": "Herkes Davet Edebilir",
+    "invitableHint": "Akış üyeleri birinden bahsederek onu ekleyebilir.",
+    "failed": "Bir şeyler ters gitti. Tekrar dene.",
+    "open": "Akışı Aç",
+    "messages_other": "{{count}} mesaj",
+    "openFullView": "Tam görünümde aç"
+  },
+  "forum": {
+    "pinPost": "Konuyu sabitle",
+    "unpinPost": "Konunun sabitlemesini kaldır",
+    "pinHint": "Sabitlenen konular forumun en üstünde kalır.",
+    "pinned": "Sabitlendi",
+    "moderatedTag": "Bu etiketi yalnızca moderatörler kullanabilir",
+    "firstMessageDeleted": "Asıl mesaj silindi",
+    "newPost": "Yeni konu",
+    "postFailed": "Konu oluşturulamadı",
+    "guidelines": "Forum kuralları",
+    "postTitle": "Başlık",
+    "postTitlePlaceholder": "Konuna bir başlık ver",
+    "tagsRequired": "Etiketler (en az birini seç)",
+    "tags": "Etiketler",
+    "postMessage": "Mesaj",
+    "postMessagePlaceholder": "Bir mesaj yaz…",
+    "spoiler": "Spoiler",
+    "removeFile": "Dosyayı kaldır",
+    "attachFiles": "Dosya ekle",
+    "post": "Paylaş",
+    "loadFailed": "Konular yüklenemedi",
+    "searchPosts": "Konularda ara",
+    "sortBy": "Sırala",
+    "sortLatestActivity": "Son etkinlik",
+    "sortCreationDate": "Oluşturma tarihi",
+    "layoutList": "Liste",
+    "layoutGallery": "Galeri",
+    "emptyTitle": "Henüz konu yok",
+    "noMatches": "Eşleşen konu yok",
+    "emptyBody": "Bu forumdaki ilk sohbeti başlat.",
+    "searchOrCreate": "Konu ara veya başlat…",
+    "sortAndView": "Sırala ve görüntüle",
+    "viewAs": "Görünüm",
+    "originalPoster": "Konu sahibi",
+    "originalPosterShort": "OP",
+    "topic": {
+      "name": "Başlık",
+      "settings": "Konu ayarları",
+      "archive": "Konuyu arşivle",
+      "unarchive": "Konuyu arşivden çıkar",
+      "lock": "Konuyu kilitle",
+      "unlock": "Konunun kilidini aç",
+      "delete": "Konuyu sil",
+      "deleteTitle": "Konuyu sil",
+      "deleteBody": "{{name}} silinsin mi? Tüm mesajları da silinecek.",
+      "close": "Konuyu kapat",
+      "leave": "Konudan ayrıl",
+      "archivedNotice": "Bu konu arşivlendi. Mesaj göndermek konuyu yeniden açar.",
+      "lockedNotice": "Bu konu kilitli. Yalnızca moderatörler mesaj gönderebilir.",
+      "open": "Konuyu aç"
+    },
+    "postingTo": "{{channel}} kanalına"
+  }
 }

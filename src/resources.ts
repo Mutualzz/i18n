@@ -371,9 +371,11 @@ export const settingsCategoryTitleKeys = {
 } as const;
 
 export const spacePageTitleKeys = {
+  overview: "nav.pages.overview",
   profile: "nav.pages.profile",
   theme: "nav.pages.theme",
   partner: "nav.pages.partner",
+  explore: "nav.pages.explore",
   roles: "nav.pages.roles",
   invites: "nav.pages.invites",
   expressions: "nav.pages.expressions",
@@ -424,6 +426,7 @@ export const reportReasonKeys = {
   impersonation: "report.reasons.impersonation",
   misinformation: "report.reasons.misinformation",
   copyright: "report.reasons.copyright",
+  child_safety: "report.reasons.child_safety",
   other: "report.reasons.other",
 } as const;
 

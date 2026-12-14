@@ -102,7 +102,9 @@
       "showsAs": "顯示為",
       "time": "時間"
     },
-    "timestampPicker": "時間戳記選擇器"
+    "timestampPicker": "時間戳記選擇器",
+    "slowmodeOn": "慢速模式已開啟",
+    "slowmodeWait": "慢速模式已開啟。{{time}} 後可再次傳送訊息。"
   },
   "contextMenu": {
     "pinToOverlay": "釘選到遊戲內覆蓋",
@@ -210,6 +212,9 @@
     "dm": {
       "beginning": "歡迎來到 {{conversation}} 的開始",
       "firstMessage": "向 {{name}} 傳送第一則訊息"
+    },
+    "thread": {
+      "start": "這是此討論串的開頭"
     }
   },
   "expressionPreview": {
@@ -238,7 +243,9 @@
       "reportPost": "檢舉貼文",
       "savePost": "儲存貼文",
       "unlike": "收回讚",
-      "unsavePost": "取消儲存"
+      "unsavePost": "取消儲存",
+      "markNsfw": "標記為 NSFW",
+      "unmarkNsfw": "取消 NSFW 標記"
     },
     "comments": {
       "close": "關閉評論",
@@ -267,7 +274,9 @@
       "post": "發佈",
       "schedule": "排程",
       "schedulePost": "排程發佈",
-      "viewScheduled": "查看已排程貼文"
+      "viewScheduled": "查看已排程貼文",
+      "markNsfw": "標記為 NSFW",
+      "markedNsfw": "已標記為 NSFW"
     },
     "deleteCommentConfirm": "確定要刪除這則留言嗎？此操作無法復原。",
     "deletePostConfirm": "確定要刪除這則動態嗎？此操作無法復原。",
@@ -612,7 +621,18 @@
     "messagePlaceholder": "傳送訊息到 {{channel}}",
     "attachment": "傳送了一個附件",
     "pin": "釘選",
-    "unpin": "取消釘選"
+    "unpin": "取消釘選",
+    "widgets": {
+      "voice": "語音",
+      "status": "語音狀態",
+      "chat": "聊天",
+      "notifications": "通知"
+    },
+    "widgetSettings": "小工具設定",
+    "opacity": "不透明度",
+    "moveWidget": "移動小工具",
+    "openApp": "開啟 Mutualzz",
+    "close": "關閉疊加層"
   },
   "typing": {
     "many": "{{name1}}、{{name2}} 和其他人正在輸入…",
@@ -771,5 +791,109 @@
       "hidePlayer": "隱藏播放器"
     }
   },
-  "you": "你"
+  "you": "你",
+  "nsfwMedia": {
+    "label": "NSFW",
+    "reveal": "點擊查看"
+  },
+  "safetyFilter": {
+    "removed": "已被安全過濾器移除",
+    "checking": "正在檢查此檔案…",
+    "checkingOwn": "檢查完成前只有你看得到",
+    "underReview": "審核中",
+    "underReviewHidden": "在團隊審核前會保持隱藏"
+  },
+  "threads": {
+    "title": "討論串",
+    "create": "建立討論串",
+    "createTitle": "建立討論串",
+    "name": "討論串名稱",
+    "namePlaceholder": "新討論串",
+    "private": "私人討論串",
+    "privateHint": "只有你提及的人和管理員能看到。",
+    "autoArchive": "閒置後隱藏",
+    "autoArchive60": "1 小時",
+    "autoArchive1440": "24 小時",
+    "autoArchive4320": "3 天",
+    "autoArchive10080": "1 週",
+    "active": "進行中",
+    "archived": "已封存",
+    "emptyActive": "目前沒有進行中的討論串。",
+    "emptyArchived": "沒有已封存的討論串。",
+    "loadMore": "載入更多",
+    "join": "加入",
+    "leave": "離開討論串",
+    "settings": "討論串設定",
+    "archive": "封存討論串",
+    "unarchive": "取消封存",
+    "lock": "鎖定討論串",
+    "unlock": "解鎖討論串",
+    "delete": "刪除討論串",
+    "deleteTitle": "刪除討論串",
+    "deleteBody": "要刪除 {{name}} 嗎？其中的所有訊息也會被刪除。",
+    "close": "關閉討論串",
+    "archivedNotice": "此討論串已封存。傳送訊息會重新開啟它。",
+    "lockedNotice": "此討論串已鎖定。只有管理員可以傳送訊息。",
+    "lockedBadge": "已鎖定",
+    "privateBadge": "私人",
+    "invitable": "任何人都可邀請",
+    "invitableHint": "討論串成員可以透過提及來新增其他人。",
+    "failed": "發生錯誤，請再試一次。",
+    "open": "開啟討論串",
+    "messages_other": "{{count}} 則訊息",
+    "openFullView": "以完整檢視開啟"
+  },
+  "forum": {
+    "pinPost": "釘選主題",
+    "unpinPost": "取消釘選主題",
+    "pinHint": "釘選的主題會固定在論壇頂端。",
+    "pinned": "已釘選",
+    "moderatedTag": "只有管理員可以使用此標籤",
+    "firstMessageDeleted": "原始訊息已被刪除",
+    "newPost": "新主題",
+    "postFailed": "無法建立主題",
+    "guidelines": "論壇規範",
+    "postTitle": "標題",
+    "postTitlePlaceholder": "為你的主題取個標題",
+    "tagsRequired": "標籤（至少選擇一個）",
+    "tags": "標籤",
+    "postMessage": "訊息",
+    "postMessagePlaceholder": "輸入訊息…",
+    "spoiler": "劇透",
+    "removeFile": "移除檔案",
+    "attachFiles": "附加檔案",
+    "post": "發佈",
+    "loadFailed": "無法載入主題",
+    "searchPosts": "搜尋主題",
+    "sortBy": "排序方式",
+    "sortLatestActivity": "最近活動",
+    "sortCreationDate": "建立日期",
+    "layoutList": "清單",
+    "layoutGallery": "圖庫",
+    "emptyTitle": "還沒有主題",
+    "noMatches": "沒有符合的主題",
+    "emptyBody": "在這個論壇開啟第一個討論吧。",
+    "searchOrCreate": "搜尋或發起主題…",
+    "sortAndView": "排序與檢視",
+    "viewAs": "顯示方式",
+    "originalPoster": "原PO",
+    "originalPosterShort": "原PO",
+    "topic": {
+      "name": "標題",
+      "settings": "主題設定",
+      "archive": "封存主題",
+      "unarchive": "取消封存主題",
+      "lock": "鎖定主題",
+      "unlock": "解鎖主題",
+      "delete": "刪除主題",
+      "deleteTitle": "刪除主題",
+      "deleteBody": "刪除 {{name}}？其中的所有訊息也會被刪除。",
+      "close": "關閉主題",
+      "leave": "退出主題",
+      "archivedNotice": "此主題已封存。傳送訊息會重新開啟它。",
+      "lockedNotice": "此主題已鎖定。只有管理員可以傳送訊息。",
+      "open": "開啟主題"
+    },
+    "postingTo": "發佈到 {{channel}}"
+  }
 }

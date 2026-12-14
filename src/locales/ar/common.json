@@ -155,7 +155,13 @@
     "minutes_two": "دقيقة {{count}}",
     "minutes_few": "{{count}} دقائق",
     "minutes_many": "{{count}} دقائق",
-    "minutes_other": "{{count}} دقائق"
+    "minutes_other": "{{count}} دقائق",
+    "seconds_few": "{{count}} ثوانٍ",
+    "seconds_many": "{{count}} ثانية",
+    "seconds_one": "ثانية {{count}}",
+    "seconds_other": "{{count}} ثانية",
+    "seconds_two": "ثانيتان",
+    "seconds_zero": "{{count}} ثانية"
   },
   "editable": {
     "addToDictionary": "إضافة إلى القاموس",
@@ -167,6 +173,11 @@
   "errors": {
     "requestFailed": "فشل الطلب",
     "requestFailedWithStatus": "فشل الطلب ({{status}})",
+    "safetyFilter": {
+      "blocked": "حظر مرشح الأمان هذه الصورة.",
+      "review": "يراجع فريقنا هذه الصورة. ستصلك رسالة عند الموافقة عليها.",
+      "unavailable": "رفع الصور غير متاح مؤقتًا. حاول مرة أخرى بعد قليل."
+    },
     "sessionExpired": "انتهت صلاحية جلستك. سجّل الدخول مرة أخرى.",
     "unknown": "خطأ غير معروف"
   },
@@ -312,7 +323,31 @@
     "unreadMentions_zero": "{{count}} إشارات غير مقروءة",
     "unreads": "غير مقروءة",
     "youWereMentioned": "تمت الإشارة إليك",
-    "cosmeticRemoved": "أزال فريق Mutualzz {{name}} ولم يعد يظهر في أي مكان"
+    "cosmeticRemoved": "أزال فريق Mutualzz {{name}} ولم يعد يظهر في أي مكان",
+    "childSafetyLinkSignalSpace": "سلامة الأطفال: الرسائل الأخيرة في إحدى المساحات هي في الغالب روابط إلى مواقع استضافة ملفات مجهولة.",
+    "childSafetyLinkSignalUser": "سلامة الأطفال: المنشورات الأخيرة لأحد الحسابات هي في الغالب روابط إلى مواقع استضافة ملفات مجهولة.",
+    "childSafetyMatch": "سلامة الأطفال: تطابق ملف مرفوع مع بصمة معروفة. تم تعطيل الحساب الذي رفعه.",
+    "childSafetyMatchSpace": "سلامة الأطفال: تطابق ملف مرفوع مع بصمة معروفة. تم تعطيل الحساب الذي رفعه وإغلاق المساحة.",
+    "childSafetyNcmecFailed": "سلامة الأطفال: فشل بلاغ CyberTipline بعد كل المحاولات.",
+    "childSafetyRecordFailed": "سلامة الأطفال: تعذر تسجيل حادثة بالكامل. راجع سجلات الخادم.",
+    "childSafetyReport": "سلامة الأطفال: أرسل أحدهم بلاغًا متعلقًا بسلامة الأطفال.",
+    "childSafetyScannerDown": "سلامة الأطفال: فحص الصور يفشل، لذلك تم حظر رفع الوسائط.",
+    "safetyMediaClearedAttachment": "تمت الموافقة على {{name}} وأصبح ظاهرًا من جديد.",
+    "safetyMediaClearedUpload": "تمت الموافقة على صورتك. يمكنك تعيينها مرة أخرى الآن.",
+    "safetyMediaRemoved": "أزال فلتر الأمان {{name}}. إذا كنت تعتقد أن هذا خطأ، تواصل مع الدعم.",
+    "safetyMediaRemovedReview": "أزال فريق Mutualzz {{name}} بعد المراجعة. إذا كنت تعتقد أن هذا خطأ، تواصل مع الدعم.",
+    "safetyMediaReview": "{{name}} مخفي حتى يراجعه فريقنا.",
+    "safetyPostMarkedNsfw": "وضع فلتر الأمان علامة NSFW على منشورك، لذا لا يراه إلا من يمكنهم رؤية محتوى NSFW.",
+    "safetyPostMarkedNsfwReview": "وضع فريق Mutualzz علامة NSFW على منشورك بعد المراجعة، لذا لا يراه إلا من يمكنهم رؤية محتوى NSFW.",
+    "safetyStaffFailed": "تعذر فحص ملف وهو محتجز. افتح لوحة الطاقم لمراجعته.",
+    "safetyStaffRemoved": "أزال فلتر الأمان ملفًا. افتح لوحة الطاقم لإلقاء نظرة عليه.",
+    "safetyStaffScannerDown": "فاحص الملفات متوقف. الوسائط الجديدة محتجزة حتى يعود.",
+    "safetyUnnamedUpload": "ملفك",
+    "spaceDiscoveryApplication": "طلبت {{space}} الإدراج في الاستكشاف.",
+    "spaceDiscoveryApproved": "{{space}} مدرجة الآن في الاستكشاف.",
+    "spaceDiscoveryDelisted": "أزال فريق Mutualzz {{space}} من الاستكشاف: {{reason}}",
+    "spaceDiscoveryRejected": "تم رفض طلب الاستكشاف الخاص بـ {{space}}.",
+    "spaceDiscoveryRejectedReason": "تم رفض طلب الاستكشاف الخاص بـ {{space}}: {{reason}}"
   },
   "open": "فتح",
   "proceed": "متابعة",
@@ -354,6 +389,7 @@
     "description": "تراجع التقارير من قبل الفريق. اختر السبب الأنسب.",
     "detailsPlaceholder": "أضف مزيدًا من التفاصيل (اختياري)",
     "reasons": {
+      "child_safety": "سلامة الأطفال",
       "copyright": "انتهاك حقوق النشر أو الترخيص",
       "harassment": "مضايقة أو إساءة",
       "hate_speech": "خطاب كراهية",

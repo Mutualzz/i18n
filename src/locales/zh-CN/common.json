@@ -139,7 +139,9 @@
     "hours_one": "{{count}} 小时",
     "hours_other": "{{count}} 小时",
     "minutes_one": "{{count}} 分钟",
-    "minutes_other": "{{count}} 分钟"
+    "minutes_other": "{{count}} 分钟",
+    "seconds_one": "{{count}} 秒",
+    "seconds_other": "{{count}} 秒"
   },
   "editable": {
     "addToDictionary": "添加到词典",
@@ -151,6 +153,11 @@
   "errors": {
     "requestFailed": "请求失败",
     "requestFailedWithStatus": "请求失败 ({{status}})",
+    "safetyFilter": {
+      "blocked": "此图片已被安全过滤器拦截。",
+      "review": "我们的团队正在审核此图片，通过后会通知你。",
+      "unavailable": "图片上传暂时不可用，请稍后再试。"
+    },
     "sessionExpired": "你的会话已过期。请重新登录。",
     "unknown": "未知错误"
   },
@@ -292,7 +299,31 @@
     "unreadMentions_other": "{{count}} 条未读提及",
     "unreads": "未读",
     "youWereMentioned": "有人提到了你",
-    "cosmeticRemoved": "{{name}} 已被 Mutualzz 工作人员移除，不会再显示在任何地方"
+    "cosmeticRemoved": "{{name}} 已被 Mutualzz 工作人员移除，不会再显示在任何地方",
+    "childSafetyLinkSignalSpace": "儿童安全：某个空间最近的消息大多是匿名文件托管链接。",
+    "childSafetyLinkSignalUser": "儿童安全：某个账号最近的帖子大多是匿名文件托管链接。",
+    "childSafetyMatch": "儿童安全：一个上传文件与已知哈希匹配。上传该文件的账号已被停用。",
+    "childSafetyMatchSpace": "儿童安全：一个上传文件与已知哈希匹配。上传该文件的账号已被停用，空间已被锁定。",
+    "childSafetyNcmecFailed": "儿童安全：一份 CyberTipline 报告在所有重试后仍然失败。",
+    "childSafetyRecordFailed": "儿童安全：一起事件未能完整记录。请查看服务器日志。",
+    "childSafetyReport": "儿童安全：有人提交了一份儿童安全举报。",
+    "childSafetyScannerDown": "儿童安全：图片扫描失败，因此媒体上传已被阻止。",
+    "safetyMediaClearedAttachment": "{{name}} 已通过审核，现在重新可见。",
+    "safetyMediaClearedUpload": "你的图片已通过审核，现在可以重新设置。",
+    "safetyMediaRemoved": "{{name}} 已被安全过滤器移除。如果你认为这是误判，请联系支持。",
+    "safetyMediaRemovedReview": "{{name}} 经审核后已被 Mutualzz 工作人员移除。如果你认为这是误判，请联系支持。",
+    "safetyMediaReview": "{{name}} 在团队审核前处于隐藏状态。",
+    "safetyPostMarkedNsfw": "安全过滤器已将你的帖子标记为 NSFW，只有能查看 NSFW 内容的人才能看到。",
+    "safetyPostMarkedNsfwReview": "经审核，Mutualzz 工作人员已将你的帖子标记为 NSFW，只有能查看 NSFW 内容的人才能看到。",
+    "safetyStaffFailed": "一个上传无法扫描，已被暂扣。打开工作人员面板进行审核。",
+    "safetyStaffRemoved": "安全过滤器移除了一个上传。打开工作人员面板查看。",
+    "safetyStaffScannerDown": "上传扫描器已停止运行。在恢复前，新媒体会被暂扣。",
+    "safetyUnnamedUpload": "你的上传",
+    "spaceDiscoveryApplication": "{{space}} 申请在发现中展示。",
+    "spaceDiscoveryApproved": "{{space}} 现已在发现中展示。",
+    "spaceDiscoveryDelisted": "Mutualzz 工作人员已将 {{space}} 从发现中移除：{{reason}}",
+    "spaceDiscoveryRejected": "你为 {{space}} 提交的发现申请被拒绝了。",
+    "spaceDiscoveryRejectedReason": "你为 {{space}} 提交的发现申请被拒绝了：{{reason}}"
   },
   "open": "打开",
   "proceed": "继续",
@@ -330,6 +361,7 @@
     "description": "举报由工作人员审核。请选择最符合的原因。",
     "detailsPlaceholder": "补充更多详情（可选）",
     "reasons": {
+      "child_safety": "儿童安全",
       "copyright": "侵犯版权或违反许可",
       "harassment": "骚扰或虐待",
       "hate_speech": "仇恨言论",

@@ -139,7 +139,9 @@
     "hours_one": "{{count}} Hour",
     "hours_other": "{{count}} Hours",
     "minutes_one": "{{count}} Minute",
-    "minutes_other": "{{count}} Minutes"
+    "minutes_other": "{{count}} Minutes",
+    "seconds_one": "{{count}} Second",
+    "seconds_other": "{{count}} Seconds"
   },
   "editable": {
     "addToDictionary": "Add to Dictionary",
@@ -151,6 +153,11 @@
   "errors": {
     "requestFailed": "Request Failed",
     "requestFailedWithStatus": "Request Failed ({{status}})",
+    "safetyFilter": {
+      "blocked": "This image was blocked by the safety filter.",
+      "review": "This image is being reviewed by our team. You'll get a notice when it's approved.",
+      "unavailable": "Image uploads are temporarily unavailable. Try again in a moment."
+    },
     "sessionExpired": "Your session has expired. Log in again.",
     "unknown": "Unknown Error"
   },
@@ -294,7 +301,31 @@
     "unreadMentions_other": "{{count}} Unread Mentions",
     "unreads": "Unreads",
     "youWereMentioned": "You Were Mentioned",
-    "cosmeticRemoved": "{{name}} was removed by Mutualzz staff and no longer shows anywhere"
+    "cosmeticRemoved": "{{name}} was removed by Mutualzz staff and no longer shows anywhere",
+    "childSafetyLinkSignalSpace": "Child safety: a space's recent messages are mostly links to anonymous file hosts.",
+    "childSafetyLinkSignalUser": "Child safety: an account's recent posts are mostly links to anonymous file hosts.",
+    "childSafetyMatch": "Child safety: an upload matched a known hash. The uploader was disabled.",
+    "childSafetyMatchSpace": "Child safety: an upload matched a known hash. The uploader was disabled and the space locked down.",
+    "childSafetyNcmecFailed": "Child safety: a CyberTipline report failed after every retry.",
+    "childSafetyRecordFailed": "Child safety: an incident couldn't be fully recorded. Check the server logs.",
+    "childSafetyReport": "Child safety: someone filed a child-safety report.",
+    "childSafetyScannerDown": "Child safety: image scanning is failing, so media uploads are blocked.",
+    "safetyMediaClearedAttachment": "{{name}} was approved and is visible again.",
+    "safetyMediaClearedUpload": "Your image was approved. You can set it again now.",
+    "safetyMediaRemoved": "{{name}} was removed by the safety filter. If you think this is a mistake, contact support.",
+    "safetyMediaRemovedReview": "{{name}} was removed by Mutualzz staff after a review. If you think this is a mistake, contact support.",
+    "safetyMediaReview": "{{name}} is hidden until our team reviews it.",
+    "safetyPostMarkedNsfw": "The safety filter marked your post NSFW, so only people who can see NSFW content see it.",
+    "safetyPostMarkedNsfwReview": "Mutualzz staff marked your post NSFW after a review, so only people who can see NSFW content see it.",
+    "safetyStaffFailed": "An upload couldn't be scanned and is held. Open the staff panel to review it.",
+    "safetyStaffRemoved": "The safety filter removed an upload. Open the staff panel to look at it.",
+    "safetyStaffScannerDown": "The upload scanner is down. New media is held until it's back.",
+    "safetyUnnamedUpload": "Your upload",
+    "spaceDiscoveryApplication": "{{space}} applied to be listed in Explore.",
+    "spaceDiscoveryApproved": "{{space}} is now listed in Explore.",
+    "spaceDiscoveryDelisted": "Mutualzz staff removed {{space}} from Explore: {{reason}}",
+    "spaceDiscoveryRejected": "Your Explore application for {{space}} was declined.",
+    "spaceDiscoveryRejectedReason": "Your Explore application for {{space}} was declined: {{reason}}"
   },
   "open": "Open",
   "proceed": "Proceed",
@@ -332,6 +363,7 @@
     "description": "Reports are reviewed by staff. Choose the reason that best fits.",
     "detailsPlaceholder": "Add More Detail (Optional)",
     "reasons": {
+      "child_safety": "Child Safety",
       "copyright": "Copyright or License Violation",
       "harassment": "Harassment or Abuse",
       "hate_speech": "Hate Speech",

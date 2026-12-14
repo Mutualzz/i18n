@@ -102,7 +102,9 @@
       "showsAs": "显示为",
       "time": "时间"
     },
-    "timestampPicker": "时间戳选择器"
+    "timestampPicker": "时间戳选择器",
+    "slowmodeOn": "慢速模式已开启",
+    "slowmodeWait": "慢速模式已开启。{{time}} 后可再次发送消息。"
   },
   "contextMenu": {
     "pinToOverlay": "固定到游戏内覆盖",
@@ -210,6 +212,9 @@
     "dm": {
       "beginning": "欢迎来到 {{conversation}} 的开始",
       "firstMessage": "向 {{name}} 发送第一条消息"
+    },
+    "thread": {
+      "start": "这是此子区的开头"
     }
   },
   "expressionPreview": {
@@ -238,7 +243,9 @@
       "reportPost": "举报帖子",
       "savePost": "保存帖子",
       "unlike": "取消点赞",
-      "unsavePost": "取消保存"
+      "unsavePost": "取消保存",
+      "markNsfw": "标记为 NSFW",
+      "unmarkNsfw": "取消 NSFW 标记"
     },
     "comments": {
       "close": "关闭评论",
@@ -267,7 +274,9 @@
       "post": "发布",
       "schedule": "排程",
       "schedulePost": "排程发帖",
-      "viewScheduled": "查看已排程帖子"
+      "viewScheduled": "查看已排程帖子",
+      "markNsfw": "标记为 NSFW",
+      "markedNsfw": "已标记为 NSFW"
     },
     "deleteCommentConfirm": "确定要删除这条评论吗？此操作无法撤销。",
     "deletePostConfirm": "确定要删除这条动态吗？此操作无法撤销。",
@@ -612,7 +621,18 @@
     "messagePlaceholder": "发送消息到 {{channel}}",
     "attachment": "发送了一个附件",
     "pin": "固定",
-    "unpin": "取消固定"
+    "unpin": "取消固定",
+    "widgets": {
+      "voice": "语音",
+      "status": "语音状态",
+      "chat": "聊天",
+      "notifications": "通知"
+    },
+    "widgetSettings": "小组件设置",
+    "opacity": "不透明度",
+    "moveWidget": "移动小组件",
+    "openApp": "打开 Mutualzz",
+    "close": "关闭叠加层"
   },
   "typing": {
     "many": "{{name1}}、{{name2}} 和其他人正在输入…",
@@ -771,5 +791,109 @@
       "hidePlayer": "隐藏播放器"
     }
   },
-  "you": "你"
+  "you": "你",
+  "nsfwMedia": {
+    "label": "NSFW",
+    "reveal": "点击查看"
+  },
+  "safetyFilter": {
+    "removed": "已被安全过滤器移除",
+    "checking": "正在检查此文件…",
+    "checkingOwn": "检查完成前只有你能看到",
+    "underReview": "审核中",
+    "underReviewHidden": "在团队审核前处于隐藏状态"
+  },
+  "threads": {
+    "title": "子区",
+    "create": "创建子区",
+    "createTitle": "创建子区",
+    "name": "子区名称",
+    "namePlaceholder": "新子区",
+    "private": "私密子区",
+    "privateHint": "只有你提及的人和管理员能看到。",
+    "autoArchive": "闲置后隐藏",
+    "autoArchive60": "1 小时",
+    "autoArchive1440": "24 小时",
+    "autoArchive4320": "3 天",
+    "autoArchive10080": "1 周",
+    "active": "活跃",
+    "archived": "已归档",
+    "emptyActive": "还没有活跃的子区。",
+    "emptyArchived": "没有已归档的子区。",
+    "loadMore": "加载更多",
+    "join": "加入",
+    "leave": "离开子区",
+    "settings": "子区设置",
+    "archive": "归档子区",
+    "unarchive": "取消归档",
+    "lock": "锁定子区",
+    "unlock": "解锁子区",
+    "delete": "删除子区",
+    "deleteTitle": "删除子区",
+    "deleteBody": "删除 {{name}}？其中的所有消息也会被删除。",
+    "close": "关闭子区",
+    "archivedNotice": "此子区已归档。发送消息会重新打开它。",
+    "lockedNotice": "此子区已锁定。只有管理员可以发送消息。",
+    "lockedBadge": "已锁定",
+    "privateBadge": "私密",
+    "invitable": "任何人都可邀请",
+    "invitableHint": "子区成员可以通过提及来添加其他人。",
+    "failed": "出了点问题，请重试。",
+    "open": "打开子区",
+    "messages_other": "{{count}} 条消息",
+    "openFullView": "以完整视图打开"
+  },
+  "forum": {
+    "pinPost": "置顶主题",
+    "unpinPost": "取消置顶主题",
+    "pinHint": "置顶的主题会固定在论坛顶部。",
+    "pinned": "已置顶",
+    "moderatedTag": "只有管理员可以使用此标签",
+    "firstMessageDeleted": "原始消息已被删除",
+    "newPost": "新主题",
+    "postFailed": "无法创建主题",
+    "guidelines": "论坛指南",
+    "postTitle": "标题",
+    "postTitlePlaceholder": "给你的主题起个标题",
+    "tagsRequired": "标签（至少选择一个）",
+    "tags": "标签",
+    "postMessage": "消息",
+    "postMessagePlaceholder": "输入消息…",
+    "spoiler": "剧透",
+    "removeFile": "移除文件",
+    "attachFiles": "添加附件",
+    "post": "发布",
+    "loadFailed": "无法加载主题",
+    "searchPosts": "搜索主题",
+    "sortBy": "排序方式",
+    "sortLatestActivity": "最近活动",
+    "sortCreationDate": "创建日期",
+    "layoutList": "列表",
+    "layoutGallery": "画廊",
+    "emptyTitle": "还没有主题",
+    "noMatches": "没有匹配的主题",
+    "emptyBody": "在这个论坛开始第一个讨论吧。",
+    "searchOrCreate": "搜索或发起主题…",
+    "sortAndView": "排序和视图",
+    "viewAs": "显示方式",
+    "originalPoster": "楼主",
+    "originalPosterShort": "楼主",
+    "topic": {
+      "name": "标题",
+      "settings": "主题设置",
+      "archive": "归档主题",
+      "unarchive": "取消归档主题",
+      "lock": "锁定主题",
+      "unlock": "解锁主题",
+      "delete": "删除主题",
+      "deleteTitle": "删除主题",
+      "deleteBody": "删除 {{name}}？其中的所有消息也会被删除。",
+      "close": "关闭主题",
+      "leave": "退出主题",
+      "archivedNotice": "此主题已归档。发送消息会重新打开它。",
+      "lockedNotice": "此主题已锁定。只有管理员可以发送消息。",
+      "open": "打开主题"
+    },
+    "postingTo": "发布到 {{channel}}"
+  }
 }

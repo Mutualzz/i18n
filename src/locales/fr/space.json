@@ -49,7 +49,11 @@
       "type": "Type de canal",
       "upload": "Téléverser",
       "voice": "Canal vocal",
-      "voiceDescription": "Discutez avec la voix et la vidéo"
+      "voiceDescription": "Discutez avec la voix et la vidéo",
+      "forum": "Forum",
+      "forumDescription": "Des sujets avec titre et tags, chacun avec ses réponses",
+      "inCategory": "dans {{name}}",
+      "iconHint": "Facultatif. Affichée à côté du nom du salon."
     },
     "createCategory": {
       "name": "Nom de la catégorie",
@@ -78,7 +82,8 @@
     "pages": {
       "invites": "Invitations",
       "overview": "Aperçu",
-      "permissions": "Permissions"
+      "permissions": "Permissions",
+      "forum": "Forum"
     },
     "permissions": {
       "addOverwrite": "Ajouter une surcharge de permissions",
@@ -90,6 +95,10 @@
         "AttachFiles": {
           "description": "Autoriser les membres à joindre des fichiers",
           "label": "Joindre des fichiers"
+        },
+        "BypassSlowmode": {
+          "description": "Permet aux membres d'envoyer des messages dans ce salon sans attendre le mode lent",
+          "label": "Ignorer le mode lent"
         },
         "Connect": {
           "description": "Autoriser les membres à se connecter à ce canal vocal",
@@ -173,6 +182,9 @@
     "restoreIcon": "Restaurer l'icône",
     "searchTargets": "Rechercher des rôles ou des membres…",
     "settingsTitle": "Paramètres du canal",
+    "slowmode": "Mode lent",
+    "slowmodeHint": "Les membres peuvent envoyer un message par intervalle. Les membres avec Ignorer le mode lent ne sont pas limités.",
+    "slowmodeOff": "Désactivé",
     "topic": "Sujet du salon",
     "topicHint": "Affiché aux membres en haut du salon",
     "uploadEmoji": "Importer un émoji",
@@ -191,6 +203,72 @@
     "deleteSpaceTitle": "Supprimer « {{name}} » ?",
     "leaveSpaceBody": "Voulez-vous vraiment quitter {{name}} ? Cette action est irréversible.",
     "leaveSpaceTitle": "Quitter « {{name}} » ?"
+  },
+  "discovery": {
+    "applyDescription": "Parle-nous de ton espace et du public visé.",
+    "applyTitle": "Postuler",
+    "delisted": "L'équipe Mutualzz a retiré ton espace d'Explorer. Tu peux postuler à nouveau.",
+    "description": "Les espaces listés apparaissent dans Explorer, où tout le monde peut les trouver et les rejoindre sans invitation. L'équipe Mutualzz examine chaque candidature.",
+    "listed": "Ton espace est listé dans Explorer.",
+    "pending": "Ta candidature est en cours d'examen.",
+    "placeholder": "Décris ton espace et sa communauté",
+    "progress": "({{current}}/{{required}})",
+    "rejected": "Ta dernière candidature a été refusée.",
+    "rejectedUntil": "Ta dernière candidature a été refusée. Tu pourras postuler à nouveau le {{date}}.",
+    "requirements": {
+      "category": "Au moins un jeu ou un trait sur le profil de l'espace",
+      "description_one": "La description fait au moins {{count}} caractère",
+      "description_other": "La description fait au moins {{count}} caractères",
+      "icon": "L'espace a une icône",
+      "memberCount_one": "Au moins {{count}} membre",
+      "memberCount_other": "Au moins {{count}} membres",
+      "ownerAccountAge_one": "Ton compte a au moins {{count}} jour",
+      "ownerAccountAge_other": "Ton compte a au moins {{count}} jours",
+      "ownerStanding": "Ton compte n'a pas de restriction récente",
+      "ownerVerified": "Ton e-mail est vérifié",
+      "spaceAge_one": "L'espace a au moins {{count}} jour",
+      "spaceAge_other": "L'espace a au moins {{count}} jours",
+      "spaceStanding": "L'espace n'est ni verrouillé, ni archivé, ni en confinement"
+    },
+    "requirementsDescription": "Ton espace doit remplir toutes ces conditions avant que tu puisses postuler.",
+    "requirementsTitle": "Conditions",
+    "response": "Réponse de l'équipe : {{text}}",
+    "submit": "Postuler",
+    "submitted": "Candidature envoyée",
+    "title": "Apparaître dans Explorer",
+    "unlist": "Retirer d'Explorer",
+    "withdraw": "Retirer la candidature"
+  },
+  "explore": {
+    "anyLanguage": "Toutes les langues",
+    "clearFilter": "Retirer le filtre",
+    "description": "Trouve des communautés à rejoindre.",
+    "empty": "Aucun espace pour l'instant",
+    "emptyHint": "Les espaces apparaissent ici une fois listés dans Explorer.",
+    "featuredDescription": "Espaces officiels, vérifiés et partenaires.",
+    "featuredTitle": "Espaces mis en avant",
+    "goToSpace": "Aller à l'espace",
+    "join": "Rejoindre",
+    "languageLabel": "Langue",
+    "loadMore": "Charger plus",
+    "loading": "Chargement…",
+    "noResults": "Aucun espace trouvé",
+    "noResultsHint": "Essaie une autre recherche ou un autre filtre.",
+    "nsfw": "NSFW",
+    "onlineCount_one": "{{count}} en ligne",
+    "onlineCount_other": "{{count}} en ligne",
+    "search": "Rechercher des espaces",
+    "sidebar": {
+      "all": "Tous les espaces",
+      "featured": "Mis en avant"
+    },
+    "sort": {
+      "members": "Plus de membres",
+      "newest": "Plus récents",
+      "online": "Plus de membres en ligne"
+    },
+    "sortLabel": "Trier par",
+    "title": "Explorer les espaces"
   },
   "expressions": {
     "emojiLimit": "Malheureusement, la limite actuelle d'émojis que vous pouvez importer est de 100, car l'application est en bêta et le stockage pose encore problème",
@@ -267,6 +345,7 @@
   "menu": {
     "deleteSpace": "Supprimer l'espace",
     "leaveSpace": "Quitter l'espace",
+    "links": "Liens",
     "reportSpace": "Signaler l'espace",
     "spaceSettings": "Paramètres de l'espace"
   },
@@ -311,14 +390,30 @@
     },
     "pages": {
       "bans": "Bannissements",
+      "explore": "Explorer",
       "expressions": "Expressions",
       "invites": "Invitations",
       "minecraftBridge": "Pont Minecraft",
+      "overview": "Aperçu",
       "partner": "Partenariat",
       "profile": "Profil",
       "roles": "Rôles",
       "theme": "Thème"
     }
+  },
+  "nsfwLock": {
+    "body": "Active le contenu NSFW dans les Paramètres pour le voir. Tu ne confirmes ton âge qu'une seule fois.",
+    "channelTitle": "Ce salon est NSFW",
+    "openSettings": "Ouvrir les paramètres",
+    "spaceTitle": "Cet espace est NSFW"
+  },
+  "nsfwSetting": {
+    "channelDescription": "Seuls les membres qui ont activé le contenu NSFW peuvent lire ou envoyer des messages ici.",
+    "channelTitle": "Salon NSFW",
+    "lockedByStaff": "L'équipe Mutualzz a marqué ceci comme NSFW. Seule l'équipe peut le modifier.",
+    "needsNsfw": "Active le contenu NSFW dans tes propres paramètres avant de marquer ceci comme NSFW.",
+    "spaceDescription": "Chaque salon de cet espace est considéré comme NSFW. Les membres qui n'ont pas activé le contenu NSFW n'y ont plus accès, et les nouveaux membres doivent l'activer pour le rejoindre.",
+    "spaceTitle": "Espace NSFW"
   },
   "overviewDescription": "Gérez les rôles, les invitations, les expressions et la modération",
   "partner": {
@@ -334,12 +429,47 @@
     "title": "Devenir partenaire"
   },
   "profile": {
+    "addGame": "Ajouter un jeu",
+    "addLink": "Ajouter un lien",
+    "banner": "Bannière",
+    "bannerColor": "Couleur de la bannière",
+    "bannerColorHint": "Utilisée quand aucune image de bannière n'est définie",
+    "bannerHint": "Affichée en haut de ta liste de salons et sur les invitations",
+    "cancelImage": "Annuler",
+    "changeImage": "Changer l'image",
     "description": "Description",
     "descriptionPlaceholder": "Écrivez quelque chose sur votre espace…",
+    "gameSearchPlaceholder": "Rechercher des jeux",
+    "games": "Jeux",
+    "gamesHint": "Les jeux auxquels joue ta communauté",
     "genericError": "Une erreur s'est produite",
+    "httpsOnly": "Les liens doivent commencer par https://",
+    "inviteBackground": "Arrière-plan d'invitation",
+    "inviteBackgroundHint": "Affiché derrière ta page d'invitation et l'écran pour rejoindre",
+    "language": "Langue",
+    "languageHint": "La langue principale parlée dans ton espace",
+    "links": "Liens",
+    "linksHint": "Ton site web et tes réseaux sociaux. Le nom et l'icône viennent du lien lui-même",
     "name": "Nom",
+    "noGamesFound": "Aucun jeu trouvé",
+    "noLanguage": "Non définie",
+    "preview": "Aperçu",
+    "removeGame": "Retirer {{name}}",
+    "removeImage": "Retirer l'image",
+    "removeLink": "Retirer le lien",
+    "removeTrait": "Retirer {{text}}",
+    "resetColor": "Réinitialiser la couleur",
+    "restoreImage": "Annuler le retrait",
+    "showLinks": "Afficher les liens",
+    "showLinksHint": "Affiche ces liens sur la carte de ton espace et dans le menu de l'espace",
     "spaceIcon": "Icône de l'espace",
-    "updatedSuccess": "Espace mis à jour avec succès"
+    "traitDuplicate": "Ce trait est déjà ajouté",
+    "traitEmoji": "Emoji du trait",
+    "traitPlaceholder": "Ajouter un trait",
+    "traits": "Traits",
+    "traitsHint": "Des tags qui décrivent ton espace, comme des genres musicaux ou des centres d'intérêt",
+    "updatedSuccess": "Espace mis à jour avec succès",
+    "uploadImage": "Téléverser une image"
   },
   "roles": {
     "actionsColumn": "Actions",
@@ -417,6 +547,10 @@
         "BanMembers": {
           "description": "Bannir retirera les membres de cet espace et les empêchera de le rejoindre jusqu'à ce qu'ils soient débannis",
           "label": "Bannir des membres"
+        },
+        "BypassSlowmode": {
+          "description": "Permet aux membres d'envoyer des messages sans attendre le mode lent",
+          "label": "Ignorer le mode lent"
         },
         "Connect": {
           "description": "Autoriser les membres à se connecter aux canaux vocaux",
@@ -539,6 +673,7 @@
     "directMessages": "Messages directs",
     "doneReordering": "Fait",
     "doneReorderingA11y": "Réorganisation des espaces terminée",
+    "explore": "Explorer les espaces",
     "friends": "Amis",
     "moreOptions": "Plus d'options",
     "reorder": "Réorganiser",
@@ -584,5 +719,28 @@
     "save": "Enregistrer",
     "title": "URL personnalisée",
     "updated": "URL personnalisée mise à jour"
+  },
+  "forum": {
+    "tags": "Tags",
+    "tagsHint": "Les tags aident à trier les sujets. Un forum peut avoir jusqu'à {{count}} tags.",
+    "tagEmoji": "Emoji du tag",
+    "tagName": "Nom du tag",
+    "moderated": "Mods uniquement",
+    "moderatedHint": "Seuls les membres avec Gérer les fils peuvent ajouter ou retirer ce tag.",
+    "removeTag": "Retirer le tag",
+    "addTag": "Ajouter un tag",
+    "requireTag": "Exiger un tag",
+    "requireTagHint": "Les nouveaux sujets ont besoin d'au moins un tag.",
+    "defaultReaction": "Réaction par défaut",
+    "defaultReactionHint": "Affichée comme réaction en un clic sur chaque sujet.",
+    "clearDefaultReaction": "Retirer la réaction par défaut",
+    "defaultSort": "Tri par défaut",
+    "defaultLayout": "Disposition par défaut",
+    "defaultLayoutHint": "La galerie affiche la première image de chaque sujet en grande carte.",
+    "defaultPostSlowmode": "Mode lent par défaut des sujets",
+    "defaultPostSlowmodeHint": "Copié sur chaque nouveau sujet à sa création.",
+    "guidelines": "Règles du forum",
+    "guidelinesHint": "Affichées en haut du forum et quand quelqu'un lance un sujet.",
+    "postCreationSlowmodeHint": "Limite la fréquence à laquelle les membres peuvent lancer des sujets."
   }
 }

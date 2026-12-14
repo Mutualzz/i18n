@@ -102,7 +102,9 @@
       "showsAs": "Wordt weergegeven als",
       "time": "Tijd"
     },
-    "timestampPicker": "Tijdstempelkiezer"
+    "timestampPicker": "Tijdstempelkiezer",
+    "slowmodeOn": "Slowmode staat aan",
+    "slowmodeWait": "Slowmode staat aan. Je kunt over {{time}} weer een bericht sturen."
   },
   "contextMenu": {
     "pinToOverlay": "Vastzetten in overlay",
@@ -210,6 +212,9 @@
     "dm": {
       "beginning": "Welkom bij het begin van de {{conversation}}",
       "firstMessage": "Stuur uw eerste bericht naar {{name}}"
+    },
+    "thread": {
+      "start": "Dit is het begin van deze thread"
     }
   },
   "expressionPreview": {
@@ -238,7 +243,9 @@
       "reportPost": "Bericht melden",
       "savePost": "Bericht opslaan",
       "unlike": "Niet meer leuk vinden",
-      "unsavePost": "Bericht niet opslaan"
+      "unsavePost": "Bericht niet opslaan",
+      "markNsfw": "Markeren als NSFW",
+      "unmarkNsfw": "NSFW-markering verwijderen"
     },
     "comments": {
       "close": "Reacties sluiten",
@@ -267,7 +274,9 @@
       "post": "Plaatsen",
       "schedule": "Plannen",
       "schedulePost": "Bericht plannen",
-      "viewScheduled": "Bekijk geplande berichten"
+      "viewScheduled": "Bekijk geplande berichten",
+      "markNsfw": "Markeren als NSFW",
+      "markedNsfw": "Gemarkeerd als NSFW"
     },
     "deleteCommentConfirm": "Weet je zeker dat je deze reactie wilt verwijderen? Dit kan niet ongedaan worden gemaakt.",
     "deletePostConfirm": "Weet je zeker dat je dit bericht wilt verwijderen? Dit kan niet ongedaan worden gemaakt.",
@@ -612,7 +621,18 @@
     "messagePlaceholder": "Bericht in {{channel}}",
     "attachment": "Heeft een bijlage gestuurd",
     "pin": "Vastzetten",
-    "unpin": "Losmaken"
+    "unpin": "Losmaken",
+    "widgets": {
+      "voice": "Spraak",
+      "status": "Spraakstatus",
+      "chat": "Chat",
+      "notifications": "Meldingen"
+    },
+    "widgetSettings": "Widgetinstellingen",
+    "opacity": "Dekking",
+    "moveWidget": "Widget verplaatsen",
+    "openApp": "Mutualzz openen",
+    "close": "Overlay sluiten"
   },
   "typing": {
     "many": "{{name1}}, {{name2}} en anderen typen…",
@@ -771,5 +791,110 @@
       "hidePlayer": "Speler verbergen"
     }
   },
-  "you": "Jij"
+  "you": "Jij",
+  "nsfwMedia": {
+    "label": "NSFW",
+    "reveal": "Klik om te bekijken"
+  },
+  "safetyFilter": {
+    "removed": "Verwijderd door het veiligheidsfilter",
+    "checking": "Bestand wordt gecontroleerd…",
+    "checkingOwn": "Alleen jij ziet dit tot de controle klaar is",
+    "underReview": "Wordt gecontroleerd",
+    "underReviewHidden": "Verborgen tot ons team het heeft gecontroleerd"
+  },
+  "threads": {
+    "title": "Threads",
+    "create": "Thread maken",
+    "createTitle": "Thread maken",
+    "name": "Threadnaam",
+    "namePlaceholder": "Nieuwe thread",
+    "private": "Privéthread",
+    "privateHint": "Alleen mensen die je noemt en moderators kunnen hem zien.",
+    "autoArchive": "Verbergen na inactiviteit",
+    "autoArchive60": "1 uur",
+    "autoArchive1440": "24 uur",
+    "autoArchive4320": "3 dagen",
+    "autoArchive10080": "1 week",
+    "active": "Actief",
+    "archived": "Gearchiveerd",
+    "emptyActive": "Nog geen actieve threads.",
+    "emptyArchived": "Geen gearchiveerde threads.",
+    "loadMore": "Meer laden",
+    "join": "Deelnemen",
+    "leave": "Thread verlaten",
+    "settings": "Threadinstellingen",
+    "archive": "Thread archiveren",
+    "unarchive": "Archivering opheffen",
+    "lock": "Thread vergrendelen",
+    "unlock": "Thread ontgrendelen",
+    "delete": "Thread verwijderen",
+    "deleteTitle": "Thread verwijderen",
+    "deleteBody": "{{name}} verwijderen? Alle berichten erin worden ook verwijderd.",
+    "close": "Thread sluiten",
+    "archivedNotice": "Deze thread is gearchiveerd. Een bericht sturen opent hem weer.",
+    "lockedNotice": "Deze thread is vergrendeld. Alleen moderators kunnen berichten sturen.",
+    "lockedBadge": "Vergrendeld",
+    "privateBadge": "Privé",
+    "invitable": "Iedereen kan uitnodigen",
+    "invitableHint": "Threadleden kunnen mensen toevoegen door ze te noemen.",
+    "failed": "Er ging iets mis. Probeer het opnieuw.",
+    "open": "Thread openen",
+    "messages_one": "{{count}} bericht",
+    "messages_other": "{{count}} berichten",
+    "openFullView": "Openen in volledige weergave"
+  },
+  "forum": {
+    "pinPost": "Onderwerp vastzetten",
+    "unpinPost": "Onderwerp losmaken",
+    "pinHint": "Vastgezette onderwerpen blijven bovenaan het forum.",
+    "pinned": "Vastgezet",
+    "moderatedTag": "Alleen moderators kunnen deze tag gebruiken",
+    "firstMessageDeleted": "Het oorspronkelijke bericht is verwijderd",
+    "newPost": "Nieuw onderwerp",
+    "postFailed": "Kan het onderwerp niet maken",
+    "guidelines": "Forumrichtlijnen",
+    "postTitle": "Titel",
+    "postTitlePlaceholder": "Geef je onderwerp een titel",
+    "tagsRequired": "Tags (kies er minstens één)",
+    "tags": "Tags",
+    "postMessage": "Bericht",
+    "postMessagePlaceholder": "Typ een bericht…",
+    "spoiler": "Spoiler",
+    "removeFile": "Bestand verwijderen",
+    "attachFiles": "Bestanden toevoegen",
+    "post": "Plaatsen",
+    "loadFailed": "Kan onderwerpen niet laden",
+    "searchPosts": "Onderwerpen zoeken",
+    "sortBy": "Sorteren op",
+    "sortLatestActivity": "Recente activiteit",
+    "sortCreationDate": "Aanmaakdatum",
+    "layoutList": "Lijst",
+    "layoutGallery": "Galerij",
+    "emptyTitle": "Nog geen onderwerpen",
+    "noMatches": "Geen onderwerpen gevonden",
+    "emptyBody": "Begin het eerste gesprek in dit forum.",
+    "searchOrCreate": "Zoek of start een onderwerp…",
+    "sortAndView": "Sorteren en weergave",
+    "viewAs": "Weergeven als",
+    "originalPoster": "Starter van het onderwerp",
+    "originalPosterShort": "OP",
+    "topic": {
+      "name": "Titel",
+      "settings": "Onderwerpinstellingen",
+      "archive": "Onderwerp archiveren",
+      "unarchive": "Onderwerp dearchiveren",
+      "lock": "Onderwerp vergrendelen",
+      "unlock": "Onderwerp ontgrendelen",
+      "delete": "Onderwerp verwijderen",
+      "deleteTitle": "Onderwerp verwijderen",
+      "deleteBody": "{{name}} verwijderen? Alle berichten worden ook verwijderd.",
+      "close": "Onderwerp sluiten",
+      "leave": "Onderwerp verlaten",
+      "archivedNotice": "Dit onderwerp is gearchiveerd. Een bericht sturen opent het weer.",
+      "lockedNotice": "Dit onderwerp is vergrendeld. Alleen moderators kunnen berichten sturen.",
+      "open": "Onderwerp openen"
+    },
+    "postingTo": "naar {{channel}}"
+  }
 }

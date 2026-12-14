@@ -139,7 +139,9 @@
     "hours_one": "{{count}} Stunde",
     "hours_other": "{{count}} Stunden",
     "minutes_one": "{{count}} Minute",
-    "minutes_other": "{{count}} Minuten"
+    "minutes_other": "{{count}} Minuten",
+    "seconds_one": "{{count}} Sekunde",
+    "seconds_other": "{{count}} Sekunden"
   },
   "editable": {
     "addToDictionary": "Zum Wörterbuch hinzufügen",
@@ -151,6 +153,11 @@
   "errors": {
     "requestFailed": "Anfrage fehlgeschlagen",
     "requestFailedWithStatus": "Anfrage fehlgeschlagen ({{status}})",
+    "safetyFilter": {
+      "blocked": "Dieses Bild wurde vom Sicherheitsfilter blockiert.",
+      "review": "Dieses Bild wird von unserem Team geprüft. Du bekommst eine Nachricht, sobald es freigegeben ist.",
+      "unavailable": "Bild-Uploads sind vorübergehend nicht verfügbar. Versuche es gleich noch einmal."
+    },
     "sessionExpired": "Deine Sitzung ist abgelaufen. Melde dich erneut an.",
     "unknown": "Unbekannter Fehler"
   },
@@ -292,7 +299,31 @@
     "unreadMentions_other": "{{count}} ungelesene Erwähnungen",
     "unreads": "Ungelesen",
     "youWereMentioned": "Du wurdest erwähnt",
-    "cosmeticRemoved": "{{name}} wurde vom Mutualzz-Team entfernt und wird nirgends mehr angezeigt"
+    "cosmeticRemoved": "{{name}} wurde vom Mutualzz-Team entfernt und wird nirgends mehr angezeigt",
+    "childSafetyLinkSignalSpace": "Kinderschutz: Die neuen Nachrichten eines Spaces sind größtenteils Links zu anonymen Dateihostern.",
+    "childSafetyLinkSignalUser": "Kinderschutz: Die neuen Beiträge eines Kontos sind größtenteils Links zu anonymen Dateihostern.",
+    "childSafetyMatch": "Kinderschutz: Ein Upload stimmte mit einem bekannten Hash überein. Das hochladende Konto wurde deaktiviert.",
+    "childSafetyMatchSpace": "Kinderschutz: Ein Upload stimmte mit einem bekannten Hash überein. Das hochladende Konto wurde deaktiviert und der Space gesperrt.",
+    "childSafetyNcmecFailed": "Kinderschutz: Eine CyberTipline-Meldung ist nach allen Versuchen fehlgeschlagen.",
+    "childSafetyRecordFailed": "Kinderschutz: Ein Vorfall konnte nicht vollständig erfasst werden. Prüfe die Serverprotokolle.",
+    "childSafetyReport": "Kinderschutz: Jemand hat eine Kinderschutz-Meldung eingereicht.",
+    "childSafetyScannerDown": "Kinderschutz: Die Bildprüfung schlägt fehl, daher sind Medien-Uploads blockiert.",
+    "safetyMediaClearedAttachment": "{{name}} wurde freigegeben und ist wieder sichtbar.",
+    "safetyMediaClearedUpload": "Dein Bild wurde freigegeben. Du kannst es jetzt erneut festlegen.",
+    "safetyMediaRemoved": "{{name}} wurde vom Sicherheitsfilter entfernt. Wenn du das für einen Fehler hältst, wende dich an den Support.",
+    "safetyMediaRemovedReview": "{{name}} wurde nach einer Prüfung vom Mutualzz-Team entfernt. Wenn du das für einen Fehler hältst, wende dich an den Support.",
+    "safetyMediaReview": "{{name}} ist ausgeblendet, bis unser Team es geprüft hat.",
+    "safetyPostMarkedNsfw": "Der Sicherheitsfilter hat deinen Beitrag als NSFW markiert, daher sehen ihn nur Personen, die NSFW-Inhalte sehen können.",
+    "safetyPostMarkedNsfwReview": "Das Mutualzz-Team hat deinen Beitrag nach einer Prüfung als NSFW markiert, daher sehen ihn nur Personen, die NSFW-Inhalte sehen können.",
+    "safetyStaffFailed": "Ein Upload konnte nicht geprüft werden und wird zurückgehalten. Öffne das Staff-Panel, um ihn zu prüfen.",
+    "safetyStaffRemoved": "Der Sicherheitsfilter hat einen Upload entfernt. Öffne das Staff-Panel, um ihn anzusehen.",
+    "safetyStaffScannerDown": "Der Upload-Scanner ist ausgefallen. Neue Medien werden zurückgehalten, bis er wieder läuft.",
+    "safetyUnnamedUpload": "Dein Upload",
+    "spaceDiscoveryApplication": "{{space}} hat sich für Entdecken beworben.",
+    "spaceDiscoveryApproved": "{{space}} ist jetzt in Entdecken gelistet.",
+    "spaceDiscoveryDelisted": "Das Mutualzz-Team hat {{space}} aus Entdecken entfernt: {{reason}}",
+    "spaceDiscoveryRejected": "Deine Entdecken-Bewerbung für {{space}} wurde abgelehnt.",
+    "spaceDiscoveryRejectedReason": "Deine Entdecken-Bewerbung für {{space}} wurde abgelehnt: {{reason}}"
   },
   "open": "Öffnen",
   "proceed": "Fortfahren",
@@ -330,6 +361,7 @@
     "description": "Meldungen werden vom Team geprüft. Wähle den Grund, der am besten passt.",
     "detailsPlaceholder": "Weitere Details hinzufügen (optional)",
     "reasons": {
+      "child_safety": "Kinderschutz",
       "copyright": "Urheberrechts- oder Lizenzverstoß",
       "harassment": "Belästigung oder Missbrauch",
       "hate_speech": "Hassrede",

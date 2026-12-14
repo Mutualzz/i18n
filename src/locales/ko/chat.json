@@ -102,7 +102,9 @@
       "showsAs": "표시 형식",
       "time": "시간"
     },
-    "timestampPicker": "타임스탬프 선택기"
+    "timestampPicker": "타임스탬프 선택기",
+    "slowmodeOn": "슬로우 모드가 켜져 있습니다",
+    "slowmodeWait": "슬로우 모드가 켜져 있습니다. {{time}} 후에 다시 메시지를 보낼 수 있습니다."
   },
   "contextMenu": {
     "pinToOverlay": "오버레이에 고정",
@@ -210,6 +212,9 @@
     "dm": {
       "beginning": "{{conversation}}의 시작에 오신 것을 환영합니다",
       "firstMessage": "{{name}}에게 첫 메시지를 보내세요"
+    },
+    "thread": {
+      "start": "이 스레드의 시작입니다"
     }
   },
   "expressionPreview": {
@@ -238,7 +243,9 @@
       "reportPost": "게시물 신고",
       "savePost": "게시물 저장",
       "unlike": "좋아요 취소",
-      "unsavePost": "저장 취소"
+      "unsavePost": "저장 취소",
+      "markNsfw": "NSFW로 표시",
+      "unmarkNsfw": "NSFW 표시 해제"
     },
     "comments": {
       "close": "댓글 닫기",
@@ -267,7 +274,9 @@
       "post": "게시",
       "schedule": "예약",
       "schedulePost": "게시물 예약",
-      "viewScheduled": "예약된 게시물 보기"
+      "viewScheduled": "예약된 게시물 보기",
+      "markNsfw": "NSFW로 표시",
+      "markedNsfw": "NSFW로 표시됨"
     },
     "deleteCommentConfirm": "이 댓글을 삭제할까요? 이 작업은 되돌릴 수 없습니다.",
     "deletePostConfirm": "이 게시물을 삭제할까요? 이 작업은 되돌릴 수 없습니다.",
@@ -612,7 +621,18 @@
     "messagePlaceholder": "{{channel}}에 메시지 보내기",
     "attachment": "첨부 파일을 보냈어요",
     "pin": "고정",
-    "unpin": "고정 해제"
+    "unpin": "고정 해제",
+    "widgets": {
+      "voice": "음성",
+      "status": "음성 상태",
+      "chat": "채팅",
+      "notifications": "알림"
+    },
+    "widgetSettings": "위젯 설정",
+    "opacity": "불투명도",
+    "moveWidget": "위젯 이동",
+    "openApp": "Mutualzz 열기",
+    "close": "오버레이 닫기"
   },
   "typing": {
     "many": "{{name1}}님, {{name2}}님 외 다른 사람들이 입력 중…",
@@ -771,5 +791,109 @@
       "hidePlayer": "플레이어 숨기기"
     }
   },
-  "you": "나"
+  "you": "나",
+  "nsfwMedia": {
+    "label": "NSFW",
+    "reveal": "클릭해서 보기"
+  },
+  "safetyFilter": {
+    "removed": "안전 필터에 의해 삭제됨",
+    "checking": "파일 확인 중…",
+    "checkingOwn": "확인이 끝날 때까지 나만 볼 수 있어요",
+    "underReview": "검토 중",
+    "underReviewHidden": "팀이 검토할 때까지 숨겨져요"
+  },
+  "threads": {
+    "title": "스레드",
+    "create": "스레드 만들기",
+    "createTitle": "스레드 만들기",
+    "name": "스레드 이름",
+    "namePlaceholder": "새 스레드",
+    "private": "비공개 스레드",
+    "privateHint": "멘션한 사람과 모더레이터만 볼 수 있습니다.",
+    "autoArchive": "비활성 후 숨기기",
+    "autoArchive60": "1시간",
+    "autoArchive1440": "24시간",
+    "autoArchive4320": "3일",
+    "autoArchive10080": "1주",
+    "active": "활성",
+    "archived": "보관됨",
+    "emptyActive": "아직 활성 스레드가 없습니다.",
+    "emptyArchived": "보관된 스레드가 없습니다.",
+    "loadMore": "더 불러오기",
+    "join": "참여",
+    "leave": "스레드 나가기",
+    "settings": "스레드 설정",
+    "archive": "스레드 보관",
+    "unarchive": "보관 해제",
+    "lock": "스레드 잠그기",
+    "unlock": "스레드 잠금 해제",
+    "delete": "스레드 삭제",
+    "deleteTitle": "스레드 삭제",
+    "deleteBody": "{{name}}을(를) 삭제할까요? 모든 메시지도 삭제됩니다.",
+    "close": "스레드 닫기",
+    "archivedNotice": "보관된 스레드입니다. 메시지를 보내면 다시 열립니다.",
+    "lockedNotice": "잠긴 스레드입니다. 모더레이터만 메시지를 보낼 수 있습니다.",
+    "lockedBadge": "잠김",
+    "privateBadge": "비공개",
+    "invitable": "누구나 초대 가능",
+    "invitableHint": "스레드 멤버가 멘션으로 사람을 추가할 수 있습니다.",
+    "failed": "문제가 발생했습니다. 다시 시도해 주세요.",
+    "open": "스레드 열기",
+    "messages_other": "메시지 {{count}}개",
+    "openFullView": "전체 보기로 열기"
+  },
+  "forum": {
+    "pinPost": "주제 고정",
+    "unpinPost": "주제 고정 해제",
+    "pinHint": "고정된 주제는 포럼 맨 위에 표시돼요.",
+    "pinned": "고정됨",
+    "moderatedTag": "이 태그는 관리자만 사용할 수 있어요",
+    "firstMessageDeleted": "원래 메시지가 삭제되었어요",
+    "newPost": "새 주제",
+    "postFailed": "주제를 만들지 못했어요",
+    "guidelines": "포럼 가이드라인",
+    "postTitle": "제목",
+    "postTitlePlaceholder": "주제 제목을 입력하세요",
+    "tagsRequired": "태그 (하나 이상 선택)",
+    "tags": "태그",
+    "postMessage": "메시지",
+    "postMessagePlaceholder": "메시지 입력…",
+    "spoiler": "스포일러",
+    "removeFile": "파일 삭제",
+    "attachFiles": "파일 첨부",
+    "post": "게시",
+    "loadFailed": "주제를 불러오지 못했어요",
+    "searchPosts": "주제 검색",
+    "sortBy": "정렬 기준",
+    "sortLatestActivity": "최근 활동",
+    "sortCreationDate": "만든 날짜",
+    "layoutList": "목록",
+    "layoutGallery": "갤러리",
+    "emptyTitle": "아직 주제가 없어요",
+    "noMatches": "일치하는 주제가 없어요",
+    "emptyBody": "이 포럼의 첫 대화를 시작해 보세요.",
+    "searchOrCreate": "주제 검색 또는 시작…",
+    "sortAndView": "정렬 및 보기",
+    "viewAs": "보기 방식",
+    "originalPoster": "글쓴이",
+    "originalPosterShort": "OP",
+    "topic": {
+      "name": "제목",
+      "settings": "주제 설정",
+      "archive": "주제 보관",
+      "unarchive": "주제 보관 해제",
+      "lock": "주제 잠금",
+      "unlock": "주제 잠금 해제",
+      "delete": "주제 삭제",
+      "deleteTitle": "주제 삭제",
+      "deleteBody": "{{name}}을(를) 삭제할까요? 모든 메시지도 함께 삭제돼요.",
+      "close": "주제 닫기",
+      "leave": "주제 나가기",
+      "archivedNotice": "보관된 주제예요. 메시지를 보내면 다시 열려요.",
+      "lockedNotice": "잠긴 주제예요. 관리자만 메시지를 보낼 수 있어요.",
+      "open": "주제 열기"
+    },
+    "postingTo": "{{channel}}에"
+  }
 }

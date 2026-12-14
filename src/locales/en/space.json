@@ -49,7 +49,11 @@
       "type": "Channel Type",
       "upload": "Upload",
       "voice": "Voice Channel",
-      "voiceDescription": "Hang out with voice and video"
+      "voiceDescription": "Hang out with voice and video",
+      "forum": "Forum",
+      "forumDescription": "Topics with titles and tags, each with its own replies",
+      "inCategory": "in {{name}}",
+      "iconHint": "Optional. Shown next to the channel name."
     },
     "createCategory": {
       "name": "Category Name",
@@ -78,7 +82,8 @@
     "pages": {
       "invites": "Invites",
       "overview": "Overview",
-      "permissions": "Permissions"
+      "permissions": "Permissions",
+      "forum": "Forum"
     },
     "permissions": {
       "addOverwrite": "Add Permission Overwrite",
@@ -90,6 +95,10 @@
         "AttachFiles": {
           "description": "Allow members to attach files",
           "label": "Attach Files"
+        },
+        "BypassSlowmode": {
+          "description": "Allow members to send messages in this channel without waiting for slowmode",
+          "label": "Bypass Slowmode"
         },
         "Connect": {
           "description": "Allow members to connect to this voice channel",
@@ -173,6 +182,9 @@
     "restoreIcon": "Restore Icon",
     "searchTargets": "Search Roles or Members…",
     "settingsTitle": "Channel Settings",
+    "slowmode": "Slowmode",
+    "slowmodeHint": "Members can send one message per interval. Members with Bypass Slowmode aren't limited.",
+    "slowmodeOff": "Off",
     "topic": "Channel Topic",
     "topicHint": "Shown to members at the top of the channel",
     "uploadEmoji": "Upload Emoji",
@@ -191,6 +203,72 @@
     "deleteSpaceTitle": "Delete \"{{name}}\"?",
     "leaveSpaceBody": "Are you sure you want to leave {{name}}? This Action cannot be undone.",
     "leaveSpaceTitle": "Leave \"{{name}}\"?"
+  },
+  "discovery": {
+    "applyDescription": "Tell us about your space and who it is for.",
+    "applyTitle": "Apply",
+    "delisted": "Mutualzz staff removed your space from Explore. You can apply again.",
+    "description": "Listed spaces show up in Explore, where anyone can find and join them without an invite. Mutualzz staff review every application.",
+    "listed": "Your space is listed in Explore.",
+    "pending": "Your application is being reviewed.",
+    "placeholder": "Describe Your Space and Its Community",
+    "progress": "({{current}}/{{required}})",
+    "rejected": "Your last application was declined.",
+    "rejectedUntil": "Your last application was declined. You can apply again on {{date}}.",
+    "requirements": {
+      "category": "At least one game or trait on the space profile",
+      "description_one": "Description is at least {{count}} character long",
+      "description_other": "Description is at least {{count}} characters long",
+      "icon": "Space has an icon",
+      "memberCount_one": "At least {{count}} member",
+      "memberCount_other": "At least {{count}} members",
+      "ownerAccountAge_one": "Your account is at least {{count}} day old",
+      "ownerAccountAge_other": "Your account is at least {{count}} days old",
+      "ownerStanding": "Your account has no recent restrictions",
+      "ownerVerified": "Your email is verified",
+      "spaceAge_one": "Space is at least {{count}} day old",
+      "spaceAge_other": "Space is at least {{count}} days old",
+      "spaceStanding": "Space isn't locked, archived or in lockdown"
+    },
+    "requirementsDescription": "Your space needs all of these before you can apply.",
+    "requirementsTitle": "Requirements",
+    "response": "Staff response: {{text}}",
+    "submit": "Apply",
+    "submitted": "Application Sent",
+    "title": "List in Explore",
+    "unlist": "Remove From Explore",
+    "withdraw": "Withdraw Application"
+  },
+  "explore": {
+    "anyLanguage": "Any Language",
+    "clearFilter": "Clear Filter",
+    "description": "Find communities to join.",
+    "empty": "No spaces yet",
+    "emptyHint": "Spaces show up here once they are listed in Explore.",
+    "featuredDescription": "Official, verified and partnered spaces.",
+    "featuredTitle": "Featured Spaces",
+    "goToSpace": "Go to Space",
+    "join": "Join",
+    "languageLabel": "Language",
+    "loadMore": "Load More",
+    "loading": "Loading…",
+    "noResults": "No spaces found",
+    "noResultsHint": "Try a different search or filter.",
+    "nsfw": "NSFW",
+    "onlineCount_one": "{{count}} Online",
+    "onlineCount_other": "{{count}} Online",
+    "search": "Search Spaces",
+    "sidebar": {
+      "all": "All Spaces",
+      "featured": "Featured"
+    },
+    "sort": {
+      "members": "Most Members",
+      "newest": "Newest",
+      "online": "Most Online"
+    },
+    "sortLabel": "Sort By",
+    "title": "Explore Spaces"
   },
   "expressions": {
     "emojiLimit": "Sadly current limit of emojis you can upload are 100, since the app is in beta and storage is an issue for now",
@@ -267,6 +345,7 @@
   "menu": {
     "deleteSpace": "Delete Space",
     "leaveSpace": "Leave Space",
+    "links": "Links",
     "reportSpace": "Report Space",
     "spaceSettings": "Space Settings"
   },
@@ -313,14 +392,30 @@
     },
     "pages": {
       "bans": "Bans",
+      "explore": "Explore",
       "expressions": "Expressions",
       "invites": "Invites",
       "minecraftBridge": "Minecraft Bridge",
+      "overview": "Overview",
       "partner": "Partner",
       "profile": "Profile",
       "roles": "Roles",
       "theme": "Theme"
     }
+  },
+  "nsfwLock": {
+    "body": "Turn on NSFW content in Settings to see it. You'll confirm your age once.",
+    "channelTitle": "This Channel Is NSFW",
+    "openSettings": "Open Settings",
+    "spaceTitle": "This Space Is NSFW"
+  },
+  "nsfwSetting": {
+    "channelDescription": "Only members who have turned on NSFW content can read or send messages here.",
+    "channelTitle": "NSFW Channel",
+    "lockedByStaff": "Mutualzz staff marked this NSFW. Only staff can change it.",
+    "needsNsfw": "Turn on NSFW content in your own settings before marking this as NSFW.",
+    "spaceDescription": "Every channel in this space is treated as NSFW. Members who haven't turned on NSFW content are locked out, and new members need it on to join.",
+    "spaceTitle": "NSFW Space"
   },
   "overviewDescription": "Manage roles, invites, expressions, Minecraft bridge, and moderation",
   "partner": {
@@ -336,12 +431,47 @@
     "title": "Become a Partner"
   },
   "profile": {
+    "addGame": "Add Game",
+    "addLink": "Add Link",
+    "banner": "Banner",
+    "bannerColor": "Banner Color",
+    "bannerColorHint": "Used when no banner image is set",
+    "bannerHint": "Shown at the top of your channel list and on invites",
+    "cancelImage": "Cancel",
+    "changeImage": "Change Image",
     "description": "Description",
     "descriptionPlaceholder": "Write Something About Your Space…",
+    "gameSearchPlaceholder": "Search Games",
+    "games": "Games",
+    "gamesHint": "Games your community plays",
     "genericError": "An Error Occurred",
+    "httpsOnly": "Links must start with https://",
+    "inviteBackground": "Invite Background",
+    "inviteBackgroundHint": "Shown behind your invite page and the join screen",
+    "language": "Language",
+    "languageHint": "The main language spoken in your space",
+    "links": "Links",
+    "linksHint": "Your website and socials. The name and icon come from the link itself",
     "name": "Name",
+    "noGamesFound": "No Games Found",
+    "noLanguage": "Not Set",
+    "preview": "Preview",
+    "removeGame": "Remove {{name}}",
+    "removeImage": "Remove Image",
+    "removeLink": "Remove Link",
+    "removeTrait": "Remove {{text}}",
+    "resetColor": "Reset Color",
+    "restoreImage": "Undo Remove",
+    "showLinks": "Show Links",
+    "showLinksHint": "Show these links on your space card and in the space menu",
     "spaceIcon": "Space Icon",
-    "updatedSuccess": "Space Updated Successfully"
+    "traitDuplicate": "This trait is already added",
+    "traitEmoji": "Trait Emoji",
+    "traitPlaceholder": "Add a Trait",
+    "traits": "Traits",
+    "traitsHint": "Tags that describe your space, like music genres or interests",
+    "updatedSuccess": "Space Updated Successfully",
+    "uploadImage": "Upload Image"
   },
   "roles": {
     "actionsColumn": "Actions",
@@ -421,6 +551,10 @@
         "BanMembers": {
           "description": "Ban will remove members from this space and prevent them from rejoining until they are unbanned",
           "label": "Ban Members"
+        },
+        "BypassSlowmode": {
+          "description": "Allow members to send messages without waiting for slowmode",
+          "label": "Bypass Slowmode"
         },
         "Connect": {
           "description": "Allow members to connect to voice channels",
@@ -559,7 +693,8 @@
     "switchToDirectMessages": "Switch to Direct Messages",
     "switchToFeed": "Switch to Feed",
     "switchToSpaces": "Switch to Spaces",
-    "noSpaces": "You're not in any spaces yet. Join one or create your own."
+    "noSpaces": "You're not in any spaces yet. Join one or create your own.",
+    "explore": "Explore Spaces"
   },
   "spaceProfile": {
     "changeNickname": "Change Nickname",
@@ -596,5 +731,28 @@
     "save": "Save",
     "title": "Vanity URL",
     "updated": "Vanity URL Updated"
+  },
+  "forum": {
+    "tags": "Tags",
+    "tagsHint": "Tags help people sort topics. A forum can have up to {{count}} tags.",
+    "tagEmoji": "Tag emoji",
+    "tagName": "Tag name",
+    "moderated": "Mods only",
+    "moderatedHint": "Only members with Manage Threads can add or remove this tag.",
+    "removeTag": "Remove tag",
+    "addTag": "Add Tag",
+    "requireTag": "Require a tag",
+    "requireTagHint": "New topics need at least one tag.",
+    "defaultReaction": "Default reaction",
+    "defaultReactionHint": "Shown as a one-click reaction on every topic.",
+    "clearDefaultReaction": "Remove default reaction",
+    "defaultSort": "Default sort order",
+    "defaultLayout": "Default layout",
+    "defaultLayoutHint": "Gallery shows each topic's first image as a big card.",
+    "defaultPostSlowmode": "Default topic slowmode",
+    "defaultPostSlowmodeHint": "Copied onto every new topic when it's created.",
+    "guidelines": "Forum Guidelines",
+    "guidelinesHint": "Shown at the top of the forum and when someone starts a topic.",
+    "postCreationSlowmodeHint": "Limits how often members can start topics."
   }
 }

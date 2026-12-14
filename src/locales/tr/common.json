@@ -139,7 +139,9 @@
     "hours_one": "{{count}} saat",
     "hours_other": "{{count}} saat",
     "minutes_one": "{{count}} dakika",
-    "minutes_other": "{{count}} dakika"
+    "minutes_other": "{{count}} dakika",
+    "seconds_one": "{{count}} saniye",
+    "seconds_other": "{{count}} saniye"
   },
   "editable": {
     "addToDictionary": "Sözlüğe ekle",
@@ -151,6 +153,11 @@
   "errors": {
     "requestFailed": "İstek başarısız oldu",
     "requestFailedWithStatus": "İstek başarısız oldu ({{status}})",
+    "safetyFilter": {
+      "blocked": "Bu görsel güvenlik filtresi tarafından engellendi.",
+      "review": "Ekibimiz bu görseli inceliyor. Onaylandığında bildirim alacaksın.",
+      "unavailable": "Görsel yükleme geçici olarak kullanılamıyor. Birazdan tekrar dene."
+    },
     "sessionExpired": "Oturumunun süresi doldu. Tekrar giriş yap.",
     "unknown": "Bilinmeyen hata"
   },
@@ -292,7 +299,31 @@
     "unreadMentions_other": "{{count}} okunmamış bahsetme",
     "unreads": "Okunmamışlar",
     "youWereMentioned": "Senden bahsedildi",
-    "cosmeticRemoved": "{{name}}, Mutualzz ekibi tarafından kaldırıldı ve artık hiçbir yerde görünmüyor"
+    "cosmeticRemoved": "{{name}}, Mutualzz ekibi tarafından kaldırıldı ve artık hiçbir yerde görünmüyor",
+    "childSafetyLinkSignalSpace": "Çocuk güvenliği: bir alanın son mesajları çoğunlukla anonim dosya barındırma sitelerine bağlantılar.",
+    "childSafetyLinkSignalUser": "Çocuk güvenliği: bir hesabın son gönderileri çoğunlukla anonim dosya barındırma sitelerine bağlantılar.",
+    "childSafetyMatch": "Çocuk güvenliği: bir yükleme bilinen bir hash ile eşleşti. Yükleyen hesap devre dışı bırakıldı.",
+    "childSafetyMatchSpace": "Çocuk güvenliği: bir yükleme bilinen bir hash ile eşleşti. Yükleyen hesap devre dışı bırakıldı ve alan kilitlendi.",
+    "childSafetyNcmecFailed": "Çocuk güvenliği: bir CyberTipline raporu tüm denemelerden sonra başarısız oldu.",
+    "childSafetyRecordFailed": "Çocuk güvenliği: bir olay tam olarak kaydedilemedi. Sunucu kayıtlarını kontrol et.",
+    "childSafetyReport": "Çocuk güvenliği: biri çocuk güvenliği şikâyeti gönderdi.",
+    "childSafetyScannerDown": "Çocuk güvenliği: görsel taraması başarısız oluyor, bu yüzden medya yüklemeleri engellendi.",
+    "safetyMediaClearedAttachment": "{{name}} onaylandı ve yeniden görünüyor.",
+    "safetyMediaClearedUpload": "Görselin onaylandı. Artık yeniden ayarlayabilirsin.",
+    "safetyMediaRemoved": "{{name}} güvenlik filtresi tarafından kaldırıldı. Bunun bir hata olduğunu düşünüyorsan destekle iletişime geç.",
+    "safetyMediaRemovedReview": "{{name}} bir incelemeden sonra Mutualzz ekibi tarafından kaldırıldı. Bunun bir hata olduğunu düşünüyorsan destekle iletişime geç.",
+    "safetyMediaReview": "{{name}} ekibimiz inceleyene kadar gizli.",
+    "safetyPostMarkedNsfw": "Güvenlik filtresi gönderini NSFW olarak işaretledi, bu yüzden onu yalnızca NSFW içerik görebilen kişiler görür.",
+    "safetyPostMarkedNsfwReview": "Mutualzz ekibi bir incelemeden sonra gönderini NSFW olarak işaretledi, bu yüzden onu yalnızca NSFW içerik görebilen kişiler görür.",
+    "safetyStaffFailed": "Bir yükleme taranamadı ve bekletiliyor. İncelemek için personel panelini aç.",
+    "safetyStaffRemoved": "Güvenlik filtresi bir yüklemeyi kaldırdı. Bakmak için personel panelini aç.",
+    "safetyStaffScannerDown": "Yükleme tarayıcısı çalışmıyor. Yeni medya, geri gelene kadar bekletiliyor.",
+    "safetyUnnamedUpload": "Yüklemen",
+    "spaceDiscoveryApplication": "{{space}} Keşfet'te listelenmek için başvurdu.",
+    "spaceDiscoveryApproved": "{{space}} artık Keşfet'te listeleniyor.",
+    "spaceDiscoveryDelisted": "Mutualzz ekibi {{space}} alanını Keşfet'ten kaldırdı: {{reason}}",
+    "spaceDiscoveryRejected": "{{space}} için Keşfet başvurun reddedildi.",
+    "spaceDiscoveryRejectedReason": "{{space}} için Keşfet başvurun reddedildi: {{reason}}"
   },
   "open": "Aç",
   "proceed": "Devam et",
@@ -330,6 +361,7 @@
     "description": "Bildirimler ekip tarafından incelenir. En uygun nedeni seç.",
     "detailsPlaceholder": "Daha fazla ayrıntı ekle (isteğe bağlı)",
     "reasons": {
+      "child_safety": "Çocuk güvenliği",
       "copyright": "Telif hakkı veya lisans ihlali",
       "harassment": "Taciz veya kötüye kullanım",
       "hate_speech": "Nefret söylemi",

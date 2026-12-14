@@ -104,7 +104,9 @@
       "showsAs": "Wyświetla się jako",
       "time": "Godzina"
     },
-    "timestampPicker": "Wybór znacznika czasu"
+    "timestampPicker": "Wybór znacznika czasu",
+    "slowmodeOn": "Tryb powolny jest włączony",
+    "slowmodeWait": "Tryb powolny jest włączony. Kolejną wiadomość możesz wysłać za {{time}}."
   },
   "contextMenu": {
     "pinToOverlay": "Przypnij do nakładki",
@@ -214,6 +216,9 @@
     "dm": {
       "beginning": "Witamy na początku {{conversation}}",
       "firstMessage": "Wyślij swoją pierwszą wiadomość do {{name}}"
+    },
+    "thread": {
+      "start": "To jest początek tego wątku"
     }
   },
   "expressionPreview": {
@@ -242,7 +247,9 @@
       "reportPost": "Zgłoś post",
       "savePost": "Zapisz wpis",
       "unlike": "Cofnij polubienie",
-      "unsavePost": "Cofnij zapisanie wpisu"
+      "unsavePost": "Cofnij zapisanie wpisu",
+      "markNsfw": "Oznacz jako NSFW",
+      "unmarkNsfw": "Usuń oznaczenie NSFW"
     },
     "comments": {
       "close": "Zamknij komentarze",
@@ -273,7 +280,9 @@
       "post": "Opublikuj",
       "schedule": "Zaplanuj",
       "schedulePost": "Zaplanuj post",
-      "viewScheduled": "Wyświetl zaplanowane posty"
+      "viewScheduled": "Wyświetl zaplanowane posty",
+      "markNsfw": "Oznacz jako NSFW",
+      "markedNsfw": "Oznaczono jako NSFW"
     },
     "deleteCommentConfirm": "Czy na pewno chcesz usunąć ten komentarz? Tej operacji nie można cofnąć.",
     "deletePostConfirm": "Czy na pewno chcesz usunąć ten post? Tej operacji nie można cofnąć.",
@@ -640,7 +649,18 @@
     "messagePlaceholder": "Wiadomość na {{channel}}",
     "attachment": "Wysłał(a) załącznik",
     "pin": "Przypnij",
-    "unpin": "Odepnij"
+    "unpin": "Odepnij",
+    "widgets": {
+      "voice": "Głos",
+      "status": "Stan głosu",
+      "chat": "Czat",
+      "notifications": "Powiadomienia"
+    },
+    "widgetSettings": "Ustawienia widżetu",
+    "opacity": "Krycie",
+    "moveWidget": "Przenieś widżet",
+    "openApp": "Otwórz Mutualzz",
+    "close": "Zamknij nakładkę"
   },
   "typing": {
     "many": "{{name1}}, {{name2}} i inni piszą…",
@@ -805,5 +825,112 @@
       "hidePlayer": "Ukryj odtwarzacz"
     }
   },
-  "you": "Ty"
+  "you": "Ty",
+  "nsfwMedia": {
+    "label": "NSFW",
+    "reveal": "Kliknij, aby zobaczyć"
+  },
+  "safetyFilter": {
+    "removed": "Usunięte przez filtr bezpieczeństwa",
+    "checking": "Sprawdzanie pliku…",
+    "checkingOwn": "Tylko ty to widzisz, dopóki sprawdzanie się nie skończy",
+    "underReview": "W weryfikacji",
+    "underReviewHidden": "Ukryte, dopóki nasz zespół tego nie sprawdzi"
+  },
+  "threads": {
+    "title": "Wątki",
+    "create": "Utwórz wątek",
+    "createTitle": "Utwórz wątek",
+    "name": "Nazwa wątku",
+    "namePlaceholder": "Nowy wątek",
+    "private": "Wątek prywatny",
+    "privateHint": "Widzą go tylko oznaczone osoby i moderatorzy.",
+    "autoArchive": "Ukryj po nieaktywności",
+    "autoArchive60": "1 godzina",
+    "autoArchive1440": "24 godziny",
+    "autoArchive4320": "3 dni",
+    "autoArchive10080": "1 tydzień",
+    "active": "Aktywne",
+    "archived": "Zarchiwizowane",
+    "emptyActive": "Brak aktywnych wątków.",
+    "emptyArchived": "Brak zarchiwizowanych wątków.",
+    "loadMore": "Wczytaj więcej",
+    "join": "Dołącz",
+    "leave": "Opuść wątek",
+    "settings": "Ustawienia wątku",
+    "archive": "Zarchiwizuj wątek",
+    "unarchive": "Przywróć wątek",
+    "lock": "Zablokuj wątek",
+    "unlock": "Odblokuj wątek",
+    "delete": "Usuń wątek",
+    "deleteTitle": "Usuń wątek",
+    "deleteBody": "Usunąć {{name}}? Wszystkie wiadomości w nim również zostaną usunięte.",
+    "close": "Zamknij wątek",
+    "archivedNotice": "Ten wątek jest zarchiwizowany. Wysłanie wiadomości otworzy go ponownie.",
+    "lockedNotice": "Ten wątek jest zablokowany. Tylko moderatorzy mogą wysyłać wiadomości.",
+    "lockedBadge": "Zablokowany",
+    "privateBadge": "Prywatny",
+    "invitable": "Każdy może zapraszać",
+    "invitableHint": "Członkowie wątku mogą dodawać osoby, oznaczając je.",
+    "failed": "Coś poszło nie tak. Spróbuj ponownie.",
+    "open": "Otwórz wątek",
+    "messages_one": "{{count}} wiadomość",
+    "messages_few": "{{count}} wiadomości",
+    "messages_many": "{{count}} wiadomości",
+    "messages_other": "{{count}} wiadomości",
+    "openFullView": "Otwórz w pełnym widoku"
+  },
+  "forum": {
+    "pinPost": "Przypnij temat",
+    "unpinPost": "Odepnij temat",
+    "pinHint": "Przypięte tematy zostają na górze forum.",
+    "pinned": "Przypięty",
+    "moderatedTag": "Tylko moderatorzy mogą używać tego tagu",
+    "firstMessageDeleted": "Oryginalna wiadomość została usunięta",
+    "newPost": "Nowy temat",
+    "postFailed": "Nie udało się utworzyć tematu",
+    "guidelines": "Zasady forum",
+    "postTitle": "Tytuł",
+    "postTitlePlaceholder": "Nadaj tematowi tytuł",
+    "tagsRequired": "Tagi (wybierz co najmniej jeden)",
+    "tags": "Tagi",
+    "postMessage": "Wiadomość",
+    "postMessagePlaceholder": "Wpisz wiadomość…",
+    "spoiler": "Spoiler",
+    "removeFile": "Usuń plik",
+    "attachFiles": "Załącz pliki",
+    "post": "Opublikuj",
+    "loadFailed": "Nie udało się wczytać tematów",
+    "searchPosts": "Szukaj tematów",
+    "sortBy": "Sortuj według",
+    "sortLatestActivity": "Najnowsza aktywność",
+    "sortCreationDate": "Data utworzenia",
+    "layoutList": "Lista",
+    "layoutGallery": "Galeria",
+    "emptyTitle": "Brak tematów",
+    "noMatches": "Brak pasujących tematów",
+    "emptyBody": "Rozpocznij pierwszą rozmowę na tym forum.",
+    "searchOrCreate": "Szukaj lub rozpocznij temat…",
+    "sortAndView": "Sortowanie i widok",
+    "viewAs": "Wyświetl jako",
+    "originalPoster": "Autor tematu",
+    "originalPosterShort": "OP",
+    "topic": {
+      "name": "Tytuł",
+      "settings": "Ustawienia tematu",
+      "archive": "Archiwizuj temat",
+      "unarchive": "Przywróć temat",
+      "lock": "Zablokuj temat",
+      "unlock": "Odblokuj temat",
+      "delete": "Usuń temat",
+      "deleteTitle": "Usuń temat",
+      "deleteBody": "Usunąć {{name}}? Wszystkie wiadomości również zostaną usunięte.",
+      "close": "Zamknij temat",
+      "leave": "Opuść temat",
+      "archivedNotice": "Ten temat jest zarchiwizowany. Wysłanie wiadomości otworzy go ponownie.",
+      "lockedNotice": "Ten temat jest zablokowany. Tylko moderatorzy mogą wysyłać wiadomości.",
+      "open": "Otwórz temat"
+    },
+    "postingTo": "do {{channel}}"
+  }
 }

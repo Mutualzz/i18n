@@ -139,7 +139,9 @@
     "hours_one": "{{count}} timme",
     "hours_other": "{{count}} timmar",
     "minutes_one": "{{count}} minut",
-    "minutes_other": "{{count}} minuter"
+    "minutes_other": "{{count}} minuter",
+    "seconds_one": "{{count}} sekund",
+    "seconds_other": "{{count}} sekunder"
   },
   "editable": {
     "addToDictionary": "Lägg till i ordlista",
@@ -151,6 +153,11 @@
   "errors": {
     "requestFailed": "Begäran misslyckades",
     "requestFailedWithStatus": "Begäran misslyckades ({{status}})",
+    "safetyFilter": {
+      "blocked": "Den här bilden blockerades av säkerhetsfiltret.",
+      "review": "Vårt team granskar den här bilden. Du får ett meddelande när den har godkänts.",
+      "unavailable": "Bilduppladdning är tillfälligt otillgänglig. Försök igen om en stund."
+    },
     "sessionExpired": "Din session har gått ut. Logga in igen.",
     "unknown": "Okänt fel"
   },
@@ -292,7 +299,31 @@
     "unreadMentions_other": "{{count}} olästa omnämnanden",
     "unreads": "Olästa",
     "youWereMentioned": "Du blev omnämnd",
-    "cosmeticRemoved": "{{name}} har tagits bort av Mutualzz-personalen och visas inte längre någonstans"
+    "cosmeticRemoved": "{{name}} har tagits bort av Mutualzz-personalen och visas inte längre någonstans",
+    "childSafetyLinkSignalSpace": "Barns säkerhet: ett spaces senaste meddelanden är mest länkar till anonyma fildelningstjänster.",
+    "childSafetyLinkSignalUser": "Barns säkerhet: ett kontos senaste inlägg är mest länkar till anonyma fildelningstjänster.",
+    "childSafetyMatch": "Barns säkerhet: en uppladdning matchade en känd hash. Kontot som laddade upp den har inaktiverats.",
+    "childSafetyMatchSpace": "Barns säkerhet: en uppladdning matchade en känd hash. Kontot som laddade upp den har inaktiverats och spacet har låsts.",
+    "childSafetyNcmecFailed": "Barns säkerhet: en CyberTipline-rapport misslyckades efter alla försök.",
+    "childSafetyRecordFailed": "Barns säkerhet: en incident kunde inte registreras helt. Kontrollera serverloggarna.",
+    "childSafetyReport": "Barns säkerhet: någon har skickat en anmälan om barns säkerhet.",
+    "childSafetyScannerDown": "Barns säkerhet: bildgranskningen misslyckas, så medieuppladdningar är blockerade.",
+    "safetyMediaClearedAttachment": "{{name}} godkändes och syns igen.",
+    "safetyMediaClearedUpload": "Din bild godkändes. Du kan ställa in den igen nu.",
+    "safetyMediaRemoved": "{{name}} togs bort av säkerhetsfiltret. Om du tror att det är ett misstag, kontakta supporten.",
+    "safetyMediaRemovedReview": "{{name}} togs bort av Mutualzz-teamet efter en granskning. Om du tror att det är ett misstag, kontakta supporten.",
+    "safetyMediaReview": "{{name}} är dold tills vårt team har granskat den.",
+    "safetyPostMarkedNsfw": "Säkerhetsfiltret markerade ditt inlägg som NSFW, så bara de som kan se NSFW-innehåll ser det.",
+    "safetyPostMarkedNsfwReview": "Mutualzz-teamet markerade ditt inlägg som NSFW efter en granskning, så bara de som kan se NSFW-innehåll ser det.",
+    "safetyStaffFailed": "En uppladdning kunde inte skannas och hålls kvar. Öppna staffpanelen för att granska den.",
+    "safetyStaffRemoved": "Säkerhetsfiltret tog bort en uppladdning. Öppna staffpanelen för att titta på den.",
+    "safetyStaffScannerDown": "Uppladdningsskannern är nere. Nya medier hålls kvar tills den är tillbaka.",
+    "safetyUnnamedUpload": "Din uppladdning",
+    "spaceDiscoveryApplication": "{{space}} ansökte om att listas i Utforska.",
+    "spaceDiscoveryApproved": "{{space}} är nu listat i Utforska.",
+    "spaceDiscoveryDelisted": "Mutualzz-teamet tog bort {{space}} från Utforska: {{reason}}",
+    "spaceDiscoveryRejected": "Din Utforska-ansökan för {{space}} avslogs.",
+    "spaceDiscoveryRejectedReason": "Din Utforska-ansökan för {{space}} avslogs: {{reason}}"
   },
   "open": "Öppna",
   "proceed": "Fortsätt",
@@ -330,6 +361,7 @@
     "description": "Anmälningar granskas av personal. Välj den orsak som passar bäst.",
     "detailsPlaceholder": "Lägg till mer detaljer (valfritt)",
     "reasons": {
+      "child_safety": "Barns säkerhet",
       "copyright": "Brott mot upphovsrätt eller licens",
       "harassment": "Trakasserier eller missbruk",
       "hate_speech": "Hatpropaganda",

@@ -139,7 +139,9 @@
     "hours_one": "{{count}} hora",
     "hours_other": "{{count}} horas",
     "minutes_one": "{{count}} minuto",
-    "minutes_other": "{{count}} minutos"
+    "minutes_other": "{{count}} minutos",
+    "seconds_one": "{{count}} segundo",
+    "seconds_other": "{{count}} segundos"
   },
   "editable": {
     "addToDictionary": "Añadir al diccionario",
@@ -151,6 +153,11 @@
   "errors": {
     "requestFailed": "La solicitud falló",
     "requestFailedWithStatus": "La solicitud falló ({{status}})",
+    "safetyFilter": {
+      "blocked": "El filtro de seguridad bloqueó esta imagen.",
+      "review": "Nuestro equipo está revisando esta imagen. Recibirás un aviso cuando se apruebe.",
+      "unavailable": "La subida de imágenes no está disponible temporalmente. Inténtalo de nuevo en un momento."
+    },
     "sessionExpired": "Tu sesión ha caducado. Vuelve a iniciar sesión.",
     "unknown": "Error desconocido"
   },
@@ -292,7 +299,31 @@
     "unreadMentions_other": "{{count}} menciones sin leer",
     "unreads": "No leídos",
     "youWereMentioned": "Te mencionaron",
-    "cosmeticRemoved": "El equipo de Mutualzz eliminó {{name}} y ya no se muestra en ningún sitio"
+    "cosmeticRemoved": "El equipo de Mutualzz eliminó {{name}} y ya no se muestra en ningún sitio",
+    "childSafetyLinkSignalSpace": "Seguridad infantil: los mensajes recientes de un espacio son en su mayoría enlaces a servicios anónimos de archivos.",
+    "childSafetyLinkSignalUser": "Seguridad infantil: las publicaciones recientes de una cuenta son en su mayoría enlaces a servicios anónimos de archivos.",
+    "childSafetyMatch": "Seguridad infantil: una subida coincidió con un hash conocido. Se desactivó la cuenta que la subió.",
+    "childSafetyMatchSpace": "Seguridad infantil: una subida coincidió con un hash conocido. Se desactivó la cuenta que la subió y se bloqueó el espacio.",
+    "childSafetyNcmecFailed": "Seguridad infantil: un reporte a CyberTipline falló después de todos los reintentos.",
+    "childSafetyRecordFailed": "Seguridad infantil: no se pudo registrar por completo un incidente. Revisa los registros del servidor.",
+    "childSafetyReport": "Seguridad infantil: alguien envió un reporte de seguridad infantil.",
+    "childSafetyScannerDown": "Seguridad infantil: el análisis de imágenes está fallando, así que las subidas de archivos multimedia están bloqueadas.",
+    "safetyMediaClearedAttachment": "{{name}} fue aprobado y vuelve a estar visible.",
+    "safetyMediaClearedUpload": "Tu imagen fue aprobada. Ya puedes volver a ponerla.",
+    "safetyMediaRemoved": "El filtro de seguridad eliminó {{name}}. Si crees que es un error, contacta con soporte.",
+    "safetyMediaRemovedReview": "El equipo de Mutualzz eliminó {{name}} tras una revisión. Si crees que es un error, contacta con soporte.",
+    "safetyMediaReview": "{{name}} está oculto hasta que nuestro equipo lo revise.",
+    "safetyPostMarkedNsfw": "El filtro de seguridad marcó tu publicación como NSFW, así que solo la ven las personas que pueden ver contenido NSFW.",
+    "safetyPostMarkedNsfwReview": "El equipo de Mutualzz marcó tu publicación como NSFW tras una revisión, así que solo la ven las personas que pueden ver contenido NSFW.",
+    "safetyStaffFailed": "Un archivo no se pudo analizar y está retenido. Abre el panel de staff para revisarlo.",
+    "safetyStaffRemoved": "El filtro de seguridad eliminó un archivo. Abre el panel de staff para verlo.",
+    "safetyStaffScannerDown": "El analizador de archivos no funciona. Los archivos nuevos quedan retenidos hasta que vuelva.",
+    "safetyUnnamedUpload": "Tu archivo",
+    "spaceDiscoveryApplication": "{{space}} solicitó aparecer en Explorar.",
+    "spaceDiscoveryApproved": "{{space}} ya aparece en Explorar.",
+    "spaceDiscoveryDelisted": "El equipo de Mutualzz quitó {{space}} de Explorar: {{reason}}",
+    "spaceDiscoveryRejected": "Tu solicitud de Explorar para {{space}} fue rechazada.",
+    "spaceDiscoveryRejectedReason": "Tu solicitud de Explorar para {{space}} fue rechazada: {{reason}}"
   },
   "open": "Abrir",
   "proceed": "Continuar",
@@ -331,6 +362,7 @@
     "description": "Los reportes son revisados por el personal. Elige el motivo que mejor se ajuste.",
     "detailsPlaceholder": "Añade más detalles (opcional)",
     "reasons": {
+      "child_safety": "Seguridad infantil",
       "copyright": "Infracción de derechos de autor o licencia",
       "harassment": "Acoso o abuso",
       "hate_speech": "Discurso de odio",

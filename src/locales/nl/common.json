@@ -139,7 +139,9 @@
     "hours_one": "{{count}} uur",
     "hours_other": "{{count}} uur",
     "minutes_one": "{{count}} minuut",
-    "minutes_other": "{{count}} minuten"
+    "minutes_other": "{{count}} minuten",
+    "seconds_one": "{{count}} seconde",
+    "seconds_other": "{{count}} seconden"
   },
   "editable": {
     "addToDictionary": "Toevoegen aan woordenboek",
@@ -151,6 +153,11 @@
   "errors": {
     "requestFailed": "Verzoek mislukt",
     "requestFailedWithStatus": "Verzoek mislukt ({{status}})",
+    "safetyFilter": {
+      "blocked": "Deze afbeelding is geblokkeerd door het veiligheidsfilter.",
+      "review": "Ons team bekijkt deze afbeelding. Je krijgt een melding zodra ze is goedgekeurd.",
+      "unavailable": "Afbeeldingen uploaden is tijdelijk niet mogelijk. Probeer het zo opnieuw."
+    },
     "sessionExpired": "Je sessie is verlopen. Log opnieuw in.",
     "unknown": "Onbekende fout"
   },
@@ -292,7 +299,31 @@
     "unreadMentions_other": "{{count}} ongelezen vermeldingen",
     "unreads": "Ongelezen",
     "youWereMentioned": "Je werd genoemd",
-    "cosmeticRemoved": "{{name}} is verwijderd door Mutualzz-medewerkers en wordt nergens meer getoond"
+    "cosmeticRemoved": "{{name}} is verwijderd door Mutualzz-medewerkers en wordt nergens meer getoond",
+    "childSafetyLinkSignalSpace": "Kinderveiligheid: de recente berichten van een space zijn vooral links naar anonieme bestandshosts.",
+    "childSafetyLinkSignalUser": "Kinderveiligheid: de recente posts van een account zijn vooral links naar anonieme bestandshosts.",
+    "childSafetyMatch": "Kinderveiligheid: een upload kwam overeen met een bekende hash. Het uploadende account is uitgeschakeld.",
+    "childSafetyMatchSpace": "Kinderveiligheid: een upload kwam overeen met een bekende hash. Het uploadende account is uitgeschakeld en de space is vergrendeld.",
+    "childSafetyNcmecFailed": "Kinderveiligheid: een CyberTipline-melding is na alle pogingen mislukt.",
+    "childSafetyRecordFailed": "Kinderveiligheid: een incident kon niet volledig worden vastgelegd. Bekijk de serverlogs.",
+    "childSafetyReport": "Kinderveiligheid: iemand heeft een kinderveiligheidsmelding ingediend.",
+    "childSafetyScannerDown": "Kinderveiligheid: het scannen van afbeeldingen mislukt, dus media-uploads zijn geblokkeerd.",
+    "safetyMediaClearedAttachment": "{{name}} is goedgekeurd en weer zichtbaar.",
+    "safetyMediaClearedUpload": "Je afbeelding is goedgekeurd. Je kunt hem nu opnieuw instellen.",
+    "safetyMediaRemoved": "{{name}} is verwijderd door het veiligheidsfilter. Denk je dat dit een fout is, neem dan contact op met support.",
+    "safetyMediaRemovedReview": "{{name}} is na een controle verwijderd door het Mutualzz-team. Denk je dat dit een fout is, neem dan contact op met support.",
+    "safetyMediaReview": "{{name}} is verborgen tot ons team het heeft gecontroleerd.",
+    "safetyPostMarkedNsfw": "Het veiligheidsfilter heeft je bericht als NSFW gemarkeerd, dus alleen mensen die NSFW-inhoud kunnen zien, zien het.",
+    "safetyPostMarkedNsfwReview": "Het Mutualzz-team heeft je bericht na een controle als NSFW gemarkeerd, dus alleen mensen die NSFW-inhoud kunnen zien, zien het.",
+    "safetyStaffFailed": "Een upload kon niet worden gescand en wordt vastgehouden. Open het staffpaneel om hem te controleren.",
+    "safetyStaffRemoved": "Het veiligheidsfilter heeft een upload verwijderd. Open het staffpaneel om ernaar te kijken.",
+    "safetyStaffScannerDown": "De uploadscanner ligt eruit. Nieuwe media worden vastgehouden tot hij terug is.",
+    "safetyUnnamedUpload": "Je upload",
+    "spaceDiscoveryApplication": "{{space}} wil in Ontdekken staan.",
+    "spaceDiscoveryApproved": "{{space}} staat nu in Ontdekken.",
+    "spaceDiscoveryDelisted": "Het Mutualzz-team heeft {{space}} uit Ontdekken gehaald: {{reason}}",
+    "spaceDiscoveryRejected": "Je Ontdekken-aanvraag voor {{space}} is afgewezen.",
+    "spaceDiscoveryRejectedReason": "Je Ontdekken-aanvraag voor {{space}} is afgewezen: {{reason}}"
   },
   "open": "Openen",
   "proceed": "Doorgaan",
@@ -330,6 +361,7 @@
     "description": "De meldingen worden beoordeeld door het personeel. Kies de reden die het beste past.",
     "detailsPlaceholder": "Voeg meer details toe (optioneel)",
     "reasons": {
+      "child_safety": "Kinderveiligheid",
       "copyright": "Schending van auteursrecht of licentie",
       "harassment": "Intimidatie of misbruik",
       "hate_speech": "Haatzaaien",

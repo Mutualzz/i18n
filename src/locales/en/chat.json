@@ -105,7 +105,9 @@
       "showsAs": "Shows As",
       "time": "Time"
     },
-    "timestampPicker": "Timestamp Picker"
+    "timestampPicker": "Timestamp Picker",
+    "slowmodeOn": "Slowmode is on",
+    "slowmodeWait": "Slowmode is on. You can send another message in {{time}}."
   },
   "contextMenu": {
     "pinToOverlay": "Pin to Overlay",
@@ -213,6 +215,9 @@
     "dm": {
       "beginning": "Welcome to the beginning of the {{conversation}}",
       "firstMessage": "Send Your First Message to {{name}}"
+    },
+    "thread": {
+      "start": "This is the start of this thread"
     }
   },
   "expressionPreview": {
@@ -241,7 +246,9 @@
       "reportPost": "Report Post",
       "savePost": "Save Post",
       "unlike": "Unlike",
-      "unsavePost": "Unsave Post"
+      "unsavePost": "Unsave Post",
+      "markNsfw": "Mark as NSFW",
+      "unmarkNsfw": "Unmark as NSFW"
     },
     "comments": {
       "close": "Close Comments",
@@ -270,7 +277,9 @@
       "post": "Post",
       "schedule": "Schedule",
       "schedulePost": "Schedule Post",
-      "viewScheduled": "View Scheduled Posts"
+      "viewScheduled": "View Scheduled Posts",
+      "markNsfw": "Mark as NSFW",
+      "markedNsfw": "Marked as NSFW"
     },
     "deleteCommentConfirm": "Are you sure you want to delete this comment? This can't be undone.",
     "deletePostConfirm": "Are you sure you want to delete this post? This can't be undone.",
@@ -623,7 +632,18 @@
     "messagePlaceholder": "Message {{channel}}",
     "attachment": "Sent an attachment",
     "pin": "Pin",
-    "unpin": "Unpin"
+    "unpin": "Unpin",
+    "widgets": {
+      "voice": "Voice",
+      "status": "Voice Status",
+      "chat": "Chat",
+      "notifications": "Notifications"
+    },
+    "widgetSettings": "Widget Settings",
+    "opacity": "Opacity",
+    "moveWidget": "Move Widget",
+    "openApp": "Open Mutualzz",
+    "close": "Close Overlay"
   },
   "typing": {
     "many": "{{name1}}, {{name2}}, and others are typing…",
@@ -783,5 +803,110 @@
       "hidePlayer": "Hide Player"
     }
   },
-  "you": "You"
+  "you": "You",
+  "nsfwMedia": {
+    "label": "NSFW",
+    "reveal": "Click to view"
+  },
+  "safetyFilter": {
+    "removed": "Removed by the safety filter",
+    "checking": "Checking this file…",
+    "checkingOwn": "Only you can see this until the check is done",
+    "underReview": "Under review",
+    "underReviewHidden": "Hidden until our team reviews it"
+  },
+  "threads": {
+    "title": "Threads",
+    "create": "Create Thread",
+    "createTitle": "Create Thread",
+    "name": "Thread Name",
+    "namePlaceholder": "New Thread",
+    "private": "Private Thread",
+    "privateHint": "Only people you mention and moderators can see it.",
+    "autoArchive": "Hide After Inactivity",
+    "autoArchive60": "1 Hour",
+    "autoArchive1440": "24 Hours",
+    "autoArchive4320": "3 Days",
+    "autoArchive10080": "1 Week",
+    "active": "Active",
+    "archived": "Archived",
+    "emptyActive": "No active threads yet.",
+    "emptyArchived": "No archived threads.",
+    "loadMore": "Load More",
+    "join": "Join",
+    "leave": "Leave Thread",
+    "settings": "Thread Settings",
+    "archive": "Archive Thread",
+    "unarchive": "Unarchive Thread",
+    "lock": "Lock Thread",
+    "unlock": "Unlock Thread",
+    "delete": "Delete Thread",
+    "deleteTitle": "Delete Thread",
+    "deleteBody": "Delete {{name}}? All of its messages will be deleted too.",
+    "close": "Close Thread",
+    "archivedNotice": "This thread is archived. Sending a message will reopen it.",
+    "lockedNotice": "This thread is locked. Only moderators can send messages.",
+    "lockedBadge": "Locked",
+    "privateBadge": "Private",
+    "invitable": "Anyone Can Invite",
+    "invitableHint": "Thread members can add people by mentioning them.",
+    "failed": "Something went wrong. Try again.",
+    "open": "Open Thread",
+    "messages_one": "{{count}} Message",
+    "messages_other": "{{count}} Messages",
+    "openFullView": "Open in Full View"
+  },
+  "forum": {
+    "pinPost": "Pin Topic",
+    "unpinPost": "Unpin Topic",
+    "pinHint": "Pinned topics stay at the top of the forum.",
+    "pinned": "Pinned",
+    "moderatedTag": "Only moderators can use this tag",
+    "firstMessageDeleted": "The original message was deleted",
+    "newPost": "New Topic",
+    "postFailed": "Couldn't create the topic",
+    "guidelines": "Forum Guidelines",
+    "postTitle": "Title",
+    "postTitlePlaceholder": "Give your topic a title",
+    "tagsRequired": "Tags (pick at least one)",
+    "tags": "Tags",
+    "postMessage": "Message",
+    "postMessagePlaceholder": "Enter a message…",
+    "spoiler": "Spoiler",
+    "removeFile": "Remove file",
+    "attachFiles": "Attach Files",
+    "post": "Post",
+    "loadFailed": "Couldn't load topics",
+    "searchPosts": "Search topics",
+    "sortBy": "Sort by",
+    "sortLatestActivity": "Latest activity",
+    "sortCreationDate": "Date created",
+    "layoutList": "List",
+    "layoutGallery": "Gallery",
+    "emptyTitle": "No topics yet",
+    "noMatches": "No topics match",
+    "emptyBody": "Start the first conversation in this forum.",
+    "searchOrCreate": "Search or start a topic…",
+    "sortAndView": "Sort & View",
+    "viewAs": "View as",
+    "originalPoster": "Original poster",
+    "originalPosterShort": "OP",
+    "topic": {
+      "name": "Title",
+      "settings": "Topic Settings",
+      "archive": "Archive Topic",
+      "unarchive": "Unarchive Topic",
+      "lock": "Lock Topic",
+      "unlock": "Unlock Topic",
+      "delete": "Delete Topic",
+      "deleteTitle": "Delete Topic",
+      "deleteBody": "Delete {{name}}? All of its messages will be deleted too.",
+      "close": "Close Topic",
+      "leave": "Leave Topic",
+      "archivedNotice": "This topic is archived. Sending a message will reopen it.",
+      "lockedNotice": "This topic is locked. Only moderators can send messages.",
+      "open": "Open Topic"
+    },
+    "postingTo": "to {{channel}}"
+  }
 }

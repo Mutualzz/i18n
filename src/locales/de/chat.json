@@ -102,7 +102,9 @@
       "showsAs": "Wird angezeigt als",
       "time": "Uhrzeit"
     },
-    "timestampPicker": "Zeitstempel-Auswahl"
+    "timestampPicker": "Zeitstempel-Auswahl",
+    "slowmodeOn": "Slowmode ist aktiv",
+    "slowmodeWait": "Slowmode ist aktiv. Du kannst in {{time}} wieder eine Nachricht senden."
   },
   "contextMenu": {
     "pinToOverlay": "Im Overlay anheften",
@@ -210,6 +212,9 @@
     "dm": {
       "beginning": "Willkommen am Anfang von {{conversation}}",
       "firstMessage": "Sende deine erste Nachricht an {{name}}"
+    },
+    "thread": {
+      "start": "Das ist der Anfang dieses Threads"
     }
   },
   "expressionPreview": {
@@ -238,7 +243,9 @@
       "reportPost": "Beitrag melden",
       "savePost": "Beitrag speichern",
       "unlike": "Gefällt mir nicht mehr",
-      "unsavePost": "Speicherung aufheben"
+      "unsavePost": "Speicherung aufheben",
+      "markNsfw": "Als NSFW markieren",
+      "unmarkNsfw": "NSFW-Markierung entfernen"
     },
     "comments": {
       "close": "Kommentare schließen",
@@ -267,7 +274,9 @@
       "post": "Posten",
       "schedule": "Planen",
       "schedulePost": "Beitrag planen",
-      "viewScheduled": "Geplante Beiträge anzeigen"
+      "viewScheduled": "Geplante Beiträge anzeigen",
+      "markNsfw": "Als NSFW markieren",
+      "markedNsfw": "Als NSFW markiert"
     },
     "deleteCommentConfirm": "Möchtest du diesen Kommentar wirklich löschen? Das kann nicht rückgängig gemacht werden.",
     "deletePostConfirm": "Möchtest du diesen Beitrag wirklich löschen? Das kann nicht rückgängig gemacht werden.",
@@ -612,7 +621,18 @@
     "messagePlaceholder": "Nachricht an {{channel}}",
     "attachment": "Hat einen Anhang gesendet",
     "pin": "Anheften",
-    "unpin": "Lösen"
+    "unpin": "Lösen",
+    "widgets": {
+      "voice": "Sprache",
+      "status": "Sprachstatus",
+      "chat": "Chat",
+      "notifications": "Benachrichtigungen"
+    },
+    "widgetSettings": "Widget-Einstellungen",
+    "opacity": "Deckkraft",
+    "moveWidget": "Widget verschieben",
+    "openApp": "Mutualzz öffnen",
+    "close": "Overlay schließen"
   },
   "typing": {
     "many": "{{name1}}, {{name2}} und andere tippen…",
@@ -771,5 +791,110 @@
       "hidePlayer": "Player ausblenden"
     }
   },
-  "you": "Du"
+  "you": "Du",
+  "nsfwMedia": {
+    "label": "NSFW",
+    "reveal": "Zum Anzeigen klicken"
+  },
+  "safetyFilter": {
+    "removed": "Vom Sicherheitsfilter entfernt",
+    "checking": "Datei wird geprüft…",
+    "checkingOwn": "Nur du siehst das, bis die Prüfung fertig ist",
+    "underReview": "Wird geprüft",
+    "underReviewHidden": "Ausgeblendet, bis unser Team es geprüft hat"
+  },
+  "threads": {
+    "title": "Threads",
+    "create": "Thread erstellen",
+    "createTitle": "Thread erstellen",
+    "name": "Thread-Name",
+    "namePlaceholder": "Neuer Thread",
+    "private": "Privater Thread",
+    "privateHint": "Nur erwähnte Personen und Moderatoren können ihn sehen.",
+    "autoArchive": "Nach Inaktivität ausblenden",
+    "autoArchive60": "1 Stunde",
+    "autoArchive1440": "24 Stunden",
+    "autoArchive4320": "3 Tage",
+    "autoArchive10080": "1 Woche",
+    "active": "Aktiv",
+    "archived": "Archiviert",
+    "emptyActive": "Noch keine aktiven Threads.",
+    "emptyArchived": "Keine archivierten Threads.",
+    "loadMore": "Mehr laden",
+    "join": "Beitreten",
+    "leave": "Thread verlassen",
+    "settings": "Thread-Einstellungen",
+    "archive": "Thread archivieren",
+    "unarchive": "Archivierung aufheben",
+    "lock": "Thread sperren",
+    "unlock": "Thread entsperren",
+    "delete": "Thread löschen",
+    "deleteTitle": "Thread löschen",
+    "deleteBody": "{{name}} löschen? Alle Nachrichten darin werden ebenfalls gelöscht.",
+    "close": "Thread schließen",
+    "archivedNotice": "Dieser Thread ist archiviert. Eine neue Nachricht öffnet ihn wieder.",
+    "lockedNotice": "Dieser Thread ist gesperrt. Nur Moderatoren können Nachrichten senden.",
+    "lockedBadge": "Gesperrt",
+    "privateBadge": "Privat",
+    "invitable": "Alle können einladen",
+    "invitableHint": "Thread-Mitglieder können Personen hinzufügen, indem sie sie erwähnen.",
+    "failed": "Etwas ist schiefgelaufen. Versuche es erneut.",
+    "open": "Thread öffnen",
+    "messages_one": "{{count}} Nachricht",
+    "messages_other": "{{count}} Nachrichten",
+    "openFullView": "In Vollansicht öffnen"
+  },
+  "forum": {
+    "pinPost": "Thema anheften",
+    "unpinPost": "Thema lösen",
+    "pinHint": "Angeheftete Themen bleiben oben im Forum.",
+    "pinned": "Angeheftet",
+    "moderatedTag": "Nur Moderatoren können diesen Tag verwenden",
+    "firstMessageDeleted": "Die ursprüngliche Nachricht wurde gelöscht",
+    "newPost": "Neues Thema",
+    "postFailed": "Thema konnte nicht erstellt werden",
+    "guidelines": "Forenrichtlinien",
+    "postTitle": "Titel",
+    "postTitlePlaceholder": "Gib deinem Thema einen Titel",
+    "tagsRequired": "Tags (mindestens einen wählen)",
+    "tags": "Tags",
+    "postMessage": "Nachricht",
+    "postMessagePlaceholder": "Nachricht eingeben…",
+    "spoiler": "Spoiler",
+    "removeFile": "Datei entfernen",
+    "attachFiles": "Dateien anhängen",
+    "post": "Posten",
+    "loadFailed": "Themen konnten nicht geladen werden",
+    "searchPosts": "Themen durchsuchen",
+    "sortBy": "Sortieren nach",
+    "sortLatestActivity": "Neueste Aktivität",
+    "sortCreationDate": "Erstellungsdatum",
+    "layoutList": "Liste",
+    "layoutGallery": "Galerie",
+    "emptyTitle": "Noch keine Themen",
+    "noMatches": "Keine passenden Themen",
+    "emptyBody": "Starte die erste Unterhaltung in diesem Forum.",
+    "searchOrCreate": "Thema suchen oder starten…",
+    "sortAndView": "Sortieren & Ansicht",
+    "viewAs": "Anzeigen als",
+    "originalPoster": "Ersteller des Themas",
+    "originalPosterShort": "OP",
+    "topic": {
+      "name": "Titel",
+      "settings": "Themeneinstellungen",
+      "archive": "Thema archivieren",
+      "unarchive": "Thema wiederherstellen",
+      "lock": "Thema sperren",
+      "unlock": "Thema entsperren",
+      "delete": "Thema löschen",
+      "deleteTitle": "Thema löschen",
+      "deleteBody": "{{name}} löschen? Alle Nachrichten darin werden ebenfalls gelöscht.",
+      "close": "Thema schließen",
+      "leave": "Thema verlassen",
+      "archivedNotice": "Dieses Thema ist archiviert. Eine neue Nachricht öffnet es wieder.",
+      "lockedNotice": "Dieses Thema ist gesperrt. Nur Moderatoren können Nachrichten senden.",
+      "open": "Thema öffnen"
+    },
+    "postingTo": "in {{channel}}"
+  }
 }

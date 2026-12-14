@@ -102,7 +102,9 @@
       "showsAs": "Aparece como",
       "time": "Hora"
     },
-    "timestampPicker": "Seletor de data e hora"
+    "timestampPicker": "Seletor de data e hora",
+    "slowmodeOn": "O modo lento está ativado",
+    "slowmodeWait": "O modo lento está ativado. Você poderá enviar outra mensagem em {{time}}."
   },
   "contextMenu": {
     "pinToOverlay": "Fixar no overlay",
@@ -210,6 +212,9 @@
     "dm": {
       "beginning": "Bem-vindo ao início de {{conversation}}",
       "firstMessage": "Envie sua primeira mensagem para {{name}}"
+    },
+    "thread": {
+      "start": "Este é o início deste tópico"
     }
   },
   "expressionPreview": {
@@ -238,7 +243,9 @@
       "reportPost": "Denunciar publicação",
       "savePost": "Salvar publicação",
       "unlike": "Descurtir",
-      "unsavePost": "Remover dos salvos"
+      "unsavePost": "Remover dos salvos",
+      "markNsfw": "Marcar como NSFW",
+      "unmarkNsfw": "Desmarcar NSFW"
     },
     "comments": {
       "close": "Fechar comentários",
@@ -267,7 +274,9 @@
       "post": "Publicar",
       "schedule": "Agendar",
       "schedulePost": "Agendar publicação",
-      "viewScheduled": "Ver publicações agendadas"
+      "viewScheduled": "Ver publicações agendadas",
+      "markNsfw": "Marcar como NSFW",
+      "markedNsfw": "Marcado como NSFW"
     },
     "deleteCommentConfirm": "Tem certeza de que deseja excluir este comentário? Isso não pode ser desfeito.",
     "deletePostConfirm": "Tem certeza de que deseja excluir esta publicação? Isso não pode ser desfeito.",
@@ -612,7 +621,18 @@
     "messagePlaceholder": "Mensagem em {{channel}}",
     "attachment": "Enviou um anexo",
     "pin": "Fixar",
-    "unpin": "Desafixar"
+    "unpin": "Desafixar",
+    "widgets": {
+      "voice": "Voz",
+      "status": "Status de voz",
+      "chat": "Chat",
+      "notifications": "Notificações"
+    },
+    "widgetSettings": "Configurações do widget",
+    "opacity": "Opacidade",
+    "moveWidget": "Mover widget",
+    "openApp": "Abrir Mutualzz",
+    "close": "Fechar sobreposição"
   },
   "typing": {
     "many": "{{name1}}, {{name2}} e outros estão digitando…",
@@ -771,5 +791,110 @@
       "hidePlayer": "Ocultar player"
     }
   },
-  "you": "Você"
+  "you": "Você",
+  "nsfwMedia": {
+    "label": "NSFW",
+    "reveal": "Clique para ver"
+  },
+  "safetyFilter": {
+    "removed": "Removido pelo filtro de segurança",
+    "checking": "Verificando este arquivo…",
+    "checkingOwn": "Só você vê isso até a verificação terminar",
+    "underReview": "Em análise",
+    "underReviewHidden": "Oculto até nossa equipe analisar"
+  },
+  "threads": {
+    "title": "Tópicos",
+    "create": "Criar tópico",
+    "createTitle": "Criar tópico",
+    "name": "Nome do tópico",
+    "namePlaceholder": "Novo tópico",
+    "private": "Tópico privado",
+    "privateHint": "Só as pessoas que você mencionar e os moderadores podem ver.",
+    "autoArchive": "Ocultar após inatividade",
+    "autoArchive60": "1 hora",
+    "autoArchive1440": "24 horas",
+    "autoArchive4320": "3 dias",
+    "autoArchive10080": "1 semana",
+    "active": "Ativos",
+    "archived": "Arquivados",
+    "emptyActive": "Ainda não há tópicos ativos.",
+    "emptyArchived": "Nenhum tópico arquivado.",
+    "loadMore": "Carregar mais",
+    "join": "Entrar",
+    "leave": "Sair do tópico",
+    "settings": "Configurações do tópico",
+    "archive": "Arquivar tópico",
+    "unarchive": "Desarquivar tópico",
+    "lock": "Trancar tópico",
+    "unlock": "Destrancar tópico",
+    "delete": "Excluir tópico",
+    "deleteTitle": "Excluir tópico",
+    "deleteBody": "Excluir {{name}}? Todas as mensagens dele também serão excluídas.",
+    "close": "Fechar tópico",
+    "archivedNotice": "Este tópico está arquivado. Enviar uma mensagem vai reabri-lo.",
+    "lockedNotice": "Este tópico está trancado. Só moderadores podem enviar mensagens.",
+    "lockedBadge": "Trancado",
+    "privateBadge": "Privado",
+    "invitable": "Qualquer um pode convidar",
+    "invitableHint": "Membros do tópico podem adicionar pessoas mencionando-as.",
+    "failed": "Algo deu errado. Tente novamente.",
+    "open": "Abrir tópico",
+    "messages_one": "{{count}} mensagem",
+    "messages_other": "{{count}} mensagens",
+    "openFullView": "Abrir em tela cheia"
+  },
+  "forum": {
+    "pinPost": "Fixar tópico",
+    "unpinPost": "Desafixar tópico",
+    "pinHint": "Tópicos fixados ficam no topo do fórum.",
+    "pinned": "Fixada",
+    "moderatedTag": "Só moderadores podem usar esta tag",
+    "firstMessageDeleted": "A mensagem original foi excluída",
+    "newPost": "Novo tópico",
+    "postFailed": "Não foi possível criar o tópico",
+    "guidelines": "Diretrizes do fórum",
+    "postTitle": "Título",
+    "postTitlePlaceholder": "Dê um título ao seu tópico",
+    "tagsRequired": "Tags (escolha pelo menos uma)",
+    "tags": "Tags",
+    "postMessage": "Mensagem",
+    "postMessagePlaceholder": "Digite uma mensagem…",
+    "spoiler": "Spoiler",
+    "removeFile": "Remover arquivo",
+    "attachFiles": "Anexar arquivos",
+    "post": "Publicar",
+    "loadFailed": "Não foi possível carregar os tópicos",
+    "searchPosts": "Pesquisar tópicos",
+    "sortBy": "Ordenar por",
+    "sortLatestActivity": "Atividade recente",
+    "sortCreationDate": "Data de criação",
+    "layoutList": "Lista",
+    "layoutGallery": "Galeria",
+    "emptyTitle": "Nenhum tópico ainda",
+    "noMatches": "Nenhum tópico encontrado",
+    "emptyBody": "Comece a primeira conversa neste fórum.",
+    "searchOrCreate": "Pesquise ou inicie um tópico…",
+    "sortAndView": "Ordenar e exibir",
+    "viewAs": "Exibir como",
+    "originalPoster": "Autor do tópico",
+    "originalPosterShort": "OP",
+    "topic": {
+      "name": "Título",
+      "settings": "Configurações do tópico",
+      "archive": "Arquivar tópico",
+      "unarchive": "Desarquivar tópico",
+      "lock": "Trancar tópico",
+      "unlock": "Destrancar tópico",
+      "delete": "Excluir tópico",
+      "deleteTitle": "Excluir tópico",
+      "deleteBody": "Excluir {{name}}? Todas as mensagens também serão excluídas.",
+      "close": "Fechar tópico",
+      "leave": "Sair do tópico",
+      "archivedNotice": "Este tópico está arquivado. Enviar uma mensagem vai reabri-lo.",
+      "lockedNotice": "Este tópico está trancado. Só moderadores podem enviar mensagens.",
+      "open": "Abrir tópico"
+    },
+    "postingTo": "em {{channel}}"
+  }
 }

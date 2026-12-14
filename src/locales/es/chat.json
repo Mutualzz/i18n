@@ -102,7 +102,9 @@
       "showsAs": "Se muestra como",
       "time": "Hora"
     },
-    "timestampPicker": "Selector de marca de tiempo"
+    "timestampPicker": "Selector de marca de tiempo",
+    "slowmodeOn": "El modo lento está activado",
+    "slowmodeWait": "El modo lento está activado. Podrás enviar otro mensaje en {{time}}."
   },
   "contextMenu": {
     "pinToOverlay": "Fijar en el overlay",
@@ -210,6 +212,9 @@
     "dm": {
       "beginning": "Bienvenido al inicio de {{conversation}}",
       "firstMessage": "Envía tu primer mensaje a {{name}}"
+    },
+    "thread": {
+      "start": "Este es el comienzo de este hilo"
     }
   },
   "expressionPreview": {
@@ -238,7 +243,9 @@
       "reportPost": "Reportar publicación",
       "savePost": "Guardar publicación",
       "unlike": "Ya no me gusta",
-      "unsavePost": "Quitar de guardados"
+      "unsavePost": "Quitar de guardados",
+      "markNsfw": "Marcar como NSFW",
+      "unmarkNsfw": "Quitar marca NSFW"
     },
     "comments": {
       "close": "Cerrar comentarios",
@@ -267,7 +274,9 @@
       "post": "Publicar",
       "schedule": "Programar",
       "schedulePost": "Programar publicación",
-      "viewScheduled": "Ver publicaciones programadas"
+      "viewScheduled": "Ver publicaciones programadas",
+      "markNsfw": "Marcar como NSFW",
+      "markedNsfw": "Marcado como NSFW"
     },
     "deleteCommentConfirm": "¿Seguro que quieres eliminar este comentario? No se puede deshacer.",
     "deletePostConfirm": "¿Seguro que quieres eliminar esta publicación? No se puede deshacer.",
@@ -612,7 +621,18 @@
     "messagePlaceholder": "Mensaje en {{channel}}",
     "attachment": "Envió un archivo adjunto",
     "pin": "Fijar",
-    "unpin": "Desfijar"
+    "unpin": "Desfijar",
+    "widgets": {
+      "voice": "Voz",
+      "status": "Estado de voz",
+      "chat": "Chat",
+      "notifications": "Notificaciones"
+    },
+    "widgetSettings": "Ajustes del widget",
+    "opacity": "Opacidad",
+    "moveWidget": "Mover widget",
+    "openApp": "Abrir Mutualzz",
+    "close": "Cerrar overlay"
   },
   "typing": {
     "many": "{{name1}}, {{name2}} y otros están escribiendo…",
@@ -771,5 +791,110 @@
       "hidePlayer": "Ocultar reproductor"
     }
   },
-  "you": "Tú"
+  "you": "Tú",
+  "nsfwMedia": {
+    "label": "NSFW",
+    "reveal": "Haz clic para ver"
+  },
+  "safetyFilter": {
+    "removed": "Eliminado por el filtro de seguridad",
+    "checking": "Comprobando este archivo…",
+    "checkingOwn": "Solo tú lo ves hasta que termine la comprobación",
+    "underReview": "En revisión",
+    "underReviewHidden": "Oculto hasta que nuestro equipo lo revise"
+  },
+  "threads": {
+    "title": "Hilos",
+    "create": "Crear hilo",
+    "createTitle": "Crear hilo",
+    "name": "Nombre del hilo",
+    "namePlaceholder": "Nuevo hilo",
+    "private": "Hilo privado",
+    "privateHint": "Solo las personas que menciones y los moderadores pueden verlo.",
+    "autoArchive": "Ocultar tras inactividad",
+    "autoArchive60": "1 hora",
+    "autoArchive1440": "24 horas",
+    "autoArchive4320": "3 días",
+    "autoArchive10080": "1 semana",
+    "active": "Activos",
+    "archived": "Archivados",
+    "emptyActive": "Todavía no hay hilos activos.",
+    "emptyArchived": "No hay hilos archivados.",
+    "loadMore": "Cargar más",
+    "join": "Unirse",
+    "leave": "Salir del hilo",
+    "settings": "Ajustes del hilo",
+    "archive": "Archivar hilo",
+    "unarchive": "Desarchivar hilo",
+    "lock": "Bloquear hilo",
+    "unlock": "Desbloquear hilo",
+    "delete": "Eliminar hilo",
+    "deleteTitle": "Eliminar hilo",
+    "deleteBody": "¿Eliminar {{name}}? También se eliminarán todos sus mensajes.",
+    "close": "Cerrar hilo",
+    "archivedNotice": "Este hilo está archivado. Enviar un mensaje lo volverá a abrir.",
+    "lockedNotice": "Este hilo está bloqueado. Solo los moderadores pueden enviar mensajes.",
+    "lockedBadge": "Bloqueado",
+    "privateBadge": "Privado",
+    "invitable": "Cualquiera puede invitar",
+    "invitableHint": "Los miembros del hilo pueden añadir personas mencionándolas.",
+    "failed": "Algo salió mal. Inténtalo de nuevo.",
+    "open": "Abrir hilo",
+    "messages_one": "{{count}} mensaje",
+    "messages_other": "{{count}} mensajes",
+    "openFullView": "Abrir en vista completa"
+  },
+  "forum": {
+    "pinPost": "Fijar tema",
+    "unpinPost": "Desfijar tema",
+    "pinHint": "Los temas fijados se quedan arriba en el foro.",
+    "pinned": "Fijada",
+    "moderatedTag": "Solo los moderadores pueden usar esta etiqueta",
+    "firstMessageDeleted": "El mensaje original se eliminó",
+    "newPost": "Nuevo tema",
+    "postFailed": "No se pudo crear el tema",
+    "guidelines": "Normas del foro",
+    "postTitle": "Título",
+    "postTitlePlaceholder": "Ponle un título a tu tema",
+    "tagsRequired": "Etiquetas (elige al menos una)",
+    "tags": "Etiquetas",
+    "postMessage": "Mensaje",
+    "postMessagePlaceholder": "Escribe un mensaje…",
+    "spoiler": "Spoiler",
+    "removeFile": "Quitar archivo",
+    "attachFiles": "Adjuntar archivos",
+    "post": "Publicar",
+    "loadFailed": "No se pudieron cargar los temas",
+    "searchPosts": "Buscar temas",
+    "sortBy": "Ordenar por",
+    "sortLatestActivity": "Actividad reciente",
+    "sortCreationDate": "Fecha de creación",
+    "layoutList": "Lista",
+    "layoutGallery": "Galería",
+    "emptyTitle": "Aún no hay temas",
+    "noMatches": "Ningún tema coincide",
+    "emptyBody": "Empieza la primera conversación de este foro.",
+    "searchOrCreate": "Busca o inicia un tema…",
+    "sortAndView": "Ordenar y ver",
+    "viewAs": "Ver como",
+    "originalPoster": "Autor del tema",
+    "originalPosterShort": "OP",
+    "topic": {
+      "name": "Título",
+      "settings": "Ajustes del tema",
+      "archive": "Archivar tema",
+      "unarchive": "Desarchivar tema",
+      "lock": "Bloquear tema",
+      "unlock": "Desbloquear tema",
+      "delete": "Eliminar tema",
+      "deleteTitle": "Eliminar tema",
+      "deleteBody": "¿Eliminar {{name}}? También se eliminarán todos sus mensajes.",
+      "close": "Cerrar tema",
+      "leave": "Salir del tema",
+      "archivedNotice": "Este tema está archivado. Enviar un mensaje lo reabrirá.",
+      "lockedNotice": "Este tema está bloqueado. Solo los moderadores pueden enviar mensajes.",
+      "open": "Abrir tema"
+    },
+    "postingTo": "en {{channel}}"
+  }
 }
