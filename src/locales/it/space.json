@@ -635,6 +635,34 @@
         "ViewChannel": {
           "description": "Consenti ai membri di visualizzare i canali per impostazione predefinita",
           "label": "Visualizza canali"
+        },
+        "ChangeNickname": {
+          "description": "Consenti ai membri di cambiare il proprio nickname",
+          "label": "Cambia nickname"
+        },
+        "ManageNicknames": {
+          "description": "Consenti ai membri di cambiare il nickname degli altri membri",
+          "label": "Gestisci i nickname"
+        },
+        "PinMessages": {
+          "description": "Consenti ai membri di fissare e rimuovere i messaggi fissati",
+          "label": "Fissa i messaggi"
+        },
+        "SendMessagesInThreads": {
+          "description": "Consenti ai membri di inviare messaggi nei thread e nelle discussioni del forum",
+          "label": "Invia messaggi nei thread"
+        },
+        "CreatePublicThreads": {
+          "description": "Consenti ai membri di creare thread visibili a tutti nel canale",
+          "label": "Crea thread pubblici"
+        },
+        "CreatePrivateThreads": {
+          "description": "Consenti ai membri di creare thread solo su invito",
+          "label": "Crea thread privati"
+        },
+        "ManageThreads": {
+          "description": "Consenti ai membri di rinominare, bloccare, archiviare, fissare ed eliminare thread e discussioni del forum, e di vedere tutti i thread privati",
+          "label": "Gestisci i thread"
         }
       },
       "groups": {

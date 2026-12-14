@@ -810,7 +810,7 @@
     "name": "スレッド名",
     "namePlaceholder": "新しいスレッド",
     "private": "プライベートスレッド",
-    "privateHint": "メンションした人とモデレーターだけが見られます。",
+    "privateHint": "追加またはメンションした人とモデレーターだけが見られます。",
     "autoArchive": "非アクティブ後に非表示",
     "autoArchive60": "1時間",
     "autoArchive1440": "24時間",
@@ -837,11 +837,23 @@
     "lockedBadge": "ロック中",
     "privateBadge": "プライベート",
     "invitable": "誰でも招待可能",
-    "invitableHint": "スレッドメンバーはメンションで人を追加できます。",
+    "invitableHint": "スレッドのメンバーは「メンバーを追加」またはメンションで人を追加できます。",
     "failed": "問題が発生しました。もう一度お試しください。",
     "open": "スレッドを開く",
     "messages_other": "{{count}} 件のメッセージ",
-    "openFullView": "フルビューで開く"
+    "openFullView": "フルビューで開く",
+    "addMembers": "メンバーを追加",
+    "addMembersDescription": "{{name}} に追加する人を最大 {{max}} 人まで選んでください。",
+    "addMembersSearch": "メンバーを検索",
+    "addMembersNoEligible": "このチャンネルを見られる人は全員すでに参加しています。",
+    "addMembersEmptySearch": "検索に一致するメンバーはいません。",
+    "addMembersButton": "追加 ({{count}})",
+    "addMembersSuccess": "メンバーを追加しました。",
+    "members": "メンバー",
+    "membersDescription": "{{name}} にいる全員です。",
+    "membersRemove": "削除",
+    "membersRemoveSuccess": "{{name}} をスレッドから削除しました。",
+    "membersEmpty": "このスレッドにはまだ誰もいません。"
   },
   "forum": {
     "pinPost": "トピックをピン留め",
@@ -892,7 +904,8 @@
       "leave": "トピックから退出",
       "archivedNotice": "このトピックはアーカイブされています。メッセージを送ると再開されます。",
       "lockedNotice": "このトピックはロックされています。モデレーターのみメッセージを送信できます。",
-      "open": "トピックを開く"
+      "open": "トピックを開く",
+      "start": "このトピックの始まりです"
     },
     "postingTo": "{{channel}} へ"
   }

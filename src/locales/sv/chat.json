@@ -810,7 +810,7 @@
     "name": "Trådnamn",
     "namePlaceholder": "Ny tråd",
     "private": "Privat tråd",
-    "privateHint": "Bara personer du nämner och moderatorer kan se den.",
+    "privateHint": "Bara personer du lägger till eller nämner och moderatorer kan se den.",
     "autoArchive": "Dölj efter inaktivitet",
     "autoArchive60": "1 timme",
     "autoArchive1440": "24 timmar",
@@ -837,12 +837,24 @@
     "lockedBadge": "Låst",
     "privateBadge": "Privat",
     "invitable": "Alla kan bjuda in",
-    "invitableHint": "Trådmedlemmar kan lägga till personer genom att nämna dem.",
+    "invitableHint": "Trådmedlemmar kan lägga till personer med Lägg till medlemmar eller genom att nämna dem.",
     "failed": "Något gick fel. Försök igen.",
     "open": "Öppna tråd",
     "messages_one": "{{count}} meddelande",
     "messages_other": "{{count}} meddelanden",
-    "openFullView": "Öppna i helvy"
+    "openFullView": "Öppna i helvy",
+    "addMembers": "Lägg till medlemmar",
+    "addMembersDescription": "Välj upp till {{max}} personer att lägga till i {{name}}.",
+    "addMembersSearch": "Sök medlemmar",
+    "addMembersNoEligible": "Alla som kan se den här kanalen är redan här.",
+    "addMembersEmptySearch": "Inga medlemmar matchar din sökning.",
+    "addMembersButton": "Lägg till ({{count}})",
+    "addMembersSuccess": "Medlemmar tillagda.",
+    "members": "Medlemmar",
+    "membersDescription": "Alla som är med i {{name}}.",
+    "membersRemove": "Ta bort",
+    "membersRemoveSuccess": "{{name}} togs bort från tråden.",
+    "membersEmpty": "Ingen är med i den här tråden än."
   },
   "forum": {
     "pinPost": "Fäst ämne",
@@ -893,7 +905,8 @@
       "leave": "Lämna ämne",
       "archivedNotice": "Det här ämnet är arkiverat. Ett nytt meddelande öppnar det igen.",
       "lockedNotice": "Det här ämnet är låst. Bara moderatorer kan skicka meddelanden.",
-      "open": "Öppna ämne"
+      "open": "Öppna ämne",
+      "start": "Det här är början på det här ämnet"
     },
     "postingTo": "till {{channel}}"
   }

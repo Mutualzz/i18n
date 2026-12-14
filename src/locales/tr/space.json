@@ -635,6 +635,34 @@
         "ViewChannel": {
           "description": "Üyelerin varsayılan olarak kanalları görmesine izin ver",
           "label": "Kanalları görüntüle"
+        },
+        "ChangeNickname": {
+          "description": "Üyelerin kendi takma adlarını değiştirmesine izin ver",
+          "label": "Takma adı değiştir"
+        },
+        "ManageNicknames": {
+          "description": "Üyelerin diğer üyelerin takma adlarını değiştirmesine izin ver",
+          "label": "Takma adları yönet"
+        },
+        "PinMessages": {
+          "description": "Üyelerin mesajları sabitlemesine ve sabitlemeyi kaldırmasına izin ver",
+          "label": "Mesajları sabitle"
+        },
+        "SendMessagesInThreads": {
+          "description": "Üyelerin akışlarda ve forum konularında mesaj göndermesine izin ver",
+          "label": "Akışlarda mesaj gönder"
+        },
+        "CreatePublicThreads": {
+          "description": "Üyelerin kanaldaki herkesin görebileceği akışlar oluşturmasına izin ver",
+          "label": "Herkese açık akış oluştur"
+        },
+        "CreatePrivateThreads": {
+          "description": "Üyelerin yalnızca davetle katılınabilen akışlar oluşturmasına izin ver",
+          "label": "Özel akış oluştur"
+        },
+        "ManageThreads": {
+          "description": "Üyelerin akışları ve forum konularını yeniden adlandırmasına, kilitlemesine, arşivlemesine, sabitlemesine ve silmesine, ayrıca tüm özel akışları görmesine izin ver",
+          "label": "Akışları yönet"
         }
       },
       "groups": {

@@ -655,6 +655,34 @@
         "ViewChannel": {
           "description": "Domyślnie zezwalaj członkom na oglądanie kanałów",
           "label": "Wyświetl kanały"
+        },
+        "ChangeNickname": {
+          "description": "Zezwalaj członkom na zmianę własnego pseudonimu",
+          "label": "Zmień pseudonim"
+        },
+        "ManageNicknames": {
+          "description": "Zezwalaj członkom na zmianę pseudonimów innych członków",
+          "label": "Zarządzaj pseudonimami"
+        },
+        "PinMessages": {
+          "description": "Zezwalaj członkom na przypinanie i odpinanie wiadomości",
+          "label": "Przypinaj wiadomości"
+        },
+        "SendMessagesInThreads": {
+          "description": "Zezwalaj członkom na wysyłanie wiadomości w wątkach i tematach forum",
+          "label": "Wysyłaj wiadomości w wątkach"
+        },
+        "CreatePublicThreads": {
+          "description": "Zezwalaj członkom na tworzenie wątków widocznych dla wszystkich na kanale",
+          "label": "Twórz wątki publiczne"
+        },
+        "CreatePrivateThreads": {
+          "description": "Zezwalaj członkom na tworzenie wątków tylko na zaproszenie",
+          "label": "Twórz wątki prywatne"
+        },
+        "ManageThreads": {
+          "description": "Zezwalaj członkom na zmianę nazwy, blokowanie, archiwizowanie, przypinanie i usuwanie wątków i tematów forum oraz na widzenie wszystkich prywatnych wątków",
+          "label": "Zarządzaj wątkami"
         }
       },
       "groups": {

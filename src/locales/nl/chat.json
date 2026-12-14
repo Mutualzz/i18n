@@ -810,7 +810,7 @@
     "name": "Threadnaam",
     "namePlaceholder": "Nieuwe thread",
     "private": "Privéthread",
-    "privateHint": "Alleen mensen die je noemt en moderators kunnen hem zien.",
+    "privateHint": "Alleen mensen die je toevoegt of vermeldt en moderators kunnen hem zien.",
     "autoArchive": "Verbergen na inactiviteit",
     "autoArchive60": "1 uur",
     "autoArchive1440": "24 uur",
@@ -837,12 +837,24 @@
     "lockedBadge": "Vergrendeld",
     "privateBadge": "Privé",
     "invitable": "Iedereen kan uitnodigen",
-    "invitableHint": "Threadleden kunnen mensen toevoegen door ze te noemen.",
+    "invitableHint": "Threadleden kunnen mensen toevoegen met Leden toevoegen of door ze te vermelden.",
     "failed": "Er ging iets mis. Probeer het opnieuw.",
     "open": "Thread openen",
     "messages_one": "{{count}} bericht",
     "messages_other": "{{count}} berichten",
-    "openFullView": "Openen in volledige weergave"
+    "openFullView": "Openen in volledige weergave",
+    "addMembers": "Leden toevoegen",
+    "addMembersDescription": "Kies maximaal {{max}} mensen om aan {{name}} toe te voegen.",
+    "addMembersSearch": "Leden zoeken",
+    "addMembersNoEligible": "Iedereen die dit kanaal kan zien, is er al.",
+    "addMembersEmptySearch": "Geen leden komen overeen met je zoekopdracht.",
+    "addMembersButton": "Toevoegen ({{count}})",
+    "addMembersSuccess": "Leden toegevoegd.",
+    "members": "Leden",
+    "membersDescription": "Iedereen die in {{name}} zit.",
+    "membersRemove": "Verwijderen",
+    "membersRemoveSuccess": "{{name}} is uit de thread verwijderd.",
+    "membersEmpty": "Er zit nog niemand in deze thread."
   },
   "forum": {
     "pinPost": "Onderwerp vastzetten",
@@ -893,7 +905,8 @@
       "leave": "Onderwerp verlaten",
       "archivedNotice": "Dit onderwerp is gearchiveerd. Een bericht sturen opent het weer.",
       "lockedNotice": "Dit onderwerp is vergrendeld. Alleen moderators kunnen berichten sturen.",
-      "open": "Onderwerp openen"
+      "open": "Onderwerp openen",
+      "start": "Dit is het begin van dit onderwerp"
     },
     "postingTo": "naar {{channel}}"
   }

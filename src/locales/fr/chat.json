@@ -810,7 +810,7 @@
     "name": "Nom du fil",
     "namePlaceholder": "Nouveau fil",
     "private": "Fil privé",
-    "privateHint": "Seules les personnes mentionnées et les modérateurs peuvent le voir.",
+    "privateHint": "Seules les personnes que tu ajoutes ou mentionnes et les modérateurs peuvent le voir.",
     "autoArchive": "Masquer après inactivité",
     "autoArchive60": "1 heure",
     "autoArchive1440": "24 heures",
@@ -837,12 +837,24 @@
     "lockedBadge": "Verrouillé",
     "privateBadge": "Privé",
     "invitable": "Tout le monde peut inviter",
-    "invitableHint": "Les membres du fil peuvent ajouter des personnes en les mentionnant.",
+    "invitableHint": "Les membres du fil peuvent ajouter des personnes avec Ajouter des membres ou en les mentionnant.",
     "failed": "Une erreur s'est produite. Réessayez.",
     "open": "Ouvrir le fil",
     "messages_one": "{{count}} message",
     "messages_other": "{{count}} messages",
-    "openFullView": "Ouvrir en plein écran"
+    "openFullView": "Ouvrir en plein écran",
+    "addMembers": "Ajouter des membres",
+    "addMembersDescription": "Choisis jusqu'à {{max}} personnes à ajouter à {{name}}.",
+    "addMembersSearch": "Rechercher des membres",
+    "addMembersNoEligible": "Toutes les personnes qui peuvent voir ce canal sont déjà là.",
+    "addMembersEmptySearch": "Aucun membre ne correspond à ta recherche.",
+    "addMembersButton": "Ajouter ({{count}})",
+    "addMembersSuccess": "Membres ajoutés.",
+    "members": "Membres",
+    "membersDescription": "Toutes les personnes présentes dans {{name}}.",
+    "membersRemove": "Retirer",
+    "membersRemoveSuccess": "{{name}} a été retiré du fil.",
+    "membersEmpty": "Personne n'est encore dans ce fil."
   },
   "forum": {
     "pinPost": "Épingler le sujet",
@@ -893,7 +905,8 @@
       "leave": "Quitter le sujet",
       "archivedNotice": "Ce sujet est archivé. Envoyer un message le rouvrira.",
       "lockedNotice": "Ce sujet est verrouillé. Seuls les modérateurs peuvent envoyer des messages.",
-      "open": "Ouvrir le sujet"
+      "open": "Ouvrir le sujet",
+      "start": "C'est le début de ce sujet"
     },
     "postingTo": "dans {{channel}}"
   }

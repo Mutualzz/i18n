@@ -810,7 +810,7 @@
     "name": "Thread-Name",
     "namePlaceholder": "Neuer Thread",
     "private": "Privater Thread",
-    "privateHint": "Nur erwähnte Personen und Moderatoren können ihn sehen.",
+    "privateHint": "Nur Personen, die du hinzufügst oder erwähnst, und Moderatoren können ihn sehen.",
     "autoArchive": "Nach Inaktivität ausblenden",
     "autoArchive60": "1 Stunde",
     "autoArchive1440": "24 Stunden",
@@ -837,12 +837,24 @@
     "lockedBadge": "Gesperrt",
     "privateBadge": "Privat",
     "invitable": "Alle können einladen",
-    "invitableHint": "Thread-Mitglieder können Personen hinzufügen, indem sie sie erwähnen.",
+    "invitableHint": "Thread-Mitglieder können Personen über „Mitglieder hinzufügen“ oder durch Erwähnen hinzufügen.",
     "failed": "Etwas ist schiefgelaufen. Versuche es erneut.",
     "open": "Thread öffnen",
     "messages_one": "{{count}} Nachricht",
     "messages_other": "{{count}} Nachrichten",
-    "openFullView": "In Vollansicht öffnen"
+    "openFullView": "In Vollansicht öffnen",
+    "addMembers": "Mitglieder hinzufügen",
+    "addMembersDescription": "Wähle bis zu {{max}} Personen aus, die zu {{name}} hinzugefügt werden.",
+    "addMembersSearch": "Mitglieder suchen",
+    "addMembersNoEligible": "Alle, die diesen Kanal sehen können, sind schon hier.",
+    "addMembersEmptySearch": "Keine Mitglieder passen zu deiner Suche.",
+    "addMembersButton": "Hinzufügen ({{count}})",
+    "addMembersSuccess": "Mitglieder hinzugefügt.",
+    "members": "Mitglieder",
+    "membersDescription": "Alle, die in {{name}} sind.",
+    "membersRemove": "Entfernen",
+    "membersRemoveSuccess": "{{name}} wurde aus dem Thread entfernt.",
+    "membersEmpty": "Noch niemand ist in diesem Thread."
   },
   "forum": {
     "pinPost": "Thema anheften",
@@ -893,7 +905,8 @@
       "leave": "Thema verlassen",
       "archivedNotice": "Dieses Thema ist archiviert. Eine neue Nachricht öffnet es wieder.",
       "lockedNotice": "Dieses Thema ist gesperrt. Nur Moderatoren können Nachrichten senden.",
-      "open": "Thema öffnen"
+      "open": "Thema öffnen",
+      "start": "Das ist der Anfang dieses Themas"
     },
     "postingTo": "in {{channel}}"
   }

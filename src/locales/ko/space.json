@@ -635,6 +635,34 @@
         "ViewChannel": {
           "description": "멤버가 기본적으로 채널을 볼 수 있도록 허용합니다",
           "label": "채널 보기"
+        },
+        "ChangeNickname": {
+          "description": "멤버가 자신의 별명을 변경할 수 있도록 허용합니다",
+          "label": "별명 변경"
+        },
+        "ManageNicknames": {
+          "description": "멤버가 다른 멤버의 별명을 변경할 수 있도록 허용합니다",
+          "label": "별명 관리"
+        },
+        "PinMessages": {
+          "description": "멤버가 메시지를 고정하거나 고정 해제할 수 있도록 허용합니다",
+          "label": "메시지 고정"
+        },
+        "SendMessagesInThreads": {
+          "description": "멤버가 스레드와 포럼 주제에서 메시지를 보낼 수 있도록 허용합니다",
+          "label": "스레드에서 메시지 보내기"
+        },
+        "CreatePublicThreads": {
+          "description": "멤버가 채널의 모든 사람이 볼 수 있는 스레드를 만들 수 있도록 허용합니다",
+          "label": "공개 스레드 만들기"
+        },
+        "CreatePrivateThreads": {
+          "description": "멤버가 초대 전용 스레드를 만들 수 있도록 허용합니다",
+          "label": "비공개 스레드 만들기"
+        },
+        "ManageThreads": {
+          "description": "멤버가 스레드와 포럼 주제의 이름 변경, 잠금, 보관, 고정, 삭제를 하고 모든 비공개 스레드를 볼 수 있도록 허용합니다",
+          "label": "스레드 관리"
         }
       },
       "groups": {

@@ -844,7 +844,7 @@
     "name": "Назва гілки",
     "namePlaceholder": "Нова гілка",
     "private": "Приватна гілка",
-    "privateHint": "Її бачать лише згадані учасники та модератори.",
+    "privateHint": "Її бачать лише ті, кого ви додали або згадали, і модератори.",
     "autoArchive": "Приховати після неактивності",
     "autoArchive60": "1 година",
     "autoArchive1440": "24 години",
@@ -871,14 +871,26 @@
     "lockedBadge": "Заблокована",
     "privateBadge": "Приватна",
     "invitable": "Запрошувати можуть усі",
-    "invitableHint": "Учасники гілки можуть додавати людей, згадуючи їх.",
+    "invitableHint": "Учасники гілки можуть додавати людей через «Додати учасників» або згадкою.",
     "failed": "Щось пішло не так. Спробуйте ще раз.",
     "open": "Відкрити гілку",
     "messages_one": "{{count}} повідомлення",
     "messages_few": "{{count}} повідомлення",
     "messages_many": "{{count}} повідомлень",
     "messages_other": "{{count}} повідомлення",
-    "openFullView": "Відкрити на весь екран"
+    "openFullView": "Відкрити на весь екран",
+    "addMembers": "Додати учасників",
+    "addMembersDescription": "Виберіть до {{max}} людей, щоб додати їх до {{name}}.",
+    "addMembersSearch": "Пошук учасників",
+    "addMembersNoEligible": "Усі, хто бачить цей канал, уже тут.",
+    "addMembersEmptySearch": "Немає учасників, що відповідають пошуку.",
+    "addMembersButton": "Додати ({{count}})",
+    "addMembersSuccess": "Учасників додано.",
+    "members": "Учасники",
+    "membersDescription": "Усі, хто є в {{name}}.",
+    "membersRemove": "Вилучити",
+    "membersRemoveSuccess": "{{name}} вилучено з гілки.",
+    "membersEmpty": "У цій гілці ще нікого немає."
   },
   "forum": {
     "pinPost": "Закріпити тему",
@@ -929,7 +941,8 @@
       "leave": "Покинути тему",
       "archivedNotice": "Ця тема в архіві. Нове повідомлення відкриє її знову.",
       "lockedNotice": "Ця тема закрита. Писати можуть лише модератори.",
-      "open": "Відкрити тему"
+      "open": "Відкрити тему",
+      "start": "Це початок цієї теми"
     },
     "postingTo": "у {{channel}}"
   }

@@ -65,6 +65,16 @@ export const spacePermissionGroups: PermissionGroupDef[] = [
         descriptionKey: "roles.permissions.flags.CreateInvites.description",
       },
       {
+        flag: "ChangeNickname",
+        labelKey: "roles.permissions.flags.ChangeNickname.label",
+        descriptionKey: "roles.permissions.flags.ChangeNickname.description",
+      },
+      {
+        flag: "ManageNicknames",
+        labelKey: "roles.permissions.flags.ManageNicknames.label",
+        descriptionKey: "roles.permissions.flags.ManageNicknames.description",
+      },
+      {
         flag: "KickMembers",
         labelKey: "roles.permissions.flags.KickMembers.label",
         descriptionKey: "roles.permissions.flags.KickMembers.description",
@@ -84,6 +94,24 @@ export const spacePermissionGroups: PermissionGroupDef[] = [
         flag: "SendMessages",
         labelKey: "roles.permissions.flags.SendMessages.label",
         descriptionKey: "roles.permissions.flags.SendMessages.description",
+      },
+      {
+        flag: "SendMessagesInThreads",
+        labelKey: "roles.permissions.flags.SendMessagesInThreads.label",
+        descriptionKey:
+          "roles.permissions.flags.SendMessagesInThreads.description",
+      },
+      {
+        flag: "CreatePublicThreads",
+        labelKey: "roles.permissions.flags.CreatePublicThreads.label",
+        descriptionKey:
+          "roles.permissions.flags.CreatePublicThreads.description",
+      },
+      {
+        flag: "CreatePrivateThreads",
+        labelKey: "roles.permissions.flags.CreatePrivateThreads.label",
+        descriptionKey:
+          "roles.permissions.flags.CreatePrivateThreads.description",
       },
       {
         flag: "EmbedLinks",
@@ -120,6 +148,16 @@ export const spacePermissionGroups: PermissionGroupDef[] = [
         flag: "ManageMessages",
         labelKey: "roles.permissions.flags.ManageMessages.label",
         descriptionKey: "roles.permissions.flags.ManageMessages.description",
+      },
+      {
+        flag: "PinMessages",
+        labelKey: "roles.permissions.flags.PinMessages.label",
+        descriptionKey: "roles.permissions.flags.PinMessages.description",
+      },
+      {
+        flag: "ManageThreads",
+        labelKey: "roles.permissions.flags.ManageThreads.label",
+        descriptionKey: "roles.permissions.flags.ManageThreads.description",
       },
       {
         flag: "BypassSlowmode",
@@ -218,6 +256,24 @@ export const channelPermissionGroups: ChannelPermissionGroupDef[] = [
         descriptionKey: "channels.permissions.flags.SendMessages.description",
       },
       {
+        flag: "SendMessagesInThreads",
+        labelKey: "roles.permissions.flags.SendMessagesInThreads.label",
+        descriptionKey:
+          "roles.permissions.flags.SendMessagesInThreads.description",
+      },
+      {
+        flag: "CreatePublicThreads",
+        labelKey: "roles.permissions.flags.CreatePublicThreads.label",
+        descriptionKey:
+          "roles.permissions.flags.CreatePublicThreads.description",
+      },
+      {
+        flag: "CreatePrivateThreads",
+        labelKey: "roles.permissions.flags.CreatePrivateThreads.label",
+        descriptionKey:
+          "roles.permissions.flags.CreatePrivateThreads.description",
+      },
+      {
         flag: "EmbedLinks",
         labelKey: "channels.permissions.flags.EmbedLinks.label",
         descriptionKey: "channels.permissions.flags.EmbedLinks.description",
@@ -254,6 +310,16 @@ export const channelPermissionGroups: ChannelPermissionGroupDef[] = [
         flag: "ManageMessages",
         labelKey: "channels.permissions.flags.ManageMessages.label",
         descriptionKey: "channels.permissions.flags.ManageMessages.description",
+      },
+      {
+        flag: "PinMessages",
+        labelKey: "roles.permissions.flags.PinMessages.label",
+        descriptionKey: "roles.permissions.flags.PinMessages.description",
+      },
+      {
+        flag: "ManageThreads",
+        labelKey: "roles.permissions.flags.ManageThreads.label",
+        descriptionKey: "roles.permissions.flags.ManageThreads.description",
       },
       {
         flag: "BypassSlowmode",

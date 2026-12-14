@@ -810,7 +810,7 @@
     "name": "Nome do tópico",
     "namePlaceholder": "Novo tópico",
     "private": "Tópico privado",
-    "privateHint": "Só as pessoas que você mencionar e os moderadores podem ver.",
+    "privateHint": "Só as pessoas que você adicionar ou mencionar e os moderadores podem vê-lo.",
     "autoArchive": "Ocultar após inatividade",
     "autoArchive60": "1 hora",
     "autoArchive1440": "24 horas",
@@ -837,12 +837,24 @@
     "lockedBadge": "Trancado",
     "privateBadge": "Privado",
     "invitable": "Qualquer um pode convidar",
-    "invitableHint": "Membros do tópico podem adicionar pessoas mencionando-as.",
+    "invitableHint": "Membros do tópico podem adicionar pessoas com Adicionar membros ou mencionando-as.",
     "failed": "Algo deu errado. Tente novamente.",
     "open": "Abrir tópico",
     "messages_one": "{{count}} mensagem",
     "messages_other": "{{count}} mensagens",
-    "openFullView": "Abrir em tela cheia"
+    "openFullView": "Abrir em tela cheia",
+    "addMembers": "Adicionar membros",
+    "addMembersDescription": "Escolha até {{max}} pessoas para adicionar a {{name}}.",
+    "addMembersSearch": "Buscar membros",
+    "addMembersNoEligible": "Todos que podem ver este canal já estão aqui.",
+    "addMembersEmptySearch": "Nenhum membro corresponde à sua busca.",
+    "addMembersButton": "Adicionar ({{count}})",
+    "addMembersSuccess": "Membros adicionados.",
+    "members": "Membros",
+    "membersDescription": "Todas as pessoas em {{name}}.",
+    "membersRemove": "Remover",
+    "membersRemoveSuccess": "{{name}} foi removido do tópico.",
+    "membersEmpty": "Ainda não há ninguém neste tópico."
   },
   "forum": {
     "pinPost": "Fixar tópico",
@@ -893,7 +905,8 @@
       "leave": "Sair do tópico",
       "archivedNotice": "Este tópico está arquivado. Enviar uma mensagem vai reabri-lo.",
       "lockedNotice": "Este tópico está trancado. Só moderadores podem enviar mensagens.",
-      "open": "Abrir tópico"
+      "open": "Abrir tópico",
+      "start": "Este é o início deste tópico"
     },
     "postingTo": "em {{channel}}"
   }

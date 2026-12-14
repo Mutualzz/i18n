@@ -810,7 +810,7 @@
     "name": "Akış Adı",
     "namePlaceholder": "Yeni Akış",
     "private": "Özel Akış",
-    "privateHint": "Yalnızca bahsettiğin kişiler ve moderatörler görebilir.",
+    "privateHint": "Yalnızca eklediğin veya andığın kişiler ve moderatörler görebilir.",
     "autoArchive": "Hareketsizlikten Sonra Gizle",
     "autoArchive60": "1 Saat",
     "autoArchive1440": "24 Saat",
@@ -837,11 +837,23 @@
     "lockedBadge": "Kilitli",
     "privateBadge": "Özel",
     "invitable": "Herkes Davet Edebilir",
-    "invitableHint": "Akış üyeleri birinden bahsederek onu ekleyebilir.",
+    "invitableHint": "Akış üyeleri Üye ekle ile veya anarak kişi ekleyebilir.",
     "failed": "Bir şeyler ters gitti. Tekrar dene.",
     "open": "Akışı Aç",
     "messages_other": "{{count}} mesaj",
-    "openFullView": "Tam görünümde aç"
+    "openFullView": "Tam görünümde aç",
+    "addMembers": "Üye ekle",
+    "addMembersDescription": "{{name}} akışına eklemek için en fazla {{max}} kişi seç.",
+    "addMembersSearch": "Üye ara",
+    "addMembersNoEligible": "Bu kanalı görebilen herkes zaten burada.",
+    "addMembersEmptySearch": "Aramanla eşleşen üye yok.",
+    "addMembersButton": "Ekle ({{count}})",
+    "addMembersSuccess": "Üyeler eklendi.",
+    "members": "Üyeler",
+    "membersDescription": "{{name}} içindeki herkes.",
+    "membersRemove": "Çıkar",
+    "membersRemoveSuccess": "{{name}} alt başlıktan çıkarıldı.",
+    "membersEmpty": "Bu alt başlıkta henüz kimse yok."
   },
   "forum": {
     "pinPost": "Konuyu sabitle",
@@ -892,7 +904,8 @@
       "leave": "Konudan ayrıl",
       "archivedNotice": "Bu konu arşivlendi. Mesaj göndermek konuyu yeniden açar.",
       "lockedNotice": "Bu konu kilitli. Yalnızca moderatörler mesaj gönderebilir.",
-      "open": "Konuyu aç"
+      "open": "Konuyu aç",
+      "start": "Bu, bu konunun başlangıcı"
     },
     "postingTo": "{{channel}} kanalına"
   }

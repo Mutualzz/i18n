@@ -635,6 +635,34 @@
         "ViewChannel": {
           "description": "メンバーがデフォルトでチャンネルを見られるようにします",
           "label": "チャンネルを見る"
+        },
+        "ChangeNickname": {
+          "description": "メンバーが自分のニックネームを変更できるようにします",
+          "label": "ニックネームの変更"
+        },
+        "ManageNicknames": {
+          "description": "メンバーが他のメンバーのニックネームを変更できるようにします",
+          "label": "ニックネームの管理"
+        },
+        "PinMessages": {
+          "description": "メンバーがメッセージをピン留め・解除できるようにします",
+          "label": "メッセージのピン留め"
+        },
+        "SendMessagesInThreads": {
+          "description": "メンバーがスレッドやフォーラムのトピックでメッセージを送信できるようにします",
+          "label": "スレッドでメッセージを送信"
+        },
+        "CreatePublicThreads": {
+          "description": "メンバーがチャンネルの全員が見られるスレッドを作成できるようにします",
+          "label": "公開スレッドの作成"
+        },
+        "CreatePrivateThreads": {
+          "description": "メンバーが招待制のスレッドを作成できるようにします",
+          "label": "プライベートスレッドの作成"
+        },
+        "ManageThreads": {
+          "description": "メンバーがスレッドやフォーラムのトピックの名前変更、ロック、アーカイブ、ピン留め、削除を行い、すべてのプライベートスレッドを見られるようにします",
+          "label": "スレッドの管理"
         }
       },
       "groups": {

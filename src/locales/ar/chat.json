@@ -878,7 +878,7 @@
     "name": "اسم الموضوع",
     "namePlaceholder": "موضوع جديد",
     "private": "موضوع خاص",
-    "privateHint": "لا يراه إلا من تذكرهم والمشرفون.",
+    "privateHint": "لا يراه إلا من تضيفهم أو تذكرهم والمشرفون.",
     "autoArchive": "الإخفاء بعد عدم النشاط",
     "autoArchive60": "ساعة واحدة",
     "autoArchive1440": "24 ساعة",
@@ -905,7 +905,7 @@
     "lockedBadge": "مقفل",
     "privateBadge": "خاص",
     "invitable": "يمكن للجميع الدعوة",
-    "invitableHint": "يمكن لأعضاء الموضوع إضافة أشخاص بذكرهم.",
+    "invitableHint": "يمكن لأعضاء الموضوع إضافة أشخاص عبر إضافة أعضاء أو بذكرهم.",
     "failed": "حدث خطأ ما. حاول مرة أخرى.",
     "open": "فتح الموضوع",
     "messages_zero": "لا رسائل",
@@ -914,7 +914,19 @@
     "messages_few": "{{count}} رسائل",
     "messages_many": "{{count}} رسالة",
     "messages_other": "{{count}} رسالة",
-    "openFullView": "فتح في عرض كامل"
+    "openFullView": "فتح في عرض كامل",
+    "addMembers": "إضافة أعضاء",
+    "addMembersDescription": "اختر حتى {{max}} أشخاص لإضافتهم إلى {{name}}.",
+    "addMembersSearch": "البحث عن أعضاء",
+    "addMembersNoEligible": "كل من يمكنه رؤية هذه القناة موجود هنا بالفعل.",
+    "addMembersEmptySearch": "لا يوجد أعضاء يطابقون بحثك.",
+    "addMembersButton": "إضافة ({{count}})",
+    "addMembersSuccess": "تمت إضافة الأعضاء.",
+    "members": "الأعضاء",
+    "membersDescription": "كل من في {{name}}.",
+    "membersRemove": "إزالة",
+    "membersRemoveSuccess": "تمت إزالة {{name}} من السلسلة.",
+    "membersEmpty": "لا يوجد أحد في هذه السلسلة بعد."
   },
   "forum": {
     "pinPost": "تثبيت الموضوع",
@@ -965,7 +977,8 @@
       "leave": "مغادرة الموضوع",
       "archivedNotice": "هذا الموضوع مؤرشف. إرسال رسالة سيعيد فتحه.",
       "lockedNotice": "هذا الموضوع مقفل. يمكن للمشرفين فقط إرسال الرسائل.",
-      "open": "فتح الموضوع"
+      "open": "فتح الموضوع",
+      "start": "هذه بداية هذا الموضوع"
     },
     "postingTo": "إلى {{channel}}"
   }

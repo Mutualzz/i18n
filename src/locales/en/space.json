@@ -639,6 +639,34 @@
         "ViewChannel": {
           "description": "Allow members to view channels by default",
           "label": "View Channels"
+        },
+        "ChangeNickname": {
+          "description": "Allow members to change their own nickname",
+          "label": "Change Nickname"
+        },
+        "ManageNicknames": {
+          "description": "Allow members to change other members' nicknames",
+          "label": "Manage Nicknames"
+        },
+        "PinMessages": {
+          "description": "Allow members to pin and unpin messages",
+          "label": "Pin Messages"
+        },
+        "SendMessagesInThreads": {
+          "description": "Allow members to send messages in threads and forum topics",
+          "label": "Send Messages in Threads"
+        },
+        "CreatePublicThreads": {
+          "description": "Allow members to create threads everyone in the channel can see",
+          "label": "Create Public Threads"
+        },
+        "CreatePrivateThreads": {
+          "description": "Allow members to create invite-only threads",
+          "label": "Create Private Threads"
+        },
+        "ManageThreads": {
+          "description": "Allow members to rename, lock, archive, pin and delete threads and forum topics, and see every private thread",
+          "label": "Manage Threads"
         }
       },
       "groups": {

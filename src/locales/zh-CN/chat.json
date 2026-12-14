@@ -810,7 +810,7 @@
     "name": "子区名称",
     "namePlaceholder": "新子区",
     "private": "私密子区",
-    "privateHint": "只有你提及的人和管理员能看到。",
+    "privateHint": "只有你添加或提及的人以及版主可以看到。",
     "autoArchive": "闲置后隐藏",
     "autoArchive60": "1 小时",
     "autoArchive1440": "24 小时",
@@ -837,11 +837,23 @@
     "lockedBadge": "已锁定",
     "privateBadge": "私密",
     "invitable": "任何人都可邀请",
-    "invitableHint": "子区成员可以通过提及来添加其他人。",
+    "invitableHint": "子区成员可以通过“添加成员”或提及来添加他人。",
     "failed": "出了点问题，请重试。",
     "open": "打开子区",
     "messages_other": "{{count}} 条消息",
-    "openFullView": "以完整视图打开"
+    "openFullView": "以完整视图打开",
+    "addMembers": "添加成员",
+    "addMembersDescription": "选择最多 {{max}} 人添加到 {{name}}。",
+    "addMembersSearch": "搜索成员",
+    "addMembersNoEligible": "能看到此频道的人都已经在这里了。",
+    "addMembersEmptySearch": "没有符合搜索条件的成员。",
+    "addMembersButton": "添加 ({{count}})",
+    "addMembersSuccess": "已添加成员。",
+    "members": "成员",
+    "membersDescription": "{{name}} 中的所有人。",
+    "membersRemove": "移除",
+    "membersRemoveSuccess": "已将 {{name}} 移出子区。",
+    "membersEmpty": "此子区中还没有人。"
   },
   "forum": {
     "pinPost": "置顶主题",
@@ -892,7 +904,8 @@
       "leave": "退出主题",
       "archivedNotice": "此主题已归档。发送消息会重新打开它。",
       "lockedNotice": "此主题已锁定。只有管理员可以发送消息。",
-      "open": "打开主题"
+      "open": "打开主题",
+      "start": "这是此主题的开头"
     },
     "postingTo": "发布到 {{channel}}"
   }

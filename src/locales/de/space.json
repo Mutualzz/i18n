@@ -635,6 +635,34 @@
         "ViewChannel": {
           "description": "Erlaubt Mitgliedern, Kanäle standardmäßig anzusehen",
           "label": "Kanäle ansehen"
+        },
+        "ChangeNickname": {
+          "description": "Erlaubt Mitgliedern, ihren eigenen Spitznamen zu ändern",
+          "label": "Spitzname ändern"
+        },
+        "ManageNicknames": {
+          "description": "Erlaubt Mitgliedern, die Spitznamen anderer Mitglieder zu ändern",
+          "label": "Spitznamen verwalten"
+        },
+        "PinMessages": {
+          "description": "Erlaubt Mitgliedern, Nachrichten anzuheften und zu lösen",
+          "label": "Nachrichten anheften"
+        },
+        "SendMessagesInThreads": {
+          "description": "Erlaubt Mitgliedern, Nachrichten in Threads und Forenthemen zu senden",
+          "label": "Nachrichten in Threads senden"
+        },
+        "CreatePublicThreads": {
+          "description": "Erlaubt Mitgliedern, Threads zu erstellen, die alle im Kanal sehen können",
+          "label": "Öffentliche Threads erstellen"
+        },
+        "CreatePrivateThreads": {
+          "description": "Erlaubt Mitgliedern, Threads nur auf Einladung zu erstellen",
+          "label": "Private Threads erstellen"
+        },
+        "ManageThreads": {
+          "description": "Erlaubt Mitgliedern, Threads und Forenthemen umzubenennen, zu sperren, zu archivieren, anzuheften und zu löschen und alle privaten Threads zu sehen",
+          "label": "Threads verwalten"
         }
       },
       "groups": {

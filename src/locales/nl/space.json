@@ -635,6 +635,34 @@
         "ViewChannel": {
           "description": "Sta leden standaard toe kanalen te bekijken",
           "label": "Kanalen bekijken"
+        },
+        "ChangeNickname": {
+          "description": "Sta leden toe om hun eigen bijnaam te wijzigen",
+          "label": "Bijnaam wijzigen"
+        },
+        "ManageNicknames": {
+          "description": "Sta leden toe om de bijnamen van andere leden te wijzigen",
+          "label": "Bijnamen beheren"
+        },
+        "PinMessages": {
+          "description": "Sta leden toe om berichten vast te zetten en los te maken",
+          "label": "Berichten vastzetten"
+        },
+        "SendMessagesInThreads": {
+          "description": "Sta leden toe om berichten te sturen in threads en forumonderwerpen",
+          "label": "Berichten sturen in threads"
+        },
+        "CreatePublicThreads": {
+          "description": "Sta leden toe om threads te maken die iedereen in het kanaal kan zien",
+          "label": "Openbare threads maken"
+        },
+        "CreatePrivateThreads": {
+          "description": "Sta leden toe om threads alleen op uitnodiging te maken",
+          "label": "Privéthreads maken"
+        },
+        "ManageThreads": {
+          "description": "Sta leden toe om threads en forumonderwerpen te hernoemen, vergrendelen, archiveren, vastzetten en verwijderen, en alle privéthreads te zien",
+          "label": "Threads beheren"
         }
       },
       "groups": {

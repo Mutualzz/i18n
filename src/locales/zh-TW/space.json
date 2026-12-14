@@ -635,6 +635,34 @@
         "ViewChannel": {
           "description": "預設允許成員檢視頻道",
           "label": "檢視頻道"
+        },
+        "ChangeNickname": {
+          "description": "允許成員變更自己的暱稱",
+          "label": "變更暱稱"
+        },
+        "ManageNicknames": {
+          "description": "允許成員變更其他成員的暱稱",
+          "label": "管理暱稱"
+        },
+        "PinMessages": {
+          "description": "允許成員釘選及取消釘選訊息",
+          "label": "釘選訊息"
+        },
+        "SendMessagesInThreads": {
+          "description": "允許成員在討論串及論壇主題中傳送訊息",
+          "label": "在討論串中傳送訊息"
+        },
+        "CreatePublicThreads": {
+          "description": "允許成員建立頻道內所有人都能看到的討論串",
+          "label": "建立公開討論串"
+        },
+        "CreatePrivateThreads": {
+          "description": "允許成員建立僅限邀請的討論串",
+          "label": "建立私人討論串"
+        },
+        "ManageThreads": {
+          "description": "允許成員重新命名、鎖定、封存、釘選及刪除討論串與論壇主題，並查看所有私人討論串",
+          "label": "管理討論串"
         }
       },
       "groups": {

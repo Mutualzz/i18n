@@ -810,7 +810,7 @@
     "name": "討論串名稱",
     "namePlaceholder": "新討論串",
     "private": "私人討論串",
-    "privateHint": "只有你提及的人和管理員能看到。",
+    "privateHint": "只有你新增或提及的人以及版主可以看到。",
     "autoArchive": "閒置後隱藏",
     "autoArchive60": "1 小時",
     "autoArchive1440": "24 小時",
@@ -837,11 +837,23 @@
     "lockedBadge": "已鎖定",
     "privateBadge": "私人",
     "invitable": "任何人都可邀請",
-    "invitableHint": "討論串成員可以透過提及來新增其他人。",
+    "invitableHint": "討論串成員可以透過「新增成員」或提及來新增他人。",
     "failed": "發生錯誤，請再試一次。",
     "open": "開啟討論串",
     "messages_other": "{{count}} 則訊息",
-    "openFullView": "以完整檢視開啟"
+    "openFullView": "以完整檢視開啟",
+    "addMembers": "新增成員",
+    "addMembersDescription": "選擇最多 {{max}} 人新增到 {{name}}。",
+    "addMembersSearch": "搜尋成員",
+    "addMembersNoEligible": "能看到此頻道的人都已經在這裡了。",
+    "addMembersEmptySearch": "沒有符合搜尋條件的成員。",
+    "addMembersButton": "新增 ({{count}})",
+    "addMembersSuccess": "已新增成員。",
+    "members": "成員",
+    "membersDescription": "{{name}} 中的所有人。",
+    "membersRemove": "移除",
+    "membersRemoveSuccess": "已將 {{name}} 移出討論串。",
+    "membersEmpty": "此討論串中還沒有人。"
   },
   "forum": {
     "pinPost": "釘選主題",
@@ -892,7 +904,8 @@
       "leave": "退出主題",
       "archivedNotice": "此主題已封存。傳送訊息會重新開啟它。",
       "lockedNotice": "此主題已鎖定。只有管理員可以傳送訊息。",
-      "open": "開啟主題"
+      "open": "開啟主題",
+      "start": "這是此主題的開頭"
     },
     "postingTo": "發佈到 {{channel}}"
   }

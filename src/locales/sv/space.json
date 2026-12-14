@@ -635,6 +635,34 @@
         "ViewChannel": {
           "description": "Tillåt medlemmar att visa kanaler som standard",
           "label": "Visa kanaler"
+        },
+        "ChangeNickname": {
+          "description": "Tillåt medlemmar att ändra sitt eget smeknamn",
+          "label": "Ändra smeknamn"
+        },
+        "ManageNicknames": {
+          "description": "Tillåt medlemmar att ändra andra medlemmars smeknamn",
+          "label": "Hantera smeknamn"
+        },
+        "PinMessages": {
+          "description": "Tillåt medlemmar att fästa och lossa meddelanden",
+          "label": "Fäst meddelanden"
+        },
+        "SendMessagesInThreads": {
+          "description": "Tillåt medlemmar att skicka meddelanden i trådar och forumämnen",
+          "label": "Skicka meddelanden i trådar"
+        },
+        "CreatePublicThreads": {
+          "description": "Tillåt medlemmar att skapa trådar som alla i kanalen kan se",
+          "label": "Skapa offentliga trådar"
+        },
+        "CreatePrivateThreads": {
+          "description": "Tillåt medlemmar att skapa trådar som bara är för inbjudna",
+          "label": "Skapa privata trådar"
+        },
+        "ManageThreads": {
+          "description": "Tillåt medlemmar att byta namn på, låsa, arkivera, fästa och ta bort trådar och forumämnen, och se alla privata trådar",
+          "label": "Hantera trådar"
         }
       },
       "groups": {

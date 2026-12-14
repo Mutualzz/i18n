@@ -810,7 +810,7 @@
     "name": "Nome del thread",
     "namePlaceholder": "Nuovo thread",
     "private": "Thread privato",
-    "privateHint": "Solo le persone menzionate e i moderatori possono vederlo.",
+    "privateHint": "Solo le persone che aggiungi o menzioni e i moderatori possono vederlo.",
     "autoArchive": "Nascondi dopo inattività",
     "autoArchive60": "1 ora",
     "autoArchive1440": "24 ore",
@@ -837,12 +837,24 @@
     "lockedBadge": "Bloccato",
     "privateBadge": "Privato",
     "invitable": "Tutti possono invitare",
-    "invitableHint": "I membri del thread possono aggiungere persone menzionandole.",
+    "invitableHint": "I membri del thread possono aggiungere persone con Aggiungi membri o menzionandole.",
     "failed": "Qualcosa è andato storto. Riprova.",
     "open": "Apri thread",
     "messages_one": "{{count}} messaggio",
     "messages_other": "{{count}} messaggi",
-    "openFullView": "Apri a schermo intero"
+    "openFullView": "Apri a schermo intero",
+    "addMembers": "Aggiungi membri",
+    "addMembersDescription": "Scegli fino a {{max}} persone da aggiungere a {{name}}.",
+    "addMembersSearch": "Cerca membri",
+    "addMembersNoEligible": "Tutti quelli che possono vedere questo canale sono già qui.",
+    "addMembersEmptySearch": "Nessun membro corrisponde alla ricerca.",
+    "addMembersButton": "Aggiungi ({{count}})",
+    "addMembersSuccess": "Membri aggiunti.",
+    "members": "Membri",
+    "membersDescription": "Tutte le persone in {{name}}.",
+    "membersRemove": "Rimuovi",
+    "membersRemoveSuccess": "{{name}} è stato rimosso dal thread.",
+    "membersEmpty": "Non c'è ancora nessuno in questo thread."
   },
   "forum": {
     "pinPost": "Fissa discussione",
@@ -893,7 +905,8 @@
       "leave": "Abbandona discussione",
       "archivedNotice": "Questa discussione è archiviata. Inviare un messaggio la riaprirà.",
       "lockedNotice": "Questa discussione è bloccata. Solo i moderatori possono inviare messaggi.",
-      "open": "Apri discussione"
+      "open": "Apri discussione",
+      "start": "Questo è l'inizio di questa discussione"
     },
     "postingTo": "in {{channel}}"
   }

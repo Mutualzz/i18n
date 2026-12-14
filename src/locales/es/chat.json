@@ -810,7 +810,7 @@
     "name": "Nombre del hilo",
     "namePlaceholder": "Nuevo hilo",
     "private": "Hilo privado",
-    "privateHint": "Solo las personas que menciones y los moderadores pueden verlo.",
+    "privateHint": "Solo las personas que añadas o menciones y los moderadores pueden verlo.",
     "autoArchive": "Ocultar tras inactividad",
     "autoArchive60": "1 hora",
     "autoArchive1440": "24 horas",
@@ -837,12 +837,24 @@
     "lockedBadge": "Bloqueado",
     "privateBadge": "Privado",
     "invitable": "Cualquiera puede invitar",
-    "invitableHint": "Los miembros del hilo pueden añadir personas mencionándolas.",
+    "invitableHint": "Los miembros del hilo pueden añadir personas con Añadir miembros o mencionándolas.",
     "failed": "Algo salió mal. Inténtalo de nuevo.",
     "open": "Abrir hilo",
     "messages_one": "{{count}} mensaje",
     "messages_other": "{{count}} mensajes",
-    "openFullView": "Abrir en vista completa"
+    "openFullView": "Abrir en vista completa",
+    "addMembers": "Añadir miembros",
+    "addMembersDescription": "Elige hasta {{max}} personas para añadir a {{name}}.",
+    "addMembersSearch": "Buscar miembros",
+    "addMembersNoEligible": "Todos los que pueden ver este canal ya están aquí.",
+    "addMembersEmptySearch": "Ningún miembro coincide con tu búsqueda.",
+    "addMembersButton": "Añadir ({{count}})",
+    "addMembersSuccess": "Miembros añadidos.",
+    "members": "Miembros",
+    "membersDescription": "Todas las personas que están en {{name}}.",
+    "membersRemove": "Quitar",
+    "membersRemoveSuccess": "Se quitó a {{name}} del hilo.",
+    "membersEmpty": "Todavía no hay nadie en este hilo."
   },
   "forum": {
     "pinPost": "Fijar tema",
@@ -893,7 +905,8 @@
       "leave": "Salir del tema",
       "archivedNotice": "Este tema está archivado. Enviar un mensaje lo reabrirá.",
       "lockedNotice": "Este tema está bloqueado. Solo los moderadores pueden enviar mensajes.",
-      "open": "Abrir tema"
+      "open": "Abrir tema",
+      "start": "Este es el comienzo de este tema"
     },
     "postingTo": "en {{channel}}"
   }

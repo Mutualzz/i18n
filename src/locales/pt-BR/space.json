@@ -635,6 +635,34 @@
         "ViewChannel": {
           "description": "Permitir que os membros vejam canais por padrão",
           "label": "Ver canais"
+        },
+        "ChangeNickname": {
+          "description": "Permite que membros alterem o próprio apelido",
+          "label": "Alterar apelido"
+        },
+        "ManageNicknames": {
+          "description": "Permite que membros alterem os apelidos de outros membros",
+          "label": "Gerenciar apelidos"
+        },
+        "PinMessages": {
+          "description": "Permite que membros fixem e desafixem mensagens",
+          "label": "Fixar mensagens"
+        },
+        "SendMessagesInThreads": {
+          "description": "Permite que membros enviem mensagens em tópicos, incluindo os do fórum",
+          "label": "Enviar mensagens em tópicos"
+        },
+        "CreatePublicThreads": {
+          "description": "Permite que membros criem tópicos que todos no canal podem ver",
+          "label": "Criar tópicos públicos"
+        },
+        "CreatePrivateThreads": {
+          "description": "Permite que membros criem tópicos apenas por convite",
+          "label": "Criar tópicos privados"
+        },
+        "ManageThreads": {
+          "description": "Permite que membros renomeiem, bloqueiem, arquivem, fixem e excluam tópicos, incluindo os do fórum, e vejam todos os tópicos privados",
+          "label": "Gerenciar tópicos"
         }
       },
       "groups": {

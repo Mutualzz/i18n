@@ -844,7 +844,7 @@
     "name": "Название ветки",
     "namePlaceholder": "Новая ветка",
     "private": "Приватная ветка",
-    "privateHint": "Её видят только упомянутые участники и модераторы.",
+    "privateHint": "Её видят только те, кого вы добавили или упомянули, и модераторы.",
     "autoArchive": "Скрыть после неактивности",
     "autoArchive60": "1 час",
     "autoArchive1440": "24 часа",
@@ -871,14 +871,26 @@
     "lockedBadge": "Заблокирована",
     "privateBadge": "Приватная",
     "invitable": "Приглашать могут все",
-    "invitableHint": "Участники ветки могут добавлять людей, упоминая их.",
+    "invitableHint": "Участники ветки могут добавлять людей через «Добавить участников» или упоминанием.",
     "failed": "Что-то пошло не так. Попробуйте ещё раз.",
     "open": "Открыть ветку",
     "messages_one": "{{count}} сообщение",
     "messages_few": "{{count}} сообщения",
     "messages_many": "{{count}} сообщений",
     "messages_other": "{{count}} сообщения",
-    "openFullView": "Открыть в полном виде"
+    "openFullView": "Открыть в полном виде",
+    "addMembers": "Добавить участников",
+    "addMembersDescription": "Выберите до {{max}} человек, чтобы добавить их в {{name}}.",
+    "addMembersSearch": "Поиск участников",
+    "addMembersNoEligible": "Все, кто видит этот канал, уже здесь.",
+    "addMembersEmptySearch": "Нет участников, подходящих под поиск.",
+    "addMembersButton": "Добавить ({{count}})",
+    "addMembersSuccess": "Участники добавлены.",
+    "members": "Участники",
+    "membersDescription": "Все, кто есть в {{name}}.",
+    "membersRemove": "Удалить",
+    "membersRemoveSuccess": "{{name}} удалён из ветки.",
+    "membersEmpty": "В этой ветке пока никого нет."
   },
   "forum": {
     "pinPost": "Закрепить тему",
@@ -929,7 +941,8 @@
       "leave": "Покинуть тему",
       "archivedNotice": "Эта тема в архиве. Новое сообщение откроет её снова.",
       "lockedNotice": "Эта тема закрыта. Писать могут только модераторы.",
-      "open": "Открыть тему"
+      "open": "Открыть тему",
+      "start": "Это начало этой темы"
     },
     "postingTo": "в {{channel}}"
   }

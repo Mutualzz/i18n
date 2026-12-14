@@ -635,6 +635,34 @@
         "ViewChannel": {
           "description": "Autoriser les membres à voir les canaux par défaut",
           "label": "Voir les canaux"
+        },
+        "ChangeNickname": {
+          "description": "Autoriser les membres à changer leur propre pseudo",
+          "label": "Changer de pseudo"
+        },
+        "ManageNicknames": {
+          "description": "Autoriser les membres à changer le pseudo des autres membres",
+          "label": "Gérer les pseudos"
+        },
+        "PinMessages": {
+          "description": "Autoriser les membres à épingler et désépingler des messages",
+          "label": "Épingler des messages"
+        },
+        "SendMessagesInThreads": {
+          "description": "Autoriser les membres à envoyer des messages dans les fils et les sujets du forum",
+          "label": "Envoyer des messages dans les fils"
+        },
+        "CreatePublicThreads": {
+          "description": "Autoriser les membres à créer des fils visibles par tout le monde dans le canal",
+          "label": "Créer des fils publics"
+        },
+        "CreatePrivateThreads": {
+          "description": "Autoriser les membres à créer des fils sur invitation uniquement",
+          "label": "Créer des fils privés"
+        },
+        "ManageThreads": {
+          "description": "Autoriser les membres à renommer, verrouiller, archiver, épingler et supprimer les fils et les sujets du forum, et à voir tous les fils privés",
+          "label": "Gérer les fils"
         }
       },
       "groups": {
