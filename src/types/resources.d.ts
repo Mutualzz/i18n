@@ -466,6 +466,60 @@ export default interface Resources {
       },
       "title": "Feed"
     },
+    "forum": {
+      "attachFiles": "Attach Files",
+      "emptyBody": "Start the first conversation in this forum.",
+      "emptyTitle": "No topics yet",
+      "firstMessageDeleted": "The original message was deleted",
+      "guidelines": "Forum Guidelines",
+      "layoutGallery": "Gallery",
+      "layoutList": "List",
+      "loadFailed": "Couldn't load topics",
+      "moderatedTag": "Only moderators can use this tag",
+      "newPost": "New Topic",
+      "noMatches": "No topics match",
+      "originalPoster": "Original poster",
+      "originalPosterShort": "OP",
+      "pinHint": "Pinned topics stay at the top of the forum.",
+      "pinPost": "Pin Topic",
+      "pinned": "Pinned",
+      "post": "Post",
+      "postFailed": "Couldn't create the topic",
+      "postMessage": "Message",
+      "postMessagePlaceholder": "Enter a message…",
+      "postTitle": "Title",
+      "postTitlePlaceholder": "Give your topic a title",
+      "postingTo": "to {{channel}}",
+      "removeFile": "Remove file",
+      "searchOrCreate": "Search or start a topic…",
+      "searchPosts": "Search topics",
+      "sortAndView": "Sort & View",
+      "sortBy": "Sort by",
+      "sortCreationDate": "Date created",
+      "sortLatestActivity": "Latest activity",
+      "spoiler": "Spoiler",
+      "tags": "Tags",
+      "tagsRequired": "Tags (pick at least one)",
+      "topic": {
+        "archive": "Archive Topic",
+        "archivedNotice": "This topic is archived. Sending a message will reopen it.",
+        "close": "Close Topic",
+        "delete": "Delete Topic",
+        "deleteBody": "Delete {{name}}? All of its messages will be deleted too.",
+        "deleteTitle": "Delete Topic",
+        "leave": "Leave Topic",
+        "lock": "Lock Topic",
+        "lockedNotice": "This topic is locked. Only moderators can send messages.",
+        "name": "Title",
+        "open": "Open Topic",
+        "settings": "Topic Settings",
+        "start": "This is the start of this topic",
+        "unarchive": "Unarchive Topic",
+        "unlock": "Unlock Topic"
+      },
+      "unpinPost": "Unpin Topic",
+      "viewAs": "View as"
+    },
     "friends": {
       "addDescription": "You can add friends with their Mutualzz username",
       "addTitle": "Add Friend",
@@ -773,6 +827,13 @@ export default interface Resources {
     },
     "threads": {
       "active": "Active",
+      "addMembers": "Add Members",
+      "addMembersButton": "Add ({{count}})",
+      "addMembersDescription": "Pick up to {{max}} people to add to {{name}}.",
+      "addMembersEmptySearch": "No members match your search.",
+      "addMembersNoEligible": "Everyone who can see this channel is already here.",
+      "addMembersSearch": "Search Members",
+      "addMembersSuccess": "Members added.",
       "archive": "Archive Thread",
       "archived": "Archived",
       "archivedNotice": "This thread is archived. Sending a message will reopen it.",
@@ -791,13 +852,18 @@ export default interface Resources {
       "emptyArchived": "No archived threads.",
       "failed": "Something went wrong. Try again.",
       "invitable": "Anyone Can Invite",
-      "invitableHint": "Thread members can add people by mentioning them.",
+      "invitableHint": "Thread members can add people with Add Members or by mentioning them.",
       "join": "Join",
       "leave": "Leave Thread",
       "loadMore": "Load More",
       "lock": "Lock Thread",
       "lockedBadge": "Locked",
       "lockedNotice": "This thread is locked. Only moderators can send messages.",
+      "members": "Members",
+      "membersDescription": "Everyone who is in {{name}}.",
+      "membersEmpty": "No one is in this thread yet.",
+      "membersRemove": "Remove",
+      "membersRemoveSuccess": "Removed {{name}} from the thread.",
       "messages": "{{count}} Message" | "{{count}} Messages",
       "name": "Thread Name",
       "namePlaceholder": "New Thread",
@@ -805,7 +871,7 @@ export default interface Resources {
       "openFullView": "Open in Full View",
       "private": "Private Thread",
       "privateBadge": "Private",
-      "privateHint": "Only people you mention and moderators can see it.",
+      "privateHint": "Only people you add or mention and moderators can see it.",
       "settings": "Thread Settings",
       "title": "Threads",
       "unarchive": "Unarchive Thread",
@@ -3117,7 +3183,7 @@ export default interface Resources {
         "bannerHint": "Shown in your profile header block. Crop and height can be tuned when the header block is selected.",
         "bannerImage": "Banner Image",
         "blockBackgroundColorDescription": "Optional color or gradient behind this block",
-        "blockMusicHint": "Upload an MP3 or paste a YouTube link for full song playback",
+        "blockMusicHint": "Upload an MP3, or paste a YouTube or Spotify track link",
         "blockStyle": {
           "border": "Border: {{value}}px",
           "borderColor": "Border Color",
@@ -3193,6 +3259,11 @@ export default interface Resources {
         },
         "cover": "Cover",
         "coverImageUrlOptional": "Cover Image URL (Optional)",
+        "crop": {
+          "hint": "Drag the image to choose which part shows. Zoom in to get closer.",
+          "title": "Crop",
+          "zoom": "Zoom"
+        },
         "cropHint": "Use Adjust crop to choose which part of the image shows in the widget. Full view always shows the original image.",
         "cropPosition": "Crop Position ({{percent}}%)",
         "delete": "Delete",
@@ -3288,6 +3359,8 @@ export default interface Resources {
           "addHint": "Drag a block onto the canvas, or double-click it to drop it in",
           "addShort": "Add",
           "blockHint": "Changes apply to this block. Click empty canvas to deselect.",
+          "collapsePanel": "Collapse Panel",
+          "expandPanel": "Show Block Settings",
           "history": "Version History",
           "historyHint": "Your last 10 saved versions. Restoring loads one into the editor: save to keep it, or press Ctrl+Z to undo.",
           "historyShort": "History",
@@ -3315,6 +3388,9 @@ export default interface Resources {
         },
         "songOrArtist": "Song or Artist Name",
         "songTitle": "Song Title",
+        "spotifyLink": "Spotify Track Link",
+        "spotifyLinkInvalid": "Paste a Spotify track link, like open.spotify.com/track/…",
+        "spotifyLinked": "Spotify Track Linked",
         "style": "Style",
         "styleGroups": {
           "effects": "Effects",
@@ -3374,6 +3450,8 @@ export default interface Resources {
       "methodUploadShort": "Photo or GIF",
       "methods": "Methods",
       "music": {
+        "artists": "Artists",
+        "backToResults": "Back to Results",
         "couldNotLoad": "Could Not Load This Track",
         "couldNotPlay": "Could Not Play This Track",
         "courtesyOfItunes": "Provided courtesy of iTunes",
@@ -3386,6 +3464,9 @@ export default interface Resources {
         "preview30s": "30s Preview",
         "searchSongs": "Search Songs…",
         "searching": "Searching…",
+        "songs": "Songs",
+        "songsBy": "Songs by {{artist}}",
+        "spotifyPlayer": "Spotify Player",
         "typeAtLeast": "Type at least {{min}} characters to search",
         "uploadedTrack": "Uploaded Track",
         "waitingToType": "Waiting for You to Finish Typing…",
@@ -3904,7 +3985,11 @@ export default interface Resources {
     "channels": {
       "create": {
         "clear": "Clear",
+        "forum": "Forum",
+        "forumDescription": "Topics with titles and tags, each with its own replies",
         "icon": "Channel Icon",
+        "iconHint": "Optional. Shown next to the channel name.",
+        "inCategory": "in {{name}}",
         "name": "Channel Name",
         "namePlaceholder": "new-channel",
         "rotate": "Rotate",
@@ -3943,6 +4028,7 @@ export default interface Resources {
       "noSpaceEmojis": "No Space Emojis Yet",
       "overwrites": "Overwrites",
       "pages": {
+        "forum": "Forum",
         "invites": "Invites",
         "overview": "Overview",
         "permissions": "Permissions"
@@ -4136,6 +4222,29 @@ export default interface Resources {
       "pageTitle": "Space Expressions",
       "stickerLimit": "Sadly current limit of stickers you can upload are 100, since the app is in beta and storage is an issue for now",
       "stickerLimitMobile": "Beta Limit: {{limit}} Stickers per Space"
+    },
+    "forum": {
+      "addTag": "Add Tag",
+      "clearDefaultReaction": "Remove default reaction",
+      "defaultLayout": "Default layout",
+      "defaultLayoutHint": "Gallery shows each topic's first image as a big card.",
+      "defaultPostSlowmode": "Default topic slowmode",
+      "defaultPostSlowmodeHint": "Copied onto every new topic when it's created.",
+      "defaultReaction": "Default reaction",
+      "defaultReactionHint": "Shown as a one-click reaction on every topic.",
+      "defaultSort": "Default sort order",
+      "guidelines": "Forum Guidelines",
+      "guidelinesHint": "Shown at the top of the forum and when someone starts a topic.",
+      "moderated": "Mods only",
+      "moderatedHint": "Only members with Manage Threads can add or remove this tag.",
+      "postCreationSlowmodeHint": "Limits how often members can start topics.",
+      "removeTag": "Remove tag",
+      "requireTag": "Require a tag",
+      "requireTagHint": "New topics need at least one tag.",
+      "tagEmoji": "Tag emoji",
+      "tagName": "Tag name",
+      "tags": "Tags",
+      "tagsHint": "Tags help people sort topics. A forum can have up to {{count}} tags."
     },
     "invites": {
       "activeLinks": "Active Invite Links",
@@ -4409,6 +4518,10 @@ export default interface Resources {
             "description": "Allow members to send messages without waiting for slowmode",
             "label": "Bypass Slowmode"
           },
+          "ChangeNickname": {
+            "description": "Allow members to change their own nickname",
+            "label": "Change Nickname"
+          },
           "Connect": {
             "description": "Allow members to connect to voice channels",
             "label": "Connect"
@@ -4420,6 +4533,14 @@ export default interface Resources {
           "CreateInvites": {
             "description": "Allow members to invite new people to this space",
             "label": "Create Invites"
+          },
+          "CreatePrivateThreads": {
+            "description": "Allow members to create invite-only threads",
+            "label": "Create Private Threads"
+          },
+          "CreatePublicThreads": {
+            "description": "Allow members to create threads everyone in the channel can see",
+            "label": "Create Public Threads"
           },
           "DeafenMembers": {
             "description": "Allow members to deafen other members in voice channels",
@@ -4445,6 +4566,10 @@ export default interface Resources {
             "description": "Allow members to delete other members messages",
             "label": "Manage Messages"
           },
+          "ManageNicknames": {
+            "description": "Allow members to change other members' nicknames",
+            "label": "Manage Nicknames"
+          },
           "ManageRoles": {
             "description": "Allows members to create new roles and edit or delete roles lower than their highest role",
             "label": "Manage Roles"
@@ -4452,6 +4577,10 @@ export default interface Resources {
           "ManageSpace": {
             "description": "Allow members to change this space",
             "label": "Manage Space"
+          },
+          "ManageThreads": {
+            "description": "Allow members to rename, lock, archive, pin and delete threads and forum topics, and see every private thread",
+            "label": "Manage Threads"
           },
           "MentionEveryone": {
             "description": "Allow members to mention @everyone and @here in messages",
@@ -4465,6 +4594,10 @@ export default interface Resources {
             "description": "Allow members to mute other members in voice channels",
             "label": "Mute Members"
           },
+          "PinMessages": {
+            "description": "Allow members to pin and unpin messages",
+            "label": "Pin Messages"
+          },
           "ReadMessageHistory": {
             "description": "Allow members to read message history",
             "label": "Read Message History"
@@ -4472,6 +4605,10 @@ export default interface Resources {
           "SendMessages": {
             "description": "Allow members to send messages in text channels",
             "label": "Send Messages"
+          },
+          "SendMessagesInThreads": {
+            "description": "Allow members to send messages in threads and forum topics",
+            "label": "Send Messages in Threads"
           },
           "Speak": {
             "description": "Allow members to speak in voice channels",
