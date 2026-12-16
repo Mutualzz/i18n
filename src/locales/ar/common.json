@@ -85,6 +85,21 @@
   },
   "clear": "مسح",
   "close": "إغلاق",
+  "colorPicker": {
+    "addColor": "إضافة لون",
+    "angle": "الزاوية",
+    "changeFormat": "تغيير التنسيق",
+    "colorStop": "نقطة لون",
+    "gradient": "تدرج",
+    "hue": "تدرج اللون",
+    "pickFromScreen": "التقاط من الشاشة",
+    "position": "الموضع",
+    "recent": "الأخيرة",
+    "removeColor": "إزالة اللون",
+    "saturation": "التشبع والسطوع",
+    "solid": "لون واحد",
+    "theme": "السمة"
+  },
   "connection": {
     "audioBlocked": "حظر متصفحك تشغيل الصوت الصوتي",
     "enableAudio": "انقر لتمكين الصوت",
@@ -234,13 +249,15 @@
       "effects": "التأثيرات",
       "tags": "وسوم التنسيق"
     },
-    "underline": "تسطير"
+    "underline": "تسطير",
+    "formatting": "التنسيق"
   },
   "media": {
     "download": "تنزيل",
     "pause": "إيقاف مؤقت",
     "play": "تشغيل",
-    "volume": "مستوى الصوت"
+    "volume": "مستوى الصوت",
+    "downloadFailed": "تعذر تنزيل الملف"
   },
   "minecraft": {
     "skinAlt": "جلد ماين كرافت",
@@ -497,7 +514,20 @@
     "ticketClosed": "هذه التذكرة مغلقة",
     "ticketClosedHint": "هذه التذكرة مغلقة. افتح تذكرة جديدة إذا ما زلت بحاجة للمساعدة.",
     "updatedAt": "حُدّثت {{date}}",
-    "writeReply": "اكتب ردًا"
+    "writeReply": "اكتب ردًا",
+    "category": "الفئة",
+    "openedAt": "فُتحت في {{date}}",
+    "pageTitle": "كيف يمكننا المساعدة؟",
+    "selectTicket": "اختر تذكرة",
+    "status": {
+      "awaiting_reply": "ردّ الدعم",
+      "closed": "مغلقة",
+      "open": "بانتظار الدعم",
+      "resolved": "تم الحل"
+    },
+    "ticketLoadFailed": "تعذر تحميل التذكرة",
+    "viewTicket": "عرض التذكرة",
+    "yourOpenTicket": "تذكرتك المفتوحة"
   },
   "tray": {
     "quit": "إنهاء"
@@ -532,5 +562,62 @@
     "missed_zero": "لم يفتك أي تحديث آخر",
     "seeAll": "عرض كل التحديثات",
     "title": "ما هو الجديد"
+  },
+  "statusPage": {
+    "affects": "يؤثر على {{services}}",
+    "daysAgo": "قبل {{days}} يوم",
+    "groups": {
+      "core": "الأساسية",
+      "media": "الوسائط",
+      "other": "أخرى"
+    },
+    "impact": {
+      "minor": "طفيف",
+      "major": "كبير"
+    },
+    "incidentStatus": {
+      "investigating": "قيد التحقيق",
+      "identified": "تم تحديد السبب",
+      "monitoring": "قيد المراقبة",
+      "resolved": "تم الحل"
+    },
+    "latency": "{{latency}} مللي ثانية",
+    "maintenanceUntil": "حتى {{time}}",
+    "monitorStatus": {
+      "up": "يعمل",
+      "down": "متوقف",
+      "maintenance": "صيانة",
+      "unknown": "لا توجد بيانات"
+    },
+    "monitors": {
+      "app": "التطبيق",
+      "api": "API",
+      "gateway": "البوابة",
+      "gatewayWebsocket": "اتصال البوابة",
+      "processes": "عمليات الخادم",
+      "cdn": "CDN",
+      "voice": "الصوت",
+      "bridge": "جسر Minecraft",
+      "updates": "التحديثات",
+      "git": "Git",
+      "certificates": "الشهادات"
+    },
+    "noData": "لا توجد بيانات",
+    "noPastIncidents": "لا حوادث خلال آخر {{days}} يوم",
+    "overall": {
+      "operational": "جميع الأنظمة تعمل",
+      "degraded": "بعض الأنظمة تواجه مشكلات",
+      "outage": "انقطاع كبير",
+      "maintenance": "الصيانة جارية"
+    },
+    "pastIncidents": "الحوادث السابقة",
+    "title": "حالة Mutualzz",
+    "today": "اليوم",
+    "unreachable": "تعذر الوصول إلى خدمة الحالة",
+    "unreachableBody": "قد تكون خدمة الحالة متوقفة. تتم إعادة المحاولة تلقائيًا.",
+    "upcoming": "صيانة مخططة",
+    "updated": "آخر تحديث {{time}}",
+    "uptime": "نسبة التشغيل {{uptime}}",
+    "window": "من {{start}} إلى {{end}}"
   }
 }

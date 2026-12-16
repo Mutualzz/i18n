@@ -347,8 +347,6 @@
     "animatedStickers": "Animowane naklejki",
     "delete": "Usuń",
     "deleteNamed": "Usuń :{{name}}:",
-    "emojiLimitDesktop": "Niestety obecny limit emotikonów, które można przesłać, wynosi 100, ponieważ aplikacja jest w wersji beta i na razie problemem jest miejsce na dane",
-    "emojiLimitMobile": "Limit wersji beta: emoji {{limit}} na konto",
     "emojis": "Emoji",
     "expressionName": "Nazwa wyrażenia",
     "expressionNamePlaceholder": "expression_name",
@@ -361,8 +359,6 @@
     "slotsAvailable_few": "Dostępne gniazda {{count}}",
     "slotsAvailable_many": "Dostępne gniazda {{count}}",
     "slotsAvailable_other": "Dostępne gniazda {{count}}",
-    "stickerLimitDesktop": "Niestety obecny limit naklejek, które można przesłać, wynosi 100, ponieważ aplikacja jest w wersji beta i na razie problemem jest miejsce na dane",
-    "stickerLimitMobile": "Limit wersji beta: naklejki {{limit}} na konto",
     "stickerName": "Nazwa naklejki",
     "stickerNamePlaceholder": "Moja fajna naklejka",
     "stickers": "Naklejki",
@@ -371,7 +367,47 @@
     "uploadEmojiTitle": "Prześlij emotikony",
     "uploading": "Przesyłanie…",
     "uploadSticker": "Prześlij naklejkę",
-    "uploadStickerTitle": "Prześlij naklejkę"
+    "uploadStickerTitle": "Prześlij naklejkę",
+    "edit": "Edytuj",
+    "editSoundTitle": "Edytuj dźwięk",
+    "editStickerTitle": "Edytuj naklejkę",
+    "emojiFormats": "PNG, JPEG, GIF lub WebP, przycięte do kwadratu.",
+    "loadingSounds": "Ładowanie dźwięków…",
+    "noMatch": "Nic nie pasuje do wyszukiwania",
+    "noSounds": "Nie utworzono jeszcze dźwięków",
+    "playPreview": "Odtwórz",
+    "relatedEmoji": "Powiązane emoji",
+    "relatedEmojiHint": "Opcjonalne. Emoji, które najlepiej pasuje do tej naklejki.",
+    "save": "Zapisz",
+    "saving": "Zapisywanie…",
+    "searchPlaceholder": "Szukaj po nazwie",
+    "soundEmoji": "Emoji",
+    "soundEmojiHint": "Opcjonalne. Wyświetlane obok dźwięku na tablicy dźwięków.",
+    "soundFormats": "MP3 lub Ogg do 100 MB. Wybierz do 5,2 sekundy, które zostaną.",
+    "soundLength": "{{seconds}} s",
+    "soundName": "Nazwa dźwięku",
+    "soundNamePlaceholder": "Trąbka",
+    "soundTooLarge": "Ten plik ma ponad 100 MB. Wybierz mniejszy.",
+    "soundUnreadable": "Nie udało się odczytać dźwięku. Wybierz plik MP3 lub Ogg.",
+    "soundVolume": "Głośność",
+    "sounds": "Dźwięki",
+    "stickerDescription": "Opis",
+    "stickerDescriptionHint": "Opcjonalny. Pomaga innym ją znaleźć i jest odczytywany przez czytniki ekranu.",
+    "stickerDescriptionPlaceholder": "Kot machający na powitanie",
+    "stickerFormats": "PNG, APNG, GIF lub WebP do 2 MB, wyświetlane w rozmiarze do 320 × 320. Animowane naklejki mogą trwać do 5 sekund.",
+    "stickerPreviewHint": "Naklejki zachowują swój kształt i są wyświetlane w rozmiarze do 320 × 320.",
+    "stickerTooLarge": "Ten plik ma ponad 2 MB. Wybierz mniejszy.",
+    "stopPreview": "Zatrzymaj",
+    "trimEnd": "Koniec",
+    "trimHint": "Dźwięki mogą trwać do {{seconds}} sekund. Przeciągnij uchwyty, aby wybrać fragment, który zostanie.",
+    "trimPosition": "Pozycja",
+    "trimPositionHint": "Przejdź do wybranego fragmentu dźwięku, a potem dopracuj go poniżej.",
+    "trimSelection": "Zostaje od {{start}} s do {{end}} s ({{length}} s).",
+    "trimStart": "Początek",
+    "uploadSound": "Prześlij dźwięk",
+    "uploadSoundTitle": "Prześlij dźwięk",
+    "uploadedBy": "Przesłane przez {{name}}",
+    "usage": "Użyto {{used}} z {{limit}}."
   },
   "fonts": {
     "actionFailed": "Nie udało się wykonać akcji na czcionce",
@@ -811,7 +847,8 @@
     "voiceSpacePlaceholder": "Wybierz przestrzeń",
     "yourAccount": "Twoje konto Minecraft",
     "yourBridges": "Twoje mosty",
-    "yourCode": "Uruchom to w Minecraft"
+    "yourCode": "Uruchom to w Minecraft",
+    "banInGameLater": "Żaden połączony serwer nie ma włączonej zdalnej moderacji, więc na razie ta osoba jest tylko usuwana z mostu w Mutualzz. Zostanie zbanowana w grze, gdy połączy się serwer ze zdalną moderacją."
   },
   "notifications": {
     "clearRecentActivity": "Wyczyść ostatnią aktywność",
@@ -1180,7 +1217,16 @@
       "widgetCount_one": "Widżet {{count}} na Twoim profilu mobilnym",
       "widgetCount_few": "Widżety {{count}} na Twoim profilu mobilnym",
       "widgetCount_many": "Widżety {{count}} na Twoim profilu mobilnym",
-      "widgetCount_other": "Widżety {{count}} na Twoim profilu mobilnym"
+      "widgetCount_other": "Widżety {{count}} na Twoim profilu mobilnym",
+      "arrangeHint": "Przytrzymaj widżet i przeciągnij, aby go przenieść. Stuknij widżet, aby go edytować.",
+      "finishArranging": "Zakończ układanie",
+      "widgetSize": "Rozmiar widżetu: {{size}}",
+      "widgetSizeHint": "Przełącza na następny rozmiar",
+      "addWidget": "Dodaj widżet",
+      "widgetsHint": "Stuknij widżet, aby go edytować. Przytrzymaj, aby zmienić kolejność.",
+      "previewHint": "Zobacz pełną stronę profilu i kartę profilu z niezapisanymi zmianami",
+      "bannerPosition": "Położenie banera",
+      "bannerPositionHint": "Wybierz, która część banera jest widoczna na górze profilu"
     },
     "embed": {
       "kinds": {
@@ -1258,7 +1304,8 @@
         "music": "Muzyka profilowa",
         "badges": "Odznaki",
         "layout": "Układ",
-        "typingEmojis": "Wskaźnik pisania"
+        "typingEmojis": "Wskaźnik pisania",
+        "widgets": "Widżety mobilne"
       }
     },
     "inspector": {
@@ -1276,7 +1323,10 @@
           "hint": "Przeciągnij, aby zmienić kolejność. Ukryte odznaki zostają na koncie, ale nie są widoczne na profilu.",
           "reset": "Przywróć domyślne",
           "show": "Pokaż odznakę",
-          "title": "Odznaki"
+          "title": "Odznaki",
+          "hintMobile": "Użyj strzałek, aby zmienić kolejność. Ukryte odznaki zostają na koncie, ale nie są widoczne w profilu.",
+          "moveUp": "Przesuń {{badge}} w górę",
+          "moveDown": "Przesuń {{badge}} w dół"
         },
         "builtIn": "Wbudowane",
         "changeTheme": "Zmień",
@@ -1559,7 +1609,9 @@
         "multipleHint": "Wyrównaj lub rozmieść zaznaczone bloki. Kliknij z Shift, aby dodać lub usunąć bloki.",
         "page": "Ustawienia strony",
         "pageHint": "Dotyczy całego profilu: czcionki, bio, banera, tła, motywu i muzyki",
-        "pageShort": "Strona"
+        "pageShort": "Strona",
+        "collapsePanel": "Zwiń panel",
+        "expandPanel": "Pokaż ustawienia bloku"
       },
       "resetBackgroundColor": "Zresetuj kolor tła",
       "rolesHint": "Wyświetla role z udostępnionej przestrzeni. Widzowie widzą role z przestrzeni, które udostępniają temu użytkownikowi.",
@@ -1611,7 +1663,8 @@
         "friends": "Znajomi",
         "hint": "Kto widzi ten blok na Twoim profilu. Oko w Warstwach przełącza między Wszyscy a Tylko ja.",
         "nobody": "Tylko ja",
-        "title": "Widoczny dla"
+        "title": "Widoczny dla",
+        "widgetHint": "Kto może zobaczyć ten widżet w Twoim profilu. Widżety Tylko ja pozostają dla Ciebie widoczne w Edytuj widżety."
       },
       "wavNotSupported": "Pliki WAV nie są obsługiwane. Prześlij plik MP3.",
       "writeSomething": "Napisz coś…",
@@ -1625,7 +1678,15 @@
         "showPanels": "Pokaż panele",
         "zoomIn": "Powiększ",
         "zoomOut": "Pomniejsz"
-      }
+      },
+      "crop": {
+        "hint": "Przeciągnij obraz, aby wybrać widoczną część. Przybliż, aby zobaczyć z bliska.",
+        "title": "Przytnij",
+        "zoom": "Powiększenie"
+      },
+      "spotifyLink": "Link do utworu w Spotify",
+      "spotifyLinkInvalid": "Wklej link do utworu w Spotify, np. open.spotify.com/track/…",
+      "spotifyLinked": "Połączono utwór ze Spotify"
     },
     "methodAvatars": "Awatary",
     "methodAvatarsDescription": "Wybierz domyślny styl lub przywróć poprzedni",
@@ -1660,7 +1721,12 @@
       "uploadedTrack": "Przesłany utwór",
       "waitingToType": "Czekam, aż skończysz pisać…",
       "youtube": "YouTube",
-      "youtubePlayer": "Odtwarzacz muzyki YouTube"
+      "youtubePlayer": "Odtwarzacz muzyki YouTube",
+      "artists": "Wykonawcy",
+      "backToResults": "Wróć do wyników",
+      "songs": "Utwory",
+      "songsBy": "Utwory: {{artist}}",
+      "spotifyPlayer": "Odtwarzacz Spotify"
     },
     "noPreviousAvatars": "Nie ma jeszcze poprzednich awatarów",
     "nowPlaying": {
@@ -1730,7 +1796,8 @@
         "emptyStickers_few": "Przed zapisaniem wybierz naklejki dla widżetów naklejek {{count}}",
         "emptyStickers_many": "Przed zapisaniem wybierz naklejki dla widżetów naklejek {{count}}",
         "emptyStickers_other": "Przed zapisaniem wybierz naklejki dla widżetów naklejek {{count}}"
-      }
+      },
+      "copyFromMain": "Skopiuj widżety z profilu głównego"
     }
   },
   "registeredGames": {
@@ -2184,7 +2251,8 @@
       "profile": "Profil",
       "dmList": "Lista DM",
       "hoverHint": "Najedź na wiersz, aby odtworzyć animowane obrazy.",
-      "addEffectImage": "Dodaj warstwę, aby zobaczyć efekt na profilu."
+      "addEffectImage": "Dodaj warstwę, aby zobaczyć efekt na profilu.",
+      "pressHint": "Przytrzymaj wiersz, aby odtworzyć animowane obrazy."
     },
     "library": {
       "yours": "Twoja",
@@ -2335,7 +2403,8 @@
     "voiceActivity": "Aktywność głosowa",
     "voiceActivityDescription": "Mikrofon transmituje tylko wtedy, gdy mówisz. Dostosuj czułość, jeśli wykrywanie głosu wydaje się zbyt czułe lub niewystarczająco czułe.",
     "voiceActivitySection": "Aktywność głosowa",
-    "voiceActivityShort": "Aktywność głosowa"
+    "voiceActivityShort": "Aktywność głosowa",
+    "soundboardVolume": "Głośność tablicy dźwięków"
   },
   "whatsNew": {
     "description": "Aktualizacje dla Twojej wersji aplikacji, od najnowszych",
@@ -2380,5 +2449,19 @@
       "small": "Mały",
       "large": "Duży"
     }
+  },
+  "nav": {
+    "accessibilityAndLanguage": "Dostępność i język",
+    "account": "Konto",
+    "accounts": "Konta",
+    "activity": "Aktywność",
+    "alerts": "Alerty",
+    "avatar": "Awatar",
+    "communication": "Komunikacja",
+    "general": "Ogólne",
+    "identity": "Tożsamość",
+    "integrations": "Integracje",
+    "lookAndFeel": "Wygląd",
+    "security": "Bezpieczeństwo"
   }
 }

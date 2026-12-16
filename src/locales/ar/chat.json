@@ -108,7 +108,10 @@
     },
     "timestampPicker": "محدد الطابع الزمني",
     "slowmodeOn": "الوضع البطيء مفعّل",
-    "slowmodeWait": "الوضع البطيء مفعّل. يمكنك إرسال رسالة أخرى بعد {{time}}."
+    "slowmodeWait": "الوضع البطيء مفعّل. يمكنك إرسال رسالة أخرى بعد {{time}}.",
+    "uploadLimitReached": "لقد بلغت حد الرفع لهذا اليوم. يُعاد ضبطه عند {{time}}.",
+    "uploadQuotaLeft": "متبقٍ {{remaining}} من {{limit}} للرفع اليوم",
+    "uploadQuotaOver": "هذه الملفات أكثر مما يمكنك رفعه اليوم (المتبقي {{remaining}}، يُعاد الضبط عند {{time}})"
   },
   "contextMenu": {
     "pinToOverlay": "تثبيت في الواجهة",
@@ -460,7 +463,8 @@
     "post": "منشور",
     "postBy": "منشور من {{name}}",
     "role": "دور",
-    "unknownRole": "دور غير معروف"
+    "unknownRole": "دور غير معروف",
+    "messageLink": "{{name}} › رسالة"
   },
   "message": {
     "deleteFailed": "فشل حذف الرسالة: {{error}}",
@@ -527,7 +531,9 @@
     },
     "yourEmojis": "رموزك التعبيرية",
     "yours": "لك",
-    "yourStickers": "ملصقاتك"
+    "yourStickers": "ملصقاتك",
+    "topEmojis": "الإيموجي الأكثر استخدامًا في {{space}}",
+    "topStickers": "الملصقات الأكثر استخدامًا في {{space}}"
   },
   "pins": {
     "count_one": "{{count}} رسالة مثبتة في هذه القناة",
@@ -755,7 +761,14 @@
       "userVolume": "مستوى صوت المستخدم",
       "video": "فيديو",
       "volume": "مستوى الصوت",
-      "volumePercent": "مستوى الصوت {{value}}%"
+      "volumePercent": "مستوى الصوت {{value}}%",
+      "muteSoundboard": "كتم لوحة الأصوات",
+      "audioOutput": "إخراج الصوت",
+      "outputSpeaker": "مكبر الصوت",
+      "outputPhone": "الهاتف",
+      "outputHeadset": "سماعة الرأس",
+      "voiceVideoSettings": "إعدادات الصوت والفيديو",
+      "deafenDescription": "يوقف كل الأصوات"
     },
     "elapsedInChannel": "بصوت لمدة {{time}}",
     "errors": {
@@ -834,7 +847,8 @@
       "shareAudioDescription": "نقل الصوت من الشاشة أو النافذة المشتركة",
       "streamQuality": "جودة البث",
       "streamSettings": "إعدادات البث",
-      "title": "مشاركة شاشتك"
+      "title": "مشاركة شاشتك",
+      "systemPickerHint": "سيسألك نظامك عن الشاشة أو النافذة التي تريد مشاركتها عند النقر على بدء البث"
     },
     "sharingScreen": "{{name}} يشارك شاشته",
     "spaceModerated": {
@@ -857,6 +871,27 @@
       "showOthers": "إظهار الآخرين",
       "returnToCall": "العودة إلى المكالمة",
       "hidePlayer": "إخفاء المشغّل"
+    },
+    "soundboard": {
+      "empty": "لا توجد أصوات بعد",
+      "emptyHint": "ارفع الأصوات من الإعدادات ← التعبيرات ← الأصوات.",
+      "externalLocked": "لا يمكنك استخدام أصوات من مساحات أخرى هنا.",
+      "favorite": "إضافة إلى المفضلة",
+      "favorites": "المفضلة",
+      "frequentlyUsed": "الأكثر استخدامًا",
+      "noPermission": "لا يمكنك استخدام لوحة الأصوات في هذه القناة.",
+      "noResults": "لم يتم العثور على أصوات",
+      "play": "تشغيل {{name}}",
+      "playFailed": "تعذر تشغيل هذا الصوت",
+      "preview": "معاينة",
+      "search": "البحث في الأصوات",
+      "spaceMuted": "لا يمكنك تشغيل الأصوات أثناء كتمك من قبل مشرف.",
+      "title": "لوحة الأصوات",
+      "topSounds": "الأصوات الأكثر تشغيلًا في {{space}}",
+      "undeafenToPlay": "ألغِ كتم السماعة لتشغيل الأصوات.",
+      "unfavorite": "إزالة من المفضلة",
+      "volume": "مستوى صوت لوحة الأصوات الواردة",
+      "yourSounds": "أصواتك"
     }
   },
   "you": "أنت",
@@ -981,5 +1016,16 @@
       "start": "هذه بداية هذا الموضوع"
     },
     "postingTo": "إلى {{channel}}"
+  },
+  "profilePopout": {
+    "addRole": "إضافة دور",
+    "removeRole": "إزالة {{role}}",
+    "showFewerRoles": "عرض أدوار أقل",
+    "moreRoles_zero": "لا أدوار أخرى",
+    "moreRoles_one": "دور آخر",
+    "moreRoles_two": "دوران آخران",
+    "moreRoles_few": "{{count}} أدوار أخرى",
+    "moreRoles_many": "{{count}} دورًا آخر",
+    "moreRoles_other": "{{count}} دور آخر"
   }
 }

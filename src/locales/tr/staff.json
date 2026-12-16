@@ -63,7 +63,12 @@
       "softDeleted": "{{actor}}, {{target}} hesabını yumuşak sildi",
       "tookDownContent": "{{actor}}, bildirilen bir {{type}} kaldırdı",
       "updatedProfile": "{{actor}}, {{target}} kullanıcısının profilini güncelledi",
-      "warned": "{{actor}}, {{target}} kullanıcısını uyardı"
+      "warned": "{{actor}}, {{target}} kullanıcısını uyardı",
+      "deletedIncident": "{{actor}} bir olayı sildi",
+      "endedMaintenance": "{{actor}} bakımı bitirdi",
+      "postedIncident": "{{actor}} bir olay yayınladı",
+      "startedMaintenance": "{{actor}} bakım başlattı",
+      "updatedIncident": "{{actor}} bir olayı güncelledi"
     },
     "grantedFlag": "{{flag}} bayrağını verdi",
     "grantedSpaceFlag": "bir alana {{flag}} işaretini verdi",
@@ -252,13 +257,15 @@
     "safetyReview": "Güvenlik İncelemesi",
     "spaces": "Alanlar",
     "support": "Destek",
-    "users": "Kullanıcılar"
+    "users": "Kullanıcılar",
+    "status": "Durum"
   },
   "pages": {
     "activity": "Personel etkinliği",
     "changelogs": "Değişiklik günlükleri",
     "playground": "Arayüz deneme alanı",
-    "reportDetails": "Bildirim ayrıntıları"
+    "reportDetails": "Bildirim ayrıntıları",
+    "status": "Durum sayfası"
   },
   "report": {
     "actionedShort": "İşlem yapıldı",
@@ -463,7 +470,21 @@
       "closed": "Kapalı",
       "open": "Açık",
       "resolved": "Çözüldü"
-    }
+    },
+    "anyCategory": "Herhangi Bir Kategori",
+    "assignToMe": "Bana Ata",
+    "details": {
+      "assignee": "Atanan",
+      "category": "Kategori",
+      "opened": "Açılış",
+      "platform": "Platform",
+      "status": "Durum",
+      "title": "Ayrıntılar",
+      "user": "Kullanıcı"
+    },
+    "loadFailed": "Bilet yüklenemedi",
+    "unassign": "Atamayı Kaldır",
+    "unassigned": "Kimse"
   },
   "title": "Personel paneli",
   "user": {
@@ -514,7 +535,10 @@
       "userId": "Kullanıcı kimliği",
       "username": "Kullanıcı adı",
       "verifyReminderSent": "Doğrulama hatırlatması gönderildi",
-      "yes": "Evet"
+      "yes": "Evet",
+      "uploadedToday": "Bugün Yüklenen",
+      "uploadedTodayExempt": "{{used}} (sınırsız)",
+      "uploadedTodayValue": "{{limit}} içinden {{used}}"
     },
     "modals": {
       "delete": {
@@ -590,5 +614,44 @@
       "revoke": "İptal et"
     }
   },
-  "working": "İşleniyor…"
+  "working": "İşleniyor…",
+  "statusAdmin": {
+    "openPage": "Durum sayfasını aç",
+    "maintenance": {
+      "title": "Bakım",
+      "description": "Sen dağıtım yaparken uyarıları duraklatır ve çalışma süresini etkilemez.",
+      "minutes": "Dakika",
+      "reason": "Neden",
+      "reasonPlaceholder": "Sunucu dağıtımı",
+      "start": "Bakımı Başlat",
+      "end": "Bakımı Bitir",
+      "running": "{{time}} saatine kadar sürüyor",
+      "started": "Bakım başlatıldı",
+      "ended": "Bakım bitirildi"
+    },
+    "incidents": {
+      "new": "Yeni Olay",
+      "newDescription": "Çözülene kadar durum sayfasında gösterilir.",
+      "title": "Başlık",
+      "impact": "Etki",
+      "status": "Durum",
+      "message": "Mesaj",
+      "affected": "Etkilenen hizmetler",
+      "post": "Olayı Yayınla",
+      "posted": "Olay yayınlandı",
+      "ongoing": "Devam Eden Olaylar",
+      "recent": "Son {{days}} Günde Çözülenler",
+      "none": "Devam eden olay yok",
+      "postUpdate": "Güncelleme Yayınla",
+      "updated": "Güncelleme yayınlandı",
+      "delete": "Sil",
+      "deleteTitle": "Olayı Sil",
+      "deleteConfirm": "\"{{title}}\" silinsin mi? Durum sayfasından kaldırılır.",
+      "deleted": "Olay silindi"
+    },
+    "errors": {
+      "generic": "Durum izleyicisine ulaşılamıyor",
+      "load": "Durum sayfası verileri yüklenemedi"
+    }
+  }
 }

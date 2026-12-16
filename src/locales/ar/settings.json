@@ -353,8 +353,6 @@
     "animatedStickers": "ملصقات متحركة",
     "delete": "حذف",
     "deleteNamed": "حذف :{{name}}:",
-    "emojiLimitDesktop": "للأسف الحد الحالي للرموز التعبيرية التي يمكنك رفعها هو 100، لأن التطبيق في مرحلة تجريبية والتخزين مشكلة حاليًا",
-    "emojiLimitMobile": "حد تجريبي: {{limit}} رمزًا تعبيريًا لكل حساب",
     "emojis": "الرموز التعبيرية",
     "expressionName": "اسم التعبير",
     "expressionNamePlaceholder": "Expression_name",
@@ -369,8 +367,6 @@
     "slotsAvailable_few": "{{count}} فتحات متاحة",
     "slotsAvailable_many": "{{count}} فتحات متاحة",
     "slotsAvailable_other": "{{count}} فتحات متاحة",
-    "stickerLimitDesktop": "للأسف الحد الحالي للملصقات التي يمكنك رفعها هو 100، لأن التطبيق في مرحلة تجريبية والتخزين مشكلة حاليًا",
-    "stickerLimitMobile": "حد تجريبي: {{limit}} ملصقًا لكل حساب",
     "stickerName": "اسم الملصق",
     "stickerNamePlaceholder": "ملصقي الرائع",
     "stickers": "الملصقات",
@@ -379,7 +375,47 @@
     "uploadEmojiTitle": "رفع رمز تعبيري",
     "uploading": "جارٍ الرفع…",
     "uploadSticker": "رفع ملصق",
-    "uploadStickerTitle": "رفع ملصق"
+    "uploadStickerTitle": "رفع ملصق",
+    "edit": "تعديل",
+    "editSoundTitle": "تعديل الصوت",
+    "editStickerTitle": "تعديل الملصق",
+    "emojiFormats": "PNG أو JPEG أو GIF أو WebP، يُقص إلى مربع.",
+    "loadingSounds": "جارٍ تحميل الأصوات…",
+    "noMatch": "لا شيء يطابق بحثك",
+    "noSounds": "لم يتم إنشاء أصوات بعد",
+    "playPreview": "تشغيل",
+    "relatedEmoji": "إيموجي مرتبط",
+    "relatedEmojiHint": "اختياري. الإيموجي الأنسب لهذا الملصق.",
+    "save": "حفظ",
+    "saving": "جارٍ الحفظ…",
+    "searchPlaceholder": "البحث بالاسم",
+    "soundEmoji": "إيموجي",
+    "soundEmojiHint": "اختياري. يظهر بجانب الصوت في لوحة الأصوات.",
+    "soundFormats": "MP3 أو Ogg حتى 100 ميغابايت. اختر حتى 5.2 ثانية للاحتفاظ بها.",
+    "soundLength": "{{seconds}} ث",
+    "soundName": "اسم الصوت",
+    "soundNamePlaceholder": "بوق",
+    "soundTooLarge": "هذا الملف أكبر من 100 ميغابايت. اختر ملفًا أصغر.",
+    "soundUnreadable": "تعذرت قراءة هذا الصوت. اختر ملف MP3 أو Ogg.",
+    "soundVolume": "مستوى الصوت",
+    "sounds": "الأصوات",
+    "stickerDescription": "الوصف",
+    "stickerDescriptionHint": "اختياري. يساعد الآخرين في العثور عليه وتقرؤه قارئات الشاشة.",
+    "stickerDescriptionPlaceholder": "قطة تلوّح بالتحية",
+    "stickerFormats": "PNG أو APNG أو GIF أو WebP حتى 2 ميغابايت، يُعرض بحجم يصل إلى 320 × 320. يمكن أن تصل مدة الملصقات المتحركة إلى 5 ثوانٍ.",
+    "stickerPreviewHint": "تحتفظ الملصقات بشكلها وتُعرض بحجم يصل إلى 320 × 320.",
+    "stickerTooLarge": "هذا الملف أكبر من 2 ميغابايت. اختر ملفًا أصغر.",
+    "stopPreview": "إيقاف",
+    "trimEnd": "النهاية",
+    "trimHint": "يمكن أن تصل مدة الأصوات إلى {{seconds}} ثانية. اسحب المقابض لاختيار الجزء الذي سيبقى.",
+    "trimPosition": "الموضع",
+    "trimPositionHint": "انتقل إلى الجزء الذي تريده من الصوت ثم اضبطه بدقة أدناه.",
+    "trimSelection": "يتم الاحتفاظ من {{start}} ث إلى {{end}} ث ({{length}} ث).",
+    "trimStart": "البداية",
+    "uploadSound": "رفع صوت",
+    "uploadSoundTitle": "رفع صوت",
+    "uploadedBy": "رفعه {{name}}",
+    "usage": "تم استخدام {{used}} من {{limit}}."
   },
   "fonts": {
     "actionFailed": "فشل إجراء الخط",
@@ -837,7 +873,8 @@
     "voiceSpacePlaceholder": "اختر مسكنًا",
     "yourAccount": "حساب Minecraft الخاص بك",
     "yourBridges": "الجسور الخاصة بك",
-    "yourCode": "قم بتشغيل هذا في Minecraft"
+    "yourCode": "قم بتشغيل هذا في Minecraft",
+    "banInGameLater": "لا يوجد خادم متصل مفعّل فيه الإشراف عن بُعد، لذا يقتصر الأمر حاليًا على إزالته من الجسر في Mutualzz. سيُحظر داخل اللعبة بمجرد اتصال خادم مفعّل فيه الإشراف عن بُعد."
   },
   "notifications": {
     "clearRecentActivity": "مسح النشاط الأخير",
@@ -1216,7 +1253,16 @@
       "widgetCount_two": "ودجة واحدة ({{count}}) في ملفك الشخصي على الجوال",
       "widgetCount_few": "{{count}} ودجات في ملفك الشخصي على الجوال",
       "widgetCount_many": "{{count}} ودجات في ملفك الشخصي على الجوال",
-      "widgetCount_other": "{{count}} ودجات في ملفك الشخصي على الجوال"
+      "widgetCount_other": "{{count}} ودجات في ملفك الشخصي على الجوال",
+      "arrangeHint": "اضغط مطولًا على أداة واسحبها لنقلها. اضغط على أداة لتعديلها.",
+      "finishArranging": "إنهاء الترتيب",
+      "widgetSize": "حجم الأداة: {{size}}",
+      "widgetSizeHint": "ينتقل إلى الحجم التالي",
+      "addWidget": "إضافة أداة",
+      "widgetsHint": "اضغط على أداة لتعديلها. اضغط مطولًا لإعادة الترتيب.",
+      "previewHint": "شاهد صفحة ملفك الشخصي كاملة وبطاقة الملف الشخصي مع التغييرات غير المحفوظة",
+      "bannerPosition": "موضع اللافتة",
+      "bannerPositionHint": "اختر الجزء الذي يظهر من لافتتك أعلى ملفك الشخصي"
     },
     "embed": {
       "kinds": {
@@ -1300,7 +1346,8 @@
         "music": "موسيقى الملف الشخصي",
         "badges": "الشارات",
         "layout": "التخطيط",
-        "typingEmojis": "مؤشر الكتابة"
+        "typingEmojis": "مؤشر الكتابة",
+        "widgets": "أدوات الهاتف"
       }
     },
     "inspector": {
@@ -1318,7 +1365,10 @@
           "hint": "اسحب لإعادة الترتيب. تبقى الشارات المخفية في حسابك لكنها لا تظهر في ملفك الشخصي.",
           "reset": "إعادة إلى الافتراضي",
           "show": "إظهار الشارة",
-          "title": "الشارات"
+          "title": "الشارات",
+          "hintMobile": "استخدم الأسهم لإعادة الترتيب. تبقى الشارات المخفية في حسابك لكنها لا تظهر في ملفك الشخصي.",
+          "moveUp": "نقل {{badge}} لأعلى",
+          "moveDown": "نقل {{badge}} لأسفل"
         },
         "builtIn": "مدمجة",
         "changeTheme": "تغيير",
@@ -1603,7 +1653,9 @@
         "multipleHint": "اصطف أو باعد بين الكتل المحددة. استخدم Shift مع النقر لإضافة كتل أو إزالتها.",
         "page": "إعدادات الصفحة",
         "pageHint": "تنطبق على ملفك الشخصي بالكامل: الخط والنبذة واللافتة والخلفية والسمة والموسيقى",
-        "pageShort": "الصفحة"
+        "pageShort": "الصفحة",
+        "collapsePanel": "طي اللوحة",
+        "expandPanel": "عرض إعدادات الكتلة"
       },
       "resetBackgroundColor": "إعادة تعيين لون الخلفية",
       "rolesHint": "يعرض الأدوار من مساحة مشتركة. يرى المشاهدون الأدوار من المساحات التي يشاركونها مع هذا المستخدم.",
@@ -1661,7 +1713,8 @@
         "friends": "الأصدقاء",
         "hint": "من يمكنه رؤية هذه الكتلة في ملفك الشخصي. أيقونة العين في الطبقات تبدّل بين الجميع وأنا فقط.",
         "nobody": "أنا فقط",
-        "title": "مرئية لـ"
+        "title": "مرئية لـ",
+        "widgetHint": "من يمكنه رؤية هذه الأداة في ملفك الشخصي. تبقى أدوات أنا فقط ظاهرة لك في تعديل الأدوات."
       },
       "wavNotSupported": "ملفات WAV غير مدعومة. يُرجى رفع MP3.",
       "writeSomething": "اكتب شيئًا…",
@@ -1675,7 +1728,15 @@
         "showPanels": "إظهار اللوحات",
         "zoomIn": "تكبير",
         "zoomOut": "تصغير"
-      }
+      },
+      "crop": {
+        "hint": "اسحب الصورة لاختيار الجزء الظاهر. كبّر للاقتراب.",
+        "title": "قص",
+        "zoom": "تكبير"
+      },
+      "spotifyLink": "رابط مقطع Spotify",
+      "spotifyLinkInvalid": "الصق رابط مقطع من Spotify، مثل open.spotify.com/track/…",
+      "spotifyLinked": "تم ربط مقطع Spotify"
     },
     "methodAvatars": "الصور الرمزية",
     "methodAvatarsDescription": "اختر نمطًا افتراضيًا أو استعد صورة سابقة",
@@ -1710,7 +1771,12 @@
       "uploadedTrack": "مقطع مرفوع",
       "waitingToType": "في انتظار إنهاء الكتابة…",
       "youtube": "YouTube",
-      "youtubePlayer": "مشغّل موسيقى YouTube"
+      "youtubePlayer": "مشغّل موسيقى YouTube",
+      "artists": "الفنانون",
+      "backToResults": "العودة إلى النتائج",
+      "songs": "المقاطع",
+      "songsBy": "مقاطع {{artist}}",
+      "spotifyPlayer": "مشغل Spotify"
     },
     "noPreviousAvatars": "لا توجد صور رمزية سابقة بعد",
     "nowPlaying": {
@@ -1786,7 +1852,8 @@
         "emptyStickers_few": "اختر ملصقات لـ {{count}} ودجات ملصقات قبل الحفظ",
         "emptyStickers_many": "اختر ملصقات لـ {{count}} ودجات ملصقات قبل الحفظ",
         "emptyStickers_other": "اختر ملصقات لـ {{count}} ودجات ملصقات قبل الحفظ"
-      }
+      },
+      "copyFromMain": "نسخ الأدوات من الملف الشخصي الرئيسي"
     }
   },
   "registeredGames": {
@@ -2246,7 +2313,8 @@
       "profile": "الملف الشخصي",
       "dmList": "قائمة الرسائل المباشرة",
       "hoverHint": "مرّر المؤشر فوق صف لتشغيل الصور المتحركة.",
-      "addEffectImage": "أضف طبقة لترى تأثيرك على الملف الشخصي."
+      "addEffectImage": "أضف طبقة لترى تأثيرك على الملف الشخصي.",
+      "pressHint": "اضغط مطولًا على صف لتشغيل الصور المتحركة."
     },
     "library": {
       "yours": "لك",
@@ -2397,7 +2465,8 @@
     "voiceActivity": "نشاط الصوت",
     "voiceActivityDescription": "يُرسل الميكروفون فقط أثناء تحدثك. اضبط الحساسية إذا كان اكتشاف الصوت شديد الحساسية أو غير كافٍ.",
     "voiceActivitySection": "نشاط الصوت",
-    "voiceActivityShort": "نشاط الصوت"
+    "voiceActivityShort": "نشاط الصوت",
+    "soundboardVolume": "مستوى صوت لوحة الأصوات"
   },
   "whatsNew": {
     "description": "تحديثات إصدار التطبيق الخاص بك، الأحدث أولاً",
@@ -2442,5 +2511,19 @@
       "small": "صغير",
       "large": "كبير"
     }
+  },
+  "nav": {
+    "accessibilityAndLanguage": "إمكانية الوصول واللغة",
+    "account": "الحساب",
+    "accounts": "الحسابات",
+    "activity": "النشاط",
+    "alerts": "التنبيهات",
+    "avatar": "الصورة الرمزية",
+    "communication": "التواصل",
+    "general": "عام",
+    "identity": "الهوية",
+    "integrations": "التكاملات",
+    "lookAndFeel": "المظهر",
+    "security": "الأمان"
   }
 }

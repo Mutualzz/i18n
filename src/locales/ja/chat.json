@@ -104,7 +104,10 @@
     },
     "timestampPicker": "タイムスタンプピッカー",
     "slowmodeOn": "低速モードが有効です",
-    "slowmodeWait": "低速モードが有効です。{{time}}後に次のメッセージを送信できます。"
+    "slowmodeWait": "低速モードが有効です。{{time}}後に次のメッセージを送信できます。",
+    "uploadLimitReached": "今日のアップロード上限に達しました。{{time}} にリセットされます。",
+    "uploadQuotaLeft": "今日アップロードできる残り：{{limit}} 中 {{remaining}}",
+    "uploadQuotaOver": "これらのファイルは今日アップロードできる量を超えています（残り {{remaining}}、{{time}} にリセット）"
   },
   "contextMenu": {
     "pinToOverlay": "オーバーレイにピン留め",
@@ -424,7 +427,8 @@
     "post": "投稿",
     "postBy": "{{name}}の投稿",
     "role": "ロール",
-    "unknownRole": "不明なロール"
+    "unknownRole": "不明なロール",
+    "messageLink": "{{name}} › メッセージ"
   },
   "message": {
     "deleteConfirm": "このメッセージを削除してもよろしいですか？この操作は元に戻せません。",
@@ -483,7 +487,9 @@
     },
     "yourEmojis": "あなたの絵文字",
     "yours": "あなたのもの",
-    "yourStickers": "あなたのスタンプ"
+    "yourStickers": "あなたのスタンプ",
+    "topEmojis": "{{space}} の人気絵文字",
+    "topStickers": "{{space}} の人気スタンプ"
   },
   "pins": {
     "count_one": "このチャンネルにピン留めされたメッセージは{{count}}件です",
@@ -699,7 +705,14 @@
       "userVolume": "ユーザーの音量",
       "video": "ビデオ",
       "volume": "音量",
-      "volumePercent": "音量 {{value}}%"
+      "volumePercent": "音量 {{value}}%",
+      "muteSoundboard": "サウンドボードをミュート",
+      "audioOutput": "オーディオ出力",
+      "outputSpeaker": "スピーカー",
+      "outputPhone": "電話",
+      "outputHeadset": "ヘッドセット",
+      "voiceVideoSettings": "音声・ビデオ設定",
+      "deafenDescription": "すべての音をオフにします"
     },
     "elapsedInChannel": "{{time}} の声で",
     "errors": {
@@ -766,7 +779,8 @@
       "shareAudioDescription": "共有した画面またはウィンドウの音声を送信",
       "streamQuality": "ストリーム品質",
       "streamSettings": "ストリーム設定",
-      "title": "画面を共有"
+      "title": "画面を共有",
+      "systemPickerHint": "「配信を開始」をクリックすると、共有する画面またはウィンドウをシステムが尋ねます"
     },
     "sharingScreen": "{{name}} が画面を共有しています",
     "spaceModerated": {
@@ -789,6 +803,27 @@
       "showOthers": "他の参加者を表示",
       "returnToCall": "通話に戻る",
       "hidePlayer": "プレーヤーを隠す"
+    },
+    "soundboard": {
+      "empty": "まだサウンドがありません",
+      "emptyHint": "設定 → エクスプレッション → サウンドからアップロードできます。",
+      "externalLocked": "ここでは他のスペースのサウンドは使えません。",
+      "favorite": "お気に入りに追加",
+      "favorites": "お気に入り",
+      "frequentlyUsed": "よく使うもの",
+      "noPermission": "このチャンネルではサウンドボードを使えません。",
+      "noResults": "サウンドが見つかりません",
+      "play": "{{name}} を再生",
+      "playFailed": "そのサウンドを再生できませんでした",
+      "preview": "試聴",
+      "search": "サウンドを検索",
+      "spaceMuted": "モデレーターにミュートされている間はサウンドを再生できません。",
+      "title": "サウンドボード",
+      "topSounds": "{{space}} の人気サウンド",
+      "undeafenToPlay": "サウンドを再生するにはスピーカーミュートを解除してください。",
+      "unfavorite": "お気に入りから削除",
+      "volume": "受信サウンドボードの音量",
+      "yourSounds": "あなたのサウンド"
     }
   },
   "you": "あなた",
@@ -908,5 +943,11 @@
       "start": "このトピックの始まりです"
     },
     "postingTo": "{{channel}} へ"
+  },
+  "profilePopout": {
+    "addRole": "ロールを追加",
+    "removeRole": "{{role}} を外す",
+    "showFewerRoles": "ロールを少なく表示",
+    "moreRoles_other": "他 {{count}} 件のロール"
   }
 }

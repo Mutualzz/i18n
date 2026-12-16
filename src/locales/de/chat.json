@@ -104,7 +104,10 @@
     },
     "timestampPicker": "Zeitstempel-Auswahl",
     "slowmodeOn": "Slowmode ist aktiv",
-    "slowmodeWait": "Slowmode ist aktiv. Du kannst in {{time}} wieder eine Nachricht senden."
+    "slowmodeWait": "Slowmode ist aktiv. Du kannst in {{time}} wieder eine Nachricht senden.",
+    "uploadLimitReached": "Du hast das heutige Upload-Limit erreicht. Es wird um {{time}} zurückgesetzt.",
+    "uploadQuotaLeft": "Heute noch {{remaining}} von {{limit}} zum Hochladen übrig",
+    "uploadQuotaOver": "Diese Dateien sind mehr, als du heute hochladen kannst ({{remaining}} übrig, Zurücksetzung um {{time}})"
   },
   "contextMenu": {
     "pinToOverlay": "Im Overlay anheften",
@@ -424,7 +427,8 @@
     "post": "Beitrag",
     "postBy": "Beitrag von {{name}}",
     "role": "Rolle",
-    "unknownRole": "Unbekannte Rolle"
+    "unknownRole": "Unbekannte Rolle",
+    "messageLink": "{{name}} › Nachricht"
   },
   "message": {
     "deleteConfirm": "Möchtest du diese Nachricht wirklich löschen? Das kann nicht rückgängig gemacht werden.",
@@ -483,7 +487,9 @@
     },
     "yourEmojis": "Deine Emojis",
     "yours": "Deine",
-    "yourStickers": "Deine Sticker"
+    "yourStickers": "Deine Sticker",
+    "topEmojis": "Top-Emojis in {{space}}",
+    "topStickers": "Top-Sticker in {{space}}"
   },
   "pins": {
     "count_one": "{{count}} angeheftete Nachricht in diesem Kanal",
@@ -699,7 +705,14 @@
       "userVolume": "Benutzerlautstärke",
       "video": "Video",
       "volume": "Lautstärke",
-      "volumePercent": "Lautstärke {{value}} %"
+      "volumePercent": "Lautstärke {{value}} %",
+      "muteSoundboard": "Soundboard stummschalten",
+      "audioOutput": "Audioausgabe",
+      "outputSpeaker": "Lautsprecher",
+      "outputPhone": "Telefon",
+      "outputHeadset": "Headset",
+      "voiceVideoSettings": "Sprach- & Videoeinstellungen",
+      "deafenDescription": "Schaltet alle Töne aus"
     },
     "elapsedInChannel": "Seit {{time}} in Sprachkanal",
     "errors": {
@@ -766,7 +779,8 @@
       "shareAudioDescription": "Ton vom geteilten Bildschirm oder Fenster übertragen",
       "streamQuality": "Stream-Qualität",
       "streamSettings": "Stream-Einstellungen",
-      "title": "Bildschirm teilen"
+      "title": "Bildschirm teilen",
+      "systemPickerHint": "Dein System fragt, welcher Bildschirm oder welches Fenster geteilt werden soll, wenn du auf Live gehen klickst"
     },
     "sharingScreen": "{{name}} teilt den Bildschirm",
     "spaceModerated": {
@@ -789,6 +803,27 @@
       "showOthers": "Andere einblenden",
       "returnToCall": "Zurück zum Anruf",
       "hidePlayer": "Player ausblenden"
+    },
+    "soundboard": {
+      "empty": "Noch keine Sounds",
+      "emptyHint": "Lade Sounds unter Einstellungen → Ausdrücke → Sounds hoch.",
+      "externalLocked": "Du kannst hier keine Sounds aus anderen Spaces verwenden.",
+      "favorite": "Zu Favoriten hinzufügen",
+      "favorites": "Favoriten",
+      "frequentlyUsed": "Häufig verwendet",
+      "noPermission": "Du kannst das Soundboard in diesem Kanal nicht verwenden.",
+      "noResults": "Keine Sounds gefunden",
+      "play": "{{name}} abspielen",
+      "playFailed": "Dieser Sound konnte nicht abgespielt werden",
+      "preview": "Vorhören",
+      "search": "Sounds durchsuchen",
+      "spaceMuted": "Du kannst keine Sounds abspielen, während du von einem Moderator stummgeschaltet bist.",
+      "title": "Soundboard",
+      "topSounds": "Top-Sounds in {{space}}",
+      "undeafenToPlay": "Hebe die Taubschaltung auf, um Sounds abzuspielen.",
+      "unfavorite": "Aus Favoriten entfernen",
+      "volume": "Eingehende Soundboard-Lautstärke",
+      "yourSounds": "Deine Sounds"
     }
   },
   "you": "Du",
@@ -909,5 +944,12 @@
       "start": "Das ist der Anfang dieses Themas"
     },
     "postingTo": "in {{channel}}"
+  },
+  "profilePopout": {
+    "addRole": "Rolle hinzufügen",
+    "removeRole": "{{role}} entfernen",
+    "showFewerRoles": "Weniger Rollen anzeigen",
+    "moreRoles_one": "{{count}} weitere Rolle",
+    "moreRoles_other": "{{count}} weitere Rollen"
   }
 }

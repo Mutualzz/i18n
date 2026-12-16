@@ -81,6 +81,21 @@
   },
   "clear": "清除",
   "close": "关闭",
+  "colorPicker": {
+    "addColor": "添加颜色",
+    "angle": "角度",
+    "changeFormat": "切换格式",
+    "colorStop": "色标",
+    "gradient": "渐变",
+    "hue": "色相",
+    "pickFromScreen": "从屏幕取色",
+    "position": "位置",
+    "recent": "最近",
+    "removeColor": "移除颜色",
+    "saturation": "饱和度和亮度",
+    "solid": "纯色",
+    "theme": "主题"
+  },
   "connection": {
     "audioBlocked": "浏览器阻止了语音音频播放",
     "enableAudio": "点击以启用音频",
@@ -214,13 +229,15 @@
       "effects": "效果",
       "tags": "格式标签"
     },
-    "underline": "下划线"
+    "underline": "下划线",
+    "formatting": "格式"
   },
   "media": {
     "download": "下载",
     "pause": "暂停",
     "play": "播放",
-    "volume": "音量"
+    "volume": "音量",
+    "downloadFailed": "无法下载文件"
   },
   "minecraft": {
     "skinAlt": "Minecraft 皮肤",
@@ -469,7 +486,20 @@
     "ticketClosed": "此工单已关闭",
     "ticketClosedHint": "此工单已关闭。如仍需帮助，请新建工单。",
     "updatedAt": "更新于 {{date}}",
-    "writeReply": "写回复"
+    "writeReply": "写回复",
+    "category": "类别",
+    "openedAt": "创建于 {{date}}",
+    "pageTitle": "我们能帮你什么？",
+    "selectTicket": "选择一个工单",
+    "status": {
+      "awaiting_reply": "客服已回复",
+      "closed": "已关闭",
+      "open": "等待客服",
+      "resolved": "已解决"
+    },
+    "ticketLoadFailed": "无法加载工单",
+    "viewTicket": "查看工单",
+    "yourOpenTicket": "你的未结工单"
   },
   "tray": {
     "quit": "退出"
@@ -500,5 +530,62 @@
     "missed_other": "你还错过了 {{count}} 条更新",
     "seeAll": "查看所有更新",
     "title": "什么是新的"
+  },
+  "statusPage": {
+    "affects": "影响：{{services}}",
+    "daysAgo": "{{days}} 天前",
+    "groups": {
+      "core": "核心",
+      "media": "媒体",
+      "other": "其他"
+    },
+    "impact": {
+      "minor": "轻微",
+      "major": "严重"
+    },
+    "incidentStatus": {
+      "investigating": "调查中",
+      "identified": "已确定原因",
+      "monitoring": "观察中",
+      "resolved": "已解决"
+    },
+    "latency": "{{latency}} 毫秒",
+    "maintenanceUntil": "至 {{time}}",
+    "monitorStatus": {
+      "up": "正常运行",
+      "down": "中断",
+      "maintenance": "维护",
+      "unknown": "暂无数据"
+    },
+    "monitors": {
+      "app": "应用",
+      "api": "API",
+      "gateway": "网关",
+      "gatewayWebsocket": "网关连接",
+      "processes": "服务器进程",
+      "cdn": "CDN",
+      "voice": "语音",
+      "bridge": "Minecraft 桥接",
+      "updates": "更新",
+      "git": "Git",
+      "certificates": "证书"
+    },
+    "noData": "暂无数据",
+    "noPastIncidents": "过去 {{days}} 天没有事故",
+    "overall": {
+      "operational": "所有系统正常运行",
+      "degraded": "部分系统出现问题",
+      "outage": "重大中断",
+      "maintenance": "维护进行中"
+    },
+    "pastIncidents": "过往事故",
+    "title": "Mutualzz 状态",
+    "today": "今天",
+    "unreachable": "无法连接状态服务",
+    "unreachableBody": "状态服务可能已中断，正在自动重试。",
+    "upcoming": "计划维护",
+    "updated": "更新于 {{time}}",
+    "uptime": "可用率 {{uptime}}",
+    "window": "{{start}} 至 {{end}}"
   }
 }

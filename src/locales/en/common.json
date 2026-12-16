@@ -81,6 +81,21 @@
   },
   "clear": "Clear",
   "close": "Close",
+  "colorPicker": {
+    "addColor": "Add Color",
+    "angle": "Angle",
+    "changeFormat": "Change Format",
+    "colorStop": "Color Stop",
+    "gradient": "Gradient",
+    "hue": "Hue",
+    "pickFromScreen": "Pick from Screen",
+    "position": "Position",
+    "recent": "Recent",
+    "removeColor": "Remove Color",
+    "saturation": "Saturation and Brightness",
+    "solid": "Solid",
+    "theme": "Theme"
+  },
   "connection": {
     "audioBlocked": "Your Browser Blocked Voice Audio Playback",
     "enableAudio": "Click to Enable Audio",

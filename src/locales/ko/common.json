@@ -81,6 +81,21 @@
   },
   "clear": "지우기",
   "close": "닫기",
+  "colorPicker": {
+    "addColor": "색상 추가",
+    "angle": "각도",
+    "changeFormat": "형식 변경",
+    "colorStop": "색상 지점",
+    "gradient": "그라데이션",
+    "hue": "색조",
+    "pickFromScreen": "화면에서 선택",
+    "position": "위치",
+    "recent": "최근",
+    "removeColor": "색상 제거",
+    "saturation": "채도 및 밝기",
+    "solid": "단색",
+    "theme": "테마"
+  },
   "connection": {
     "audioBlocked": "브라우저가 음성 오디오 재생을 차단했습니다",
     "enableAudio": "클릭하여 오디오 사용",
@@ -214,13 +229,15 @@
       "effects": "효과",
       "tags": "서식 태그"
     },
-    "underline": "밑줄"
+    "underline": "밑줄",
+    "formatting": "서식"
   },
   "media": {
     "download": "다운로드",
     "pause": "일시정지",
     "play": "재생",
-    "volume": "볼륨"
+    "volume": "볼륨",
+    "downloadFailed": "파일을 다운로드할 수 없어요"
   },
   "minecraft": {
     "skinAlt": "Minecraft 피부",
@@ -469,7 +486,20 @@
     "ticketClosed": "이 티켓은 종료되었습니다",
     "ticketClosedHint": "이 티켓은 종료되었습니다. 도움이 더 필요하면 새 티켓을 열어 주세요.",
     "updatedAt": "{{date}}에 업데이트됨",
-    "writeReply": "답변 작성"
+    "writeReply": "답변 작성",
+    "category": "카테고리",
+    "openedAt": "{{date}}에 열림",
+    "pageTitle": "무엇을 도와드릴까요?",
+    "selectTicket": "티켓 선택",
+    "status": {
+      "awaiting_reply": "지원팀이 답변함",
+      "closed": "닫힘",
+      "open": "지원팀 답변 대기 중",
+      "resolved": "해결됨"
+    },
+    "ticketLoadFailed": "티켓을 불러올 수 없어요",
+    "viewTicket": "티켓 보기",
+    "yourOpenTicket": "열려 있는 내 티켓"
   },
   "tray": {
     "quit": "종료"
@@ -500,5 +530,62 @@
     "missed_other": "놓친 업데이트가 {{count}}개 더 있어요",
     "seeAll": "모든 업데이트 보기",
     "title": "새로운 소식"
+  },
+  "statusPage": {
+    "affects": "영향: {{services}}",
+    "daysAgo": "{{days}}일 전",
+    "groups": {
+      "core": "핵심",
+      "media": "미디어",
+      "other": "기타"
+    },
+    "impact": {
+      "minor": "경미",
+      "major": "심각"
+    },
+    "incidentStatus": {
+      "investigating": "조사 중",
+      "identified": "원인 확인",
+      "monitoring": "모니터링 중",
+      "resolved": "해결됨"
+    },
+    "latency": "{{latency}}ms",
+    "maintenanceUntil": "{{time}}까지",
+    "monitorStatus": {
+      "up": "정상",
+      "down": "중단",
+      "maintenance": "점검",
+      "unknown": "데이터 없음"
+    },
+    "monitors": {
+      "app": "앱",
+      "api": "API",
+      "gateway": "게이트웨이",
+      "gatewayWebsocket": "게이트웨이 연결",
+      "processes": "서버 프로세스",
+      "cdn": "CDN",
+      "voice": "음성",
+      "bridge": "Minecraft 브리지",
+      "updates": "업데이트",
+      "git": "Git",
+      "certificates": "인증서"
+    },
+    "noData": "데이터 없음",
+    "noPastIncidents": "지난 {{days}}일 동안 장애가 없어요",
+    "overall": {
+      "operational": "모든 시스템 정상",
+      "degraded": "일부 시스템에 문제가 있어요",
+      "outage": "대규모 장애",
+      "maintenance": "점검 진행 중"
+    },
+    "pastIncidents": "지난 장애",
+    "title": "Mutualzz 상태",
+    "today": "오늘",
+    "unreachable": "상태 서비스에 연결할 수 없어요",
+    "unreachableBody": "상태 서비스가 중단되었을 수 있어요. 자동으로 다시 시도하고 있어요.",
+    "upcoming": "예정된 점검",
+    "updated": "{{time}} 업데이트",
+    "uptime": "가동률 {{uptime}}",
+    "window": "{{start}} ~ {{end}}"
   }
 }

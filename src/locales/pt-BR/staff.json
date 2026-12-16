@@ -63,7 +63,12 @@
       "softDeleted": "{{actor}} fez a exclusão suave de {{target}}",
       "tookDownContent": "{{actor}} removeu um {{type}} denunciado",
       "updatedProfile": "{{actor}} atualizou o perfil de {{target}}",
-      "warned": "{{actor}} advertiu {{target}}"
+      "warned": "{{actor}} advertiu {{target}}",
+      "deletedIncident": "{{actor}} excluiu um incidente",
+      "endedMaintenance": "{{actor}} encerrou a manutenção",
+      "postedIncident": "{{actor}} publicou um incidente",
+      "startedMaintenance": "{{actor}} iniciou uma manutenção",
+      "updatedIncident": "{{actor}} atualizou um incidente"
     },
     "grantedFlag": "concedeu a flag {{flag}}",
     "grantedSpaceFlag": "concedeu a flag {{flag}} a um espaço",
@@ -252,13 +257,15 @@
     "safetyReview": "Análise de segurança",
     "spaces": "Espaços",
     "support": "Suporte",
-    "users": "Usuários"
+    "users": "Usuários",
+    "status": "Status"
   },
   "pages": {
     "activity": "Atividade da equipe",
     "changelogs": "Registros de alterações",
     "playground": "Playground de UI",
-    "reportDetails": "Detalhes da denúncia"
+    "reportDetails": "Detalhes da denúncia",
+    "status": "Página de status"
   },
   "report": {
     "actionedShort": "Com ação",
@@ -463,7 +470,21 @@
       "closed": "Fechado",
       "open": "Aberto",
       "resolved": "Resolvido"
-    }
+    },
+    "anyCategory": "Qualquer categoria",
+    "assignToMe": "Atribuir a mim",
+    "details": {
+      "assignee": "Atribuído a",
+      "category": "Categoria",
+      "opened": "Aberto",
+      "platform": "Plataforma",
+      "status": "Status",
+      "title": "Detalhes",
+      "user": "Usuário"
+    },
+    "loadFailed": "Não foi possível carregar o ticket",
+    "unassign": "Remover atribuição",
+    "unassigned": "Ninguém"
   },
   "title": "Painel da equipe",
   "user": {
@@ -514,7 +535,10 @@
       "userId": "ID do usuário",
       "username": "Nome de usuário",
       "verifyReminderSent": "Lembrete de verificação enviado",
-      "yes": "Sim"
+      "yes": "Sim",
+      "uploadedToday": "Enviado hoje",
+      "uploadedTodayExempt": "{{used}} (sem limite)",
+      "uploadedTodayValue": "{{used}} de {{limit}}"
     },
     "modals": {
       "delete": {
@@ -590,5 +614,44 @@
       "revoke": "Revogar"
     }
   },
-  "working": "Trabalhando…"
+  "working": "Trabalhando…",
+  "statusAdmin": {
+    "openPage": "Abrir página de status",
+    "maintenance": {
+      "title": "Manutenção",
+      "description": "Pausa os alertas e não afeta a disponibilidade enquanto você faz o deploy.",
+      "minutes": "Minutos",
+      "reason": "Motivo",
+      "reasonPlaceholder": "Deploy do servidor",
+      "start": "Iniciar manutenção",
+      "end": "Encerrar manutenção",
+      "running": "Até {{time}}",
+      "started": "Manutenção iniciada",
+      "ended": "Manutenção encerrada"
+    },
+    "incidents": {
+      "new": "Novo incidente",
+      "newDescription": "Aparece na página de status até ser resolvido.",
+      "title": "Título",
+      "impact": "Impacto",
+      "status": "Status",
+      "message": "Mensagem",
+      "affected": "Serviços afetados",
+      "post": "Publicar incidente",
+      "posted": "Incidente publicado",
+      "ongoing": "Incidentes em andamento",
+      "recent": "Resolvidos nos últimos {{days}} dias",
+      "none": "Nenhum incidente em andamento",
+      "postUpdate": "Publicar atualização",
+      "updated": "Atualização publicada",
+      "delete": "Excluir",
+      "deleteTitle": "Excluir incidente",
+      "deleteConfirm": "Excluir \"{{title}}\"? Ele some da página de status.",
+      "deleted": "Incidente excluído"
+    },
+    "errors": {
+      "generic": "Não foi possível acessar o monitor de status",
+      "load": "Não foi possível carregar os dados da página de status"
+    }
+  }
 }

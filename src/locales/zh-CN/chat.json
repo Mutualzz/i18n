@@ -104,7 +104,10 @@
     },
     "timestampPicker": "时间戳选择器",
     "slowmodeOn": "慢速模式已开启",
-    "slowmodeWait": "慢速模式已开启。{{time}} 后可再次发送消息。"
+    "slowmodeWait": "慢速模式已开启。{{time}} 后可再次发送消息。",
+    "uploadLimitReached": "你已达到今天的上传上限，将在 {{time}} 重置。",
+    "uploadQuotaLeft": "今天还可上传 {{remaining}}（共 {{limit}}）",
+    "uploadQuotaOver": "这些文件超过了你今天可上传的量（剩余 {{remaining}}，{{time}} 重置）"
   },
   "contextMenu": {
     "pinToOverlay": "固定到游戏内覆盖",
@@ -424,7 +427,8 @@
     "post": "帖子",
     "postBy": "{{name}} 的帖子",
     "role": "角色",
-    "unknownRole": "未知角色"
+    "unknownRole": "未知角色",
+    "messageLink": "{{name}} › 消息"
   },
   "message": {
     "deleteConfirm": "确定要删除这条消息吗？此操作无法撤销。",
@@ -483,7 +487,9 @@
     },
     "yourEmojis": "你的表情",
     "yours": "你的",
-    "yourStickers": "你的贴纸"
+    "yourStickers": "你的贴纸",
+    "topEmojis": "{{space}} 的热门表情",
+    "topStickers": "{{space}} 的热门贴纸"
   },
   "pins": {
     "count_one": "此频道有 {{count}} 条置顶消息",
@@ -699,7 +705,14 @@
       "userVolume": "用户音量",
       "video": "视频",
       "volume": "音量",
-      "volumePercent": "音量 {{value}}%"
+      "volumePercent": "音量 {{value}}%",
+      "muteSoundboard": "静音音效板",
+      "audioOutput": "音频输出",
+      "outputSpeaker": "扬声器",
+      "outputPhone": "听筒",
+      "outputHeadset": "耳机",
+      "voiceVideoSettings": "语音和视频设置",
+      "deafenDescription": "关闭所有声音"
     },
     "elapsedInChannel": "为 {{time}} 发声",
     "errors": {
@@ -766,7 +779,8 @@
       "shareAudioDescription": "传输共享屏幕或窗口的声音",
       "streamQuality": "直播质量",
       "streamSettings": "直播设置",
-      "title": "共享屏幕"
+      "title": "共享屏幕",
+      "systemPickerHint": "点击开始直播后，系统会询问要共享哪个屏幕或窗口"
     },
     "sharingScreen": "{{name}} 正在共享屏幕",
     "spaceModerated": {
@@ -789,6 +803,27 @@
       "showOthers": "显示其他人",
       "returnToCall": "返回通话",
       "hidePlayer": "隐藏播放器"
+    },
+    "soundboard": {
+      "empty": "还没有音效",
+      "emptyHint": "在 设置 → 表情 → 音效 中上传音效。",
+      "externalLocked": "你不能在这里使用其他空间的音效。",
+      "favorite": "添加到收藏",
+      "favorites": "收藏",
+      "frequentlyUsed": "常用",
+      "noPermission": "你不能在此频道使用音效板。",
+      "noResults": "未找到音效",
+      "play": "播放 {{name}}",
+      "playFailed": "无法播放该音效",
+      "preview": "试听",
+      "search": "搜索音效",
+      "spaceMuted": "被管理员静音时不能播放音效。",
+      "title": "音效板",
+      "topSounds": "{{space}} 的热门音效",
+      "undeafenToPlay": "取消闭麦听筒后才能播放音效。",
+      "unfavorite": "从收藏中移除",
+      "volume": "接收的音效板音量",
+      "yourSounds": "你的音效"
     }
   },
   "you": "你",
@@ -908,5 +943,11 @@
       "start": "这是此主题的开头"
     },
     "postingTo": "发布到 {{channel}}"
+  },
+  "profilePopout": {
+    "addRole": "添加角色",
+    "removeRole": "移除 {{role}}",
+    "showFewerRoles": "显示更少角色",
+    "moreRoles_other": "还有 {{count}} 个角色"
   }
 }

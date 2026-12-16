@@ -160,6 +160,14 @@
           "description": "Allow members to speak using voice activity detection. Without this permission, members must use push-to-talk.",
           "label": "Use Voice Activity"
         },
+        "UseSoundboard": {
+          "description": "Allow members to play sounds from the soundboard in voice channels.",
+          "label": "Use Soundboard"
+        },
+        "UseExternalSounds": {
+          "description": "Allow members to play sounds from other spaces and their personal sounds.",
+          "label": "Use External Sounds"
+        },
         "ViewChannel": {
           "description": "Allow members to view this channel",
           "label": "View Channel"
@@ -271,14 +279,10 @@
     "title": "Explore Spaces"
   },
   "expressions": {
-    "emojiLimit": "Sadly current limit of emojis you can upload are 100, since the app is in beta and storage is an issue for now",
-    "emojiLimitMobile": "Beta Limit: {{limit}} Emojis per Space",
     "emptyEmojis": "No Space Emojis Yet",
     "emptyStickers": "No Space Stickers Yet",
     "pageDescription": "Upload and manage custom emoji and stickers for this space",
-    "pageTitle": "Space Expressions",
-    "stickerLimit": "Sadly current limit of stickers you can upload are 100, since the app is in beta and storage is an issue for now",
-    "stickerLimitMobile": "Beta Limit: {{limit}} Stickers per Space"
+    "pageTitle": "Space Expressions"
   },
   "invites": {
     "activeLinks": "Active Invite Links",
@@ -635,6 +639,14 @@
         "UseVAD": {
           "description": "Allow members to speak using voice activity detection. Without this permission, members must use push-to-talk.",
           "label": "Use Voice Activity"
+        },
+        "UseSoundboard": {
+          "description": "Allow members to play sounds from the soundboard in voice channels.",
+          "label": "Use Soundboard"
+        },
+        "UseExternalSounds": {
+          "description": "Allow members to play sounds from other spaces and their personal sounds.",
+          "label": "Use External Sounds"
         },
         "ViewChannel": {
           "description": "Allow members to view channels by default",

@@ -63,7 +63,12 @@
       "softDeleted": "{{actor}} hat {{target}} soft gelöscht",
       "tookDownContent": "{{actor}} hat einen gemeldeten {{type}} entfernt",
       "updatedProfile": "{{actor}} hat das Profil von {{target}} aktualisiert",
-      "warned": "{{actor}} hat {{target}} verwarnt"
+      "warned": "{{actor}} hat {{target}} verwarnt",
+      "deletedIncident": "{{actor}} hat einen Vorfall gelöscht",
+      "endedMaintenance": "{{actor}} hat die Wartung beendet",
+      "postedIncident": "{{actor}} hat einen Vorfall veröffentlicht",
+      "startedMaintenance": "{{actor}} hat eine Wartung gestartet",
+      "updatedIncident": "{{actor}} hat einen Vorfall aktualisiert"
     },
     "grantedFlag": "hat das Flag {{flag}} vergeben",
     "grantedSpaceFlag": "hat einem Space das Flag {{flag}} verliehen",
@@ -252,13 +257,15 @@
     "safetyReview": "Sicherheitsprüfung",
     "spaces": "Spaces",
     "support": "Support",
-    "users": "Benutzer"
+    "users": "Benutzer",
+    "status": "Status"
   },
   "pages": {
     "activity": "Staff-Aktivität",
     "changelogs": "Änderungsprotokolle",
     "playground": "UI-Playground",
-    "reportDetails": "Meldungsdetails"
+    "reportDetails": "Meldungsdetails",
+    "status": "Statusseite"
   },
   "report": {
     "actionedShort": "Bearbeitet",
@@ -463,7 +470,21 @@
       "closed": "Geschlossen",
       "open": "Offen",
       "resolved": "Gelöst"
-    }
+    },
+    "anyCategory": "Beliebige Kategorie",
+    "assignToMe": "Mir zuweisen",
+    "details": {
+      "assignee": "Zugewiesen an",
+      "category": "Kategorie",
+      "opened": "Eröffnet",
+      "platform": "Plattform",
+      "status": "Status",
+      "title": "Details",
+      "user": "Nutzer"
+    },
+    "loadFailed": "Ticket konnte nicht geladen werden",
+    "unassign": "Zuweisung aufheben",
+    "unassigned": "Niemand"
   },
   "title": "Staff-Panel",
   "user": {
@@ -514,7 +535,10 @@
       "userId": "Benutzer-ID",
       "username": "Benutzername",
       "verifyReminderSent": "Verifizierungserinnerung gesendet",
-      "yes": "Ja"
+      "yes": "Ja",
+      "uploadedToday": "Heute hochgeladen",
+      "uploadedTodayExempt": "{{used}} (nicht begrenzt)",
+      "uploadedTodayValue": "{{used}} von {{limit}}"
     },
     "modals": {
       "delete": {
@@ -590,5 +614,44 @@
       "revoke": "Widerrufen"
     }
   },
-  "working": "Wird bearbeitet…"
+  "working": "Wird bearbeitet…",
+  "statusAdmin": {
+    "openPage": "Statusseite öffnen",
+    "maintenance": {
+      "title": "Wartung",
+      "description": "Pausiert Warnungen und lässt die Verfügbarkeit unberührt, während du deployst.",
+      "minutes": "Minuten",
+      "reason": "Grund",
+      "reasonPlaceholder": "Server-Deploy",
+      "start": "Wartung starten",
+      "end": "Wartung beenden",
+      "running": "Läuft bis {{time}}",
+      "started": "Wartung gestartet",
+      "ended": "Wartung beendet"
+    },
+    "incidents": {
+      "new": "Neuer Vorfall",
+      "newDescription": "Wird auf der Statusseite angezeigt, bis er behoben ist.",
+      "title": "Titel",
+      "impact": "Auswirkung",
+      "status": "Status",
+      "message": "Nachricht",
+      "affected": "Betroffene Dienste",
+      "post": "Vorfall veröffentlichen",
+      "posted": "Vorfall veröffentlicht",
+      "ongoing": "Laufende Vorfälle",
+      "recent": "In den letzten {{days}} Tagen behoben",
+      "none": "Keine laufenden Vorfälle",
+      "postUpdate": "Update veröffentlichen",
+      "updated": "Update veröffentlicht",
+      "delete": "Löschen",
+      "deleteTitle": "Vorfall löschen",
+      "deleteConfirm": "„{{title}}“ löschen? Er verschwindet von der Statusseite.",
+      "deleted": "Vorfall gelöscht"
+    },
+    "errors": {
+      "generic": "Der Statusmonitor ist nicht erreichbar",
+      "load": "Die Daten der Statusseite konnten nicht geladen werden"
+    }
+  }
 }

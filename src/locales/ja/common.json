@@ -81,6 +81,21 @@
   },
   "clear": "クリア",
   "close": "閉じる",
+  "colorPicker": {
+    "addColor": "色を追加",
+    "angle": "角度",
+    "changeFormat": "形式を変更",
+    "colorStop": "カラーストップ",
+    "gradient": "グラデーション",
+    "hue": "色相",
+    "pickFromScreen": "画面から取得",
+    "position": "位置",
+    "recent": "最近",
+    "removeColor": "色を削除",
+    "saturation": "彩度と明度",
+    "solid": "単色",
+    "theme": "テーマ"
+  },
   "connection": {
     "audioBlocked": "ブラウザがボイス音声の再生をブロックしました",
     "enableAudio": "クリックして音声を有効にする",
@@ -214,13 +229,15 @@
       "effects": "エフェクト",
       "tags": "書式タグ"
     },
-    "underline": "下線"
+    "underline": "下線",
+    "formatting": "書式"
   },
   "media": {
     "download": "ダウンロード",
     "pause": "一時停止",
     "play": "再生",
-    "volume": "音量"
+    "volume": "音量",
+    "downloadFailed": "ファイルをダウンロードできませんでした"
   },
   "minecraft": {
     "skinAlt": "Minecraft スキン",
@@ -469,7 +486,20 @@
     "ticketClosed": "このチケットはクローズされています",
     "ticketClosedHint": "このチケットはクローズされています。引き続きサポートが必要な場合は、新しいチケットを開いてください。",
     "updatedAt": "{{date}} に更新",
-    "writeReply": "返信を書く"
+    "writeReply": "返信を書く",
+    "category": "カテゴリ",
+    "openedAt": "{{date}} に作成",
+    "pageTitle": "どのようにお手伝いできますか？",
+    "selectTicket": "チケットを選択",
+    "status": {
+      "awaiting_reply": "サポートが返信しました",
+      "closed": "クローズ",
+      "open": "サポートの返信待ち",
+      "resolved": "解決済み"
+    },
+    "ticketLoadFailed": "チケットを読み込めませんでした",
+    "viewTicket": "チケットを表示",
+    "yourOpenTicket": "未解決のチケット"
   },
   "tray": {
     "quit": "終了"
@@ -500,5 +530,62 @@
     "missed_other": "見逃したアップデートがあと {{count}} 件あります",
     "seeAll": "すべてのアップデートを見る",
     "title": "新着情報"
+  },
+  "statusPage": {
+    "affects": "影響：{{services}}",
+    "daysAgo": "{{days}} 日前",
+    "groups": {
+      "core": "コア",
+      "media": "メディア",
+      "other": "その他"
+    },
+    "impact": {
+      "minor": "軽微",
+      "major": "重大"
+    },
+    "incidentStatus": {
+      "investigating": "調査中",
+      "identified": "原因特定",
+      "monitoring": "経過観察中",
+      "resolved": "解決済み"
+    },
+    "latency": "{{latency}} ms",
+    "maintenanceUntil": "{{time}} まで",
+    "monitorStatus": {
+      "up": "正常",
+      "down": "停止",
+      "maintenance": "メンテナンス",
+      "unknown": "データなし"
+    },
+    "monitors": {
+      "app": "アプリ",
+      "api": "API",
+      "gateway": "ゲートウェイ",
+      "gatewayWebsocket": "ゲートウェイ接続",
+      "processes": "サーバープロセス",
+      "cdn": "CDN",
+      "voice": "ボイス",
+      "bridge": "Minecraft ブリッジ",
+      "updates": "アップデート",
+      "git": "Git",
+      "certificates": "証明書"
+    },
+    "noData": "データなし",
+    "noPastIncidents": "過去 {{days}} 日間のインシデントはありません",
+    "overall": {
+      "operational": "すべてのシステムは正常です",
+      "degraded": "一部のシステムで問題が発生しています",
+      "outage": "大規模な障害",
+      "maintenance": "メンテナンス中"
+    },
+    "pastIncidents": "過去のインシデント",
+    "title": "Mutualzz ステータス",
+    "today": "今日",
+    "unreachable": "ステータスサービスに接続できません",
+    "unreachableBody": "ステータスサービスが停止している可能性があります。自動で再試行しています。",
+    "upcoming": "予定メンテナンス",
+    "updated": "{{time}} 更新",
+    "uptime": "稼働率 {{uptime}}",
+    "window": "{{start}} 〜 {{end}}"
   }
 }

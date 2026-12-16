@@ -341,8 +341,6 @@
     "animatedStickers": "Adesivi animati",
     "delete": "Elimina",
     "deleteNamed": "Elimina :{{name}}:",
-    "emojiLimitDesktop": "Purtroppo il limite attuale di emoji che puoi caricare è 100, dato che l'app è in versione beta e per ora lo spazio di archiviazione è un problema",
-    "emojiLimitMobile": "Limite beta: emoji {{limit}} per account",
     "emojis": "Emoji",
     "expressionName": "Nome dell'espressione",
     "expressionNamePlaceholder": "nome_espressione",
@@ -353,8 +351,6 @@
     "noStickers": "Nessun adesivo ancora creato",
     "slotsAvailable_one": "Slot {{count}} disponibile",
     "slotsAvailable_other": "Slot {{count}} disponibili",
-    "stickerLimitDesktop": "Purtroppo il limite attuale di adesivi che puoi caricare è 100, poiché l'app è in versione beta e per ora lo spazio di archiviazione è un problema",
-    "stickerLimitMobile": "Limite beta: adesivi {{limit}} per account",
     "stickerName": "Nome adesivo",
     "stickerNamePlaceholder": "Il mio fantastico adesivo",
     "stickers": "Adesivi",
@@ -363,7 +359,47 @@
     "uploadEmojiTitle": "Carica emoji",
     "uploading": "Caricamento…",
     "uploadSticker": "Carica adesivo",
-    "uploadStickerTitle": "Carica adesivo"
+    "uploadStickerTitle": "Carica adesivo",
+    "edit": "Modifica",
+    "editSoundTitle": "Modifica suono",
+    "editStickerTitle": "Modifica sticker",
+    "emojiFormats": "PNG, JPEG, GIF o WebP, ritagliato a quadrato.",
+    "loadingSounds": "Caricamento suoni…",
+    "noMatch": "Nessun risultato per la tua ricerca",
+    "noSounds": "Nessun suono creato",
+    "playPreview": "Riproduci",
+    "relatedEmoji": "Emoji correlata",
+    "relatedEmojiHint": "Facoltativa. L'emoji che si abbina meglio a questo sticker.",
+    "save": "Salva",
+    "saving": "Salvataggio…",
+    "searchPlaceholder": "Cerca per nome",
+    "soundEmoji": "Emoji",
+    "soundEmojiHint": "Facoltativa. Mostrata accanto al suono nella soundboard.",
+    "soundFormats": "MP3 o Ogg fino a 100 MB. Scegli fino a 5,2 secondi da tenere.",
+    "soundLength": "{{seconds}} s",
+    "soundName": "Nome del suono",
+    "soundNamePlaceholder": "Tromba",
+    "soundTooLarge": "Questo file supera i 100 MB. Scegline uno più piccolo.",
+    "soundUnreadable": "Impossibile leggere questo suono. Scegli un file MP3 o Ogg.",
+    "soundVolume": "Volume",
+    "sounds": "Suoni",
+    "stickerDescription": "Descrizione",
+    "stickerDescriptionHint": "Facoltativa. Aiuta a trovarlo e viene letta dagli screen reader.",
+    "stickerDescriptionPlaceholder": "Un gatto che saluta",
+    "stickerFormats": "PNG, APNG, GIF o WebP fino a 2 MB, mostrato fino a 320 × 320. Gli sticker animati possono durare fino a 5 secondi.",
+    "stickerPreviewHint": "Gli sticker mantengono la loro forma e sono mostrati fino a 320 × 320.",
+    "stickerTooLarge": "Questo file supera i 2 MB. Scegline uno più piccolo.",
+    "stopPreview": "Ferma",
+    "trimEnd": "Fine",
+    "trimHint": "I suoni possono durare fino a {{seconds}} secondi. Trascina le maniglie per scegliere la parte da tenere.",
+    "trimPosition": "Posizione",
+    "trimPositionHint": "Spostati sulla parte del suono che vuoi, poi rifiniscila qui sotto.",
+    "trimSelection": "Viene tenuto da {{start}} s a {{end}} s ({{length}} s).",
+    "trimStart": "Inizio",
+    "uploadSound": "Carica suono",
+    "uploadSoundTitle": "Carica suono",
+    "uploadedBy": "Caricato da {{name}}",
+    "usage": "{{used}} di {{limit}} usati."
   },
   "fonts": {
     "actionFailed": "Azione sul font non riuscita",
@@ -787,7 +823,8 @@
     "voiceSpacePlaceholder": "Seleziona uno spazio",
     "yourAccount": "Il tuo account Minecraft",
     "yourBridges": "I tuoi ponti",
-    "yourCode": "Eseguilo tra Minecraft"
+    "yourCode": "Eseguilo tra Minecraft",
+    "banInGameLater": "Nessun server connesso ha la moderazione remota attiva, quindi per ora viene solo rimosso dal bridge su Mutualzz. Verrà bannato in gioco quando si connetterà un server con la moderazione remota."
   },
   "notifications": {
     "clearRecentActivity": "Cancella attività recenti",
@@ -1146,7 +1183,16 @@
         "popout": "Popup"
       },
       "widgetCount_one": "Widget {{count}} sul tuo profilo mobile",
-      "widgetCount_other": "Widget {{count}} sul tuo profilo mobile"
+      "widgetCount_other": "Widget {{count}} sul tuo profilo mobile",
+      "arrangeHint": "Tieni premuto un widget e trascinalo per spostarlo. Tocca un widget per modificarlo.",
+      "finishArranging": "Fine disposizione",
+      "widgetSize": "Dimensione widget: {{size}}",
+      "widgetSizeHint": "Passa alla dimensione successiva",
+      "addWidget": "Aggiungi widget",
+      "widgetsHint": "Tocca un widget per modificarlo. Tienilo premuto per riordinarlo.",
+      "previewHint": "Guarda la tua pagina profilo completa e la scheda profilo con le modifiche non salvate",
+      "bannerPosition": "Posizione del banner",
+      "bannerPositionHint": "Scegli quale parte del banner appare in cima al tuo profilo"
     },
     "embed": {
       "kinds": {
@@ -1218,7 +1264,8 @@
         "music": "Musica del profilo",
         "badges": "Badge",
         "layout": "Layout",
-        "typingEmojis": "Indicatore di digitazione"
+        "typingEmojis": "Indicatore di digitazione",
+        "widgets": "Widget mobile"
       }
     },
     "inspector": {
@@ -1236,7 +1283,10 @@
           "hint": "Trascina per riordinare. I badge nascosti restano sul tuo account ma non vengono mostrati sul profilo.",
           "reset": "Ripristina predefinito",
           "show": "Mostra badge",
-          "title": "Badge"
+          "title": "Badge",
+          "hintMobile": "Usa le frecce per riordinare. I badge nascosti restano nel tuo account ma non vengono mostrati sul profilo.",
+          "moveUp": "Sposta su {{badge}}",
+          "moveDown": "Sposta giù {{badge}}"
         },
         "builtIn": "Integrati",
         "changeTheme": "Cambia",
@@ -1517,7 +1567,9 @@
         "multipleHint": "Allinea o distanzia i blocchi selezionati. Shift-clic per aggiungere o rimuovere blocchi.",
         "page": "Impostazioni pagina",
         "pageHint": "Si applica a tutto il profilo: carattere, bio, banner, sfondo, tema e musica",
-        "pageShort": "Pagina"
+        "pageShort": "Pagina",
+        "collapsePanel": "Comprimi pannello",
+        "expandPanel": "Mostra impostazioni del blocco"
       },
       "resetBackgroundColor": "Ripristina il colore di sfondo",
       "rolesHint": "Visualizza i ruoli da uno spazio condiviso. I visualizzatori vedono i ruoli dagli spazi che condividono con questo utente.",
@@ -1563,7 +1615,8 @@
         "friends": "Amici",
         "hint": "Chi può vedere questo blocco sul tuo profilo. L'occhio in Livelli alterna tra Tutti e Solo io.",
         "nobody": "Solo io",
-        "title": "Visibile a"
+        "title": "Visibile a",
+        "widgetHint": "Chi può vedere questo widget sul tuo profilo. I widget Solo io restano visibili a te in Modifica widget."
       },
       "wavNotSupported": "I file WAV non sono supportati. Carica un MP3.",
       "writeSomething": "Scrivi qualcosa…",
@@ -1577,7 +1630,15 @@
         "showPanels": "Mostra pannelli",
         "zoomIn": "Ingrandisci",
         "zoomOut": "Rimpicciolisci"
-      }
+      },
+      "crop": {
+        "hint": "Trascina l'immagine per scegliere quale parte si vede. Ingrandisci per avvicinarti.",
+        "title": "Ritaglia",
+        "zoom": "Zoom"
+      },
+      "spotifyLink": "Link del brano Spotify",
+      "spotifyLinkInvalid": "Incolla un link di un brano Spotify, come open.spotify.com/track/…",
+      "spotifyLinked": "Brano Spotify collegato"
     },
     "methodAvatars": "Avatar",
     "methodAvatarsDescription": "Scegli uno stile predefinito o ripristina uno precedente",
@@ -1612,7 +1673,12 @@
       "uploadedTrack": "Traccia caricata",
       "waitingToType": "In attesa che tu finisca di digitare…",
       "youtube": "YouTube",
-      "youtubePlayer": "Lettore musicale YouTube"
+      "youtubePlayer": "Lettore musicale YouTube",
+      "artists": "Artisti",
+      "backToResults": "Torna ai risultati",
+      "songs": "Brani",
+      "songsBy": "Brani di {{artist}}",
+      "spotifyPlayer": "Lettore Spotify"
     },
     "noPreviousAvatars": "Nessun avatar precedente ancora",
     "nowPlaying": {
@@ -1676,7 +1742,8 @@
         "emptyLinks_other": "Aggiungi almeno un collegamento ai widget dei collegamenti {{count}} prima di salvare",
         "emptyStickers_one": "Scegli gli adesivi per il widget adesivi {{count}} prima di salvare",
         "emptyStickers_other": "Scegli gli adesivi per i widget adesivi {{count}} prima di salvare"
-      }
+      },
+      "copyFromMain": "Copia i widget dal profilo principale"
     }
   },
   "registeredGames": {
@@ -2124,7 +2191,8 @@
       "profile": "Profilo",
       "dmList": "Lista DM",
       "hoverHint": "Passa il mouse su una riga per riprodurre le immagini animate.",
-      "addEffectImage": "Aggiungi un livello per vedere il tuo effetto sul profilo."
+      "addEffectImage": "Aggiungi un livello per vedere il tuo effetto sul profilo.",
+      "pressHint": "Tieni premuta una riga per riprodurre le immagini animate."
     },
     "library": {
       "yours": "Tua",
@@ -2275,7 +2343,8 @@
     "voiceActivity": "Attività vocale",
     "voiceActivityDescription": "Il tuo microfono trasmette solo mentre parli. Regola la sensibilità se il rilevamento vocale sembra troppo sensibile o non abbastanza sensibile.",
     "voiceActivitySection": "Attività vocale",
-    "voiceActivityShort": "Attività vocale"
+    "voiceActivityShort": "Attività vocale",
+    "soundboardVolume": "Volume soundboard"
   },
   "whatsNew": {
     "description": "Novità per la tua versione dell'app, dalla più recente",
@@ -2320,5 +2389,19 @@
       "small": "Piccolo",
       "large": "Grande"
     }
+  },
+  "nav": {
+    "accessibilityAndLanguage": "Accessibilità e lingua",
+    "account": "Account",
+    "accounts": "Account",
+    "activity": "Attività",
+    "alerts": "Avvisi",
+    "avatar": "Avatar",
+    "communication": "Comunicazione",
+    "general": "Generali",
+    "identity": "Identità",
+    "integrations": "Integrazioni",
+    "lookAndFeel": "Aspetto",
+    "security": "Sicurezza"
   }
 }

@@ -106,7 +106,10 @@
     },
     "timestampPicker": "Выбор метки времени",
     "slowmodeOn": "Включён медленный режим",
-    "slowmodeWait": "Включён медленный режим. Следующее сообщение можно отправить через {{time}}."
+    "slowmodeWait": "Включён медленный режим. Следующее сообщение можно отправить через {{time}}.",
+    "uploadLimitReached": "Вы достигли сегодняшнего лимита загрузок. Он сбросится в {{time}}.",
+    "uploadQuotaLeft": "Сегодня можно загрузить ещё {{remaining}} из {{limit}}",
+    "uploadQuotaOver": "Эти файлы превышают то, что можно загрузить сегодня (осталось {{remaining}}, сброс в {{time}})"
   },
   "contextMenu": {
     "pinToOverlay": "Закрепить в оверлее",
@@ -442,7 +445,8 @@
     "post": "Публикация",
     "postBy": "Публикация {{name}}",
     "role": "Роль",
-    "unknownRole": "Неизвестная роль"
+    "unknownRole": "Неизвестная роль",
+    "messageLink": "{{name}} › Сообщение"
   },
   "message": {
     "deleteFailed": "Не удалось удалить сообщение: {{error}}",
@@ -505,7 +509,9 @@
     },
     "yourEmojis": "Ваши эмодзи",
     "yours": "Ваши",
-    "yourStickers": "Ваши стикеры"
+    "yourStickers": "Ваши стикеры",
+    "topEmojis": "Популярные эмодзи в {{space}}",
+    "topStickers": "Популярные стикеры в {{space}}"
   },
   "pins": {
     "count_one": "{{count}} закреплённое сообщение в этом канале",
@@ -727,7 +733,14 @@
       "userVolume": "Громкость пользователя",
       "video": "Видео",
       "volume": "Громкость",
-      "volumePercent": "Громкость {{value}}%"
+      "volumePercent": "Громкость {{value}}%",
+      "muteSoundboard": "Заглушить звуковую панель",
+      "audioOutput": "Вывод звука",
+      "outputSpeaker": "Динамик",
+      "outputPhone": "Телефон",
+      "outputHeadset": "Гарнитура",
+      "voiceVideoSettings": "Настройки голоса и видео",
+      "deafenDescription": "Отключает весь звук"
     },
     "elapsedInChannel": "В голосовом канале {{time}}",
     "errors": {
@@ -800,7 +813,8 @@
       "shareAudioDescription": "Передавать звук с демонстрируемого экрана или окна",
       "streamQuality": "Качество трансляции",
       "streamSettings": "Настройки трансляции",
-      "title": "Демонстрация экрана"
+      "title": "Демонстрация экрана",
+      "systemPickerHint": "Система спросит, какой экран или окно показать, когда вы нажмёте «Начать трансляцию»"
     },
     "sharingScreen": "{{name}} демонстрирует экран",
     "spaceModerated": {
@@ -823,6 +837,27 @@
       "showOthers": "Показать остальных",
       "returnToCall": "Вернуться к звонку",
       "hidePlayer": "Скрыть плеер"
+    },
+    "soundboard": {
+      "empty": "Звуков пока нет",
+      "emptyHint": "Загрузите звуки в Настройки → Выражения → Звуки.",
+      "externalLocked": "Здесь нельзя использовать звуки из других пространств.",
+      "favorite": "Добавить в избранное",
+      "favorites": "Избранное",
+      "frequentlyUsed": "Часто используемые",
+      "noPermission": "Вы не можете использовать звуковую панель в этом канале.",
+      "noResults": "Звуки не найдены",
+      "play": "Воспроизвести {{name}}",
+      "playFailed": "Не удалось воспроизвести звук",
+      "preview": "Прослушать",
+      "search": "Поиск звуков",
+      "spaceMuted": "Нельзя воспроизводить звуки, пока модератор заглушил вас.",
+      "title": "Звуковая панель",
+      "topSounds": "Популярные звуки в {{space}}",
+      "undeafenToPlay": "Включите звук, чтобы воспроизводить звуки.",
+      "unfavorite": "Убрать из избранного",
+      "volume": "Громкость входящих звуков",
+      "yourSounds": "Ваши звуки"
     }
   },
   "you": "Вы",
@@ -945,5 +980,14 @@
       "start": "Это начало этой темы"
     },
     "postingTo": "в {{channel}}"
+  },
+  "profilePopout": {
+    "addRole": "Добавить роль",
+    "removeRole": "Убрать {{role}}",
+    "showFewerRoles": "Показать меньше ролей",
+    "moreRoles_one": "Ещё {{count}} роль",
+    "moreRoles_few": "Ещё {{count}} роли",
+    "moreRoles_many": "Ещё {{count}} ролей",
+    "moreRoles_other": "Ещё {{count}} роли"
   }
 }

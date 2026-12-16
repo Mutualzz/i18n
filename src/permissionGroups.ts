@@ -192,6 +192,16 @@ export const spacePermissionGroups: PermissionGroupDef[] = [
         descriptionKey: "roles.permissions.flags.UseVAD.description",
       },
       {
+        flag: "UseSoundboard",
+        labelKey: "roles.permissions.flags.UseSoundboard.label",
+        descriptionKey: "roles.permissions.flags.UseSoundboard.description",
+      },
+      {
+        flag: "UseExternalSounds",
+        labelKey: "roles.permissions.flags.UseExternalSounds.label",
+        descriptionKey: "roles.permissions.flags.UseExternalSounds.description",
+      },
+      {
         flag: "MuteMembers",
         labelKey: "roles.permissions.flags.MuteMembers.label",
         descriptionKey: "roles.permissions.flags.MuteMembers.description",
@@ -353,6 +363,17 @@ export const channelPermissionGroups: ChannelPermissionGroupDef[] = [
         flag: "UseVAD",
         labelKey: "channels.permissions.flags.UseVAD.label",
         descriptionKey: "channels.permissions.flags.UseVAD.description",
+      },
+      {
+        flag: "UseSoundboard",
+        labelKey: "channels.permissions.flags.UseSoundboard.label",
+        descriptionKey: "channels.permissions.flags.UseSoundboard.description",
+      },
+      {
+        flag: "UseExternalSounds",
+        labelKey: "channels.permissions.flags.UseExternalSounds.label",
+        descriptionKey:
+          "channels.permissions.flags.UseExternalSounds.description",
       },
       {
         flag: "MuteMembers",

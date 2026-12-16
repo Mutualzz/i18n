@@ -341,8 +341,6 @@
     "animatedStickers": "動態貼圖",
     "delete": "刪除",
     "deleteNamed": "刪除 :{{name}}:",
-    "emojiLimitDesktop": "目前測試版的表情符號上傳上限為 100 個，因儲存空間有限，敬請見諒",
-    "emojiLimitMobile": "測試版限制：每個帳戶最多 {{limit}} 個表情符號",
     "emojis": "表情符號",
     "expressionName": "表情名稱",
     "expressionNamePlaceholder": "表達式名稱",
@@ -353,8 +351,6 @@
     "noStickers": "尚未建立任何貼圖",
     "slotsAvailable_one": "剩餘 {{count}} 個名額",
     "slotsAvailable_other": "剩餘 {{count}} 個名額",
-    "stickerLimitDesktop": "目前測試版的貼圖上傳上限為 100 個，因儲存空間有限，敬請見諒",
-    "stickerLimitMobile": "測試版限制：每個帳戶最多 {{limit}} 個貼圖",
     "stickerName": "貼圖名稱",
     "stickerNamePlaceholder": "我的酷炫貼圖",
     "stickers": "貼圖",
@@ -363,7 +359,47 @@
     "uploadEmojiTitle": "上傳表情符號",
     "uploading": "上傳中……",
     "uploadSticker": "上傳貼圖",
-    "uploadStickerTitle": "上傳貼圖"
+    "uploadStickerTitle": "上傳貼圖",
+    "edit": "編輯",
+    "editSoundTitle": "編輯音效",
+    "editStickerTitle": "編輯貼圖",
+    "emojiFormats": "PNG、JPEG、GIF 或 WebP，裁切成正方形。",
+    "loadingSounds": "正在載入音效…",
+    "noMatch": "沒有符合搜尋的結果",
+    "noSounds": "尚未建立音效",
+    "playPreview": "播放",
+    "relatedEmoji": "相關表情符號",
+    "relatedEmojiHint": "選填。最適合這張貼圖的表情符號。",
+    "save": "儲存",
+    "saving": "正在儲存…",
+    "searchPlaceholder": "依名稱搜尋",
+    "soundEmoji": "表情符號",
+    "soundEmojiHint": "選填。在音效板中顯示於音效旁邊。",
+    "soundFormats": "最大 100 MB 的 MP3 或 Ogg。最多選擇 5.2 秒保留。",
+    "soundLength": "{{seconds}} 秒",
+    "soundName": "音效名稱",
+    "soundNamePlaceholder": "氣笛",
+    "soundTooLarge": "此檔案超過 100 MB，請選擇較小的檔案。",
+    "soundUnreadable": "無法讀取此音效，請選擇 MP3 或 Ogg 檔案。",
+    "soundVolume": "音量",
+    "sounds": "音效",
+    "stickerDescription": "描述",
+    "stickerDescriptionHint": "選填。協助他人找到它，螢幕閱讀器會朗讀。",
+    "stickerDescriptionPlaceholder": "揮手的貓",
+    "stickerFormats": "最大 2 MB 的 PNG、APNG、GIF 或 WebP，最大顯示為 320 × 320。動態貼圖最長 5 秒。",
+    "stickerPreviewHint": "貼圖保持原本形狀，最大顯示為 320 × 320。",
+    "stickerTooLarge": "此檔案超過 2 MB，請選擇較小的檔案。",
+    "stopPreview": "停止",
+    "trimEnd": "結束",
+    "trimHint": "音效最長 {{seconds}} 秒。拖曳把手選擇要保留的部分。",
+    "trimPosition": "位置",
+    "trimPositionHint": "跳到你想要的部分，然後在下方微調。",
+    "trimSelection": "保留 {{start}} 秒到 {{end}} 秒（{{length}} 秒）。",
+    "trimStart": "開始",
+    "uploadSound": "上傳音效",
+    "uploadSoundTitle": "上傳音效",
+    "uploadedBy": "由 {{name}} 上傳",
+    "usage": "已使用 {{used}}/{{limit}}。"
   },
   "fonts": {
     "actionFailed": "字型操作失敗",
@@ -783,7 +819,8 @@
     "voiceSpacePlaceholder": "選擇一個空間",
     "yourAccount": "你的 Minecraft 帳戶",
     "yourBridges": "你的橋樑",
-    "yourCode": "在 Minecraft 中執行"
+    "yourCode": "在 Minecraft 中執行",
+    "banInGameLater": "沒有已連線的伺服器開啟遠端管理，所以目前只會將其從 Mutualzz 的橋接中移除。一旦有開啟遠端管理的伺服器連線，就會在遊戲中封鎖。"
   },
   "notifications": {
     "clearRecentActivity": "清除最近的活動",
@@ -1142,7 +1179,16 @@
         "popout": "彈出視窗"
       },
       "widgetCount_one": "您的行動版個人資料有 {{count}} 個小工具",
-      "widgetCount_other": "您的行動版個人資料有 {{count}} 個小工具"
+      "widgetCount_other": "您的行動版個人資料有 {{count}} 個小工具",
+      "arrangeHint": "按住小工具並拖曳即可移動，點一下小工具即可編輯。",
+      "finishArranging": "完成排列",
+      "widgetSize": "小工具大小：{{size}}",
+      "widgetSizeHint": "切換到下一個大小",
+      "addWidget": "新增小工具",
+      "widgetsHint": "點一下小工具進行編輯，按住可重新排列。",
+      "previewHint": "查看含有未儲存變更的完整個人檔案頁面與檔案卡片",
+      "bannerPosition": "橫幅位置",
+      "bannerPositionHint": "選擇橫幅在個人檔案頂端顯示的部分"
     },
     "embed": {
       "kinds": {
@@ -1214,7 +1260,8 @@
         "music": "個人資料音樂",
         "badges": "徽章",
         "layout": "佈局",
-        "typingEmojis": "輸入提示"
+        "typingEmojis": "輸入提示",
+        "widgets": "行動裝置小工具"
       }
     },
     "inspector": {
@@ -1232,7 +1279,10 @@
           "hint": "拖曳以重新排序。隱藏的徽章仍會保留在你的帳戶中，但不會顯示在個人資料上。",
           "reset": "重設為預設值",
           "show": "顯示徽章",
-          "title": "徽章"
+          "title": "徽章",
+          "hintMobile": "使用箭頭調整順序。隱藏的徽章會保留在帳號中，但不會顯示在個人檔案上。",
+          "moveUp": "上移 {{badge}}",
+          "moveDown": "下移 {{badge}}"
         },
         "builtIn": "內建",
         "changeTheme": "變更",
@@ -1513,7 +1563,9 @@
         "multipleHint": "對齊或均分選取的區塊。按住 Shift 點擊可新增或移除區塊。",
         "page": "頁面設定",
         "pageHint": "套用到整個個人資料：字型、個人簡介、橫幅、背景、主題和音樂",
-        "pageShort": "頁面"
+        "pageShort": "頁面",
+        "collapsePanel": "收合面板",
+        "expandPanel": "顯示區塊設定"
       },
       "resetBackgroundColor": "重設背景顏色",
       "rolesHint": "顯示共同空間中的身分組。訪客會看到他們與此使用者共同擁有的空間中的身分組。",
@@ -1559,7 +1611,8 @@
         "friends": "好友",
         "hint": "誰能在你的個人資料上看到此區塊。圖層中的眼睛圖示可在「所有人」和「只有我」之間切換。",
         "nobody": "只有我",
-        "title": "可見對象"
+        "title": "可見對象",
+        "widgetHint": "誰可以在你的個人檔案中看到此小工具。僅自己可見的小工具仍會在編輯小工具中對你顯示。"
       },
       "wavNotSupported": "不支援 WAV 檔案。請上傳 MP3。",
       "writeSomething": "寫點什麼……",
@@ -1573,7 +1626,15 @@
         "showPanels": "顯示面板",
         "zoomIn": "放大",
         "zoomOut": "縮小"
-      }
+      },
+      "crop": {
+        "hint": "拖曳圖片選擇顯示的部分，放大可看得更近。",
+        "title": "裁切",
+        "zoom": "縮放"
+      },
+      "spotifyLink": "Spotify 歌曲連結",
+      "spotifyLinkInvalid": "貼上 Spotify 歌曲連結，例如 open.spotify.com/track/…",
+      "spotifyLinked": "已連結 Spotify 歌曲"
     },
     "methodAvatars": "頭像",
     "methodAvatarsDescription": "選擇預設樣式或還原先前的頭像",
@@ -1608,7 +1669,12 @@
       "uploadedTrack": "已上傳的音軌",
       "waitingToType": "等待您完成輸入……",
       "youtube": "YouTube",
-      "youtubePlayer": "YouTube 音樂播放器"
+      "youtubePlayer": "YouTube 音樂播放器",
+      "artists": "藝人",
+      "backToResults": "返回結果",
+      "songs": "歌曲",
+      "songsBy": "{{artist}} 的歌曲",
+      "spotifyPlayer": "Spotify 播放器"
     },
     "noPreviousAvatars": "尚無先前的頭像",
     "nowPlaying": {
@@ -1672,7 +1738,8 @@
         "emptyLinks_other": "儲存前請為 {{count}} 個連結小工具新增至少一個連結",
         "emptyStickers_one": "儲存前請為 {{count}} 個貼圖小工具選擇貼圖",
         "emptyStickers_other": "儲存前請為 {{count}} 個貼圖小工具選擇貼圖"
-      }
+      },
+      "copyFromMain": "從主要個人檔案複製小工具"
     }
   },
   "registeredGames": {
@@ -2120,7 +2187,8 @@
       "profile": "個人檔案",
       "dmList": "私訊列表",
       "hoverHint": "將滑鼠游標停在某一列上即可播放動態圖片。",
-      "addEffectImage": "加入圖層即可在個人檔案上看到特效。"
+      "addEffectImage": "加入圖層即可在個人檔案上看到特效。",
+      "pressHint": "按住一列即可播放動態圖片。"
     },
     "library": {
       "yours": "你的",
@@ -2271,7 +2339,8 @@
     "voiceActivity": "語音偵測",
     "voiceActivityDescription": "您的麥克風僅在您說話時傳送聲音。若語音偵測過於靈敏或不夠靈敏，請調整靈敏度。",
     "voiceActivitySection": "語音偵測",
-    "voiceActivityShort": "語音偵測"
+    "voiceActivityShort": "語音偵測",
+    "soundboardVolume": "音效板音量"
   },
   "whatsNew": {
     "description": "你所用版本的更新，最新的在前",
@@ -2316,5 +2385,19 @@
       "small": "小",
       "large": "大"
     }
+  },
+  "nav": {
+    "accessibilityAndLanguage": "無障礙與語言",
+    "account": "帳號",
+    "accounts": "帳號",
+    "activity": "動態",
+    "alerts": "提醒",
+    "avatar": "頭像",
+    "communication": "交流",
+    "general": "一般",
+    "identity": "身分",
+    "integrations": "整合",
+    "lookAndFeel": "外觀",
+    "security": "安全性"
   }
 }

@@ -163,6 +163,14 @@
         "ViewChannel": {
           "description": "Üyelerin bu kanalı görmesine izin ver",
           "label": "Kanalı görüntüle"
+        },
+        "UseSoundboard": {
+          "label": "Ses panosunu kullan",
+          "description": "Üyelerin ses kanallarında ses panosundan ses oynatmasına izin verir."
+        },
+        "UseExternalSounds": {
+          "label": "Harici sesleri kullan",
+          "description": "Üyelerin diğer alanlardaki sesleri ve kendi kişisel seslerini oynatmasına izin verir."
         }
       },
       "groups": {
@@ -271,14 +279,10 @@
     "title": "Alanları keşfet"
   },
   "expressions": {
-    "emojiLimit": "Maalesef yükleyebileceğin emoji limiti şu an 100, çünkü uygulama beta aşamasında ve depolama şu an sorun",
-    "emojiLimitMobile": "Beta limiti: alan başına {{limit}} emoji",
     "emptyEmojis": "Henüz alan emojisi yok",
     "emptyStickers": "Henüz alan çıkartması yok",
     "pageDescription": "Bu alan için özel emoji ve çıkartmaları yükle ve yönet",
-    "pageTitle": "Alan ifadeleri",
-    "stickerLimit": "Maalesef yükleyebileceğin çıkartma limiti şu an 100, çünkü uygulama beta aşamasında ve depolama şu an sorun",
-    "stickerLimitMobile": "Beta limiti: alan başına {{limit}} çıkartma"
+    "pageTitle": "Alan ifadeleri"
   },
   "invites": {
     "activeLinks": "Aktif davet bağlantıları",
@@ -386,7 +390,9 @@
       "general": "Genel",
       "integrations": "Entegrasyonlar",
       "moderation": "Moderasyon",
-      "people": "Kişiler"
+      "people": "Kişiler",
+      "content": "İçerik",
+      "space": "Alan"
     },
     "pages": {
       "bans": "Yasaklar",
@@ -523,7 +529,9 @@
       "emptySearch": "Aramanızla eşleşen üye yok",
       "noEligible": "Bu role eklenebilecek üye yok",
       "searchPlaceholder": "Üye ara",
-      "selectedCount": "{{selected}}/{{max}} seçildi"
+      "selectedCount": "{{selected}}/{{max}} seçildi",
+      "removeFailed": "Rol üyeden kaldırılamadı",
+      "removeFromRole": "Rolden çıkar"
     },
     "membersColumn": "Üyeler",
     "permissions": {
@@ -663,6 +671,14 @@
         "ManageThreads": {
           "description": "Üyelerin akışları ve forum konularını yeniden adlandırmasına, kilitlemesine, arşivlemesine, sabitlemesine ve silmesine, ayrıca tüm özel akışları görmesine izin ver",
           "label": "Akışları yönet"
+        },
+        "UseSoundboard": {
+          "label": "Ses panosunu kullan",
+          "description": "Üyelerin ses kanallarında ses panosundan ses oynatmasına izin verir."
+        },
+        "UseExternalSounds": {
+          "label": "Harici sesleri kullan",
+          "description": "Üyelerin diğer alanlardaki sesleri ve kendi kişisel seslerini oynatmasına izin verir."
         }
       },
       "groups": {
@@ -683,7 +699,14 @@
       "members": "Üyeler",
       "permissions": "İzinler"
     },
-    "unsavedChanges": "Kaydedilmemiş değişikliklerin var!"
+    "unsavedChanges": "Kaydedilmemiş değişikliklerin var!",
+    "preview": {
+      "chat": "Sohbet",
+      "memberList": "Üye Listesi",
+      "message": "Bu rolle adın böyle görünür",
+      "online": "Çevrimiçi",
+      "title": "Önizleme"
+    }
   },
   "sheet": {
     "membersCount_one": "{{count}} Üye",
@@ -710,7 +733,8 @@
     "switchTo": "Geç",
     "switchToDirectMessages": "Doğrudan mesajlara geç",
     "switchToFeed": "Akışa geç",
-    "switchToSpaces": "Alanlara geç"
+    "switchToSpaces": "Alanlara geç",
+    "noSpaces": "Henüz hiçbir alanda değilsin. Birine katıl ya da kendi alanını oluştur."
   },
   "spaceProfile": {
     "changeNickname": "Takma adı değiştir",

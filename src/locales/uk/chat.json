@@ -106,7 +106,10 @@
     },
     "timestampPicker": "Вибір мітки часу",
     "slowmodeOn": "Увімкнено повільний режим",
-    "slowmodeWait": "Увімкнено повільний режим. Наступне повідомлення можна надіслати через {{time}}."
+    "slowmodeWait": "Увімкнено повільний режим. Наступне повідомлення можна надіслати через {{time}}.",
+    "uploadLimitReached": "Ви досягли сьогоднішнього ліміту завантажень. Він скинеться о {{time}}.",
+    "uploadQuotaLeft": "Сьогодні можна завантажити ще {{remaining}} з {{limit}}",
+    "uploadQuotaOver": "Ці файли перевищують те, що можна завантажити сьогодні (залишилося {{remaining}}, скидання о {{time}})"
   },
   "contextMenu": {
     "pinToOverlay": "Закріпити в оверлеї",
@@ -442,7 +445,8 @@
     "post": "Допис",
     "postBy": "Допис {{name}}",
     "role": "Роль",
-    "unknownRole": "Невідома роль"
+    "unknownRole": "Невідома роль",
+    "messageLink": "{{name}} › Повідомлення"
   },
   "message": {
     "deleteFailed": "Не вдалося видалити повідомлення: {{error}}",
@@ -505,7 +509,9 @@
     },
     "yourEmojis": "Ваші емодзі",
     "yours": "Ваші",
-    "yourStickers": "Ваші стікери"
+    "yourStickers": "Ваші стікери",
+    "topEmojis": "Популярні емодзі в {{space}}",
+    "topStickers": "Популярні стікери в {{space}}"
   },
   "pins": {
     "count_one": "{{count}} закріплене повідомлення в цьому каналі",
@@ -727,7 +733,14 @@
       "userVolume": "Гучність користувача",
       "video": "Відео",
       "volume": "Гучність",
-      "volumePercent": "Гучність {{value}}%"
+      "volumePercent": "Гучність {{value}}%",
+      "muteSoundboard": "Вимкнути звукову панель",
+      "audioOutput": "Виведення звуку",
+      "outputSpeaker": "Динамік",
+      "outputPhone": "Телефон",
+      "outputHeadset": "Гарнітура",
+      "voiceVideoSettings": "Налаштування голосу й відео",
+      "deafenDescription": "Вимикає весь звук"
     },
     "elapsedInChannel": "У голосовому каналі {{time}}",
     "errors": {
@@ -800,7 +813,8 @@
       "shareAudioDescription": "Передавати звук зі спільного екрана або вікна",
       "streamQuality": "Якість трансляції",
       "streamSettings": "Налаштування трансляції",
-      "title": "Демонструвати екран"
+      "title": "Демонструвати екран",
+      "systemPickerHint": "Система запитає, який екран чи вікно показати, коли ви натиснете «Почати трансляцію»"
     },
     "sharingScreen": "{{name}} демонструє екран",
     "spaceModerated": {
@@ -823,6 +837,27 @@
       "showOthers": "Показати інших",
       "returnToCall": "Повернутися до дзвінка",
       "hidePlayer": "Сховати плеєр"
+    },
+    "soundboard": {
+      "empty": "Звуків ще немає",
+      "emptyHint": "Завантажте звуки в Налаштування → Вирази → Звуки.",
+      "externalLocked": "Тут не можна використовувати звуки з інших просторів.",
+      "favorite": "Додати до обраного",
+      "favorites": "Обране",
+      "frequentlyUsed": "Часто використовувані",
+      "noPermission": "Ви не можете використовувати звукову панель у цьому каналі.",
+      "noResults": "Звуків не знайдено",
+      "play": "Відтворити {{name}}",
+      "playFailed": "Не вдалося відтворити звук",
+      "preview": "Прослухати",
+      "search": "Пошук звуків",
+      "spaceMuted": "Не можна відтворювати звуки, поки модератор вимкнув вам мікрофон.",
+      "title": "Звукова панель",
+      "topSounds": "Популярні звуки в {{space}}",
+      "undeafenToPlay": "Увімкніть звук, щоб відтворювати звуки.",
+      "unfavorite": "Прибрати з обраного",
+      "volume": "Гучність вхідних звуків",
+      "yourSounds": "Ваші звуки"
     }
   },
   "you": "Ви",
@@ -945,5 +980,14 @@
       "start": "Це початок цієї теми"
     },
     "postingTo": "у {{channel}}"
+  },
+  "profilePopout": {
+    "addRole": "Додати роль",
+    "removeRole": "Прибрати {{role}}",
+    "showFewerRoles": "Показати менше ролей",
+    "moreRoles_one": "Ще {{count}} роль",
+    "moreRoles_few": "Ще {{count}} ролі",
+    "moreRoles_many": "Ще {{count}} ролей",
+    "moreRoles_other": "Ще {{count}} ролі"
   }
 }

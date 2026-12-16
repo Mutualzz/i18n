@@ -163,6 +163,14 @@
         "ViewChannel": {
           "description": "允许成员查看此频道",
           "label": "查看频道"
+        },
+        "UseSoundboard": {
+          "label": "使用音效板",
+          "description": "允许成员在语音频道中播放音效板的音效。"
+        },
+        "UseExternalSounds": {
+          "label": "使用外部音效",
+          "description": "允许成员播放其他空间的音效和个人音效。"
         }
       },
       "groups": {
@@ -271,14 +279,10 @@
     "title": "发现空间"
   },
   "expressions": {
-    "emojiLimit": "很抱歉，目前每个账户最多可上传 100 个表情，因为应用仍在测试阶段且存储有限",
-    "emojiLimitMobile": "测试版限制：每个空间 {{limit}} 个表情符号",
     "emptyEmojis": "尚无空间表情",
     "emptyStickers": "尚无空间贴纸",
     "pageDescription": "为此空间上传并管理自定义表情和贴纸",
-    "pageTitle": "空间表情与贴纸",
-    "stickerLimit": "很抱歉，目前每个账户最多可上传 100 个贴纸，因为应用仍在测试阶段且存储有限",
-    "stickerLimitMobile": "测试版限制：每个空间 {{limit}} 个贴纸"
+    "pageTitle": "空间表情与贴纸"
   },
   "invites": {
     "activeLinks": "有效邀请链接",
@@ -386,7 +390,9 @@
       "general": "常规",
       "integrations": "集成",
       "moderation": "审核",
-      "people": "成员"
+      "people": "成员",
+      "content": "内容",
+      "space": "空间"
     },
     "pages": {
       "bans": "封禁",
@@ -523,7 +529,9 @@
       "emptySearch": "没有符合搜索的成员",
       "noEligible": "没有可添加到此角色的成员",
       "searchPlaceholder": "搜索成员",
-      "selectedCount": "已选 {{selected}}/{{max}}"
+      "selectedCount": "已选 {{selected}}/{{max}}",
+      "removeFailed": "无法移除成员的角色",
+      "removeFromRole": "从角色中移除"
     },
     "membersColumn": "成员",
     "permissions": {
@@ -663,6 +671,14 @@
         "ManageThreads": {
           "description": "允许成员重命名、锁定、归档、置顶和删除子区及论坛主题，并查看所有私密子区",
           "label": "管理子区"
+        },
+        "UseSoundboard": {
+          "label": "使用音效板",
+          "description": "允许成员在语音频道中播放音效板的音效。"
+        },
+        "UseExternalSounds": {
+          "label": "使用外部音效",
+          "description": "允许成员播放其他空间的音效和个人音效。"
         }
       },
       "groups": {
@@ -683,7 +699,14 @@
       "members": "成员",
       "permissions": "权限"
     },
-    "unsavedChanges": "你有未保存的更改！"
+    "unsavedChanges": "你有未保存的更改！",
+    "preview": {
+      "chat": "聊天",
+      "memberList": "成员列表",
+      "message": "这是你的名字在此角色下的样子",
+      "online": "在线",
+      "title": "预览"
+    }
   },
   "sheet": {
     "membersCount_one": "{{count}} 会员",
@@ -710,7 +733,8 @@
     "switchTo": "切换到",
     "switchToDirectMessages": "切换到私信",
     "switchToFeed": "切换到动态",
-    "switchToSpaces": "切换到空间"
+    "switchToSpaces": "切换到空间",
+    "noSpaces": "你还没有加入任何空间。加入一个或创建你自己的空间吧。"
   },
   "spaceProfile": {
     "changeNickname": "更改昵称",

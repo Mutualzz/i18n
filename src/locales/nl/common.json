@@ -81,6 +81,21 @@
   },
   "clear": "Wissen",
   "close": "Sluiten",
+  "colorPicker": {
+    "addColor": "Kleur toevoegen",
+    "angle": "Hoek",
+    "changeFormat": "Formaat wijzigen",
+    "colorStop": "Kleurstop",
+    "gradient": "Verloop",
+    "hue": "Tint",
+    "pickFromScreen": "Kiezen van scherm",
+    "position": "Positie",
+    "recent": "Recent",
+    "removeColor": "Kleur verwijderen",
+    "saturation": "Verzadiging en helderheid",
+    "solid": "Effen",
+    "theme": "Thema"
+  },
   "connection": {
     "audioBlocked": "Uw browser heeft het afspelen van gesproken audio geblokkeerd",
     "enableAudio": "Klik om audio in te schakelen",
@@ -214,13 +229,15 @@
       "effects": "Effecten",
       "tags": "Opmaaktags"
     },
-    "underline": "Onderstrepen"
+    "underline": "Onderstrepen",
+    "formatting": "Opmaak"
   },
   "media": {
     "download": "Downloaden",
     "pause": "Pauzeren",
     "play": "Afspelen",
-    "volume": "Volume"
+    "volume": "Volume",
+    "downloadFailed": "Het bestand kon niet worden gedownload"
   },
   "minecraft": {
     "skinAlt": "Minecraft-skin",
@@ -469,7 +486,20 @@
     "ticketClosed": "Dit kaartje is gesloten",
     "ticketClosedHint": "Dit kaartje is gesloten. Open een nieuw ticket als je nog steeds hulp nodig hebt.",
     "updatedAt": "bijgewerkte {{date}}",
-    "writeReply": "Schrijf een antwoord"
+    "writeReply": "Schrijf een antwoord",
+    "category": "Categorie",
+    "openedAt": "Geopend op {{date}}",
+    "pageTitle": "Hoe kunnen we helpen?",
+    "selectTicket": "Selecteer een ticket",
+    "status": {
+      "awaiting_reply": "Support heeft gereageerd",
+      "closed": "Gesloten",
+      "open": "Wacht op support",
+      "resolved": "Opgelost"
+    },
+    "ticketLoadFailed": "Ticket kon niet worden geladen",
+    "viewTicket": "Ticket bekijken",
+    "yourOpenTicket": "Je open ticket"
   },
   "tray": {
     "quit": "Afsluiten"
@@ -500,5 +530,62 @@
     "missed_other": "Je hebt nog {{count}} updates gemist",
     "seeAll": "Alle updates bekijken",
     "title": "Wat is nieuw"
+  },
+  "statusPage": {
+    "affects": "Betreft {{services}}",
+    "daysAgo": "{{days}} dagen geleden",
+    "groups": {
+      "core": "Kern",
+      "media": "Media",
+      "other": "Overig"
+    },
+    "impact": {
+      "minor": "Klein",
+      "major": "Groot"
+    },
+    "incidentStatus": {
+      "investigating": "Wordt onderzocht",
+      "identified": "Oorzaak gevonden",
+      "monitoring": "Wordt gevolgd",
+      "resolved": "Opgelost"
+    },
+    "latency": "{{latency}} ms",
+    "maintenanceUntil": "Tot {{time}}",
+    "monitorStatus": {
+      "up": "Operationeel",
+      "down": "Storing",
+      "maintenance": "Onderhoud",
+      "unknown": "Geen gegevens"
+    },
+    "monitors": {
+      "app": "App",
+      "api": "API",
+      "gateway": "Gateway",
+      "gatewayWebsocket": "Gatewayverbinding",
+      "processes": "Serverprocessen",
+      "cdn": "CDN",
+      "voice": "Spraak",
+      "bridge": "Minecraft-bridge",
+      "updates": "Updates",
+      "git": "Git",
+      "certificates": "Certificaten"
+    },
+    "noData": "Geen gegevens",
+    "noPastIncidents": "Geen incidenten in de afgelopen {{days}} dagen",
+    "overall": {
+      "operational": "Alle systemen operationeel",
+      "degraded": "Sommige systemen hebben problemen",
+      "outage": "Grote storing",
+      "maintenance": "Onderhoud bezig"
+    },
+    "pastIncidents": "Eerdere incidenten",
+    "title": "Mutualzz-status",
+    "today": "Vandaag",
+    "unreachable": "De statusdienst is niet bereikbaar",
+    "unreachableBody": "De statusdienst ligt mogelijk plat. Er wordt automatisch opnieuw geprobeerd.",
+    "upcoming": "Gepland onderhoud",
+    "updated": "Bijgewerkt {{time}}",
+    "uptime": "{{uptime}} uptime",
+    "window": "{{start}} tot {{end}}"
   }
 }

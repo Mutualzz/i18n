@@ -83,6 +83,21 @@
   },
   "clear": "Очистити",
   "close": "Закрити",
+  "colorPicker": {
+    "addColor": "Додати колір",
+    "angle": "Кут",
+    "changeFormat": "Змінити формат",
+    "colorStop": "Точка кольору",
+    "gradient": "Градієнт",
+    "hue": "Відтінок",
+    "pickFromScreen": "Взяти з екрана",
+    "position": "Позиція",
+    "recent": "Нещодавні",
+    "removeColor": "Видалити колір",
+    "saturation": "Насиченість і яскравість",
+    "solid": "Суцільний",
+    "theme": "Тема"
+  },
   "connection": {
     "audioBlocked": "Ваш браузер заблокував відтворення голосового звуку",
     "enableAudio": "Натисніть, щоб увімкнути звук",
@@ -224,13 +239,15 @@
       "effects": "Ефекти",
       "tags": "Теги форматування"
     },
-    "underline": "Підкреслення"
+    "underline": "Підкреслення",
+    "formatting": "Форматування"
   },
   "media": {
     "download": "Завантажити",
     "pause": "Пауза",
     "play": "Відтворити",
-    "volume": "Гучність"
+    "volume": "Гучність",
+    "downloadFailed": "Не вдалося завантажити файл"
   },
   "minecraft": {
     "skinAlt": "Скін Minecraft",
@@ -483,7 +500,20 @@
     "ticketClosed": "Це звернення закрито",
     "ticketClosedHint": "Це звернення закрито. Відкрийте нове, якщо вам досі потрібна допомога.",
     "updatedAt": "оновлено {{date}}",
-    "writeReply": "Написати відповідь"
+    "writeReply": "Написати відповідь",
+    "category": "Категорія",
+    "openedAt": "Відкрито {{date}}",
+    "pageTitle": "Чим ми можемо допомогти?",
+    "selectTicket": "Виберіть звернення",
+    "status": {
+      "awaiting_reply": "Підтримка відповіла",
+      "closed": "Закрито",
+      "open": "Чекає на підтримку",
+      "resolved": "Вирішено"
+    },
+    "ticketLoadFailed": "Не вдалося завантажити звернення",
+    "viewTicket": "Переглянути звернення",
+    "yourOpenTicket": "Ваше відкрите звернення"
   },
   "tray": {
     "quit": "Вийти"
@@ -516,5 +546,62 @@
     "missed_other": "Ви пропустили ще {{count}} оновлення",
     "seeAll": "Усі оновлення",
     "title": "Що нового"
+  },
+  "statusPage": {
+    "affects": "Стосується: {{services}}",
+    "daysAgo": "{{days}} дн. тому",
+    "groups": {
+      "core": "Основне",
+      "media": "Медіа",
+      "other": "Інше"
+    },
+    "impact": {
+      "minor": "Незначний",
+      "major": "Серйозний"
+    },
+    "incidentStatus": {
+      "investigating": "Розслідуємо",
+      "identified": "Причину знайдено",
+      "monitoring": "Спостерігаємо",
+      "resolved": "Вирішено"
+    },
+    "latency": "{{latency}} мс",
+    "maintenanceUntil": "До {{time}}",
+    "monitorStatus": {
+      "up": "Працює",
+      "down": "Не працює",
+      "maintenance": "Обслуговування",
+      "unknown": "Немає даних"
+    },
+    "monitors": {
+      "app": "Застосунок",
+      "api": "API",
+      "gateway": "Шлюз",
+      "gatewayWebsocket": "Підключення до шлюзу",
+      "processes": "Процеси сервера",
+      "cdn": "CDN",
+      "voice": "Голос",
+      "bridge": "Міст Minecraft",
+      "updates": "Оновлення",
+      "git": "Git",
+      "certificates": "Сертифікати"
+    },
+    "noData": "Немає даних",
+    "noPastIncidents": "Жодних інцидентів за останні {{days}} дн.",
+    "overall": {
+      "operational": "Усі системи працюють",
+      "degraded": "У деяких системах є проблеми",
+      "outage": "Великий збій",
+      "maintenance": "Триває обслуговування"
+    },
+    "pastIncidents": "Минулі інциденти",
+    "title": "Статус Mutualzz",
+    "today": "Сьогодні",
+    "unreachable": "Не вдається зв'язатися зі службою статусу",
+    "unreachableBody": "Можливо, служба статусу не працює. Повторюємо спробу автоматично.",
+    "upcoming": "Планове обслуговування",
+    "updated": "Оновлено {{time}}",
+    "uptime": "Доступність {{uptime}}",
+    "window": "З {{start}} до {{end}}"
   }
 }

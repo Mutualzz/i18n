@@ -104,7 +104,10 @@
     },
     "timestampPicker": "Tijdstempelkiezer",
     "slowmodeOn": "Slowmode staat aan",
-    "slowmodeWait": "Slowmode staat aan. Je kunt over {{time}} weer een bericht sturen."
+    "slowmodeWait": "Slowmode staat aan. Je kunt over {{time}} weer een bericht sturen.",
+    "uploadLimitReached": "Je hebt de uploadlimiet van vandaag bereikt. Die wordt om {{time}} teruggezet.",
+    "uploadQuotaLeft": "Nog {{remaining}} van {{limit}} over om vandaag te uploaden",
+    "uploadQuotaOver": "Deze bestanden zijn meer dan je vandaag kunt uploaden ({{remaining}} over, teruggezet om {{time}})"
   },
   "contextMenu": {
     "pinToOverlay": "Vastzetten in overlay",
@@ -424,7 +427,8 @@
     "post": "Bericht",
     "postBy": "Bericht van {{name}}",
     "role": "Rol",
-    "unknownRole": "Onbekende rol"
+    "unknownRole": "Onbekende rol",
+    "messageLink": "{{name}} › Bericht"
   },
   "message": {
     "deleteConfirm": "Weet je zeker dat je dit bericht wilt verwijderen? Dit kan niet ongedaan worden gemaakt.",
@@ -483,7 +487,9 @@
     },
     "yourEmojis": "Jouw emoji's",
     "yours": "De jouwe",
-    "yourStickers": "Jouw stickers"
+    "yourStickers": "Jouw stickers",
+    "topEmojis": "Topemoji's in {{space}}",
+    "topStickers": "Topstickers in {{space}}"
   },
   "pins": {
     "count_one": "{{count}} vastgepind bericht in dit kanaal",
@@ -699,7 +705,14 @@
       "userVolume": "Gebruikersvolume",
       "video": "Video",
       "volume": "Volume",
-      "volumePercent": "Volume {{value}}%"
+      "volumePercent": "Volume {{value}}%",
+      "muteSoundboard": "Soundboard dempen",
+      "audioOutput": "Audio-uitvoer",
+      "outputSpeaker": "Luidspreker",
+      "outputPhone": "Telefoon",
+      "outputHeadset": "Headset",
+      "voiceVideoSettings": "Spraak- en video-instellingen",
+      "deafenDescription": "Zet al het geluid uit"
     },
     "elapsedInChannel": "In spraakkanaal sinds {{time}}",
     "errors": {
@@ -766,7 +779,8 @@
       "shareAudioDescription": "Verzend geluid vanaf het gedeelde scherm of venster",
       "streamQuality": "Streamkwaliteit",
       "streamSettings": "Stream-instellingen",
-      "title": "Deel uw scherm"
+      "title": "Deel uw scherm",
+      "systemPickerHint": "Je systeem vraagt welk scherm of venster je wilt delen wanneer je op Live gaan klikt"
     },
     "sharingScreen": "{{name}} deelt hun scherm",
     "spaceModerated": {
@@ -789,6 +803,27 @@
       "showOthers": "Anderen tonen",
       "returnToCall": "Terug naar gesprek",
       "hidePlayer": "Speler verbergen"
+    },
+    "soundboard": {
+      "empty": "Nog geen geluiden",
+      "emptyHint": "Upload geluiden via Instellingen → Expressies → Geluiden.",
+      "externalLocked": "Je kunt hier geen geluiden uit andere spaces gebruiken.",
+      "favorite": "Toevoegen aan favorieten",
+      "favorites": "Favorieten",
+      "frequentlyUsed": "Vaak gebruikt",
+      "noPermission": "Je kunt het soundboard niet gebruiken in dit kanaal.",
+      "noResults": "Geen geluiden gevonden",
+      "play": "{{name}} afspelen",
+      "playFailed": "Dat geluid kon niet worden afgespeeld",
+      "preview": "Voorbeeld",
+      "search": "Geluiden zoeken",
+      "spaceMuted": "Je kunt geen geluiden afspelen terwijl een moderator je heeft gedempt.",
+      "title": "Soundboard",
+      "topSounds": "Topgeluiden in {{space}}",
+      "undeafenToPlay": "Zet je geluid weer aan om geluiden af te spelen.",
+      "unfavorite": "Verwijderen uit favorieten",
+      "volume": "Inkomend soundboardvolume",
+      "yourSounds": "Jouw geluiden"
     }
   },
   "you": "Jij",
@@ -909,5 +944,12 @@
       "start": "Dit is het begin van dit onderwerp"
     },
     "postingTo": "naar {{channel}}"
+  },
+  "profilePopout": {
+    "addRole": "Rol toevoegen",
+    "removeRole": "{{role}} verwijderen",
+    "showFewerRoles": "Minder rollen tonen",
+    "moreRoles_one": "Nog {{count}} rol",
+    "moreRoles_other": "Nog {{count}} rollen"
   }
 }

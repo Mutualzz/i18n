@@ -341,8 +341,6 @@
     "animatedStickers": "Animierte Sticker",
     "delete": "Löschen",
     "deleteNamed": ":{{name}}: löschen",
-    "emojiLimitDesktop": "Leider liegt das aktuelle Limit für hochladbare Emojis bei 100, da die App noch in der Beta ist und Speicherplatz derzeit ein Problem darstellt",
-    "emojiLimitMobile": "Beta-Limit: {{limit}} Emojis pro Konto",
     "emojis": "Emojis",
     "expressionName": "Ausdrucksname",
     "expressionNamePlaceholder": "ausdrucksname",
@@ -353,8 +351,6 @@
     "noStickers": "Noch keine Sticker erstellt",
     "slotsAvailable_one": "{{count}} Platz verfügbar",
     "slotsAvailable_other": "{{count}} Plätze verfügbar",
-    "stickerLimitDesktop": "Leider liegt das aktuelle Limit für hochladbare Sticker bei 100, da die App noch in der Beta ist und Speicherplatz derzeit ein Problem darstellt",
-    "stickerLimitMobile": "Beta-Limit: {{limit}} Sticker pro Konto",
     "stickerName": "Stickername",
     "stickerNamePlaceholder": "Mein cooler Sticker",
     "stickers": "Sticker",
@@ -363,7 +359,47 @@
     "uploadEmojiTitle": "Emoji hochladen",
     "uploading": "Wird hochgeladen…",
     "uploadSticker": "Sticker hochladen",
-    "uploadStickerTitle": "Sticker hochladen"
+    "uploadStickerTitle": "Sticker hochladen",
+    "edit": "Bearbeiten",
+    "editSoundTitle": "Sound bearbeiten",
+    "editStickerTitle": "Sticker bearbeiten",
+    "emojiFormats": "PNG, JPEG, GIF oder WebP, auf ein Quadrat zugeschnitten.",
+    "loadingSounds": "Sounds werden geladen…",
+    "noMatch": "Nichts passt zu deiner Suche",
+    "noSounds": "Noch keine Sounds erstellt",
+    "playPreview": "Abspielen",
+    "relatedEmoji": "Passendes Emoji",
+    "relatedEmojiHint": "Optional. Das Emoji, das am besten zu diesem Sticker passt.",
+    "save": "Speichern",
+    "saving": "Wird gespeichert…",
+    "searchPlaceholder": "Nach Namen suchen",
+    "soundEmoji": "Emoji",
+    "soundEmojiHint": "Optional. Wird neben dem Sound im Soundboard angezeigt.",
+    "soundFormats": "MP3 oder Ogg bis 100 MB. Wähle bis zu 5,2 Sekunden davon aus.",
+    "soundLength": "{{seconds}} s",
+    "soundName": "Soundname",
+    "soundNamePlaceholder": "Lufthorn",
+    "soundTooLarge": "Diese Datei ist größer als 100 MB. Wähle eine kleinere.",
+    "soundUnreadable": "Dieser Sound konnte nicht gelesen werden. Wähle eine MP3- oder Ogg-Datei.",
+    "soundVolume": "Lautstärke",
+    "sounds": "Sounds",
+    "stickerDescription": "Beschreibung",
+    "stickerDescriptionHint": "Optional. Hilft anderen beim Finden und wird von Screenreadern vorgelesen.",
+    "stickerDescriptionPlaceholder": "Eine Katze, die Hallo winkt",
+    "stickerFormats": "PNG, APNG, GIF oder WebP bis 2 MB, angezeigt in bis zu 320 × 320. Animierte Sticker dürfen bis zu 5 Sekunden lang sein.",
+    "stickerPreviewHint": "Sticker behalten ihre Form und werden in bis zu 320 × 320 angezeigt.",
+    "stickerTooLarge": "Diese Datei ist größer als 2 MB. Wähle eine kleinere.",
+    "stopPreview": "Stopp",
+    "trimEnd": "Ende",
+    "trimHint": "Sounds dürfen bis zu {{seconds}} Sekunden lang sein. Ziehe die Regler, um den Teil auszuwählen, der bleiben soll.",
+    "trimPosition": "Position",
+    "trimPositionHint": "Gehe zu dem Teil des Sounds, den du möchtest, und passe ihn dann unten genau an.",
+    "trimSelection": "Behalten wird {{start}} s bis {{end}} s ({{length}} s).",
+    "trimStart": "Anfang",
+    "uploadSound": "Sound hochladen",
+    "uploadSoundTitle": "Sound hochladen",
+    "uploadedBy": "Hochgeladen von {{name}}",
+    "usage": "{{used}} von {{limit}} belegt."
   },
   "fonts": {
     "actionFailed": "Schriftaktion fehlgeschlagen",
@@ -785,7 +821,8 @@
     "voiceSpacePlaceholder": "Space auswählen",
     "yourAccount": "Dein Minecraft-Konto",
     "yourBridges": "Deine Bridges",
-    "yourCode": "Führe dies in Minecraft aus"
+    "yourCode": "Führe dies in Minecraft aus",
+    "banInGameLater": "Kein verbundener Server hat Fernmoderation aktiviert, daher werden sie vorerst nur auf Mutualzz aus der Bridge entfernt. Im Spiel werden sie gebannt, sobald sich ein Server mit Fernmoderation verbindet."
   },
   "notifications": {
     "clearRecentActivity": "Letzte Aktivität löschen",
@@ -1144,7 +1181,16 @@
         "popout": "Popout"
       },
       "widgetCount_one": "{{count}} Widget in deinem mobilen Profil",
-      "widgetCount_other": "{{count}} Widgets in deinem mobilen Profil"
+      "widgetCount_other": "{{count}} Widgets in deinem mobilen Profil",
+      "arrangeHint": "Halte ein Widget gedrückt und ziehe es, um es zu verschieben. Tippe auf ein Widget, um es zu bearbeiten.",
+      "finishArranging": "Anordnen beenden",
+      "widgetSize": "Widget-Größe: {{size}}",
+      "widgetSizeHint": "Wechselt zur nächsten Größe",
+      "addWidget": "Widget hinzufügen",
+      "widgetsHint": "Tippe auf ein Widget, um es zu bearbeiten. Halte es gedrückt, um es neu anzuordnen.",
+      "previewHint": "Sieh dir deine vollständige Profilseite und dein Profilblatt mit deinen ungespeicherten Änderungen an",
+      "bannerPosition": "Banner-Position",
+      "bannerPositionHint": "Wähle, welcher Teil deines Banners oben in deinem Profil angezeigt wird"
     },
     "embed": {
       "kinds": {
@@ -1216,7 +1262,8 @@
         "music": "Profilmusik",
         "badges": "Abzeichen",
         "layout": "Layout",
-        "typingEmojis": "Tippanzeige"
+        "typingEmojis": "Tippanzeige",
+        "widgets": "Mobile Widgets"
       }
     },
     "inspector": {
@@ -1234,7 +1281,10 @@
           "hint": "Ziehen zum Neuordnen. Ausgeblendete Abzeichen bleiben auf deinem Konto, werden aber nicht in deinem Profil angezeigt.",
           "reset": "Auf Standard zurücksetzen",
           "show": "Abzeichen anzeigen",
-          "title": "Abzeichen"
+          "title": "Abzeichen",
+          "hintMobile": "Nutze die Pfeile zum Sortieren. Ausgeblendete Abzeichen bleiben auf deinem Konto, werden aber nicht in deinem Profil angezeigt.",
+          "moveUp": "{{badge}} nach oben",
+          "moveDown": "{{badge}} nach unten"
         },
         "builtIn": "Integriert",
         "changeTheme": "Ändern",
@@ -1515,7 +1565,9 @@
         "multipleHint": "Richte die ausgewählten Blöcke aus oder verteile sie. Shift-Klick zum Hinzufügen oder Entfernen von Blöcken.",
         "page": "Seiteneinstellungen",
         "pageHint": "Gilt für dein ganzes Profil: Schrift, Bio, Banner, Hintergrund, Theme und Musik",
-        "pageShort": "Seite"
+        "pageShort": "Seite",
+        "collapsePanel": "Bereich einklappen",
+        "expandPanel": "Block-Einstellungen anzeigen"
       },
       "resetBackgroundColor": "Hintergrundfarbe zurücksetzen",
       "rolesHint": "Zeigt Rollen aus einem gemeinsamen Space. Betrachter sehen Rollen aus Spaces, die sie mit diesem Nutzer teilen.",
@@ -1561,7 +1613,8 @@
         "friends": "Freunde",
         "hint": "Wer diesen Block in deinem Profil sehen kann. Das Auge in Ebenen wechselt zwischen Alle und Nur ich.",
         "nobody": "Nur ich",
-        "title": "Sichtbar für"
+        "title": "Sichtbar für",
+        "widgetHint": "Wer dieses Widget in deinem Profil sehen kann. Widgets für Nur ich bleiben für dich unter Widgets bearbeiten sichtbar."
       },
       "wavNotSupported": "WAV-Dateien werden nicht unterstützt. Bitte lade eine MP3 hoch.",
       "writeSomething": "Schreibe etwas…",
@@ -1575,7 +1628,15 @@
         "showPanels": "Panels einblenden",
         "zoomIn": "Vergrößern",
         "zoomOut": "Verkleinern"
-      }
+      },
+      "crop": {
+        "hint": "Ziehe das Bild, um den sichtbaren Teil zu wählen. Zoome hinein, um näher heranzugehen.",
+        "title": "Zuschneiden",
+        "zoom": "Zoom"
+      },
+      "spotifyLink": "Spotify-Titellink",
+      "spotifyLinkInvalid": "Füge einen Spotify-Titellink ein, z. B. open.spotify.com/track/…",
+      "spotifyLinked": "Spotify-Titel verknüpft"
     },
     "methodAvatars": "Avatare",
     "methodAvatarsDescription": "Wähle einen Standardstil oder stelle einen früheren wieder her",
@@ -1610,7 +1671,12 @@
       "uploadedTrack": "Hochgeladener Titel",
       "waitingToType": "Warte, bis du mit dem Tippen fertig bist…",
       "youtube": "YouTube",
-      "youtubePlayer": "YouTube-Musikplayer"
+      "youtubePlayer": "YouTube-Musikplayer",
+      "artists": "Künstler",
+      "backToResults": "Zurück zu den Ergebnissen",
+      "songs": "Titel",
+      "songsBy": "Titel von {{artist}}",
+      "spotifyPlayer": "Spotify-Player"
     },
     "noPreviousAvatars": "Noch keine früheren Avatare",
     "nowPlaying": {
@@ -1674,7 +1740,8 @@
         "emptyLinks_other": "Füge mindestens einen Link zu {{count}} Links-Widgets hinzu, bevor du speicherst",
         "emptyStickers_one": "Wähle Sticker für {{count}} Sticker-Widget, bevor du speicherst",
         "emptyStickers_other": "Wähle Sticker für {{count}} Sticker-Widgets, bevor du speicherst"
-      }
+      },
+      "copyFromMain": "Widgets vom Hauptprofil kopieren"
     }
   },
   "registeredGames": {
@@ -2274,7 +2341,8 @@
     "voiceActivity": "Sprachaktivierung",
     "voiceActivityDescription": "Dein Mikrofon überträgt nur, während du sprichst. Passe die Empfindlichkeit an, wenn die Spracherkennung zu empfindlich oder nicht empfindlich genug ist.",
     "voiceActivitySection": "Sprachaktivierung",
-    "voiceActivityShort": "Sprachaktivierung"
+    "voiceActivityShort": "Sprachaktivierung",
+    "soundboardVolume": "Soundboard-Lautstärke"
   },
   "whatsNew": {
     "description": "Updates für deine App-Version, die neuesten zuerst",
@@ -2319,5 +2387,19 @@
       "small": "Klein",
       "large": "Groß"
     }
+  },
+  "nav": {
+    "accessibilityAndLanguage": "Barrierefreiheit & Sprache",
+    "account": "Konto",
+    "accounts": "Konten",
+    "activity": "Aktivität",
+    "alerts": "Hinweise",
+    "avatar": "Avatar",
+    "communication": "Kommunikation",
+    "general": "Allgemein",
+    "identity": "Identität",
+    "integrations": "Integrationen",
+    "lookAndFeel": "Aussehen",
+    "security": "Sicherheit"
   }
 }

@@ -163,6 +163,14 @@
         "ViewChannel": {
           "description": "メンバーがこのチャンネルを見られるようにします",
           "label": "チャンネルを見る"
+        },
+        "UseSoundboard": {
+          "label": "サウンドボードを使用",
+          "description": "ボイスチャンネルでサウンドボードのサウンドを再生できるようにします。"
+        },
+        "UseExternalSounds": {
+          "label": "外部のサウンドを使用",
+          "description": "他のスペースのサウンドや個人のサウンドを再生できるようにします。"
         }
       },
       "groups": {
@@ -271,14 +279,10 @@
     "title": "スペースを見つける"
   },
   "expressions": {
-    "emojiLimit": "残念ながら、現在アップロードできる絵文字の上限は100個です。アプリがベータ版のため、ストレージの問題があるためです",
-    "emojiLimitMobile": "ベータ制限：スペースあたり絵文字 {{limit}} 個",
     "emptyEmojis": "スペースの絵文字はまだありません",
     "emptyStickers": "スペースのスタンプはまだありません",
     "pageDescription": "このスペース用のカスタム絵文字とスタンプをアップロードして管理します",
-    "pageTitle": "スペースのエクスプレッション",
-    "stickerLimit": "残念ながら、現在アップロードできるスタンプの上限は100個です。アプリがベータ版のため、ストレージの問題があるためです",
-    "stickerLimitMobile": "ベータ制限：スペースあたりスタンプ {{limit}} 個"
+    "pageTitle": "スペースのエクスプレッション"
   },
   "invites": {
     "activeLinks": "有効な招待リンク",
@@ -386,7 +390,9 @@
       "general": "一般",
       "integrations": "統合",
       "moderation": "モデレーション",
-      "people": "メンバー"
+      "people": "メンバー",
+      "content": "コンテンツ",
+      "space": "スペース"
     },
     "pages": {
       "bans": "BAN",
@@ -523,7 +529,9 @@
       "emptySearch": "検索に一致するメンバーがいません",
       "noEligible": "このロールに追加できるメンバーがいません",
       "searchPlaceholder": "メンバーを検索",
-      "selectedCount": "{{selected}}/{{max}} 選択中"
+      "selectedCount": "{{selected}}/{{max}} 選択中",
+      "removeFailed": "メンバーからロールを外せませんでした",
+      "removeFromRole": "ロールから外す"
     },
     "membersColumn": "メンバー",
     "permissions": {
@@ -663,6 +671,14 @@
         "ManageThreads": {
           "description": "メンバーがスレッドやフォーラムのトピックの名前変更、ロック、アーカイブ、ピン留め、削除を行い、すべてのプライベートスレッドを見られるようにします",
           "label": "スレッドの管理"
+        },
+        "UseSoundboard": {
+          "label": "サウンドボードを使用",
+          "description": "ボイスチャンネルでサウンドボードのサウンドを再生できるようにします。"
+        },
+        "UseExternalSounds": {
+          "label": "外部のサウンドを使用",
+          "description": "他のスペースのサウンドや個人のサウンドを再生できるようにします。"
         }
       },
       "groups": {
@@ -683,7 +699,14 @@
       "members": "メンバー",
       "permissions": "権限"
     },
-    "unsavedChanges": "未保存の変更があります！"
+    "unsavedChanges": "未保存の変更があります！",
+    "preview": {
+      "chat": "チャット",
+      "memberList": "メンバーリスト",
+      "message": "このロールでの名前の見え方",
+      "online": "オンライン",
+      "title": "プレビュー"
+    }
   },
   "sheet": {
     "membersCount_one": "{{count}} メンバー",
@@ -710,7 +733,8 @@
     "switchTo": "切り替え",
     "switchToDirectMessages": "ダイレクトメッセージに切り替え",
     "switchToFeed": "フィードに切り替え",
-    "switchToSpaces": "スペースに切り替え"
+    "switchToSpaces": "スペースに切り替え",
+    "noSpaces": "まだどのスペースにも参加していません。参加するか、自分で作成しましょう。"
   },
   "spaceProfile": {
     "changeNickname": "ニックネームを変更",

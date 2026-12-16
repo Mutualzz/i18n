@@ -104,7 +104,10 @@
     },
     "timestampPicker": "타임스탬프 선택기",
     "slowmodeOn": "슬로우 모드가 켜져 있습니다",
-    "slowmodeWait": "슬로우 모드가 켜져 있습니다. {{time}} 후에 다시 메시지를 보낼 수 있습니다."
+    "slowmodeWait": "슬로우 모드가 켜져 있습니다. {{time}} 후에 다시 메시지를 보낼 수 있습니다.",
+    "uploadLimitReached": "오늘 업로드 한도에 도달했어요. {{time}}에 초기화돼요.",
+    "uploadQuotaLeft": "오늘 업로드할 수 있는 양: {{limit}} 중 {{remaining}} 남음",
+    "uploadQuotaOver": "이 파일들은 오늘 업로드할 수 있는 양을 넘어요 ({{remaining}} 남음, {{time}}에 초기화)"
   },
   "contextMenu": {
     "pinToOverlay": "오버레이에 고정",
@@ -424,7 +427,8 @@
     "post": "게시물",
     "postBy": "{{name}}님의 게시물",
     "role": "역할",
-    "unknownRole": "알 수 없는 역할"
+    "unknownRole": "알 수 없는 역할",
+    "messageLink": "{{name}} › 메시지"
   },
   "message": {
     "deleteConfirm": "이 메시지를 삭제할까요? 이 작업은 되돌릴 수 없습니다.",
@@ -483,7 +487,9 @@
     },
     "yourEmojis": "내 이모지",
     "yours": "내 항목",
-    "yourStickers": "내 스티커"
+    "yourStickers": "내 스티커",
+    "topEmojis": "{{space}}의 인기 이모지",
+    "topStickers": "{{space}}의 인기 스티커"
   },
   "pins": {
     "count_one": "이 채널에 고정된 메시지 {{count}}개",
@@ -699,7 +705,14 @@
       "userVolume": "사용자 볼륨",
       "video": "비디오",
       "volume": "볼륨",
-      "volumePercent": "볼륨 {{value}}%"
+      "volumePercent": "볼륨 {{value}}%",
+      "muteSoundboard": "사운드보드 음소거",
+      "audioOutput": "오디오 출력",
+      "outputSpeaker": "스피커",
+      "outputPhone": "휴대폰",
+      "outputHeadset": "헤드셋",
+      "voiceVideoSettings": "음성 및 영상 설정",
+      "deafenDescription": "모든 소리를 꺼요"
     },
     "elapsedInChannel": "{{time}}의 목소리로",
     "errors": {
@@ -766,7 +779,8 @@
       "shareAudioDescription": "공유한 화면 또는 창의 소리 전송",
       "streamQuality": "스트림 품질",
       "streamSettings": "스트림 설정",
-      "title": "화면 공유"
+      "title": "화면 공유",
+      "systemPickerHint": "방송 시작을 누르면 공유할 화면이나 창을 시스템이 물어봐요"
     },
     "sharingScreen": "{{name}}님이 화면을 공유하고 있습니다",
     "spaceModerated": {
@@ -789,6 +803,27 @@
       "showOthers": "다른 참가자 표시",
       "returnToCall": "통화로 돌아가기",
       "hidePlayer": "플레이어 숨기기"
+    },
+    "soundboard": {
+      "empty": "아직 사운드가 없어요",
+      "emptyHint": "설정 → 표현 → 사운드에서 업로드하세요.",
+      "externalLocked": "여기서는 다른 스페이스의 사운드를 쓸 수 없어요.",
+      "favorite": "즐겨찾기에 추가",
+      "favorites": "즐겨찾기",
+      "frequentlyUsed": "자주 사용",
+      "noPermission": "이 채널에서는 사운드보드를 쓸 수 없어요.",
+      "noResults": "사운드를 찾을 수 없어요",
+      "play": "{{name}} 재생",
+      "playFailed": "사운드를 재생할 수 없어요",
+      "preview": "미리 듣기",
+      "search": "사운드 검색",
+      "spaceMuted": "모더레이터가 음소거한 동안에는 사운드를 재생할 수 없어요.",
+      "title": "사운드보드",
+      "topSounds": "{{space}}의 인기 사운드",
+      "undeafenToPlay": "사운드를 재생하려면 헤드셋 음소거를 해제하세요.",
+      "unfavorite": "즐겨찾기에서 삭제",
+      "volume": "수신 사운드보드 볼륨",
+      "yourSounds": "내 사운드"
     }
   },
   "you": "나",
@@ -908,5 +943,11 @@
       "start": "이 주제의 시작입니다"
     },
     "postingTo": "{{channel}}에"
+  },
+  "profilePopout": {
+    "addRole": "역할 추가",
+    "removeRole": "{{role}} 제거",
+    "showFewerRoles": "역할 적게 보기",
+    "moreRoles_other": "역할 {{count}}개 더 보기"
   }
 }

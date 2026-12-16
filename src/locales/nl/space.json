@@ -163,6 +163,14 @@
         "ViewChannel": {
           "description": "Sta leden toe dit kanaal te bekijken",
           "label": "Kanaal bekijken"
+        },
+        "UseSoundboard": {
+          "label": "Soundboard gebruiken",
+          "description": "Laat leden geluiden van het soundboard afspelen in spraakkanalen."
+        },
+        "UseExternalSounds": {
+          "label": "Externe geluiden gebruiken",
+          "description": "Laat leden geluiden uit andere spaces en hun persoonlijke geluiden afspelen."
         }
       },
       "groups": {
@@ -271,14 +279,10 @@
     "title": "Spaces ontdekken"
   },
   "expressions": {
-    "emojiLimit": "Helaas is de huidige limiet van emoji's die je kunt uploaden 100, omdat de app zich in de bètafase bevindt en opslag voorlopig een probleem is",
-    "emojiLimitMobile": "Bètalimiet: {{limit}} emoji's per ruimte",
     "emptyEmojis": "Nog geen ruimte-emoji's",
     "emptyStickers": "Nog geen ruimtestickers",
     "pageDescription": "Upload en beheer aangepaste emoji's en stickers voor deze ruimte",
-    "pageTitle": "Ruimte-uitdrukkingen",
-    "stickerLimit": "Helaas is de huidige limiet van het aantal stickers dat je kunt uploaden 100, omdat de app zich in de bètafase bevindt en opslag voorlopig een probleem is",
-    "stickerLimitMobile": "Bètalimiet: {{limit}}-stickers per ruimte"
+    "pageTitle": "Ruimte-uitdrukkingen"
   },
   "invites": {
     "activeLinks": "Actieve uitnodigingslinks",
@@ -386,7 +390,9 @@
       "general": "Algemeen",
       "integrations": "Integraties",
       "moderation": "Moderatie",
-      "people": "Mensen"
+      "people": "Mensen",
+      "content": "Inhoud",
+      "space": "Space"
     },
     "pages": {
       "bans": "Verbanningen",
@@ -523,7 +529,9 @@
       "emptySearch": "Er zijn geen leden die overeenkomen met uw zoekopdracht",
       "noEligible": "Er zijn geen leden beschikbaar om aan deze rol toe te voegen",
       "searchPlaceholder": "Zoek leden",
-      "selectedCount": "{{selected}}/{{max}} geselecteerd"
+      "selectedCount": "{{selected}}/{{max}} geselecteerd",
+      "removeFailed": "Rol kon niet van lid worden verwijderd",
+      "removeFromRole": "Uit rol verwijderen"
     },
     "membersColumn": "Leden",
     "permissions": {
@@ -663,6 +671,14 @@
         "ManageThreads": {
           "description": "Sta leden toe om threads en forumonderwerpen te hernoemen, vergrendelen, archiveren, vastzetten en verwijderen, en alle privéthreads te zien",
           "label": "Threads beheren"
+        },
+        "UseSoundboard": {
+          "label": "Soundboard gebruiken",
+          "description": "Laat leden geluiden van het soundboard afspelen in spraakkanalen."
+        },
+        "UseExternalSounds": {
+          "label": "Externe geluiden gebruiken",
+          "description": "Laat leden geluiden uit andere spaces en hun persoonlijke geluiden afspelen."
         }
       },
       "groups": {
@@ -683,7 +699,14 @@
       "members": "Leden",
       "permissions": "Machtigingen"
     },
-    "unsavedChanges": "Je hebt niet-opgeslagen wijzigingen!"
+    "unsavedChanges": "Je hebt niet-opgeslagen wijzigingen!",
+    "preview": {
+      "chat": "Chat",
+      "memberList": "Ledenlijst",
+      "message": "Zo ziet je naam eruit met deze rol",
+      "online": "Online",
+      "title": "Voorbeeld"
+    }
   },
   "sheet": {
     "membersCount_one": "{{count}} lid",
@@ -710,7 +733,8 @@
     "switchTo": "Schakel over naar",
     "switchToDirectMessages": "Schakel over naar privéberichten",
     "switchToFeed": "Schakel over naar Feed",
-    "switchToSpaces": "Schakel over naar Ruimten"
+    "switchToSpaces": "Schakel over naar Ruimten",
+    "noSpaces": "Je zit nog in geen enkele space. Word lid van een space of maak je eigen."
   },
   "spaceProfile": {
     "changeNickname": "Bijnaam wijzigen",

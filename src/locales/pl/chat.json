@@ -106,7 +106,10 @@
     },
     "timestampPicker": "Wybór znacznika czasu",
     "slowmodeOn": "Tryb powolny jest włączony",
-    "slowmodeWait": "Tryb powolny jest włączony. Kolejną wiadomość możesz wysłać za {{time}}."
+    "slowmodeWait": "Tryb powolny jest włączony. Kolejną wiadomość możesz wysłać za {{time}}.",
+    "uploadLimitReached": "Osiągnięto dzisiejszy limit przesyłania. Zostanie zresetowany o {{time}}.",
+    "uploadQuotaLeft": "Dziś możesz jeszcze przesłać {{remaining}} z {{limit}}",
+    "uploadQuotaOver": "Te pliki przekraczają to, co możesz dziś przesłać (zostało {{remaining}}, reset o {{time}})"
   },
   "contextMenu": {
     "pinToOverlay": "Przypnij do nakładki",
@@ -442,7 +445,8 @@
     "post": "Post",
     "postBy": "Post użytkownika {{name}}",
     "role": "Rola",
-    "unknownRole": "Nieznana rola"
+    "unknownRole": "Nieznana rola",
+    "messageLink": "{{name}} › Wiadomość"
   },
   "message": {
     "deleteFailed": "Nie udało się usunąć wiadomości: {{error}}",
@@ -505,7 +509,9 @@
     },
     "yourEmojis": "Twoje emoji",
     "yours": "Twój",
-    "yourStickers": "Twoje naklejki"
+    "yourStickers": "Twoje naklejki",
+    "topEmojis": "Najpopularniejsze emoji w {{space}}",
+    "topStickers": "Najpopularniejsze naklejki w {{space}}"
   },
   "pins": {
     "count_one": "{{count}} przypięta wiadomość na tym kanale",
@@ -727,7 +733,14 @@
       "userVolume": "Objętość użytkownika",
       "video": "Wideo",
       "volume": "Głośność",
-      "volumePercent": "Objętość {{value}}%"
+      "volumePercent": "Objętość {{value}}%",
+      "muteSoundboard": "Wycisz tablicę dźwięków",
+      "audioOutput": "Wyjście audio",
+      "outputSpeaker": "Głośnik",
+      "outputPhone": "Telefon",
+      "outputHeadset": "Zestaw słuchawkowy",
+      "voiceVideoSettings": "Ustawienia głosu i wideo",
+      "deafenDescription": "Wyłącza cały dźwięk"
     },
     "elapsedInChannel": "Głosem dla {{time}}",
     "errors": {
@@ -800,7 +813,8 @@
       "shareAudioDescription": "Przesyłaj dźwięk ze wspólnego ekranu lub okna",
       "streamQuality": "Jakość transmisji",
       "streamSettings": "Ustawienia strumienia",
-      "title": "Udostępnij swój ekran"
+      "title": "Udostępnij swój ekran",
+      "systemPickerHint": "System zapyta, który ekran lub okno udostępnić, gdy klikniesz Rozpocznij transmisję"
     },
     "sharingScreen": "{{name}} udostępnia swój ekran",
     "spaceModerated": {
@@ -823,6 +837,27 @@
       "showOthers": "Pokaż pozostałych",
       "returnToCall": "Wróć do rozmowy",
       "hidePlayer": "Ukryj odtwarzacz"
+    },
+    "soundboard": {
+      "empty": "Brak dźwięków",
+      "emptyHint": "Prześlij dźwięki w Ustawienia → Ekspresje → Dźwięki.",
+      "externalLocked": "Nie możesz tu używać dźwięków z innych przestrzeni.",
+      "favorite": "Dodaj do ulubionych",
+      "favorites": "Ulubione",
+      "frequentlyUsed": "Często używane",
+      "noPermission": "Nie możesz używać tablicy dźwięków na tym kanale.",
+      "noResults": "Nie znaleziono dźwięków",
+      "play": "Odtwórz {{name}}",
+      "playFailed": "Nie udało się odtworzyć dźwięku",
+      "preview": "Podgląd",
+      "search": "Szukaj dźwięków",
+      "spaceMuted": "Nie możesz odtwarzać dźwięków, gdy moderator cię wyciszył.",
+      "title": "Tablica dźwięków",
+      "topSounds": "Najpopularniejsze dźwięki w {{space}}",
+      "undeafenToPlay": "Wyłącz ogłuszenie, aby odtwarzać dźwięki.",
+      "unfavorite": "Usuń z ulubionych",
+      "volume": "Głośność przychodzących dźwięków",
+      "yourSounds": "Twoje dźwięki"
     }
   },
   "you": "Ty",
@@ -945,5 +980,14 @@
       "start": "To jest początek tego tematu"
     },
     "postingTo": "do {{channel}}"
+  },
+  "profilePopout": {
+    "addRole": "Dodaj rolę",
+    "removeRole": "Usuń {{role}}",
+    "showFewerRoles": "Pokaż mniej ról",
+    "moreRoles_one": "{{count}} rola więcej",
+    "moreRoles_few": "{{count}} role więcej",
+    "moreRoles_many": "{{count}} ról więcej",
+    "moreRoles_other": "{{count}} roli więcej"
   }
 }

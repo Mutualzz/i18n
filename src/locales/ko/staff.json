@@ -63,7 +63,12 @@
       "softDeleted": "{{actor}}님이 {{target}}을(를) 소프트 삭제했습니다",
       "tookDownContent": "{{actor}}님이 신고된 {{type}}을(를) 삭제했습니다",
       "updatedProfile": "{{actor}}님이 {{target}}의 프로필을 업데이트했습니다",
-      "warned": "{{actor}}님이 {{target}}에게 경고했습니다"
+      "warned": "{{actor}}님이 {{target}}에게 경고했습니다",
+      "deletedIncident": "{{actor}} 님이 장애를 삭제했어요",
+      "endedMaintenance": "{{actor}} 님이 점검을 종료했어요",
+      "postedIncident": "{{actor}} 님이 장애를 게시했어요",
+      "startedMaintenance": "{{actor}} 님이 점검을 시작했어요",
+      "updatedIncident": "{{actor}} 님이 장애를 업데이트했어요"
     },
     "grantedFlag": "{{flag}} 플래그를 부여했습니다",
     "grantedSpaceFlag": "스페이스에 {{flag}} 플래그를 부여했습니다",
@@ -252,13 +257,15 @@
     "safetyReview": "안전 검토",
     "spaces": "스페이스",
     "support": "지원",
-    "users": "사용자"
+    "users": "사용자",
+    "status": "상태"
   },
   "pages": {
     "activity": "스태프 활동",
     "changelogs": "변경 로그",
     "playground": "UI 플레이그라운드",
-    "reportDetails": "신고 세부정보"
+    "reportDetails": "신고 세부정보",
+    "status": "상태 페이지"
   },
   "report": {
     "actionedShort": "조치됨",
@@ -463,7 +470,21 @@
       "closed": "닫힘",
       "open": "열림",
       "resolved": "해결됨"
-    }
+    },
+    "anyCategory": "모든 카테고리",
+    "assignToMe": "나에게 배정",
+    "details": {
+      "assignee": "담당자",
+      "category": "카테고리",
+      "opened": "열린 날짜",
+      "platform": "플랫폼",
+      "status": "상태",
+      "title": "세부 정보",
+      "user": "사용자"
+    },
+    "loadFailed": "티켓을 불러올 수 없어요",
+    "unassign": "배정 해제",
+    "unassigned": "없음"
   },
   "title": "스태프 패널",
   "user": {
@@ -514,7 +535,10 @@
       "userId": "사용자 ID",
       "username": "사용자 이름",
       "verifyReminderSent": "인증 알림을 보냈습니다",
-      "yes": "예"
+      "yes": "예",
+      "uploadedToday": "오늘 업로드한 양",
+      "uploadedTodayExempt": "{{used}} (제한 없음)",
+      "uploadedTodayValue": "{{limit}} 중 {{used}}"
     },
     "modals": {
       "delete": {
@@ -590,5 +614,44 @@
       "revoke": "취소"
     }
   },
-  "working": "작업 중…"
+  "working": "작업 중…",
+  "statusAdmin": {
+    "openPage": "상태 페이지 열기",
+    "maintenance": {
+      "title": "점검",
+      "description": "배포하는 동안 알림을 멈추고 가동률에 영향을 주지 않아요.",
+      "minutes": "분",
+      "reason": "사유",
+      "reasonPlaceholder": "서버 배포",
+      "start": "점검 시작",
+      "end": "점검 종료",
+      "running": "{{time}}까지 진행 중",
+      "started": "점검을 시작했어요",
+      "ended": "점검을 종료했어요"
+    },
+    "incidents": {
+      "new": "새 장애",
+      "newDescription": "해결될 때까지 상태 페이지에 표시돼요.",
+      "title": "제목",
+      "impact": "영향",
+      "status": "상태",
+      "message": "메시지",
+      "affected": "영향을 받는 서비스",
+      "post": "장애 게시",
+      "posted": "장애를 게시했어요",
+      "ongoing": "진행 중인 장애",
+      "recent": "지난 {{days}}일 동안 해결됨",
+      "none": "진행 중인 장애가 없어요",
+      "postUpdate": "업데이트 게시",
+      "updated": "업데이트를 게시했어요",
+      "delete": "삭제",
+      "deleteTitle": "장애 삭제",
+      "deleteConfirm": "\"{{title}}\"을(를) 삭제할까요? 상태 페이지에서 사라져요.",
+      "deleted": "장애를 삭제했어요"
+    },
+    "errors": {
+      "generic": "상태 모니터에 연결할 수 없어요",
+      "load": "상태 페이지 데이터를 불러올 수 없어요"
+    }
+  }
 }

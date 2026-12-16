@@ -63,7 +63,12 @@
       "softDeleted": "{{actor}} eliminato gradualmente {{target}}",
       "tookDownContent": "{{actor}} ha abbattuto un {{type}} segnalato",
       "updatedProfile": "{{actor}} ha aggiornato il profilo di {{target}}",
-      "warned": "{{actor}} ha avvisato {{target}}"
+      "warned": "{{actor}} ha avvisato {{target}}",
+      "deletedIncident": "{{actor}} ha eliminato un incidente",
+      "endedMaintenance": "{{actor}} ha terminato la manutenzione",
+      "postedIncident": "{{actor}} ha pubblicato un incidente",
+      "startedMaintenance": "{{actor}} ha avviato una manutenzione",
+      "updatedIncident": "{{actor}} ha aggiornato un incidente"
     },
     "grantedFlag": "concesso il flag {{flag}}",
     "grantedSpaceFlag": "ha assegnato il flag {{flag}} a uno spazio",
@@ -252,13 +257,15 @@
     "safetyReview": "Revisione sicurezza",
     "spaces": "Spazi",
     "support": "Supporto",
-    "users": "Utenti"
+    "users": "Utenti",
+    "status": "Stato"
   },
   "pages": {
     "activity": "Attività del personale",
     "changelogs": "Changelog",
     "playground": "Playground UI",
-    "reportDetails": "Dettagli del rapporto"
+    "reportDetails": "Dettagli del rapporto",
+    "status": "Pagina di stato"
   },
   "report": {
     "actionedShort": "Gestito",
@@ -463,7 +470,21 @@
       "closed": "Chiuso",
       "open": "Aperto",
       "resolved": "Risolto"
-    }
+    },
+    "anyCategory": "Qualsiasi categoria",
+    "assignToMe": "Assegna a me",
+    "details": {
+      "assignee": "Assegnato a",
+      "category": "Categoria",
+      "opened": "Aperto",
+      "platform": "Piattaforma",
+      "status": "Stato",
+      "title": "Dettagli",
+      "user": "Utente"
+    },
+    "loadFailed": "Impossibile caricare il ticket",
+    "unassign": "Rimuovi assegnazione",
+    "unassigned": "Nessuno"
   },
   "title": "Pannello staff",
   "user": {
@@ -514,7 +535,10 @@
       "userId": "ID utente",
       "username": "Nome utente",
       "verifyReminderSent": "Promemoria di verifica inviato",
-      "yes": "Sì"
+      "yes": "Sì",
+      "uploadedToday": "Caricato oggi",
+      "uploadedTodayExempt": "{{used}} (senza limite)",
+      "uploadedTodayValue": "{{used}} su {{limit}}"
     },
     "modals": {
       "delete": {
@@ -590,5 +614,44 @@
       "revoke": "Revoca"
     }
   },
-  "working": "Elaborazione…"
+  "working": "Elaborazione…",
+  "statusAdmin": {
+    "openPage": "Apri pagina di stato",
+    "maintenance": {
+      "title": "Manutenzione",
+      "description": "Mette in pausa gli avvisi e non incide sulla disponibilità mentre fai il deploy.",
+      "minutes": "Minuti",
+      "reason": "Motivo",
+      "reasonPlaceholder": "Deploy del server",
+      "start": "Avvia manutenzione",
+      "end": "Termina manutenzione",
+      "running": "In corso fino alle {{time}}",
+      "started": "Manutenzione avviata",
+      "ended": "Manutenzione terminata"
+    },
+    "incidents": {
+      "new": "Nuovo incidente",
+      "newDescription": "Viene mostrato nella pagina di stato finché non è risolto.",
+      "title": "Titolo",
+      "impact": "Impatto",
+      "status": "Stato",
+      "message": "Messaggio",
+      "affected": "Servizi coinvolti",
+      "post": "Pubblica incidente",
+      "posted": "Incidente pubblicato",
+      "ongoing": "Incidenti in corso",
+      "recent": "Risolti negli ultimi {{days}} giorni",
+      "none": "Nessun incidente in corso",
+      "postUpdate": "Pubblica aggiornamento",
+      "updated": "Aggiornamento pubblicato",
+      "delete": "Elimina",
+      "deleteTitle": "Elimina incidente",
+      "deleteConfirm": "Eliminare \"{{title}}\"? Scomparirà dalla pagina di stato.",
+      "deleted": "Incidente eliminato"
+    },
+    "errors": {
+      "generic": "Impossibile raggiungere il monitor di stato",
+      "load": "Impossibile caricare i dati della pagina di stato"
+    }
+  }
 }

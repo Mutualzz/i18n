@@ -485,6 +485,8 @@
       "gifs": "GIFs",
       "stickers": "Stickers"
     },
+    "topEmojis": "Top Emojis in {{space}}",
+    "topStickers": "Top Stickers in {{space}}",
     "yourEmojis": "Your Emojis",
     "yourStickers": "Your Stickers",
     "yours": "Yours"
@@ -686,6 +688,7 @@
       "muteStream": "Mute Stream",
       "muteStreamAudio": "Mute Stream Audio",
       "muteUser": "Mute User",
+      "muteSoundboard": "Mute Soundboard",
       "muteUserLocally": "Mute This User Locally",
       "muted": "Muted",
       "noiseSuppression": "Noise Suppression",
@@ -710,7 +713,13 @@
       "userVolume": "User Volume",
       "video": "Video",
       "volume": "Volume",
-      "volumePercent": "Volume {{value}}%"
+      "volumePercent": "Volume {{value}}%",
+      "audioOutput": "Audio output",
+      "outputSpeaker": "Speaker",
+      "outputPhone": "Phone",
+      "outputHeadset": "Headset",
+      "voiceVideoSettings": "Voice & Video Settings",
+      "deafenDescription": "Turns off all sound"
     },
     "elapsedInChannel": "In Voice for {{time}}",
     "errors": {
@@ -801,6 +810,27 @@
       "showOthers": "Show Others",
       "returnToCall": "Return to Call",
       "hidePlayer": "Hide Player"
+    },
+    "soundboard": {
+      "empty": "No Sounds Yet",
+      "favorite": "Add to Favorites",
+      "favorites": "Favorites",
+      "frequentlyUsed": "Frequently Used",
+      "unfavorite": "Remove from Favorites",
+      "topSounds": "Top Sounds in {{space}}",
+      "emptyHint": "Upload sounds in Settings → Expressions → Sounds.",
+      "externalLocked": "You can't use sounds from other spaces here.",
+      "noPermission": "You can't use the soundboard in this channel.",
+      "noResults": "No Sounds Found",
+      "play": "Play {{name}}",
+      "playFailed": "Couldn't play that sound",
+      "preview": "Preview",
+      "search": "Search Sounds",
+      "spaceMuted": "You can't play sounds while muted by a moderator.",
+      "title": "Soundboard",
+      "undeafenToPlay": "Undeafen to play sounds.",
+      "volume": "Incoming Soundboard Volume",
+      "yourSounds": "Your Sounds"
     }
   },
   "you": "You",

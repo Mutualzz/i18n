@@ -104,7 +104,10 @@
     },
     "timestampPicker": "Zaman Damgası Seçici",
     "slowmodeOn": "Yavaş mod açık",
-    "slowmodeWait": "Yavaş mod açık. {{time}} sonra yeni bir mesaj gönderebilirsin."
+    "slowmodeWait": "Yavaş mod açık. {{time}} sonra yeni bir mesaj gönderebilirsin.",
+    "uploadLimitReached": "Bugünkü yükleme sınırına ulaştın. Saat {{time}} itibarıyla sıfırlanır.",
+    "uploadQuotaLeft": "Bugün yüklemek için {{limit}} içinden {{remaining}} kaldı",
+    "uploadQuotaOver": "Bu dosyalar bugün yükleyebileceğinden fazla ({{remaining}} kaldı, saat {{time}} itibarıyla sıfırlanır)"
   },
   "contextMenu": {
     "pinToOverlay": "Kaplamaya sabitle",
@@ -424,7 +427,8 @@
     "post": "Gönderi",
     "postBy": "{{name}} Gönderisi",
     "role": "Rol",
-    "unknownRole": "Bilinmeyen Rol"
+    "unknownRole": "Bilinmeyen Rol",
+    "messageLink": "{{name}} › Mesaj"
   },
   "message": {
     "deleteConfirm": "Bu mesajı silmek istediğinden emin misin? Bu işlem geri alınamaz.",
@@ -483,7 +487,9 @@
     },
     "yourEmojis": "Emojilerin",
     "yours": "Seninkiler",
-    "yourStickers": "Çıkartmaların"
+    "yourStickers": "Çıkartmaların",
+    "topEmojis": "{{space}} içindeki popüler emojiler",
+    "topStickers": "{{space}} içindeki popüler çıkartmalar"
   },
   "pins": {
     "count_one": "Bu kanalda {{count}} sabitlenmiş mesaj",
@@ -699,7 +705,14 @@
       "userVolume": "Kullanıcı Sesi",
       "video": "Video",
       "volume": "Ses",
-      "volumePercent": "Ses {{value}}%"
+      "volumePercent": "Ses {{value}}%",
+      "muteSoundboard": "Ses panosunu sustur",
+      "audioOutput": "Ses çıkışı",
+      "outputSpeaker": "Hoparlör",
+      "outputPhone": "Telefon",
+      "outputHeadset": "Kulaklık",
+      "voiceVideoSettings": "Ses ve görüntü ayarları",
+      "deafenDescription": "Tüm sesi kapatır"
     },
     "elapsedInChannel": "{{time}} için sesli olarak",
     "errors": {
@@ -766,7 +779,8 @@
       "shareAudioDescription": "Paylaşılan ekran veya pencereden ses ilet",
       "streamQuality": "Yayın kalitesi",
       "streamSettings": "Yayın ayarları",
-      "title": "Ekranını paylaş"
+      "title": "Ekranını paylaş",
+      "systemPickerHint": "Canlı Yayına Geç'e tıkladığında sistemin hangi ekranı veya pencereyi paylaşacağını soracak"
     },
     "sharingScreen": "{{name}} ekranını paylaşıyor",
     "spaceModerated": {
@@ -789,6 +803,27 @@
       "showOthers": "Diğerlerini göster",
       "returnToCall": "Aramaya dön",
       "hidePlayer": "Oynatıcıyı gizle"
+    },
+    "soundboard": {
+      "empty": "Henüz ses yok",
+      "emptyHint": "Sesleri Ayarlar → İfadeler → Sesler bölümünden yükle.",
+      "externalLocked": "Burada diğer alanlardaki sesleri kullanamazsın.",
+      "favorite": "Favorilere ekle",
+      "favorites": "Favoriler",
+      "frequentlyUsed": "Sık kullanılanlar",
+      "noPermission": "Bu kanalda ses panosunu kullanamazsın.",
+      "noResults": "Ses bulunamadı",
+      "play": "{{name}} oynat",
+      "playFailed": "Bu ses oynatılamadı",
+      "preview": "Önizle",
+      "search": "Seslerde ara",
+      "spaceMuted": "Bir moderatör seni susturmuşken ses oynatamazsın.",
+      "title": "Ses panosu",
+      "topSounds": "{{space}} içindeki popüler sesler",
+      "undeafenToPlay": "Ses oynatmak için sağırlaştırmayı kapat.",
+      "unfavorite": "Favorilerden çıkar",
+      "volume": "Gelen ses panosu düzeyi",
+      "yourSounds": "Seslerin"
     }
   },
   "you": "Sen",
@@ -853,7 +888,8 @@
     "membersDescription": "{{name}} içindeki herkes.",
     "membersRemove": "Çıkar",
     "membersRemoveSuccess": "{{name}} alt başlıktan çıkarıldı.",
-    "membersEmpty": "Bu alt başlıkta henüz kimse yok."
+    "membersEmpty": "Bu alt başlıkta henüz kimse yok.",
+    "messages_one": "{{count}} mesaj"
   },
   "forum": {
     "pinPost": "Konuyu sabitle",
@@ -908,5 +944,12 @@
       "start": "Bu, bu konunun başlangıcı"
     },
     "postingTo": "{{channel}} kanalına"
+  },
+  "profilePopout": {
+    "addRole": "Rol ekle",
+    "removeRole": "{{role}} rolünü kaldır",
+    "showFewerRoles": "Daha az rol göster",
+    "moreRoles_other": "{{count}} Rol Daha",
+    "moreRoles_one": "{{count}} Rol Daha"
   }
 }

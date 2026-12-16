@@ -163,6 +163,14 @@
         "ViewChannel": {
           "description": "Autoriser les membres à voir ce canal",
           "label": "Voir le canal"
+        },
+        "UseSoundboard": {
+          "label": "Utiliser la soundboard",
+          "description": "Permet aux membres de lire des sons de la soundboard dans les salons vocaux."
+        },
+        "UseExternalSounds": {
+          "label": "Utiliser des sons externes",
+          "description": "Permet aux membres de lire des sons d'autres espaces et leurs sons personnels."
         }
       },
       "groups": {
@@ -271,14 +279,10 @@
     "title": "Explorer les espaces"
   },
   "expressions": {
-    "emojiLimit": "Malheureusement, la limite actuelle d'émojis que vous pouvez importer est de 100, car l'application est en bêta et le stockage pose encore problème",
-    "emojiLimitMobile": "Limite bêta : {{limit}} émojis par espace",
     "emptyEmojis": "Aucun émoji d'espace pour le moment",
     "emptyStickers": "Aucun sticker d'espace pour le moment",
     "pageDescription": "Importez et gérez des émojis et stickers personnalisés pour cet espace",
-    "pageTitle": "Expressions de l'espace",
-    "stickerLimit": "Malheureusement, la limite actuelle de stickers que vous pouvez importer est de 100, car l'application est en bêta et le stockage pose encore problème",
-    "stickerLimitMobile": "Limite bêta : {{limit}} stickers par espace"
+    "pageTitle": "Expressions de l'espace"
   },
   "invites": {
     "activeLinks": "Liens d'invitation actifs",
@@ -386,7 +390,9 @@
       "general": "Général",
       "integrations": "Intégrations",
       "moderation": "Modération",
-      "people": "Personnes"
+      "people": "Personnes",
+      "content": "Contenu",
+      "space": "Espace"
     },
     "pages": {
       "bans": "Bannissements",
@@ -523,7 +529,9 @@
       "emptySearch": "Aucun membre ne correspond à votre recherche",
       "noEligible": "Aucun membre disponible à ajouter à ce rôle",
       "searchPlaceholder": "Rechercher des membres",
-      "selectedCount": "{{selected}}/{{max}} sélectionnés"
+      "selectedCount": "{{selected}}/{{max}} sélectionnés",
+      "removeFailed": "Impossible de retirer le rôle au membre",
+      "removeFromRole": "Retirer du rôle"
     },
     "membersColumn": "Membres",
     "permissions": {
@@ -663,6 +671,14 @@
         "ManageThreads": {
           "description": "Autoriser les membres à renommer, verrouiller, archiver, épingler et supprimer les fils et les sujets du forum, et à voir tous les fils privés",
           "label": "Gérer les fils"
+        },
+        "UseSoundboard": {
+          "label": "Utiliser la soundboard",
+          "description": "Permet aux membres de lire des sons de la soundboard dans les salons vocaux."
+        },
+        "UseExternalSounds": {
+          "label": "Utiliser des sons externes",
+          "description": "Permet aux membres de lire des sons d'autres espaces et leurs sons personnels."
         }
       },
       "groups": {
@@ -683,7 +699,14 @@
       "members": "Membres",
       "permissions": "Permissions"
     },
-    "unsavedChanges": "Vous avez des modifications non enregistrées !"
+    "unsavedChanges": "Vous avez des modifications non enregistrées !",
+    "preview": {
+      "chat": "Discussion",
+      "memberList": "Liste des membres",
+      "message": "Voici à quoi ressemble ton nom avec ce rôle",
+      "online": "En ligne",
+      "title": "Aperçu"
+    }
   },
   "sheet": {
     "membersCount_one": "{{count}} membre",
@@ -710,7 +733,8 @@
     "switchTo": "Passer à",
     "switchToDirectMessages": "Passer aux messages directs",
     "switchToFeed": "Passer au Feed",
-    "switchToSpaces": "Passer aux espaces"
+    "switchToSpaces": "Passer aux espaces",
+    "noSpaces": "Tu n'es dans aucun espace pour l'instant. Rejoins-en un ou crée le tien."
   },
   "spaceProfile": {
     "changeNickname": "Changer le pseudo",

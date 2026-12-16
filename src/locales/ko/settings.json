@@ -341,8 +341,6 @@
     "animatedStickers": "움직이는 스티커",
     "delete": "삭제",
     "deleteNamed": ":{{name}}: 삭제",
-    "emojiLimitDesktop": "안타깝게도 현재 업로드할 수 있는 이모지 한도는 100개입니다. 앱이 베타 중이라 저장 공간이 아직 문제입니다",
-    "emojiLimitMobile": "베타 한도: 계정당 이모지 {{limit}}개",
     "emojis": "이모지",
     "expressionName": "표현 이름",
     "expressionNamePlaceholder": "표현_이름",
@@ -353,8 +351,6 @@
     "noStickers": "아직 만든 스티커가 없습니다",
     "slotsAvailable_one": "{{count}}개 슬롯 남음",
     "slotsAvailable_other": "{{count}}개 슬롯 남음",
-    "stickerLimitDesktop": "안타깝게도 현재 업로드할 수 있는 스티커 한도는 100개입니다. 앱이 베타 중이라 저장 공간이 아직 문제입니다",
-    "stickerLimitMobile": "베타 한도: 계정당 스티커 {{limit}}개",
     "stickerName": "스티커 이름",
     "stickerNamePlaceholder": "멋진 스티커",
     "stickers": "스티커",
@@ -363,7 +359,47 @@
     "uploadEmojiTitle": "이모지 업로드",
     "uploading": "업로드 중…",
     "uploadSticker": "스티커 업로드",
-    "uploadStickerTitle": "스티커 업로드"
+    "uploadStickerTitle": "스티커 업로드",
+    "edit": "편집",
+    "editSoundTitle": "사운드 편집",
+    "editStickerTitle": "스티커 편집",
+    "emojiFormats": "PNG, JPEG, GIF 또는 WebP, 정사각형으로 잘립니다.",
+    "loadingSounds": "사운드 불러오는 중…",
+    "noMatch": "검색과 일치하는 항목이 없어요",
+    "noSounds": "아직 만든 사운드가 없어요",
+    "playPreview": "재생",
+    "relatedEmoji": "관련 이모지",
+    "relatedEmojiHint": "선택 사항. 이 스티커와 가장 잘 어울리는 이모지예요.",
+    "save": "저장",
+    "saving": "저장 중…",
+    "searchPlaceholder": "이름으로 검색",
+    "soundEmoji": "이모지",
+    "soundEmojiHint": "선택 사항. 사운드보드에서 사운드 옆에 표시돼요.",
+    "soundFormats": "최대 100MB의 MP3 또는 Ogg. 남길 부분을 최대 5.2초까지 고르세요.",
+    "soundLength": "{{seconds}}초",
+    "soundName": "사운드 이름",
+    "soundNamePlaceholder": "에어혼",
+    "soundTooLarge": "이 파일은 100MB보다 커요. 더 작은 파일을 고르세요.",
+    "soundUnreadable": "이 사운드를 읽을 수 없어요. MP3 또는 Ogg 파일을 고르세요.",
+    "soundVolume": "볼륨",
+    "sounds": "사운드",
+    "stickerDescription": "설명",
+    "stickerDescriptionHint": "선택 사항. 다른 사람이 찾는 데 도움이 되고 스크린 리더가 읽어 줘요.",
+    "stickerDescriptionPlaceholder": "손 흔드는 고양이",
+    "stickerFormats": "최대 2MB의 PNG, APNG, GIF 또는 WebP, 최대 320 × 320으로 표시돼요. 움직이는 스티커는 최대 5초까지 가능해요.",
+    "stickerPreviewHint": "스티커는 모양을 유지하고 최대 320 × 320으로 표시돼요.",
+    "stickerTooLarge": "이 파일은 2MB보다 커요. 더 작은 파일을 고르세요.",
+    "stopPreview": "정지",
+    "trimEnd": "끝",
+    "trimHint": "사운드는 최대 {{seconds}}초까지 가능해요. 핸들을 끌어 남길 부분을 고르세요.",
+    "trimPosition": "위치",
+    "trimPositionHint": "원하는 부분으로 이동한 다음 아래에서 세밀하게 조정하세요.",
+    "trimSelection": "{{start}}초부터 {{end}}초까지 남겨요 ({{length}}초).",
+    "trimStart": "시작",
+    "uploadSound": "사운드 업로드",
+    "uploadSoundTitle": "사운드 업로드",
+    "uploadedBy": "{{name}} 님이 업로드",
+    "usage": "{{limit}}개 중 {{used}}개 사용 중."
   },
   "fonts": {
     "actionFailed": "글꼴 작업에 실패했습니다",
@@ -783,7 +819,8 @@
     "voiceSpacePlaceholder": "공간을 선택하세요",
     "yourAccount": "내 Minecraft 계정",
     "yourBridges": "내 브리지",
-    "yourCode": "Minecraft에서 실행하세요."
+    "yourCode": "Minecraft에서 실행하세요.",
+    "banInGameLater": "연결된 서버 중 원격 관리가 켜진 곳이 없어서 지금은 Mutualzz의 브리지에서만 제거돼요. 원격 관리가 켜진 서버가 연결되면 게임에서도 차단돼요."
   },
   "notifications": {
     "clearRecentActivity": "최근 활동 지우기",
@@ -1142,7 +1179,16 @@
         "popout": "팝아웃"
       },
       "widgetCount_one": "모바일 프로필에 위젯 {{count}}개가 있습니다",
-      "widgetCount_other": "모바일 프로필에 위젯 {{count}}개가 있습니다"
+      "widgetCount_other": "모바일 프로필에 위젯 {{count}}개가 있습니다",
+      "arrangeHint": "위젯을 길게 눌러 드래그하면 옮길 수 있어요. 위젯을 누르면 편집할 수 있어요.",
+      "finishArranging": "정렬 완료",
+      "widgetSize": "위젯 크기: {{size}}",
+      "widgetSizeHint": "다음 크기로 바꿔요",
+      "addWidget": "위젯 추가",
+      "widgetsHint": "위젯을 누르면 편집, 길게 누르면 순서를 바꿀 수 있어요.",
+      "previewHint": "저장하지 않은 변경 사항으로 전체 프로필 페이지와 프로필 시트를 확인해요",
+      "bannerPosition": "배너 위치",
+      "bannerPositionHint": "프로필 상단에 보일 배너 부분을 골라요"
     },
     "embed": {
       "kinds": {
@@ -1214,7 +1260,8 @@
         "music": "프로필 음악",
         "badges": "배지",
         "layout": "레이아웃",
-        "typingEmojis": "입력 중 표시"
+        "typingEmojis": "입력 중 표시",
+        "widgets": "모바일 위젯"
       }
     },
     "inspector": {
@@ -1232,7 +1279,10 @@
           "hint": "드래그해서 순서를 바꾸세요. 숨긴 배지는 계정에 남아 있지만 프로필에 표시되지 않습니다.",
           "reset": "기본값으로 초기화",
           "show": "배지 표시",
-          "title": "배지"
+          "title": "배지",
+          "hintMobile": "화살표로 순서를 바꿔요. 숨긴 배지는 계정에 남지만 프로필에는 보이지 않아요.",
+          "moveUp": "{{badge}} 위로",
+          "moveDown": "{{badge}} 아래로"
         },
         "builtIn": "기본 제공",
         "changeTheme": "변경",
@@ -1513,7 +1563,9 @@
         "multipleHint": "선택한 블록을 정렬하거나 간격을 맞추세요. Shift+클릭으로 블록을 추가하거나 제거할 수 있습니다.",
         "page": "페이지 설정",
         "pageHint": "프로필 전체에 적용: 글꼴, 소개, 배너, 배경, 테마, 음악",
-        "pageShort": "페이지"
+        "pageShort": "페이지",
+        "collapsePanel": "패널 접기",
+        "expandPanel": "블록 설정 보기"
       },
       "resetBackgroundColor": "배경색 재설정",
       "rolesHint": "공유 스페이스의 역할을 표시합니다. 방문자는 이 사용자와 공유하는 스페이스의 역할을 봅니다.",
@@ -1559,7 +1611,8 @@
         "friends": "친구",
         "hint": "프로필에서 이 블록을 볼 수 있는 사람입니다. 레이어의 눈 아이콘으로 모두와 나만 보기를 전환할 수 있습니다.",
         "nobody": "나만 보기",
-        "title": "공개 대상"
+        "title": "공개 대상",
+        "widgetHint": "내 프로필에서 이 위젯을 볼 수 있는 사람이에요. 나만 보기 위젯은 위젯 편집에서 나에게 계속 보여요."
       },
       "wavNotSupported": "WAV 파일은 지원되지 않습니다. MP3를 업로드하세요.",
       "writeSomething": "무언가 작성하세요…",
@@ -1573,7 +1626,15 @@
         "showPanels": "패널 표시",
         "zoomIn": "확대",
         "zoomOut": "축소"
-      }
+      },
+      "crop": {
+        "hint": "이미지를 드래그해 보일 부분을 고르세요. 확대하면 더 가까이 볼 수 있어요.",
+        "title": "자르기",
+        "zoom": "확대/축소"
+      },
+      "spotifyLink": "Spotify 트랙 링크",
+      "spotifyLinkInvalid": "open.spotify.com/track/… 같은 Spotify 트랙 링크를 붙여 넣으세요",
+      "spotifyLinked": "Spotify 트랙 연결됨"
     },
     "methodAvatars": "아바타",
     "methodAvatarsDescription": "기본 스타일을 선택하거나 이전 것을 복원하세요",
@@ -1608,7 +1669,12 @@
       "uploadedTrack": "업로드한 트랙",
       "waitingToType": "입력을 마칠 때까지 기다리는 중…",
       "youtube": "YouTube",
-      "youtubePlayer": "YouTube 음악 플레이어"
+      "youtubePlayer": "YouTube 음악 플레이어",
+      "artists": "아티스트",
+      "backToResults": "결과로 돌아가기",
+      "songs": "노래",
+      "songsBy": "{{artist}}의 노래",
+      "spotifyPlayer": "Spotify 플레이어"
     },
     "noPreviousAvatars": "이전 아바타가 아직 없습니다",
     "nowPlaying": {
@@ -1672,7 +1738,8 @@
         "emptyLinks_other": "저장하기 전에 {{count}}개의 링크 위젯에 최소 하나의 링크를 추가하세요",
         "emptyStickers_one": "저장하기 전에 {{count}}개의 스티커 위젯에 대한 스티커를 선택하세요",
         "emptyStickers_other": "저장하기 전에 {{count}}개의 스티커 위젯에 대한 스티커를 선택하세요"
-      }
+      },
+      "copyFromMain": "메인 프로필에서 위젯 복사"
     }
   },
   "registeredGames": {
@@ -2120,7 +2187,8 @@
       "profile": "프로필",
       "dmList": "DM 목록",
       "hoverHint": "행에 마우스를 올리면 움직이는 이미지가 재생돼요.",
-      "addEffectImage": "레이어를 추가하면 프로필에서 효과를 볼 수 있어요."
+      "addEffectImage": "레이어를 추가하면 프로필에서 효과를 볼 수 있어요.",
+      "pressHint": "줄을 길게 누르면 움직이는 이미지가 재생돼요."
     },
     "library": {
       "yours": "내 것",
@@ -2271,7 +2339,8 @@
     "voiceActivity": "음성 감지",
     "voiceActivityDescription": "마이크는 말하는 동안에만 전송됩니다. 음성 감지가 너무 민감하거나 둔하면 감도를 조정하세요.",
     "voiceActivitySection": "음성 감지",
-    "voiceActivityShort": "음성 감지"
+    "voiceActivityShort": "음성 감지",
+    "soundboardVolume": "사운드보드 볼륨"
   },
   "whatsNew": {
     "description": "사용 중인 앱 버전의 업데이트, 최신순",
@@ -2316,5 +2385,19 @@
       "small": "작게",
       "large": "크게"
     }
+  },
+  "nav": {
+    "accessibilityAndLanguage": "접근성 및 언어",
+    "account": "계정",
+    "accounts": "계정",
+    "activity": "활동",
+    "alerts": "알림",
+    "avatar": "아바타",
+    "communication": "소통",
+    "general": "일반",
+    "identity": "정체성",
+    "integrations": "연동",
+    "lookAndFeel": "모양",
+    "security": "보안"
   }
 }

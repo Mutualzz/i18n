@@ -63,7 +63,12 @@
       "softDeleted": "{{actor}} حذف {{target}} حذفًا ناعمًا",
       "tookDownContent": "{{actor}} أزال {{type}} مُبلَغًا عنه",
       "updatedProfile": "{{actor}} حدّث ملف {{target}}",
-      "warned": "{{actor}} حذّر {{target}}"
+      "warned": "{{actor}} حذّر {{target}}",
+      "deletedIncident": "حذف {{actor}} حادثة",
+      "endedMaintenance": "أنهى {{actor}} الصيانة",
+      "postedIncident": "نشر {{actor}} حادثة",
+      "startedMaintenance": "بدأ {{actor}} صيانة",
+      "updatedIncident": "حدّث {{actor}} حادثة"
     },
     "grantedFlag": "منح علامة {{flag}}",
     "grantedSpaceFlag": "منح علامة {{flag}} لمساحة",
@@ -252,13 +257,15 @@
     "safetyReview": "مراجعة الأمان",
     "spaces": "المساحات",
     "support": "الدعم",
-    "users": "المستخدمون"
+    "users": "المستخدمون",
+    "status": "الحالة"
   },
   "pages": {
     "activity": "نشاط الموظفين",
     "changelogs": "سجلات التغيير",
     "playground": "ساحة تجارب الواجهة",
-    "reportDetails": "تفاصيل البلاغ"
+    "reportDetails": "تفاصيل البلاغ",
+    "status": "صفحة الحالة"
   },
   "report": {
     "actionedShort": "اتُّخذ إجراء",
@@ -467,7 +474,21 @@
       "closed": "مغلق",
       "open": "مفتوح",
       "resolved": "محلول"
-    }
+    },
+    "anyCategory": "أي فئة",
+    "assignToMe": "إسنادها إليّ",
+    "details": {
+      "assignee": "مُسندة إلى",
+      "category": "الفئة",
+      "opened": "فُتحت",
+      "platform": "المنصة",
+      "status": "الحالة",
+      "title": "التفاصيل",
+      "user": "المستخدم"
+    },
+    "loadFailed": "تعذر تحميل التذكرة",
+    "unassign": "إلغاء الإسناد",
+    "unassigned": "لا أحد"
   },
   "title": "لوحة الموظفين",
   "user": {
@@ -518,7 +539,10 @@
       "userId": "معرّف المستخدم",
       "username": "اسم المستخدم",
       "verifyReminderSent": "تم إرسال تذكير التوثيق",
-      "yes": "نعم"
+      "yes": "نعم",
+      "uploadedToday": "المرفوع اليوم",
+      "uploadedTodayExempt": "{{used}} (بلا حد)",
+      "uploadedTodayValue": "{{used}} من {{limit}}"
     },
     "modals": {
       "delete": {
@@ -594,5 +618,44 @@
       "revoke": "إلغاء"
     }
   },
-  "working": "جارٍ العمل…"
+  "working": "جارٍ العمل…",
+  "statusAdmin": {
+    "openPage": "فتح صفحة الحالة",
+    "maintenance": {
+      "title": "الصيانة",
+      "description": "يوقف التنبيهات مؤقتًا ولا يؤثر على نسبة التشغيل أثناء النشر.",
+      "minutes": "الدقائق",
+      "reason": "السبب",
+      "reasonPlaceholder": "نشر الخادم",
+      "start": "بدء الصيانة",
+      "end": "إنهاء الصيانة",
+      "running": "مستمرة حتى {{time}}",
+      "started": "بدأت الصيانة",
+      "ended": "انتهت الصيانة"
+    },
+    "incidents": {
+      "new": "حادثة جديدة",
+      "newDescription": "تظهر في صفحة الحالة حتى يتم حلها.",
+      "title": "العنوان",
+      "impact": "التأثير",
+      "status": "الحالة",
+      "message": "الرسالة",
+      "affected": "الخدمات المتأثرة",
+      "post": "نشر الحادثة",
+      "posted": "تم نشر الحادثة",
+      "ongoing": "الحوادث الجارية",
+      "recent": "تم حلها خلال آخر {{days}} يوم",
+      "none": "لا توجد حوادث جارية",
+      "postUpdate": "نشر تحديث",
+      "updated": "تم نشر التحديث",
+      "delete": "حذف",
+      "deleteTitle": "حذف الحادثة",
+      "deleteConfirm": "حذف \"{{title}}\"؟ ستختفي من صفحة الحالة.",
+      "deleted": "تم حذف الحادثة"
+    },
+    "errors": {
+      "generic": "تعذر الوصول إلى مراقب الحالة",
+      "load": "تعذر تحميل بيانات صفحة الحالة"
+    }
+  }
 }

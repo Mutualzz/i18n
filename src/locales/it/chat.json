@@ -104,7 +104,10 @@
     },
     "timestampPicker": "Selettore di data e ora",
     "slowmodeOn": "La modalità lenta è attiva",
-    "slowmodeWait": "La modalità lenta è attiva. Potrai inviare un altro messaggio tra {{time}}."
+    "slowmodeWait": "La modalità lenta è attiva. Potrai inviare un altro messaggio tra {{time}}.",
+    "uploadLimitReached": "Hai raggiunto il limite di caricamento di oggi. Si azzera alle {{time}}.",
+    "uploadQuotaLeft": "Oggi puoi ancora caricare {{remaining}} su {{limit}}",
+    "uploadQuotaOver": "Questi file superano quanto puoi caricare oggi ({{remaining}} rimasti, si azzera alle {{time}})"
   },
   "contextMenu": {
     "pinToOverlay": "Fissa nell'overlay",
@@ -424,7 +427,8 @@
     "post": "Post",
     "postBy": "Post di {{name}}",
     "role": "Ruolo",
-    "unknownRole": "Ruolo sconosciuto"
+    "unknownRole": "Ruolo sconosciuto",
+    "messageLink": "{{name}} › Messaggio"
   },
   "message": {
     "deleteConfirm": "Vuoi davvero eliminare questo messaggio? L'operazione non può essere annullata.",
@@ -483,7 +487,9 @@
     },
     "yourEmojis": "Le tue emoji",
     "yours": "Il tuo",
-    "yourStickers": "I tuoi adesivi"
+    "yourStickers": "I tuoi adesivi",
+    "topEmojis": "Emoji più usate in {{space}}",
+    "topStickers": "Sticker più usati in {{space}}"
   },
   "pins": {
     "count_one": "{{count}} messaggio fissato in questo canale",
@@ -699,7 +705,14 @@
       "userVolume": "Volume utente",
       "video": "Video",
       "volume": "Volume",
-      "volumePercent": "Volume {{value}}%"
+      "volumePercent": "Volume {{value}}%",
+      "muteSoundboard": "Silenzia soundboard",
+      "audioOutput": "Uscita audio",
+      "outputSpeaker": "Altoparlante",
+      "outputPhone": "Telefono",
+      "outputHeadset": "Cuffie",
+      "voiceVideoSettings": "Impostazioni voce e video",
+      "deafenDescription": "Disattiva tutto l'audio"
     },
     "elapsedInChannel": "In voce per {{time}}",
     "errors": {
@@ -766,7 +779,8 @@
       "shareAudioDescription": "Trasmetti l'audio dallo schermo o dalla finestra condivisa",
       "streamQuality": "Qualità dello streaming",
       "streamSettings": "Impostazioni dello streaming",
-      "title": "Condividi lo schermo"
+      "title": "Condividi lo schermo",
+      "systemPickerHint": "Il tuo sistema ti chiederà quale schermo o finestra condividere quando fai clic su Vai in diretta"
     },
     "sharingScreen": "{{name}} sta condividendo il proprio schermo",
     "spaceModerated": {
@@ -789,6 +803,27 @@
       "showOthers": "Mostra gli altri",
       "returnToCall": "Torna alla chiamata",
       "hidePlayer": "Nascondi lettore"
+    },
+    "soundboard": {
+      "empty": "Ancora nessun suono",
+      "emptyHint": "Carica suoni in Impostazioni → Espressioni → Suoni.",
+      "externalLocked": "Qui non puoi usare suoni di altri spazi.",
+      "favorite": "Aggiungi ai preferiti",
+      "favorites": "Preferiti",
+      "frequentlyUsed": "Usati spesso",
+      "noPermission": "Non puoi usare la soundboard in questo canale.",
+      "noResults": "Nessun suono trovato",
+      "play": "Riproduci {{name}}",
+      "playFailed": "Impossibile riprodurre quel suono",
+      "preview": "Anteprima",
+      "search": "Cerca suoni",
+      "spaceMuted": "Non puoi riprodurre suoni mentre un moderatore ti ha silenziato.",
+      "title": "Soundboard",
+      "topSounds": "Suoni più usati in {{space}}",
+      "undeafenToPlay": "Riattiva l'audio per riprodurre suoni.",
+      "unfavorite": "Rimuovi dai preferiti",
+      "volume": "Volume in entrata della soundboard",
+      "yourSounds": "I tuoi suoni"
     }
   },
   "you": "Tu",
@@ -909,5 +944,12 @@
       "start": "Questo è l'inizio di questa discussione"
     },
     "postingTo": "in {{channel}}"
+  },
+  "profilePopout": {
+    "addRole": "Aggiungi ruolo",
+    "removeRole": "Rimuovi {{role}}",
+    "showFewerRoles": "Mostra meno ruoli",
+    "moreRoles_one": "{{count}} altro ruolo",
+    "moreRoles_other": "Altri {{count}} ruoli"
   }
 }

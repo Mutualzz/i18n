@@ -63,7 +63,12 @@
       "softDeleted": "Soft {{actor}} usunięty {{target}}",
       "tookDownContent": "{{actor}} zdjął zgłoszony {{type}}",
       "updatedProfile": "{{actor}} zaktualizował profil {{target}}",
-      "warned": "{{actor}} ostrzegł {{target}}"
+      "warned": "{{actor}} ostrzegł {{target}}",
+      "deletedIncident": "{{actor}} usunął(-ęła) incydent",
+      "endedMaintenance": "{{actor}} zakończył(a) konserwację",
+      "postedIncident": "{{actor}} opublikował(a) incydent",
+      "startedMaintenance": "{{actor}} rozpoczął(-ęła) konserwację",
+      "updatedIncident": "{{actor}} zaktualizował(a) incydent"
     },
     "grantedFlag": "przyznano flagę {{flag}}",
     "grantedSpaceFlag": "nadał(a) przestrzeni flagę {{flag}}",
@@ -252,13 +257,15 @@
     "safetyReview": "Weryfikacja bezpieczeństwa",
     "spaces": "Przestrzenie",
     "support": "Wsparcie",
-    "users": "Użytkownicy"
+    "users": "Użytkownicy",
+    "status": "Status"
   },
   "pages": {
     "activity": "Aktywność personelu",
     "changelogs": "Dziennik zmian",
     "playground": "Plac zabaw UI",
-    "reportDetails": "Szczegóły raportu"
+    "reportDetails": "Szczegóły raportu",
+    "status": "Strona statusu"
   },
   "report": {
     "actionedShort": "Akcja",
@@ -465,7 +472,21 @@
       "closed": "Zamknięte",
       "open": "Otwarte",
       "resolved": "Rozwiązany"
-    }
+    },
+    "anyCategory": "Dowolna kategoria",
+    "assignToMe": "Przypisz do mnie",
+    "details": {
+      "assignee": "Przypisano do",
+      "category": "Kategoria",
+      "opened": "Otwarto",
+      "platform": "Platforma",
+      "status": "Status",
+      "title": "Szczegóły",
+      "user": "Użytkownik"
+    },
+    "loadFailed": "Nie udało się wczytać zgłoszenia",
+    "unassign": "Usuń przypisanie",
+    "unassigned": "Nikt"
   },
   "title": "Panel personelu",
   "user": {
@@ -516,7 +537,10 @@
       "userId": "Identyfikator użytkownika",
       "username": "Nazwa użytkownika",
       "verifyReminderSent": "Wysłano przypomnienie o weryfikacji",
-      "yes": "Tak"
+      "yes": "Tak",
+      "uploadedToday": "Przesłano dziś",
+      "uploadedTodayExempt": "{{used}} (bez limitu)",
+      "uploadedTodayValue": "{{used}} z {{limit}}"
     },
     "modals": {
       "delete": {
@@ -592,5 +616,44 @@
       "revoke": "Unieważnić"
     }
   },
-  "working": "Przetwarzanie…"
+  "working": "Przetwarzanie…",
+  "statusAdmin": {
+    "openPage": "Otwórz stronę statusu",
+    "maintenance": {
+      "title": "Konserwacja",
+      "description": "Wstrzymuje alerty i nie wpływa na dostępność podczas wdrażania.",
+      "minutes": "Minuty",
+      "reason": "Powód",
+      "reasonPlaceholder": "Wdrożenie serwera",
+      "start": "Rozpocznij konserwację",
+      "end": "Zakończ konserwację",
+      "running": "Trwa do {{time}}",
+      "started": "Rozpoczęto konserwację",
+      "ended": "Zakończono konserwację"
+    },
+    "incidents": {
+      "new": "Nowy incydent",
+      "newDescription": "Widoczny na stronie statusu do czasu rozwiązania.",
+      "title": "Tytuł",
+      "impact": "Wpływ",
+      "status": "Status",
+      "message": "Wiadomość",
+      "affected": "Dotknięte usługi",
+      "post": "Opublikuj incydent",
+      "posted": "Opublikowano incydent",
+      "ongoing": "Trwające incydenty",
+      "recent": "Rozwiązane w ciągu ostatnich {{days}} dni",
+      "none": "Brak trwających incydentów",
+      "postUpdate": "Opublikuj aktualizację",
+      "updated": "Opublikowano aktualizację",
+      "delete": "Usuń",
+      "deleteTitle": "Usuń incydent",
+      "deleteConfirm": "Usunąć „{{title}}”? Zniknie ze strony statusu.",
+      "deleted": "Usunięto incydent"
+    },
+    "errors": {
+      "generic": "Nie można połączyć się z monitorem statusu",
+      "load": "Nie udało się wczytać danych strony statusu"
+    }
+  }
 }

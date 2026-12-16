@@ -63,7 +63,12 @@
       "softDeleted": "{{actor}} мягко удалил(а) {{target}}",
       "tookDownContent": "{{actor}} удалил(а) обжалованный {{type}}",
       "updatedProfile": "{{actor}} обновил(а) профиль {{target}}",
-      "warned": "{{actor}} предупредил(а) {{target}}"
+      "warned": "{{actor}} предупредил(а) {{target}}",
+      "deletedIncident": "{{actor}} удалил(а) инцидент",
+      "endedMaintenance": "{{actor}} завершил(а) обслуживание",
+      "postedIncident": "{{actor}} опубликовал(а) инцидент",
+      "startedMaintenance": "{{actor}} начал(а) обслуживание",
+      "updatedIncident": "{{actor}} обновил(а) инцидент"
     },
     "grantedFlag": "выдал(а) флаг {{flag}}",
     "grantedSpaceFlag": "выдал(а) пространству флаг {{flag}}",
@@ -252,13 +257,15 @@
     "safetyReview": "Проверка безопасности",
     "spaces": "Пространства",
     "support": "Поддержка",
-    "users": "Пользователи"
+    "users": "Пользователи",
+    "status": "Статус"
   },
   "pages": {
     "activity": "Активность сотрудников",
     "changelogs": "Журнал изменений",
     "playground": "Песочница UI",
-    "reportDetails": "Детали жалобы"
+    "reportDetails": "Детали жалобы",
+    "status": "Страница статуса"
   },
   "report": {
     "actionedShort": "Меры приняты",
@@ -465,7 +472,21 @@
       "closed": "Закрыто",
       "open": "Открыто",
       "resolved": "Решено"
-    }
+    },
+    "anyCategory": "Любая категория",
+    "assignToMe": "Назначить мне",
+    "details": {
+      "assignee": "Назначено",
+      "category": "Категория",
+      "opened": "Открыто",
+      "platform": "Платформа",
+      "status": "Статус",
+      "title": "Подробности",
+      "user": "Пользователь"
+    },
+    "loadFailed": "Не удалось загрузить обращение",
+    "unassign": "Снять назначение",
+    "unassigned": "Никто"
   },
   "title": "Панель сотрудников",
   "user": {
@@ -516,7 +537,10 @@
       "userId": "ID пользователя",
       "username": "Имя пользователя",
       "verifyReminderSent": "Напоминание о подтверждении отправлено",
-      "yes": "Да"
+      "yes": "Да",
+      "uploadedToday": "Загружено сегодня",
+      "uploadedTodayExempt": "{{used}} (без ограничений)",
+      "uploadedTodayValue": "{{used}} из {{limit}}"
     },
     "modals": {
       "delete": {
@@ -592,5 +616,44 @@
       "revoke": "Отозвать"
     }
   },
-  "working": "Выполняется…"
+  "working": "Выполняется…",
+  "statusAdmin": {
+    "openPage": "Открыть страницу статуса",
+    "maintenance": {
+      "title": "Обслуживание",
+      "description": "Приостанавливает оповещения и не влияет на доступность, пока вы развёртываете.",
+      "minutes": "Минуты",
+      "reason": "Причина",
+      "reasonPlaceholder": "Развёртывание сервера",
+      "start": "Начать обслуживание",
+      "end": "Завершить обслуживание",
+      "running": "Идёт до {{time}}",
+      "started": "Обслуживание начато",
+      "ended": "Обслуживание завершено"
+    },
+    "incidents": {
+      "new": "Новый инцидент",
+      "newDescription": "Показывается на странице статуса, пока не будет решён.",
+      "title": "Заголовок",
+      "impact": "Влияние",
+      "status": "Статус",
+      "message": "Сообщение",
+      "affected": "Затронутые службы",
+      "post": "Опубликовать инцидент",
+      "posted": "Инцидент опубликован",
+      "ongoing": "Текущие инциденты",
+      "recent": "Решённые за последние {{days}} дн.",
+      "none": "Нет текущих инцидентов",
+      "postUpdate": "Опубликовать обновление",
+      "updated": "Обновление опубликовано",
+      "delete": "Удалить",
+      "deleteTitle": "Удалить инцидент",
+      "deleteConfirm": "Удалить «{{title}}»? Он исчезнет со страницы статуса.",
+      "deleted": "Инцидент удалён"
+    },
+    "errors": {
+      "generic": "Не удаётся связаться с монитором статуса",
+      "load": "Не удалось загрузить данные страницы статуса"
+    }
+  }
 }

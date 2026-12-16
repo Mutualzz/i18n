@@ -81,6 +81,21 @@
   },
   "clear": "Temizle",
   "close": "Kapat",
+  "colorPicker": {
+    "addColor": "Renk ekle",
+    "angle": "Açı",
+    "changeFormat": "Biçimi değiştir",
+    "colorStop": "Renk durağı",
+    "gradient": "Gradyan",
+    "hue": "Ton",
+    "pickFromScreen": "Ekrandan seç",
+    "position": "Konum",
+    "recent": "Son",
+    "removeColor": "Rengi kaldır",
+    "saturation": "Doygunluk ve parlaklık",
+    "solid": "Düz",
+    "theme": "Tema"
+  },
   "connection": {
     "audioBlocked": "Tarayıcın ses oynatmayı engelledi",
     "enableAudio": "Sesi etkinleştirmek için tıkla",
@@ -214,13 +229,15 @@
       "effects": "Efektler",
       "tags": "Biçimlendirme etiketleri"
     },
-    "underline": "Altı çizili"
+    "underline": "Altı çizili",
+    "formatting": "Biçimlendirme"
   },
   "media": {
     "download": "İndir",
     "pause": "Duraklat",
     "play": "Oynat",
-    "volume": "Ses"
+    "volume": "Ses",
+    "downloadFailed": "Dosya indirilemedi"
   },
   "minecraft": {
     "skinAlt": "Minecraft cilt",
@@ -469,7 +486,20 @@
     "ticketClosed": "Bu bilet kapalı",
     "ticketClosedHint": "Bu bilet kapalı. Hâlâ yardıma ihtiyacın varsa yeni bir bilet aç.",
     "updatedAt": "{{date}} güncellendi",
-    "writeReply": "Yanıt yaz"
+    "writeReply": "Yanıt yaz",
+    "category": "Kategori",
+    "openedAt": "{{date}} tarihinde açıldı",
+    "pageTitle": "Nasıl yardımcı olabiliriz?",
+    "selectTicket": "Bir bilet seç",
+    "status": {
+      "awaiting_reply": "Destek yanıtladı",
+      "closed": "Kapalı",
+      "open": "Destek bekleniyor",
+      "resolved": "Çözüldü"
+    },
+    "ticketLoadFailed": "Bilet yüklenemedi",
+    "viewTicket": "Bileti görüntüle",
+    "yourOpenTicket": "Açık biletin"
   },
   "tray": {
     "quit": "Çık"
@@ -500,5 +530,62 @@
     "missed_other": "{{count}} güncellemeyi daha kaçırdın",
     "seeAll": "Tüm güncellemeleri gör",
     "title": "Ne var ne yok"
+  },
+  "statusPage": {
+    "affects": "Etkilenen: {{services}}",
+    "daysAgo": "{{days}} gün önce",
+    "groups": {
+      "core": "Temel",
+      "media": "Medya",
+      "other": "Diğer"
+    },
+    "impact": {
+      "minor": "Küçük",
+      "major": "Büyük"
+    },
+    "incidentStatus": {
+      "investigating": "İnceleniyor",
+      "identified": "Neden bulundu",
+      "monitoring": "İzleniyor",
+      "resolved": "Çözüldü"
+    },
+    "latency": "{{latency}} ms",
+    "maintenanceUntil": "{{time}} saatine kadar",
+    "monitorStatus": {
+      "up": "Çalışıyor",
+      "down": "Çalışmıyor",
+      "maintenance": "Bakım",
+      "unknown": "Veri yok"
+    },
+    "monitors": {
+      "app": "Uygulama",
+      "api": "API",
+      "gateway": "Ağ geçidi",
+      "gatewayWebsocket": "Ağ geçidi bağlantısı",
+      "processes": "Sunucu işlemleri",
+      "cdn": "CDN",
+      "voice": "Ses",
+      "bridge": "Minecraft köprüsü",
+      "updates": "Güncellemeler",
+      "git": "Git",
+      "certificates": "Sertifikalar"
+    },
+    "noData": "Veri yok",
+    "noPastIncidents": "Son {{days}} günde olay yok",
+    "overall": {
+      "operational": "Tüm sistemler çalışıyor",
+      "degraded": "Bazı sistemlerde sorun var",
+      "outage": "Büyük kesinti",
+      "maintenance": "Bakım sürüyor"
+    },
+    "pastIncidents": "Geçmiş olaylar",
+    "title": "Mutualzz Durumu",
+    "today": "Bugün",
+    "unreachable": "Durum hizmetine ulaşılamıyor",
+    "unreachableBody": "Durum hizmeti çalışmıyor olabilir. Otomatik olarak yeniden deneniyor.",
+    "upcoming": "Planlı bakım",
+    "updated": "{{time}} güncellendi",
+    "uptime": "{{uptime}} çalışma süresi",
+    "window": "{{start}} - {{end}}"
   }
 }

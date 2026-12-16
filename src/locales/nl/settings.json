@@ -341,8 +341,6 @@
     "animatedStickers": "Geanimeerde stickers",
     "delete": "Verwijderen",
     "deleteNamed": "Verwijder :{{name}}:",
-    "emojiLimitDesktop": "Helaas is de huidige limiet van emoji's die je kunt uploaden 100, omdat de app zich in de bètafase bevindt en opslag voorlopig een probleem is",
-    "emojiLimitMobile": "Bètalimiet: {{limit}} emoji's per account",
     "emojis": "Emoji's",
     "expressionName": "Expressienaam",
     "expressionNamePlaceholder": "expressie_naam",
@@ -353,8 +351,6 @@
     "noStickers": "Er zijn nog geen stickers gemaakt",
     "slotsAvailable_one": "{{count}}-slot beschikbaar",
     "slotsAvailable_other": "{{count}}-slots beschikbaar",
-    "stickerLimitDesktop": "Helaas is de huidige limiet van het aantal stickers dat je kunt uploaden 100, omdat de app zich in de bètafase bevindt en opslag voorlopig een probleem is",
-    "stickerLimitMobile": "Bètalimiet: {{limit}}-stickers per account",
     "stickerName": "Stickernaam",
     "stickerNamePlaceholder": "Mijn coole sticker",
     "stickers": "Stickers",
@@ -363,7 +359,47 @@
     "uploadEmojiTitle": "Emoji uploaden",
     "uploading": "Uploaden…",
     "uploadSticker": "Sticker uploaden",
-    "uploadStickerTitle": "Sticker uploaden"
+    "uploadStickerTitle": "Sticker uploaden",
+    "edit": "Bewerken",
+    "editSoundTitle": "Geluid bewerken",
+    "editStickerTitle": "Sticker bewerken",
+    "emojiFormats": "PNG, JPEG, GIF of WebP, bijgesneden tot een vierkant.",
+    "loadingSounds": "Geluiden laden…",
+    "noMatch": "Niets komt overeen met je zoekopdracht",
+    "noSounds": "Nog geen geluiden gemaakt",
+    "playPreview": "Afspelen",
+    "relatedEmoji": "Bijbehorende emoji",
+    "relatedEmojiHint": "Optioneel. De emoji die het best bij deze sticker past.",
+    "save": "Opslaan",
+    "saving": "Opslaan…",
+    "searchPlaceholder": "Zoeken op naam",
+    "soundEmoji": "Emoji",
+    "soundEmojiHint": "Optioneel. Wordt naast het geluid op het soundboard getoond.",
+    "soundFormats": "MP3 of Ogg tot 100 MB. Kies maximaal 5,2 seconden om te bewaren.",
+    "soundLength": "{{seconds}} s",
+    "soundName": "Geluidsnaam",
+    "soundNamePlaceholder": "Luchthoorn",
+    "soundTooLarge": "Dit bestand is groter dan 100 MB. Kies een kleiner bestand.",
+    "soundUnreadable": "Dit geluid kon niet worden gelezen. Kies een MP3- of Ogg-bestand.",
+    "soundVolume": "Volume",
+    "sounds": "Geluiden",
+    "stickerDescription": "Beschrijving",
+    "stickerDescriptionHint": "Optioneel. Helpt anderen het te vinden en wordt voorgelezen door schermlezers.",
+    "stickerDescriptionPlaceholder": "Een kat die gedag zwaait",
+    "stickerFormats": "PNG, APNG, GIF of WebP tot 2 MB, getoond op maximaal 320 × 320. Geanimeerde stickers mogen tot 5 seconden duren.",
+    "stickerPreviewHint": "Stickers houden hun vorm en worden getoond op maximaal 320 × 320.",
+    "stickerTooLarge": "Dit bestand is groter dan 2 MB. Kies een kleiner bestand.",
+    "stopPreview": "Stoppen",
+    "trimEnd": "Einde",
+    "trimHint": "Geluiden mogen tot {{seconds}} seconden duren. Sleep de schuifjes om het deel te kiezen dat je bewaart.",
+    "trimPosition": "Positie",
+    "trimPositionHint": "Ga naar het deel van het geluid dat je wilt en stel het hieronder precies af.",
+    "trimSelection": "{{start}} s tot {{end}} s wordt bewaard ({{length}} s).",
+    "trimStart": "Begin",
+    "uploadSound": "Geluid uploaden",
+    "uploadSoundTitle": "Geluid uploaden",
+    "uploadedBy": "Geüpload door {{name}}",
+    "usage": "{{used}} van {{limit}} gebruikt."
   },
   "fonts": {
     "actionFailed": "Lettertype-actie mislukt",
@@ -785,7 +821,8 @@
     "voiceSpacePlaceholder": "Selecteer een ruimte",
     "yourAccount": "Je Minecraft-account",
     "yourBridges": "Jouw bridges",
-    "yourCode": "Voer dit uit in Minecraft"
+    "yourCode": "Voer dit uit in Minecraft",
+    "banInGameLater": "Geen enkele verbonden server heeft moderatie op afstand aan, dus voorlopig wordt die persoon alleen uit de bridge op Mutualzz verwijderd. In het spel volgt de ban zodra er een server met moderatie op afstand verbinding maakt."
   },
   "notifications": {
     "clearRecentActivity": "Recente activiteit wissen",
@@ -1144,7 +1181,16 @@
         "popout": "Pop-out"
       },
       "widgetCount_one": "{{count}}-widget op uw mobiele profiel",
-      "widgetCount_other": "{{count}}-widgets op uw mobiele profiel"
+      "widgetCount_other": "{{count}}-widgets op uw mobiele profiel",
+      "arrangeHint": "Houd een widget vast en sleep om hem te verplaatsen. Tik op een widget om hem te bewerken.",
+      "finishArranging": "Klaar met indelen",
+      "widgetSize": "Widgetgrootte: {{size}}",
+      "widgetSizeHint": "Schakelt naar de volgende grootte",
+      "addWidget": "Widget toevoegen",
+      "widgetsHint": "Tik op een widget om hem te bewerken. Houd hem vast om te herschikken.",
+      "previewHint": "Bekijk je volledige profielpagina en profielblad met je niet-opgeslagen wijzigingen",
+      "bannerPosition": "Bannerpositie",
+      "bannerPositionHint": "Kies welk deel van je banner bovenaan je profiel staat"
     },
     "embed": {
       "kinds": {
@@ -1216,7 +1262,8 @@
         "music": "Profielmuziek",
         "badges": "Badges",
         "layout": "Lay-out",
-        "typingEmojis": "Typindicator"
+        "typingEmojis": "Typindicator",
+        "widgets": "Mobiele widgets"
       }
     },
     "inspector": {
@@ -1234,7 +1281,10 @@
           "hint": "Sleep om de volgorde te wijzigen. Verborgen badges blijven op je account, maar worden niet op je profiel getoond.",
           "reset": "Standaard herstellen",
           "show": "Badge tonen",
-          "title": "Badges"
+          "title": "Badges",
+          "hintMobile": "Gebruik de pijlen om te herschikken. Verborgen badges blijven op je account, maar worden niet op je profiel getoond.",
+          "moveUp": "{{badge}} omhoog",
+          "moveDown": "{{badge}} omlaag"
         },
         "builtIn": "Ingebouwd",
         "changeTheme": "Wijzigen",
@@ -1515,7 +1565,9 @@
         "multipleHint": "Lijn de geselecteerde blokken uit of verdeel ze. Shift-klik om blokken toe te voegen of te verwijderen.",
         "page": "Pagina-instellingen",
         "pageHint": "Geldt voor je hele profiel: lettertype, bio, banner, achtergrond, thema en muziek",
-        "pageShort": "Pagina"
+        "pageShort": "Pagina",
+        "collapsePanel": "Paneel inklappen",
+        "expandPanel": "Blokinstellingen tonen"
       },
       "resetBackgroundColor": "Achtergrondkleur opnieuw instellen",
       "rolesHint": "Geeft rollen uit een gedeelde ruimte weer. Kijkers zien rollen uit ruimtes die ze delen met deze gebruiker.",
@@ -1561,7 +1613,8 @@
         "friends": "Vrienden",
         "hint": "Wie dit blok op je profiel kan zien. Het oog in Lagen wisselt tussen Iedereen en Alleen ik.",
         "nobody": "Alleen ik",
-        "title": "Zichtbaar voor"
+        "title": "Zichtbaar voor",
+        "widgetHint": "Wie deze widget op je profiel kan zien. Widgets voor Alleen ik blijven zichtbaar voor jou in Widgets bewerken."
       },
       "wavNotSupported": "WAV-bestanden worden niet ondersteund. Upload een MP3.",
       "writeSomething": "Schrijf iets…",
@@ -1575,7 +1628,15 @@
         "showPanels": "Laat panelen zien",
         "zoomIn": "Inzoomen",
         "zoomOut": "Uitzoomen"
-      }
+      },
+      "crop": {
+        "hint": "Sleep de afbeelding om te kiezen welk deel zichtbaar is. Zoom in om dichterbij te komen.",
+        "title": "Bijsnijden",
+        "zoom": "Zoom"
+      },
+      "spotifyLink": "Spotify-nummerlink",
+      "spotifyLinkInvalid": "Plak een Spotify-nummerlink, zoals open.spotify.com/track/…",
+      "spotifyLinked": "Spotify-nummer gekoppeld"
     },
     "methodAvatars": "Avatars",
     "methodAvatarsDescription": "Kies een standaardstijl of herstel een vorige",
@@ -1610,7 +1671,12 @@
       "uploadedTrack": "Geüpload nummer",
       "waitingToType": "Ik wacht tot je klaar bent met typen…",
       "youtube": "YouTube",
-      "youtubePlayer": "YouTube-muziekspeler"
+      "youtubePlayer": "YouTube-muziekspeler",
+      "artists": "Artiesten",
+      "backToResults": "Terug naar resultaten",
+      "songs": "Nummers",
+      "songsBy": "Nummers van {{artist}}",
+      "spotifyPlayer": "Spotify-speler"
     },
     "noPreviousAvatars": "Nog geen eerdere avatars",
     "nowPlaying": {
@@ -1674,7 +1740,8 @@
         "emptyLinks_other": "Voeg ten minste één link toe aan {{count}}-linkwidgets voordat u deze opslaat",
         "emptyStickers_one": "Kies stickers voor de {{count}}-stickerwidget voordat u opslaat",
         "emptyStickers_other": "Kies stickers voor {{count}}-stickerwidgets voordat u deze opslaat"
-      }
+      },
+      "copyFromMain": "Widgets kopiëren van hoofdprofiel"
     }
   },
   "registeredGames": {
@@ -2122,7 +2189,8 @@
       "profile": "Profiel",
       "dmList": "DM-lijst",
       "hoverHint": "Beweeg over een rij om geanimeerde afbeeldingen af te spelen.",
-      "addEffectImage": "Voeg een laag toe om je effect op het profiel te zien."
+      "addEffectImage": "Voeg een laag toe om je effect op het profiel te zien.",
+      "pressHint": "Houd een rij ingedrukt om geanimeerde afbeeldingen af te spelen."
     },
     "library": {
       "yours": "Van jou",
@@ -2273,7 +2341,8 @@
     "voiceActivity": "Spraakactiviteit",
     "voiceActivityDescription": "Uw microfoon zendt alleen uit terwijl u spreekt. Pas de gevoeligheid aan als stemdetectie te gevoelig of niet gevoelig genoeg aanvoelt.",
     "voiceActivitySection": "Stemactiviteit",
-    "voiceActivityShort": "Stemactiviteit"
+    "voiceActivityShort": "Stemactiviteit",
+    "soundboardVolume": "Soundboardvolume"
   },
   "whatsNew": {
     "description": "Updates voor jouw versie van de app, nieuwste eerst",
@@ -2318,5 +2387,19 @@
       "small": "Klein",
       "large": "Groot"
     }
+  },
+  "nav": {
+    "accessibilityAndLanguage": "Toegankelijkheid & taal",
+    "account": "Account",
+    "accounts": "Accounts",
+    "activity": "Activiteit",
+    "alerts": "Meldingen",
+    "avatar": "Avatar",
+    "communication": "Communicatie",
+    "general": "Algemeen",
+    "identity": "Identiteit",
+    "integrations": "Integraties",
+    "lookAndFeel": "Uiterlijk",
+    "security": "Beveiliging"
   }
 }

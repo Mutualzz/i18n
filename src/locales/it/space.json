@@ -163,6 +163,14 @@
         "ViewChannel": {
           "description": "Consenti ai membri di visualizzare questo canale",
           "label": "Visualizza canale"
+        },
+        "UseSoundboard": {
+          "label": "Usa soundboard",
+          "description": "Consente ai membri di riprodurre suoni dalla soundboard nei canali vocali."
+        },
+        "UseExternalSounds": {
+          "label": "Usa suoni esterni",
+          "description": "Consente ai membri di riprodurre suoni di altri spazi e i propri suoni personali."
         }
       },
       "groups": {
@@ -271,14 +279,10 @@
     "title": "Esplora spazi"
   },
   "expressions": {
-    "emojiLimit": "Purtroppo il limite attuale di emoji che puoi caricare è 100, dato che l'app è in versione beta e per ora lo spazio di archiviazione è un problema",
-    "emojiLimitMobile": "Limite beta: emoji {{limit}} per spazio",
     "emptyEmojis": "Nessun emoji spaziale ancora",
     "emptyStickers": "Nessun adesivo spaziale ancora",
     "pageDescription": "Carica e gestisci emoji e adesivi personalizzati per questo spazio",
-    "pageTitle": "Espressioni spaziali",
-    "stickerLimit": "Purtroppo il limite attuale di adesivi che puoi caricare è 100, poiché l'app è in versione beta e per ora lo spazio di archiviazione è un problema",
-    "stickerLimitMobile": "Limite beta: adesivi {{limit}} per spazio"
+    "pageTitle": "Espressioni spaziali"
   },
   "invites": {
     "activeLinks": "Collegamenti di invito attivi",
@@ -386,7 +390,9 @@
       "general": "Generale",
       "integrations": "Integrazioni",
       "moderation": "Moderazione",
-      "people": "Persone"
+      "people": "Persone",
+      "content": "Contenuti",
+      "space": "Spazio"
     },
     "pages": {
       "bans": "Ban",
@@ -523,7 +529,9 @@
       "emptySearch": "Nessun membro corrisponde alla tua ricerca",
       "noEligible": "Nessun membro disponibile da aggiungere a questo ruolo",
       "searchPlaceholder": "Cerca membri",
-      "selectedCount": "{{selected}}/{{max}} selezionato"
+      "selectedCount": "{{selected}}/{{max}} selezionato",
+      "removeFailed": "Impossibile rimuovere il ruolo dal membro",
+      "removeFromRole": "Rimuovi dal ruolo"
     },
     "membersColumn": "Membri",
     "permissions": {
@@ -663,6 +671,14 @@
         "ManageThreads": {
           "description": "Consenti ai membri di rinominare, bloccare, archiviare, fissare ed eliminare thread e discussioni del forum, e di vedere tutti i thread privati",
           "label": "Gestisci i thread"
+        },
+        "UseSoundboard": {
+          "label": "Usa soundboard",
+          "description": "Consente ai membri di riprodurre suoni dalla soundboard nei canali vocali."
+        },
+        "UseExternalSounds": {
+          "label": "Usa suoni esterni",
+          "description": "Consente ai membri di riprodurre suoni di altri spazi e i propri suoni personali."
         }
       },
       "groups": {
@@ -683,7 +699,14 @@
       "members": "Membri",
       "permissions": "Permessi"
     },
-    "unsavedChanges": "Hai modifiche non salvate!"
+    "unsavedChanges": "Hai modifiche non salvate!",
+    "preview": {
+      "chat": "Chat",
+      "memberList": "Elenco membri",
+      "message": "Ecco come appare il tuo nome con questo ruolo",
+      "online": "Online",
+      "title": "Anteprima"
+    }
   },
   "sheet": {
     "membersCount_one": "{{count}} membro",
@@ -710,7 +733,8 @@
     "switchTo": "Passa a",
     "switchToDirectMessages": "Passa ai Messaggi Diretti",
     "switchToFeed": "Passa a Feed",
-    "switchToSpaces": "Passa a Spazi"
+    "switchToSpaces": "Passa a Spazi",
+    "noSpaces": "Non sei ancora in nessuno spazio. Unisciti a uno o crea il tuo."
   },
   "spaceProfile": {
     "changeNickname": "Cambia nickname",

@@ -63,7 +63,12 @@
       "softDeleted": "{{actor}} zacht verwijderd {{target}}",
       "tookDownContent": "{{actor}} heeft een gemelde {{type}} uitgeschakeld",
       "updatedProfile": "{{actor}} heeft het profiel van {{target}} bijgewerkt",
-      "warned": "{{actor}} waarschuwde {{target}}"
+      "warned": "{{actor}} waarschuwde {{target}}",
+      "deletedIncident": "{{actor}} heeft een incident verwijderd",
+      "endedMaintenance": "{{actor}} heeft onderhoud beëindigd",
+      "postedIncident": "{{actor}} heeft een incident geplaatst",
+      "startedMaintenance": "{{actor}} heeft onderhoud gestart",
+      "updatedIncident": "{{actor}} heeft een incident bijgewerkt"
     },
     "grantedFlag": "verleende de {{flag}}-vlag",
     "grantedSpaceFlag": "heeft een space de vlag {{flag}} gegeven",
@@ -252,13 +257,15 @@
     "safetyReview": "Veiligheidscontrole",
     "spaces": "Spaces",
     "support": "Ondersteuning",
-    "users": "Gebruikers"
+    "users": "Gebruikers",
+    "status": "Status"
   },
   "pages": {
     "activity": "Personeelsactiviteit",
     "changelogs": "Wijzigingslogboeken",
     "playground": "UI-playground",
-    "reportDetails": "Rapportdetails"
+    "reportDetails": "Rapportdetails",
+    "status": "Statuspagina"
   },
   "report": {
     "actionedShort": "Actie ondernomen",
@@ -463,7 +470,21 @@
       "closed": "Gesloten",
       "open": "Openen",
       "resolved": "Opgelost"
-    }
+    },
+    "anyCategory": "Elke categorie",
+    "assignToMe": "Aan mij toewijzen",
+    "details": {
+      "assignee": "Toegewezen aan",
+      "category": "Categorie",
+      "opened": "Geopend",
+      "platform": "Platform",
+      "status": "Status",
+      "title": "Details",
+      "user": "Gebruiker"
+    },
+    "loadFailed": "Ticket kon niet worden geladen",
+    "unassign": "Toewijzing opheffen",
+    "unassigned": "Niemand"
   },
   "title": "Staffpaneel",
   "user": {
@@ -514,7 +535,10 @@
       "userId": "Gebruikers-ID",
       "username": "Gebruikersnaam",
       "verifyReminderSent": "Verificatieherinnering verzonden",
-      "yes": "Ja"
+      "yes": "Ja",
+      "uploadedToday": "Vandaag geüpload",
+      "uploadedTodayExempt": "{{used}} (onbeperkt)",
+      "uploadedTodayValue": "{{used}} van {{limit}}"
     },
     "modals": {
       "delete": {
@@ -590,5 +614,44 @@
       "revoke": "Herroepen"
     }
   },
-  "working": "Bezig…"
+  "working": "Bezig…",
+  "statusAdmin": {
+    "openPage": "Statuspagina openen",
+    "maintenance": {
+      "title": "Onderhoud",
+      "description": "Pauzeert meldingen en laat de uptime ongemoeid terwijl je deployt.",
+      "minutes": "Minuten",
+      "reason": "Reden",
+      "reasonPlaceholder": "Server-deploy",
+      "start": "Onderhoud starten",
+      "end": "Onderhoud beëindigen",
+      "running": "Loopt tot {{time}}",
+      "started": "Onderhoud gestart",
+      "ended": "Onderhoud beëindigd"
+    },
+    "incidents": {
+      "new": "Nieuw incident",
+      "newDescription": "Staat op de statuspagina tot het is opgelost.",
+      "title": "Titel",
+      "impact": "Impact",
+      "status": "Status",
+      "message": "Bericht",
+      "affected": "Getroffen diensten",
+      "post": "Incident plaatsen",
+      "posted": "Incident geplaatst",
+      "ongoing": "Lopende incidenten",
+      "recent": "Opgelost in de afgelopen {{days}} dagen",
+      "none": "Geen lopende incidenten",
+      "postUpdate": "Update plaatsen",
+      "updated": "Update geplaatst",
+      "delete": "Verwijderen",
+      "deleteTitle": "Incident verwijderen",
+      "deleteConfirm": "\"{{title}}\" verwijderen? Het verdwijnt van de statuspagina.",
+      "deleted": "Incident verwijderd"
+    },
+    "errors": {
+      "generic": "De statusmonitor is niet bereikbaar",
+      "load": "De gegevens van de statuspagina konden niet worden geladen"
+    }
+  }
 }

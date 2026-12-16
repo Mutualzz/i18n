@@ -341,8 +341,6 @@
     "animatedStickers": "动态贴纸",
     "delete": "删除",
     "deleteNamed": "删除 :{{name}}:",
-    "emojiLimitDesktop": "很遗憾，由于应用仍处于测试阶段且存储空间有限，当前表情符号上传数量上限为 100 个",
-    "emojiLimitMobile": "测试版限制：每个账户最多 {{limit}} 个表情符号",
     "emojis": "表情符号",
     "expressionName": "表情名称",
     "expressionNamePlaceholder": "表达式名称",
@@ -353,8 +351,6 @@
     "noStickers": "尚未创建任何贴纸",
     "slotsAvailable_one": "剩余 {{count}} 个槽位",
     "slotsAvailable_other": "剩余 {{count}} 个槽位",
-    "stickerLimitDesktop": "很遗憾，由于应用仍处于测试阶段且存储空间有限，当前贴纸上传数量上限为 100 个",
-    "stickerLimitMobile": "测试版限制：每个账户最多 {{limit}} 个贴纸",
     "stickerName": "贴纸名称",
     "stickerNamePlaceholder": "我的酷炫贴纸",
     "stickers": "贴纸",
@@ -363,7 +359,47 @@
     "uploadEmojiTitle": "上传表情符号",
     "uploading": "上传中…",
     "uploadSticker": "上传贴纸",
-    "uploadStickerTitle": "上传贴纸"
+    "uploadStickerTitle": "上传贴纸",
+    "edit": "编辑",
+    "editSoundTitle": "编辑音效",
+    "editStickerTitle": "编辑贴纸",
+    "emojiFormats": "PNG、JPEG、GIF 或 WebP，裁剪为正方形。",
+    "loadingSounds": "正在加载音效…",
+    "noMatch": "没有符合搜索的结果",
+    "noSounds": "还没有创建音效",
+    "playPreview": "播放",
+    "relatedEmoji": "相关表情",
+    "relatedEmojiHint": "可选。最适合这个贴纸的表情。",
+    "save": "保存",
+    "saving": "正在保存…",
+    "searchPlaceholder": "按名称搜索",
+    "soundEmoji": "表情",
+    "soundEmojiHint": "可选。在音效板中显示在音效旁边。",
+    "soundFormats": "最大 100 MB 的 MP3 或 Ogg。最多选择 5.2 秒保留。",
+    "soundLength": "{{seconds}} 秒",
+    "soundName": "音效名称",
+    "soundNamePlaceholder": "气笛",
+    "soundTooLarge": "此文件超过 100 MB，请选择更小的文件。",
+    "soundUnreadable": "无法读取此音效，请选择 MP3 或 Ogg 文件。",
+    "soundVolume": "音量",
+    "sounds": "音效",
+    "stickerDescription": "描述",
+    "stickerDescriptionHint": "可选。帮助他人找到它，屏幕阅读器会朗读。",
+    "stickerDescriptionPlaceholder": "挥手的猫",
+    "stickerFormats": "最大 2 MB 的 PNG、APNG、GIF 或 WebP，最大显示为 320 × 320。动态贴纸最长 5 秒。",
+    "stickerPreviewHint": "贴纸保持原有形状，最大显示为 320 × 320。",
+    "stickerTooLarge": "此文件超过 2 MB，请选择更小的文件。",
+    "stopPreview": "停止",
+    "trimEnd": "结束",
+    "trimHint": "音效最长 {{seconds}} 秒。拖动手柄选择要保留的部分。",
+    "trimPosition": "位置",
+    "trimPositionHint": "跳到你想要的部分，然后在下方微调。",
+    "trimSelection": "保留 {{start}} 秒到 {{end}} 秒（{{length}} 秒）。",
+    "trimStart": "开始",
+    "uploadSound": "上传音效",
+    "uploadSoundTitle": "上传音效",
+    "uploadedBy": "由 {{name}} 上传",
+    "usage": "已使用 {{used}}/{{limit}}。"
   },
   "fonts": {
     "actionFailed": "字体操作失败",
@@ -783,7 +819,8 @@
     "voiceSpacePlaceholder": "选择一个空间",
     "yourAccount": "你的 Minecraft 账户",
     "yourBridges": "你的桥梁",
-    "yourCode": "在 Minecraft 中运行"
+    "yourCode": "在 Minecraft 中运行",
+    "banInGameLater": "没有已连接的服务器开启远程管理，所以目前只会将其从 Mutualzz 的桥接中移除。一旦有开启远程管理的服务器连接，就会在游戏中封禁。"
   },
   "notifications": {
     "clearRecentActivity": "清除最近的活动",
@@ -1142,7 +1179,16 @@
         "popout": "弹出窗口"
       },
       "widgetCount_one": "您的移动端个人资料上有 {{count}} 个小组件",
-      "widgetCount_other": "您的移动端个人资料上有 {{count}} 个小组件"
+      "widgetCount_other": "您的移动端个人资料上有 {{count}} 个小组件",
+      "arrangeHint": "按住小组件并拖动即可移动，点按小组件即可编辑。",
+      "finishArranging": "完成排列",
+      "widgetSize": "小组件尺寸：{{size}}",
+      "widgetSizeHint": "切换到下一个尺寸",
+      "addWidget": "添加小组件",
+      "widgetsHint": "点按小组件进行编辑，按住可重新排列。",
+      "previewHint": "查看带有未保存更改的完整个人资料页面和资料卡片",
+      "bannerPosition": "横幅位置",
+      "bannerPositionHint": "选择横幅在个人资料顶部显示的部分"
     },
     "embed": {
       "kinds": {
@@ -1214,7 +1260,8 @@
         "music": "个人音乐",
         "badges": "徽章",
         "layout": "布局",
-        "typingEmojis": "输入提示"
+        "typingEmojis": "输入提示",
+        "widgets": "移动端小组件"
       }
     },
     "inspector": {
@@ -1232,7 +1279,10 @@
           "hint": "拖动以重新排序。隐藏的徽章仍保留在你的账户中，但不会显示在个人资料上。",
           "reset": "恢复默认",
           "show": "显示徽章",
-          "title": "徽章"
+          "title": "徽章",
+          "hintMobile": "使用箭头调整顺序。隐藏的徽章会保留在账号中，但不会显示在个人资料上。",
+          "moveUp": "上移 {{badge}}",
+          "moveDown": "下移 {{badge}}"
         },
         "builtIn": "内置",
         "changeTheme": "更改",
@@ -1513,7 +1563,9 @@
         "multipleHint": "对齐或均匀分布选中的板块。按住 Shift 点击可添加或移除板块。",
         "page": "页面设置",
         "pageHint": "应用于整个个人资料：字体、简介、横幅、背景、主题和音乐",
-        "pageShort": "页面"
+        "pageShort": "页面",
+        "collapsePanel": "收起面板",
+        "expandPanel": "显示区块设置"
       },
       "resetBackgroundColor": "重置背景颜色",
       "rolesHint": "显示共同空间中的身份组。查看者将看到他们与该用户共同空间中的身份组。",
@@ -1559,7 +1611,8 @@
         "friends": "好友",
         "hint": "谁能在你的个人资料上看到此板块。图层中的眼睛图标可在“所有人”和“仅自己”之间切换。",
         "nobody": "仅自己",
-        "title": "可见范围"
+        "title": "可见范围",
+        "widgetHint": "谁可以在你的个人资料中看到此小组件。仅自己可见的小组件仍会在编辑小组件中对你显示。"
       },
       "wavNotSupported": "不支持 WAV 文件。请上传 MP3。",
       "writeSomething": "写点什么…",
@@ -1573,7 +1626,15 @@
         "showPanels": "显示面板",
         "zoomIn": "放大",
         "zoomOut": "缩小"
-      }
+      },
+      "crop": {
+        "hint": "拖动图片选择显示的部分，放大可看得更近。",
+        "title": "裁剪",
+        "zoom": "缩放"
+      },
+      "spotifyLink": "Spotify 歌曲链接",
+      "spotifyLinkInvalid": "粘贴 Spotify 歌曲链接，例如 open.spotify.com/track/…",
+      "spotifyLinked": "已关联 Spotify 歌曲"
     },
     "methodAvatars": "头像",
     "methodAvatarsDescription": "选择默认样式或恢复之前使用过的头像",
@@ -1608,7 +1669,12 @@
       "uploadedTrack": "已上传的曲目",
       "waitingToType": "等待您停止输入…",
       "youtube": "YouTube",
-      "youtubePlayer": "YouTube 音乐播放器"
+      "youtubePlayer": "YouTube 音乐播放器",
+      "artists": "艺人",
+      "backToResults": "返回结果",
+      "songs": "歌曲",
+      "songsBy": "{{artist}} 的歌曲",
+      "spotifyPlayer": "Spotify 播放器"
     },
     "noPreviousAvatars": "暂无历史头像",
     "nowPlaying": {
@@ -1672,7 +1738,8 @@
         "emptyLinks_other": "保存前，请为 {{count}} 个链接小组件添加至少一个链接",
         "emptyStickers_one": "保存前，请为 {{count}} 个贴纸小组件选择贴纸",
         "emptyStickers_other": "保存前，请为 {{count}} 个贴纸小组件选择贴纸"
-      }
+      },
+      "copyFromMain": "从主个人资料复制小组件"
     }
   },
   "registeredGames": {
@@ -2120,7 +2187,8 @@
       "profile": "个人资料",
       "dmList": "私信列表",
       "hoverHint": "将鼠标悬停在某一行上即可播放动态图片。",
-      "addEffectImage": "添加图层即可在个人资料上看到特效。"
+      "addEffectImage": "添加图层即可在个人资料上看到特效。",
+      "pressHint": "按住一行即可播放动态图片。"
     },
     "library": {
       "yours": "你的",
@@ -2271,7 +2339,8 @@
     "voiceActivity": "语音活动",
     "voiceActivityDescription": "仅在您说话时传输麦克风信号。如果语音检测过于灵敏或不够灵敏，请调整灵敏度。",
     "voiceActivitySection": "语音活动",
-    "voiceActivityShort": "语音活动"
+    "voiceActivityShort": "语音活动",
+    "soundboardVolume": "音效板音量"
   },
   "whatsNew": {
     "description": "你所用版本的更新，最新的在前",
@@ -2316,5 +2385,19 @@
       "small": "小",
       "large": "大"
     }
+  },
+  "nav": {
+    "accessibilityAndLanguage": "无障碍和语言",
+    "account": "账号",
+    "accounts": "账号",
+    "activity": "活动",
+    "alerts": "提醒",
+    "avatar": "头像",
+    "communication": "交流",
+    "general": "常规",
+    "identity": "身份",
+    "integrations": "集成",
+    "lookAndFeel": "外观",
+    "security": "安全"
   }
 }

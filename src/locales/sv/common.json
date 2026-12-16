@@ -81,6 +81,21 @@
   },
   "clear": "Rensa",
   "close": "Stäng",
+  "colorPicker": {
+    "addColor": "Lägg till färg",
+    "angle": "Vinkel",
+    "changeFormat": "Byt format",
+    "colorStop": "Färgstopp",
+    "gradient": "Övertoning",
+    "hue": "Nyans",
+    "pickFromScreen": "Välj från skärmen",
+    "position": "Position",
+    "recent": "Senaste",
+    "removeColor": "Ta bort färg",
+    "saturation": "Mättnad och ljusstyrka",
+    "solid": "Enfärgad",
+    "theme": "Tema"
+  },
   "connection": {
     "audioBlocked": "Din webbläsare blockerade uppspelning av röstljud",
     "enableAudio": "Klicka för att aktivera ljud",
@@ -214,13 +229,15 @@
       "effects": "Effekter",
       "tags": "Formateringstaggar"
     },
-    "underline": "Understruken"
+    "underline": "Understruken",
+    "formatting": "Formatering"
   },
   "media": {
     "download": "Ladda ner",
     "pause": "Pausa",
     "play": "Spela",
-    "volume": "Volym"
+    "volume": "Volym",
+    "downloadFailed": "Det gick inte att ladda ned filen"
   },
   "minecraft": {
     "skinAlt": "Minecraft-skin",
@@ -469,7 +486,20 @@
     "ticketClosed": "Det här ärendet är stängt",
     "ticketClosedHint": "Det här ärendet är stängt. Öppna ett nytt ärende om du fortfarande behöver hjälp.",
     "updatedAt": "uppdaterad {{date}}",
-    "writeReply": "Skriv ett svar"
+    "writeReply": "Skriv ett svar",
+    "category": "Kategori",
+    "openedAt": "Öppnad {{date}}",
+    "pageTitle": "Hur kan vi hjälpa till?",
+    "selectTicket": "Välj ett ärende",
+    "status": {
+      "awaiting_reply": "Supporten har svarat",
+      "closed": "Stängt",
+      "open": "Väntar på support",
+      "resolved": "Löst"
+    },
+    "ticketLoadFailed": "Det gick inte att läsa in ärendet",
+    "viewTicket": "Visa ärende",
+    "yourOpenTicket": "Ditt öppna ärende"
   },
   "tray": {
     "quit": "Avsluta"
@@ -500,5 +530,62 @@
     "missed_other": "Du har missat {{count}} uppdateringar till",
     "seeAll": "Visa alla uppdateringar",
     "title": "Nyheter"
+  },
+  "statusPage": {
+    "affects": "Påverkar {{services}}",
+    "daysAgo": "för {{days}} dagar sedan",
+    "groups": {
+      "core": "Kärna",
+      "media": "Media",
+      "other": "Övrigt"
+    },
+    "impact": {
+      "minor": "Mindre",
+      "major": "Allvarlig"
+    },
+    "incidentStatus": {
+      "investigating": "Undersöks",
+      "identified": "Orsak hittad",
+      "monitoring": "Övervakas",
+      "resolved": "Löst"
+    },
+    "latency": "{{latency}} ms",
+    "maintenanceUntil": "Till {{time}}",
+    "monitorStatus": {
+      "up": "I drift",
+      "down": "Nere",
+      "maintenance": "Underhåll",
+      "unknown": "Inga data"
+    },
+    "monitors": {
+      "app": "App",
+      "api": "API",
+      "gateway": "Gateway",
+      "gatewayWebsocket": "Gatewayanslutning",
+      "processes": "Serverprocesser",
+      "cdn": "CDN",
+      "voice": "Röst",
+      "bridge": "Minecraft-brygga",
+      "updates": "Uppdateringar",
+      "git": "Git",
+      "certificates": "Certifikat"
+    },
+    "noData": "Inga data",
+    "noPastIncidents": "Inga incidenter de senaste {{days}} dagarna",
+    "overall": {
+      "operational": "Alla system i drift",
+      "degraded": "Vissa system har problem",
+      "outage": "Större avbrott",
+      "maintenance": "Underhåll pågår"
+    },
+    "pastIncidents": "Tidigare incidenter",
+    "title": "Mutualzz-status",
+    "today": "I dag",
+    "unreachable": "Det går inte att nå statustjänsten",
+    "unreachableBody": "Statustjänsten kan vara nere. Försöker igen automatiskt.",
+    "upcoming": "Planerat underhåll",
+    "updated": "Uppdaterad {{time}}",
+    "uptime": "{{uptime}} drifttid",
+    "window": "{{start}} till {{end}}"
   }
 }

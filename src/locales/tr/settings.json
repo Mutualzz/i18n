@@ -341,8 +341,6 @@
     "animatedStickers": "Animasyonlu Çıkartmalar",
     "delete": "Sil",
     "deleteNamed": ":{{name}}: sil",
-    "emojiLimitDesktop": "Maalesef yükleyebileceğin emoji limiti şu an 100; uygulama beta aşamasında ve depolama şimdilik sorun",
-    "emojiLimitMobile": "Beta limiti: hesap başına {{limit}} emoji",
     "emojis": "Emojiler",
     "expressionName": "İfade Adı",
     "expressionNamePlaceholder": "ifade_adı",
@@ -353,8 +351,6 @@
     "noStickers": "Henüz çıkartma oluşturulmadı",
     "slotsAvailable_one": "{{count}} yuva kullanılabilir",
     "slotsAvailable_other": "{{count}} yuva kullanılabilir",
-    "stickerLimitDesktop": "Maalesef yükleyebileceğin çıkartma limiti şu an 100; uygulama beta aşamasında ve depolama şimdilik sorun",
-    "stickerLimitMobile": "Beta limiti: hesap başına {{limit}} çıkartma",
     "stickerName": "Çıkartma Adı",
     "stickerNamePlaceholder": "Harika Çıkartmam",
     "stickers": "Çıkartmalar",
@@ -363,7 +359,47 @@
     "uploadEmojiTitle": "Emoji yükle",
     "uploading": "Yükleniyor…",
     "uploadSticker": "Çıkartma Yükle",
-    "uploadStickerTitle": "Çıkartma yükle"
+    "uploadStickerTitle": "Çıkartma yükle",
+    "edit": "Düzenle",
+    "editSoundTitle": "Sesi düzenle",
+    "editStickerTitle": "Çıkartmayı düzenle",
+    "emojiFormats": "PNG, JPEG, GIF veya WebP, kare olarak kırpılır.",
+    "loadingSounds": "Sesler yükleniyor…",
+    "noMatch": "Aramanla eşleşen bir şey yok",
+    "noSounds": "Henüz ses oluşturulmadı",
+    "playPreview": "Oynat",
+    "relatedEmoji": "İlgili emoji",
+    "relatedEmojiHint": "İsteğe bağlı. Bu çıkartmaya en uygun emoji.",
+    "save": "Kaydet",
+    "saving": "Kaydediliyor…",
+    "searchPlaceholder": "Ada göre ara",
+    "soundEmoji": "Emoji",
+    "soundEmojiHint": "İsteğe bağlı. Ses panosunda sesin yanında gösterilir.",
+    "soundFormats": "100 MB'a kadar MP3 veya Ogg. Saklamak için en fazla 5,2 saniye seç.",
+    "soundLength": "{{seconds}} sn",
+    "soundName": "Ses adı",
+    "soundNamePlaceholder": "Korna",
+    "soundTooLarge": "Bu dosya 100 MB'tan büyük. Daha küçük bir dosya seç.",
+    "soundUnreadable": "Bu ses okunamadı. Bir MP3 veya Ogg dosyası seç.",
+    "soundVolume": "Ses düzeyi",
+    "sounds": "Sesler",
+    "stickerDescription": "Açıklama",
+    "stickerDescriptionHint": "İsteğe bağlı. Başkalarının bulmasına yardımcı olur ve ekran okuyucular tarafından okunur.",
+    "stickerDescriptionPlaceholder": "El sallayan bir kedi",
+    "stickerFormats": "2 MB'a kadar PNG, APNG, GIF veya WebP, en fazla 320 × 320 boyutunda gösterilir. Hareketli çıkartmalar 5 saniyeye kadar olabilir.",
+    "stickerPreviewHint": "Çıkartmalar şekillerini korur ve en fazla 320 × 320 boyutunda gösterilir.",
+    "stickerTooLarge": "Bu dosya 2 MB'tan büyük. Daha küçük bir dosya seç.",
+    "stopPreview": "Durdur",
+    "trimEnd": "Bitiş",
+    "trimHint": "Sesler en fazla {{seconds}} saniye olabilir. Saklanacak kısmı seçmek için tutamaçları sürükle.",
+    "trimPosition": "Konum",
+    "trimPositionHint": "Sesin istediğin kısmına git, ardından aşağıda ince ayar yap.",
+    "trimSelection": "{{start}} sn ile {{end}} sn arası saklanıyor ({{length}} sn).",
+    "trimStart": "Başlangıç",
+    "uploadSound": "Ses yükle",
+    "uploadSoundTitle": "Ses yükle",
+    "uploadedBy": "{{name}} tarafından yüklendi",
+    "usage": "{{limit}} içinden {{used}} kullanıldı."
   },
   "fonts": {
     "actionFailed": "Yazı tipi işlemi başarısız oldu",
@@ -785,7 +821,8 @@
     "voiceSpacePlaceholder": "Bir alan seçin",
     "yourAccount": "Minecraft hesabın",
     "yourBridges": "Köprüleriniz",
-    "yourCode": "Bunu Minecraft'da çalıştırın"
+    "yourCode": "Bunu Minecraft'da çalıştırın",
+    "banInGameLater": "Bağlı hiçbir sunucuda uzaktan moderasyon açık değil, bu yüzden şimdilik yalnızca Mutualzz'daki köprüden çıkarılıyor. Uzaktan moderasyonu olan bir sunucu bağlandığında oyunda da yasaklanacak."
   },
   "notifications": {
     "clearRecentActivity": "Son etkinliği temizle",
@@ -1144,7 +1181,16 @@
         "popout": "Açılır pencere"
       },
       "widgetCount_one": "Mobil profilinde {{count}} widget",
-      "widgetCount_other": "Mobil profilinde {{count}} widget"
+      "widgetCount_other": "Mobil profilinde {{count}} widget",
+      "arrangeHint": "Taşımak için bir widget'ı basılı tut ve sürükle. Düzenlemek için bir widget'a dokun.",
+      "finishArranging": "Düzenlemeyi Bitir",
+      "widgetSize": "Widget Boyutu: {{size}}",
+      "widgetSizeHint": "Sonraki boyuta geçer",
+      "addWidget": "Widget Ekle",
+      "widgetsHint": "Düzenlemek için bir widget'a dokun. Yeniden sıralamak için basılı tut.",
+      "previewHint": "Kaydedilmemiş değişikliklerinle tam profil sayfanı ve profil kartını gör",
+      "bannerPosition": "Afiş Konumu",
+      "bannerPositionHint": "Afişinin hangi kısmının profilinin üstünde görüneceğini seç"
     },
     "embed": {
       "kinds": {
@@ -1216,7 +1262,8 @@
         "music": "Profil müziği",
         "badges": "Rozetler",
         "layout": "Düzen",
-        "typingEmojis": "Yazma göstergesi"
+        "typingEmojis": "Yazma göstergesi",
+        "widgets": "Mobil Widget'lar"
       }
     },
     "inspector": {
@@ -1234,7 +1281,10 @@
           "hint": "Sıralamak için sürükle. Gizlenen rozetler hesabında kalır ama profilinde gösterilmez.",
           "reset": "Varsayılana sıfırla",
           "show": "Rozeti göster",
-          "title": "Rozetler"
+          "title": "Rozetler",
+          "hintMobile": "Yeniden sıralamak için okları kullan. Gizli rozetler hesabında kalır ama profilinde gösterilmez.",
+          "moveUp": "{{badge}} rozetini yukarı taşı",
+          "moveDown": "{{badge}} rozetini aşağı taşı"
         },
         "builtIn": "Yerleşik",
         "changeTheme": "Değiştir",
@@ -1515,7 +1565,9 @@
         "multipleHint": "Seçili blokları hizala veya aralarını aç. Blok eklemek veya çıkarmak için Shift ile tıkla.",
         "page": "Sayfa ayarları",
         "pageHint": "Tüm profiline uygulanır: yazı tipi, biyografi, afiş, arka plan, tema ve müzik",
-        "pageShort": "Sayfa"
+        "pageShort": "Sayfa",
+        "collapsePanel": "Paneli Daralt",
+        "expandPanel": "Blok Ayarlarını Göster"
       },
       "resetBackgroundColor": "Arka plan rengini sıfırla",
       "rolesHint": "Ortak bir alandaki rolleri gösterir. İzleyenler, bu kullanıcıyla paylaştıkları alanlardaki rolleri görür.",
@@ -1561,7 +1613,8 @@
         "friends": "Arkadaşlar",
         "hint": "Bu bloğu profilinde kimlerin görebileceği. Katmanlar'daki göz simgesi Herkes ve Yalnızca ben arasında geçiş yapar.",
         "nobody": "Yalnızca ben",
-        "title": "Görebilenler"
+        "title": "Görebilenler",
+        "widgetHint": "Bu widget'ı profilinde kimlerin görebileceği. Yalnızca Ben widget'ları Widget'ları Düzenle'de sana görünmeye devam eder."
       },
       "wavNotSupported": "WAV dosyaları desteklenmiyor. Lütfen bir MP3 yükle.",
       "writeSomething": "Bir şeyler yaz…",
@@ -1575,7 +1628,15 @@
         "showPanels": "Panelleri göster",
         "zoomIn": "Yakınlaştır",
         "zoomOut": "Uzaklaştır"
-      }
+      },
+      "crop": {
+        "hint": "Hangi kısmın görüneceğini seçmek için görseli sürükle. Yaklaşmak için yakınlaştır.",
+        "title": "Kırp",
+        "zoom": "Yakınlaştırma"
+      },
+      "spotifyLink": "Spotify Şarkı Bağlantısı",
+      "spotifyLinkInvalid": "open.spotify.com/track/… gibi bir Spotify şarkı bağlantısı yapıştır",
+      "spotifyLinked": "Spotify Şarkısı Bağlandı"
     },
     "methodAvatars": "Avatarlar",
     "methodAvatarsDescription": "Varsayılan bir stil seç veya öncekini geri yükle",
@@ -1610,7 +1671,12 @@
       "uploadedTrack": "Yüklenen parça",
       "waitingToType": "Yazmayı bitirmen bekleniyor…",
       "youtube": "YouTube",
-      "youtubePlayer": "YouTube müzik oynatıcı"
+      "youtubePlayer": "YouTube müzik oynatıcı",
+      "artists": "Sanatçılar",
+      "backToResults": "Sonuçlara Dön",
+      "songs": "Şarkılar",
+      "songsBy": "{{artist}} şarkıları",
+      "spotifyPlayer": "Spotify Oynatıcı"
     },
     "noPreviousAvatars": "Henüz önceki avatar yok",
     "nowPlaying": {
@@ -1674,7 +1740,8 @@
         "emptyLinks_other": "Kaydetmeden önce {{count}} bağlantı widget’ına en az bir bağlantı ekle",
         "emptyStickers_one": "Kaydetmeden önce {{count}} çıkartma widget’ı için çıkartma seç",
         "emptyStickers_other": "Kaydetmeden önce {{count}} çıkartma widget’ı için çıkartma seç"
-      }
+      },
+      "copyFromMain": "Widget'ları Ana Profilden Kopyala"
     }
   },
   "registeredGames": {
@@ -2122,7 +2189,8 @@
       "profile": "Profil",
       "dmList": "DM listesi",
       "hoverHint": "Animasyonlu görselleri oynatmak için bir satırın üzerine gel.",
-      "addEffectImage": "Efektini profilde görmek için bir katman ekle."
+      "addEffectImage": "Efektini profilde görmek için bir katman ekle.",
+      "pressHint": "Hareketli görselleri oynatmak için bir satırı basılı tut."
     },
     "library": {
       "yours": "Senin",
@@ -2273,7 +2341,8 @@
     "voiceActivity": "Ses Etkinliği",
     "voiceActivityDescription": "Mikrofonun yalnızca konuşurken iletir. Ses algılama çok hassas veya yeterince hassas değilse hassasiyeti ayarla.",
     "voiceActivitySection": "Ses etkinliği",
-    "voiceActivityShort": "Ses etkinliği"
+    "voiceActivityShort": "Ses etkinliği",
+    "soundboardVolume": "Ses panosu düzeyi"
   },
   "whatsNew": {
     "description": "Uygulama sürümün için güncellemeler, en yeniden eskiye",
@@ -2318,5 +2387,19 @@
       "small": "Küçük",
       "large": "Büyük"
     }
+  },
+  "nav": {
+    "accessibilityAndLanguage": "Erişilebilirlik ve Dil",
+    "account": "Hesap",
+    "accounts": "Hesaplar",
+    "activity": "Etkinlik",
+    "alerts": "Uyarılar",
+    "avatar": "Avatar",
+    "communication": "İletişim",
+    "general": "Genel",
+    "identity": "Kimlik",
+    "integrations": "Entegrasyonlar",
+    "lookAndFeel": "Görünüm",
+    "security": "Güvenlik"
   }
 }

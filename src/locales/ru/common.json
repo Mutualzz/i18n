@@ -83,6 +83,21 @@
   },
   "clear": "Очистить",
   "close": "Закрыть",
+  "colorPicker": {
+    "addColor": "Добавить цвет",
+    "angle": "Угол",
+    "changeFormat": "Сменить формат",
+    "colorStop": "Точка цвета",
+    "gradient": "Градиент",
+    "hue": "Оттенок",
+    "pickFromScreen": "Взять с экрана",
+    "position": "Позиция",
+    "recent": "Недавние",
+    "removeColor": "Удалить цвет",
+    "saturation": "Насыщенность и яркость",
+    "solid": "Сплошной",
+    "theme": "Тема"
+  },
   "connection": {
     "audioBlocked": "Браузер заблокировал воспроизведение голосового аудио",
     "enableAudio": "Нажмите, чтобы включить звук",
@@ -224,13 +239,15 @@
       "effects": "Эффекты",
       "tags": "Теги форматирования"
     },
-    "underline": "Подчёркивание"
+    "underline": "Подчёркивание",
+    "formatting": "Форматирование"
   },
   "media": {
     "download": "Скачать",
     "pause": "Пауза",
     "play": "Воспроизвести",
-    "volume": "Громкость"
+    "volume": "Громкость",
+    "downloadFailed": "Не удалось скачать файл"
   },
   "minecraft": {
     "skinAlt": "Скин Minecraft",
@@ -483,7 +500,20 @@
     "ticketClosed": "Это обращение закрыто",
     "ticketClosedHint": "Это обращение закрыто. Откройте новое, если помощь всё ещё нужна.",
     "updatedAt": "обновлено {{date}}",
-    "writeReply": "Написать ответ"
+    "writeReply": "Написать ответ",
+    "category": "Категория",
+    "openedAt": "Открыт {{date}}",
+    "pageTitle": "Чем мы можем помочь?",
+    "selectTicket": "Выберите обращение",
+    "status": {
+      "awaiting_reply": "Поддержка ответила",
+      "closed": "Закрыто",
+      "open": "Ждёт поддержки",
+      "resolved": "Решено"
+    },
+    "ticketLoadFailed": "Не удалось загрузить обращение",
+    "viewTicket": "Открыть обращение",
+    "yourOpenTicket": "Ваше открытое обращение"
   },
   "tray": {
     "quit": "Выйти"
@@ -516,5 +546,62 @@
     "missed_other": "Вы пропустили ещё {{count}} обновления",
     "seeAll": "Все обновления",
     "title": "Что нового"
+  },
+  "statusPage": {
+    "affects": "Затрагивает: {{services}}",
+    "daysAgo": "{{days}} дн. назад",
+    "groups": {
+      "core": "Основное",
+      "media": "Медиа",
+      "other": "Прочее"
+    },
+    "impact": {
+      "minor": "Незначительный",
+      "major": "Серьёзный"
+    },
+    "incidentStatus": {
+      "investigating": "Расследуем",
+      "identified": "Причина найдена",
+      "monitoring": "Наблюдаем",
+      "resolved": "Решено"
+    },
+    "latency": "{{latency}} мс",
+    "maintenanceUntil": "До {{time}}",
+    "monitorStatus": {
+      "up": "Работает",
+      "down": "Не работает",
+      "maintenance": "Обслуживание",
+      "unknown": "Нет данных"
+    },
+    "monitors": {
+      "app": "Приложение",
+      "api": "API",
+      "gateway": "Шлюз",
+      "gatewayWebsocket": "Подключение к шлюзу",
+      "processes": "Процессы сервера",
+      "cdn": "CDN",
+      "voice": "Голос",
+      "bridge": "Мост Minecraft",
+      "updates": "Обновления",
+      "git": "Git",
+      "certificates": "Сертификаты"
+    },
+    "noData": "Нет данных",
+    "noPastIncidents": "Нет инцидентов за последние {{days}} дн.",
+    "overall": {
+      "operational": "Все системы работают",
+      "degraded": "В некоторых системах есть проблемы",
+      "outage": "Крупный сбой",
+      "maintenance": "Идёт обслуживание"
+    },
+    "pastIncidents": "Прошлые инциденты",
+    "title": "Статус Mutualzz",
+    "today": "Сегодня",
+    "unreachable": "Не удаётся связаться со службой статуса",
+    "unreachableBody": "Возможно, служба статуса не работает. Повторяем попытку автоматически.",
+    "upcoming": "Плановое обслуживание",
+    "updated": "Обновлено {{time}}",
+    "uptime": "Доступность {{uptime}}",
+    "window": "С {{start}} до {{end}}"
   }
 }

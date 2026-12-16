@@ -341,8 +341,6 @@
     "animatedStickers": "アニメーションスタンプ",
     "delete": "削除",
     "deleteNamed": ":{{name}}: を削除",
-    "emojiLimitDesktop": "残念ながら、現在アップロードできる絵文字の上限は100個です。アプリがベータ版のため、ストレージの問題があるためです",
-    "emojiLimitMobile": "ベータ制限：アカウントあたり絵文字 {{limit}} 個",
     "emojis": "絵文字",
     "expressionName": "エクスプレッション名",
     "expressionNamePlaceholder": "式名",
@@ -353,8 +351,6 @@
     "noStickers": "まだスタンプが作成されていません",
     "slotsAvailable_one": "残り {{count}} 枠",
     "slotsAvailable_other": "残り {{count}} 枠",
-    "stickerLimitDesktop": "残念ながら、現在アップロードできるスタンプの上限は100個です。アプリがベータ版のため、ストレージの問題があるためです",
-    "stickerLimitMobile": "ベータ制限：アカウントあたりスタンプ {{limit}} 個",
     "stickerName": "スタンプ名",
     "stickerNamePlaceholder": "かっこいいスタンプ",
     "stickers": "スタンプ",
@@ -363,7 +359,47 @@
     "uploadEmojiTitle": "絵文字をアップロード",
     "uploading": "アップロード中…",
     "uploadSticker": "スタンプをアップロード",
-    "uploadStickerTitle": "スタンプをアップロード"
+    "uploadStickerTitle": "スタンプをアップロード",
+    "edit": "編集",
+    "editSoundTitle": "サウンドを編集",
+    "editStickerTitle": "スタンプを編集",
+    "emojiFormats": "PNG、JPEG、GIF、WebP。正方形に切り抜かれます。",
+    "loadingSounds": "サウンドを読み込み中…",
+    "noMatch": "検索に一致するものはありません",
+    "noSounds": "まだサウンドがありません",
+    "playPreview": "再生",
+    "relatedEmoji": "関連する絵文字",
+    "relatedEmojiHint": "任意。このスタンプに最も合う絵文字です。",
+    "save": "保存",
+    "saving": "保存中…",
+    "searchPlaceholder": "名前で検索",
+    "soundEmoji": "絵文字",
+    "soundEmojiHint": "任意。サウンドボードでサウンドの横に表示されます。",
+    "soundFormats": "100 MB までの MP3 または Ogg。残す部分を最大 5.2 秒選べます。",
+    "soundLength": "{{seconds}} 秒",
+    "soundName": "サウンド名",
+    "soundNamePlaceholder": "エアホーン",
+    "soundTooLarge": "このファイルは 100 MB を超えています。小さいファイルを選んでください。",
+    "soundUnreadable": "このサウンドを読み込めませんでした。MP3 または Ogg ファイルを選んでください。",
+    "soundVolume": "音量",
+    "sounds": "サウンド",
+    "stickerDescription": "説明",
+    "stickerDescriptionHint": "任意。見つけやすくなり、スクリーンリーダーで読み上げられます。",
+    "stickerDescriptionPlaceholder": "手を振る猫",
+    "stickerFormats": "2 MB までの PNG、APNG、GIF、WebP。最大 320 × 320 で表示されます。アニメーションスタンプは最大 5 秒です。",
+    "stickerPreviewHint": "スタンプは形を保ったまま最大 320 × 320 で表示されます。",
+    "stickerTooLarge": "このファイルは 2 MB を超えています。小さいファイルを選んでください。",
+    "stopPreview": "停止",
+    "trimEnd": "終了",
+    "trimHint": "サウンドは最大 {{seconds}} 秒です。ハンドルをドラッグして残す部分を選んでください。",
+    "trimPosition": "位置",
+    "trimPositionHint": "使いたい部分まで移動してから、下で細かく調整してください。",
+    "trimSelection": "{{start}} 秒から {{end}} 秒まで残します（{{length}} 秒）。",
+    "trimStart": "開始",
+    "uploadSound": "サウンドをアップロード",
+    "uploadSoundTitle": "サウンドをアップロード",
+    "uploadedBy": "{{name}} がアップロード",
+    "usage": "{{limit}} 件中 {{used}} 件使用中。"
   },
   "fonts": {
     "actionFailed": "フォントの操作に失敗しました",
@@ -783,7 +819,8 @@
     "voiceSpacePlaceholder": "スペースを選択してください",
     "yourAccount": "あなたの Minecraft アカウント",
     "yourBridges": "あなたのブリッジ",
-    "yourCode": "これを Minecraft で実行します"
+    "yourCode": "これを Minecraft で実行します",
+    "banInGameLater": "接続中のサーバーでリモートモデレーションが有効なものがないため、現在は Mutualzz のブリッジから外すだけです。リモートモデレーションが有効なサーバーが接続されると、ゲーム内でも BAN されます。"
   },
   "notifications": {
     "clearRecentActivity": "最近のアクティビティをクリアする",
@@ -1142,7 +1179,16 @@
         "popout": "ポップアウト"
       },
       "widgetCount_one": "モバイルプロフィールに {{count}} 個のウィジェットがあります",
-      "widgetCount_other": "モバイルプロフィールに {{count}} 個のウィジェットがあります"
+      "widgetCount_other": "モバイルプロフィールに {{count}} 個のウィジェットがあります",
+      "arrangeHint": "ウィジェットを長押ししてドラッグすると移動できます。タップすると編集できます。",
+      "finishArranging": "並べ替えを完了",
+      "widgetSize": "ウィジェットのサイズ：{{size}}",
+      "widgetSizeHint": "次のサイズに切り替えます",
+      "addWidget": "ウィジェットを追加",
+      "widgetsHint": "ウィジェットをタップすると編集、長押しすると並べ替えできます。",
+      "previewHint": "未保存の変更を反映したプロフィールページとプロフィールシートを確認できます",
+      "bannerPosition": "バナーの位置",
+      "bannerPositionHint": "プロフィール上部に表示するバナーの部分を選びます"
     },
     "embed": {
       "kinds": {
@@ -1214,7 +1260,8 @@
         "music": "プロフィール音楽",
         "badges": "バッジ",
         "layout": "レイアウト",
-        "typingEmojis": "入力中インジケーター"
+        "typingEmojis": "入力中インジケーター",
+        "widgets": "モバイルウィジェット"
       }
     },
     "inspector": {
@@ -1232,7 +1279,10 @@
           "hint": "ドラッグで並べ替えできます。非表示のバッジはアカウントに残りますが、プロフィールには表示されません。",
           "reset": "デフォルトに戻す",
           "show": "バッジを表示",
-          "title": "バッジ"
+          "title": "バッジ",
+          "hintMobile": "矢印で並べ替えます。非表示のバッジはアカウントに残りますが、プロフィールには表示されません。",
+          "moveUp": "{{badge}} を上へ",
+          "moveDown": "{{badge}} を下へ"
         },
         "builtIn": "組み込み",
         "changeTheme": "変更",
@@ -1513,7 +1563,9 @@
         "multipleHint": "選択したブロックを整列または等間隔に配置します。Shift+クリックでブロックを追加・解除できます。",
         "page": "ページ設定",
         "pageHint": "プロフィール全体に適用: フォント、自己紹介、バナー、背景、テーマ、音楽",
-        "pageShort": "ページ"
+        "pageShort": "ページ",
+        "collapsePanel": "パネルを閉じる",
+        "expandPanel": "ブロック設定を表示"
       },
       "resetBackgroundColor": "背景色をリセット",
       "rolesHint": "共有スペースのロールを表示します。閲覧者には、このユーザーと共有しているスペースのロールが表示されます。",
@@ -1559,7 +1611,8 @@
         "friends": "フレンド",
         "hint": "プロフィール上でこのブロックを見られる人。レイヤーの目のアイコンで「全員」と「自分のみ」を切り替えられます。",
         "nobody": "自分のみ",
-        "title": "公開範囲"
+        "title": "公開範囲",
+        "widgetHint": "プロフィールでこのウィジェットを見られる人。「自分のみ」のウィジェットは「ウィジェットを編集」で自分には表示されたままです。"
       },
       "wavNotSupported": "WAVファイルはサポートされていません。MP3をアップロードしてください。",
       "writeSomething": "何か書いてみましょう…",
@@ -1573,7 +1626,15 @@
         "showPanels": "パネルを表示",
         "zoomIn": "ズームイン",
         "zoomOut": "ズームアウト"
-      }
+      },
+      "crop": {
+        "hint": "画像をドラッグして表示する部分を選びます。拡大すると近づけます。",
+        "title": "切り抜き",
+        "zoom": "ズーム"
+      },
+      "spotifyLink": "Spotify トラックリンク",
+      "spotifyLinkInvalid": "open.spotify.com/track/… のような Spotify のトラックリンクを貼り付けてください",
+      "spotifyLinked": "Spotify トラックを連携済み"
     },
     "methodAvatars": "アバター",
     "methodAvatarsDescription": "デフォルトスタイルを選ぶか、以前のものを復元します",
@@ -1608,7 +1669,12 @@
       "uploadedTrack": "アップロードしたトラック",
       "waitingToType": "入力が終わるのを待っています…",
       "youtube": "YouTube",
-      "youtubePlayer": "YouTube音楽プレーヤー"
+      "youtubePlayer": "YouTube音楽プレーヤー",
+      "artists": "アーティスト",
+      "backToResults": "検索結果に戻る",
+      "songs": "曲",
+      "songsBy": "{{artist}} の曲",
+      "spotifyPlayer": "Spotify プレーヤー"
     },
     "noPreviousAvatars": "以前のアバターはまだありません",
     "nowPlaying": {
@@ -1672,7 +1738,8 @@
         "emptyLinks_other": "保存する前に、{{count}} 個のリンクウィジェットに少なくとも1つのリンクを追加してください",
         "emptyStickers_one": "保存する前に、{{count}} 個のスタンプウィジェットのスタンプを選択してください",
         "emptyStickers_other": "保存する前に、{{count}} 個のスタンプウィジェットのスタンプを選択してください"
-      }
+      },
+      "copyFromMain": "メインプロフィールからウィジェットをコピー"
     }
   },
   "registeredGames": {
@@ -2120,7 +2187,8 @@
       "profile": "プロフィール",
       "dmList": "DM リスト",
       "hoverHint": "行にカーソルを合わせるとアニメーション画像が再生されます。",
-      "addEffectImage": "レイヤーを追加すると、プロフィール上でエフェクトを確認できます。"
+      "addEffectImage": "レイヤーを追加すると、プロフィール上でエフェクトを確認できます。",
+      "pressHint": "行を長押しするとアニメーション画像を再生します。"
     },
     "library": {
       "yours": "自分",
@@ -2271,7 +2339,8 @@
     "voiceActivity": "音声検出",
     "voiceActivityDescription": "マイクは話している間だけ送信します。音声検出が敏感すぎる、または鈍すぎる場合は感度を調整してください。",
     "voiceActivitySection": "音声検出",
-    "voiceActivityShort": "音声検出"
+    "voiceActivityShort": "音声検出",
+    "soundboardVolume": "サウンドボードの音量"
   },
   "whatsNew": {
     "description": "お使いのバージョンのアップデート（新しい順）",
@@ -2316,5 +2385,19 @@
       "small": "小",
       "large": "大"
     }
+  },
+  "nav": {
+    "accessibilityAndLanguage": "アクセシビリティと言語",
+    "account": "アカウント",
+    "accounts": "アカウント",
+    "activity": "アクティビティ",
+    "alerts": "アラート",
+    "avatar": "アバター",
+    "communication": "コミュニケーション",
+    "general": "一般",
+    "identity": "アイデンティティ",
+    "integrations": "連携",
+    "lookAndFeel": "見た目",
+    "security": "セキュリティ"
   }
 }

@@ -63,7 +63,12 @@
       "softDeleted": "{{actor}} mjukraderade {{target}}",
       "tookDownContent": "{{actor}} tog ner en anmäld {{type}}",
       "updatedProfile": "{{actor}} uppdaterade {{target}}s profil",
-      "warned": "{{actor}} varnade {{target}}"
+      "warned": "{{actor}} varnade {{target}}",
+      "deletedIncident": "{{actor}} tog bort en incident",
+      "endedMaintenance": "{{actor}} avslutade underhåll",
+      "postedIncident": "{{actor}} publicerade en incident",
+      "startedMaintenance": "{{actor}} startade underhåll",
+      "updatedIncident": "{{actor}} uppdaterade en incident"
     },
     "grantedFlag": "tilldelade flaggan {{flag}}",
     "grantedSpaceFlag": "gav ett space flaggan {{flag}}",
@@ -252,13 +257,15 @@
     "safetyReview": "Säkerhetsgranskning",
     "spaces": "Spaces",
     "support": "Support",
-    "users": "Användare"
+    "users": "Användare",
+    "status": "Status"
   },
   "pages": {
     "activity": "Personalaktivitet",
     "changelogs": "Ändringsloggar",
     "playground": "UI-lekplats",
-    "reportDetails": "Anmälningsdetaljer"
+    "reportDetails": "Anmälningsdetaljer",
+    "status": "Statussida"
   },
   "report": {
     "actionedShort": "Åtgärdad",
@@ -463,7 +470,21 @@
       "closed": "Stängd",
       "open": "Öppen",
       "resolved": "Löst"
-    }
+    },
+    "anyCategory": "Valfri kategori",
+    "assignToMe": "Tilldela mig",
+    "details": {
+      "assignee": "Tilldelad",
+      "category": "Kategori",
+      "opened": "Öppnad",
+      "platform": "Plattform",
+      "status": "Status",
+      "title": "Detaljer",
+      "user": "Användare"
+    },
+    "loadFailed": "Det gick inte att läsa in ärendet",
+    "unassign": "Ta bort tilldelning",
+    "unassigned": "Ingen"
   },
   "title": "Personalpanel",
   "user": {
@@ -514,7 +535,10 @@
       "userId": "Användar-ID",
       "username": "Användarnamn",
       "verifyReminderSent": "Verifieringspåminnelse skickad",
-      "yes": "Ja"
+      "yes": "Ja",
+      "uploadedToday": "Uppladdat i dag",
+      "uploadedTodayExempt": "{{used}} (obegränsat)",
+      "uploadedTodayValue": "{{used}} av {{limit}}"
     },
     "modals": {
       "delete": {
@@ -590,5 +614,44 @@
       "revoke": "Återkalla"
     }
   },
-  "working": "Arbetar…"
+  "working": "Arbetar…",
+  "statusAdmin": {
+    "openPage": "Öppna statussidan",
+    "maintenance": {
+      "title": "Underhåll",
+      "description": "Pausar varningar och påverkar inte drifttiden medan du driftsätter.",
+      "minutes": "Minuter",
+      "reason": "Anledning",
+      "reasonPlaceholder": "Serverdriftsättning",
+      "start": "Starta underhåll",
+      "end": "Avsluta underhåll",
+      "running": "Pågår till {{time}}",
+      "started": "Underhåll startat",
+      "ended": "Underhåll avslutat"
+    },
+    "incidents": {
+      "new": "Ny incident",
+      "newDescription": "Visas på statussidan tills den är löst.",
+      "title": "Titel",
+      "impact": "Påverkan",
+      "status": "Status",
+      "message": "Meddelande",
+      "affected": "Påverkade tjänster",
+      "post": "Publicera incident",
+      "posted": "Incident publicerad",
+      "ongoing": "Pågående incidenter",
+      "recent": "Lösta de senaste {{days}} dagarna",
+      "none": "Inga pågående incidenter",
+      "postUpdate": "Publicera uppdatering",
+      "updated": "Uppdatering publicerad",
+      "delete": "Ta bort",
+      "deleteTitle": "Ta bort incident",
+      "deleteConfirm": "Ta bort \"{{title}}\"? Den försvinner från statussidan.",
+      "deleted": "Incident borttagen"
+    },
+    "errors": {
+      "generic": "Det går inte att nå statusövervakningen",
+      "load": "Det gick inte att läsa in statussidans data"
+    }
+  }
 }

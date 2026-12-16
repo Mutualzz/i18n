@@ -163,6 +163,14 @@
         "ViewChannel": {
           "description": "允許成員檢視此頻道",
           "label": "檢視頻道"
+        },
+        "UseSoundboard": {
+          "label": "使用音效板",
+          "description": "允許成員在語音頻道中播放音效板的音效。"
+        },
+        "UseExternalSounds": {
+          "label": "使用外部音效",
+          "description": "允許成員播放其他空間的音效和個人音效。"
         }
       },
       "groups": {
@@ -271,14 +279,10 @@
     "title": "探索空間"
   },
   "expressions": {
-    "emojiLimit": "很抱歉，目前每個帳戶最多可上傳 100 個表情，因為應用程式仍在測試階段且儲存空間有限",
-    "emojiLimitMobile": "測試版限制：每個空間 {{limit}} 個表情符號",
     "emptyEmojis": "尚無空間表情",
     "emptyStickers": "尚無空間貼圖",
     "pageDescription": "為此空間上傳並管理自訂表情和貼圖",
-    "pageTitle": "空間表情與貼圖",
-    "stickerLimit": "很抱歉，目前每個帳戶最多可上傳 100 個貼圖，因為應用程式仍在測試階段且儲存空間有限",
-    "stickerLimitMobile": "測試版限制：每個空間 {{limit}} 個貼圖"
+    "pageTitle": "空間表情與貼圖"
   },
   "invites": {
     "activeLinks": "有效邀請連結",
@@ -386,7 +390,9 @@
       "general": "一般",
       "integrations": "整合",
       "moderation": "審核",
-      "people": "成員"
+      "people": "成員",
+      "content": "內容",
+      "space": "空間"
     },
     "pages": {
       "bans": "停權",
@@ -523,7 +529,9 @@
       "emptySearch": "沒有符合搜尋的成員",
       "noEligible": "沒有可新增至此角色的成員",
       "searchPlaceholder": "搜尋成員",
-      "selectedCount": "已選 {{selected}}/{{max}}"
+      "selectedCount": "已選 {{selected}}/{{max}}",
+      "removeFailed": "無法移除成員的角色",
+      "removeFromRole": "從角色中移除"
     },
     "membersColumn": "成員",
     "permissions": {
@@ -663,6 +671,14 @@
         "ManageThreads": {
           "description": "允許成員重新命名、鎖定、封存、釘選及刪除討論串與論壇主題，並查看所有私人討論串",
           "label": "管理討論串"
+        },
+        "UseSoundboard": {
+          "label": "使用音效板",
+          "description": "允許成員在語音頻道中播放音效板的音效。"
+        },
+        "UseExternalSounds": {
+          "label": "使用外部音效",
+          "description": "允許成員播放其他空間的音效和個人音效。"
         }
       },
       "groups": {
@@ -683,7 +699,14 @@
       "members": "成員",
       "permissions": "權限"
     },
-    "unsavedChanges": "你有未儲存的變更！"
+    "unsavedChanges": "你有未儲存的變更！",
+    "preview": {
+      "chat": "聊天",
+      "memberList": "成員清單",
+      "message": "這是你的名字在此角色下的樣子",
+      "online": "線上",
+      "title": "預覽"
+    }
   },
   "sheet": {
     "membersCount_one": "{{count}} 會員",
@@ -710,7 +733,8 @@
     "switchTo": "切換到",
     "switchToDirectMessages": "切換到私人訊息",
     "switchToFeed": "切換到動態",
-    "switchToSpaces": "切換到空間"
+    "switchToSpaces": "切換到空間",
+    "noSpaces": "你還沒有加入任何空間。加入一個或建立你自己的空間吧。"
   },
   "spaceProfile": {
     "changeNickname": "變更暱稱",

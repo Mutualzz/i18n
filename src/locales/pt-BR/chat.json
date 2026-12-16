@@ -104,7 +104,10 @@
     },
     "timestampPicker": "Seletor de data e hora",
     "slowmodeOn": "O modo lento está ativado",
-    "slowmodeWait": "O modo lento está ativado. Você poderá enviar outra mensagem em {{time}}."
+    "slowmodeWait": "O modo lento está ativado. Você poderá enviar outra mensagem em {{time}}.",
+    "uploadLimitReached": "Você atingiu o limite de envio de hoje. Ele reinicia às {{time}}.",
+    "uploadQuotaLeft": "Restam {{remaining}} de {{limit}} para enviar hoje",
+    "uploadQuotaOver": "Esses arquivos passam do que você pode enviar hoje (restam {{remaining}}, reinicia às {{time}})"
   },
   "contextMenu": {
     "pinToOverlay": "Fixar no overlay",
@@ -424,7 +427,8 @@
     "post": "Publicação",
     "postBy": "Publicação de {{name}}",
     "role": "Cargo",
-    "unknownRole": "Cargo desconhecido"
+    "unknownRole": "Cargo desconhecido",
+    "messageLink": "{{name}} › Mensagem"
   },
   "message": {
     "deleteConfirm": "Tem certeza de que deseja excluir esta mensagem? Isso não pode ser desfeito.",
@@ -483,7 +487,9 @@
     },
     "yourEmojis": "Seus emojis",
     "yours": "Seus",
-    "yourStickers": "Suas figurinhas"
+    "yourStickers": "Suas figurinhas",
+    "topEmojis": "Emojis mais usados em {{space}}",
+    "topStickers": "Figurinhas mais usadas em {{space}}"
   },
   "pins": {
     "count_one": "{{count}} mensagem fixada neste canal",
@@ -699,7 +705,14 @@
       "userVolume": "Volume do usuário",
       "video": "Vídeo",
       "volume": "Volume",
-      "volumePercent": "Volume {{value}}%"
+      "volumePercent": "Volume {{value}}%",
+      "muteSoundboard": "Silenciar mesa de som",
+      "audioOutput": "Saída de áudio",
+      "outputSpeaker": "Alto-falante",
+      "outputPhone": "Celular",
+      "outputHeadset": "Fone de ouvido",
+      "voiceVideoSettings": "Configurações de voz e vídeo",
+      "deafenDescription": "Desativa todo o som"
     },
     "elapsedInChannel": "Em voz para {{time}}",
     "errors": {
@@ -766,7 +779,8 @@
       "shareAudioDescription": "Transmitir o som da tela ou janela compartilhada",
       "streamQuality": "Qualidade da transmissão",
       "streamSettings": "Configurações da transmissão",
-      "title": "Compartilhar tela"
+      "title": "Compartilhar tela",
+      "systemPickerHint": "Seu sistema vai perguntar qual tela ou janela compartilhar quando você clicar em Transmitir"
     },
     "sharingScreen": "{{name}} está compartilhando a tela",
     "spaceModerated": {
@@ -789,6 +803,27 @@
       "showOthers": "Mostrar os outros",
       "returnToCall": "Voltar à chamada",
       "hidePlayer": "Ocultar player"
+    },
+    "soundboard": {
+      "empty": "Nenhum som ainda",
+      "emptyHint": "Envie sons em Configurações → Expressões → Sons.",
+      "externalLocked": "Você não pode usar sons de outros espaços aqui.",
+      "favorite": "Adicionar aos favoritos",
+      "favorites": "Favoritos",
+      "frequentlyUsed": "Usados com frequência",
+      "noPermission": "Você não pode usar a mesa de som neste canal.",
+      "noResults": "Nenhum som encontrado",
+      "play": "Tocar {{name}}",
+      "playFailed": "Não foi possível tocar esse som",
+      "preview": "Prévia",
+      "search": "Buscar sons",
+      "spaceMuted": "Você não pode tocar sons enquanto estiver silenciado por um moderador.",
+      "title": "Mesa de som",
+      "topSounds": "Sons mais tocados em {{space}}",
+      "undeafenToPlay": "Ative o áudio para tocar sons.",
+      "unfavorite": "Remover dos favoritos",
+      "volume": "Volume recebido da mesa de som",
+      "yourSounds": "Seus sons"
     }
   },
   "you": "Você",
@@ -909,5 +944,12 @@
       "start": "Este é o início deste tópico"
     },
     "postingTo": "em {{channel}}"
+  },
+  "profilePopout": {
+    "addRole": "Adicionar cargo",
+    "removeRole": "Remover {{role}}",
+    "showFewerRoles": "Mostrar menos cargos",
+    "moreRoles_one": "Mais {{count}} cargo",
+    "moreRoles_other": "Mais {{count}} cargos"
   }
 }

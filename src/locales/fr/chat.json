@@ -104,7 +104,10 @@
     },
     "timestampPicker": "Sélecteur d'horodatage",
     "slowmodeOn": "Le mode lent est activé",
-    "slowmodeWait": "Le mode lent est activé. Vous pourrez envoyer un autre message dans {{time}}."
+    "slowmodeWait": "Le mode lent est activé. Vous pourrez envoyer un autre message dans {{time}}.",
+    "uploadLimitReached": "Tu as atteint la limite d'envoi du jour. Elle se réinitialise à {{time}}.",
+    "uploadQuotaLeft": "Encore {{remaining}} sur {{limit}} à envoyer aujourd'hui",
+    "uploadQuotaOver": "Ces fichiers dépassent ce que tu peux envoyer aujourd'hui ({{remaining}} restants, réinitialisation à {{time}})"
   },
   "contextMenu": {
     "pinToOverlay": "Épingler dans l'overlay",
@@ -424,7 +427,8 @@
     "post": "Publication",
     "postBy": "Publication de {{name}}",
     "role": "Rôle",
-    "unknownRole": "Rôle inconnu"
+    "unknownRole": "Rôle inconnu",
+    "messageLink": "{{name}} › Message"
   },
   "message": {
     "deleteConfirm": "Voulez-vous vraiment supprimer ce message ? Cette action est irréversible.",
@@ -483,7 +487,9 @@
     },
     "yourEmojis": "Vos emojis",
     "yours": "Les vôtres",
-    "yourStickers": "Vos autocollants"
+    "yourStickers": "Vos autocollants",
+    "topEmojis": "Emojis populaires dans {{space}}",
+    "topStickers": "Autocollants populaires dans {{space}}"
   },
   "pins": {
     "count_one": "{{count}} message épinglé dans ce salon",
@@ -699,7 +705,14 @@
       "userVolume": "Volume de l'utilisateur",
       "video": "Vidéo",
       "volume": "Volume",
-      "volumePercent": "Volume {{value}} %"
+      "volumePercent": "Volume {{value}} %",
+      "muteSoundboard": "Couper la soundboard",
+      "audioOutput": "Sortie audio",
+      "outputSpeaker": "Haut-parleur",
+      "outputPhone": "Téléphone",
+      "outputHeadset": "Casque",
+      "voiceVideoSettings": "Paramètres voix et vidéo",
+      "deafenDescription": "Coupe tout le son"
     },
     "elapsedInChannel": "En vocal pendant {{time}}",
     "errors": {
@@ -766,7 +779,8 @@
       "shareAudioDescription": "Transmettre le son de l'écran ou de la fenêtre partagée",
       "streamQuality": "Qualité du flux",
       "streamSettings": "Paramètres du flux",
-      "title": "Partager votre écran"
+      "title": "Partager votre écran",
+      "systemPickerHint": "Ton système te demandera quel écran ou quelle fenêtre partager quand tu cliqueras sur Passer en direct"
     },
     "sharingScreen": "{{name}} partage son écran",
     "spaceModerated": {
@@ -789,6 +803,27 @@
       "showOthers": "Afficher les autres",
       "returnToCall": "Retour à l'appel",
       "hidePlayer": "Masquer le lecteur"
+    },
+    "soundboard": {
+      "empty": "Aucun son pour l'instant",
+      "emptyHint": "Importe des sons dans Paramètres → Expressions → Sons.",
+      "externalLocked": "Tu ne peux pas utiliser les sons d'autres espaces ici.",
+      "favorite": "Ajouter aux favoris",
+      "favorites": "Favoris",
+      "frequentlyUsed": "Fréquemment utilisés",
+      "noPermission": "Tu ne peux pas utiliser la soundboard dans ce salon.",
+      "noResults": "Aucun son trouvé",
+      "play": "Lire {{name}}",
+      "playFailed": "Impossible de lire ce son",
+      "preview": "Aperçu",
+      "search": "Rechercher des sons",
+      "spaceMuted": "Tu ne peux pas lire de sons quand un modérateur t'a rendu muet.",
+      "title": "Soundboard",
+      "topSounds": "Meilleurs sons de {{space}}",
+      "undeafenToPlay": "Réactive ton son pour lire des sons.",
+      "unfavorite": "Retirer des favoris",
+      "volume": "Volume entrant de la soundboard",
+      "yourSounds": "Tes sons"
     }
   },
   "you": "Vous",
@@ -909,5 +944,12 @@
       "start": "C'est le début de ce sujet"
     },
     "postingTo": "dans {{channel}}"
+  },
+  "profilePopout": {
+    "addRole": "Ajouter un rôle",
+    "removeRole": "Retirer {{role}}",
+    "showFewerRoles": "Afficher moins de rôles",
+    "moreRoles_one": "{{count}} rôle de plus",
+    "moreRoles_other": "{{count}} rôles de plus"
   }
 }

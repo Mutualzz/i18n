@@ -63,7 +63,12 @@
       "softDeleted": "{{actor}} 软删除了 {{target}}",
       "tookDownContent": "{{actor}} 下架了被举报的{{type}}",
       "updatedProfile": "{{actor}} 更新了 {{target}} 的资料",
-      "warned": "{{actor}} 警告了 {{target}}"
+      "warned": "{{actor}} 警告了 {{target}}",
+      "deletedIncident": "{{actor}} 删除了一个事故",
+      "endedMaintenance": "{{actor}} 结束了维护",
+      "postedIncident": "{{actor}} 发布了一个事故",
+      "startedMaintenance": "{{actor}} 开始了维护",
+      "updatedIncident": "{{actor}} 更新了一个事故"
     },
     "grantedFlag": "授予了 {{flag}} 标志",
     "grantedSpaceFlag": "为一个空间授予了 {{flag}} 标记",
@@ -252,13 +257,15 @@
     "safetyReview": "安全审核",
     "spaces": "空间",
     "support": "支持",
-    "users": "用户"
+    "users": "用户",
+    "status": "状态"
   },
   "pages": {
     "activity": "员工活动",
     "changelogs": "变更日志",
     "playground": "UI 演练场",
-    "reportDetails": "举报详情"
+    "reportDetails": "举报详情",
+    "status": "状态页面"
   },
   "report": {
     "actionedShort": "已处理",
@@ -463,7 +470,21 @@
       "closed": "已关闭",
       "open": "开放",
       "resolved": "已解决"
-    }
+    },
+    "anyCategory": "任意类别",
+    "assignToMe": "分配给我",
+    "details": {
+      "assignee": "负责人",
+      "category": "类别",
+      "opened": "创建时间",
+      "platform": "平台",
+      "status": "状态",
+      "title": "详情",
+      "user": "用户"
+    },
+    "loadFailed": "无法加载工单",
+    "unassign": "取消分配",
+    "unassigned": "无人"
   },
   "title": "员工面板",
   "user": {
@@ -514,7 +535,10 @@
       "userId": "用户 ID",
       "username": "用户名",
       "verifyReminderSent": "验证提醒已发送",
-      "yes": "是"
+      "yes": "是",
+      "uploadedToday": "今日上传",
+      "uploadedTodayExempt": "{{used}}（不限）",
+      "uploadedTodayValue": "{{used}}/{{limit}}"
     },
     "modals": {
       "delete": {
@@ -590,5 +614,44 @@
       "revoke": "撤销"
     }
   },
-  "working": "处理中…"
+  "working": "处理中…",
+  "statusAdmin": {
+    "openPage": "打开状态页面",
+    "maintenance": {
+      "title": "维护",
+      "description": "在部署期间暂停提醒，且不影响可用率。",
+      "minutes": "分钟",
+      "reason": "原因",
+      "reasonPlaceholder": "服务器部署",
+      "start": "开始维护",
+      "end": "结束维护",
+      "running": "进行至 {{time}}",
+      "started": "维护已开始",
+      "ended": "维护已结束"
+    },
+    "incidents": {
+      "new": "新事故",
+      "newDescription": "在解决前会显示在状态页面上。",
+      "title": "标题",
+      "impact": "影响",
+      "status": "状态",
+      "message": "消息",
+      "affected": "受影响的服务",
+      "post": "发布事故",
+      "posted": "事故已发布",
+      "ongoing": "进行中的事故",
+      "recent": "过去 {{days}} 天已解决",
+      "none": "没有进行中的事故",
+      "postUpdate": "发布更新",
+      "updated": "更新已发布",
+      "delete": "删除",
+      "deleteTitle": "删除事故",
+      "deleteConfirm": "删除“{{title}}”？它将从状态页面上消失。",
+      "deleted": "事故已删除"
+    },
+    "errors": {
+      "generic": "无法连接状态监控",
+      "load": "无法加载状态页面数据"
+    }
+  }
 }

@@ -63,7 +63,12 @@
       "softDeleted": "{{actor}} a effectué une suppression douce de {{target}}",
       "tookDownContent": "{{actor}} a retiré un {{type}} signalé",
       "updatedProfile": "{{actor}} a mis à jour le profil de {{target}}",
-      "warned": "{{actor}} a averti {{target}}"
+      "warned": "{{actor}} a averti {{target}}",
+      "deletedIncident": "{{actor}} a supprimé un incident",
+      "endedMaintenance": "{{actor}} a terminé la maintenance",
+      "postedIncident": "{{actor}} a publié un incident",
+      "startedMaintenance": "{{actor}} a lancé une maintenance",
+      "updatedIncident": "{{actor}} a mis à jour un incident"
     },
     "grantedFlag": "a accordé le flag {{flag}}",
     "grantedSpaceFlag": "a accordé l'indicateur {{flag}} à un espace",
@@ -252,13 +257,15 @@
     "safetyReview": "Examen de sécurité",
     "spaces": "Espaces",
     "support": "Assistance",
-    "users": "Utilisateurs"
+    "users": "Utilisateurs",
+    "status": "Statut"
   },
   "pages": {
     "activity": "Activité du staff",
     "changelogs": "Journaux des modifications",
     "playground": "Bac à sable UI",
-    "reportDetails": "Détails du signalement"
+    "reportDetails": "Détails du signalement",
+    "status": "Page de statut"
   },
   "report": {
     "actionedShort": "Traité",
@@ -463,7 +470,21 @@
       "closed": "Fermé",
       "open": "Ouvert",
       "resolved": "Résolu"
-    }
+    },
+    "anyCategory": "Toutes les catégories",
+    "assignToMe": "M'assigner",
+    "details": {
+      "assignee": "Assigné à",
+      "category": "Catégorie",
+      "opened": "Ouvert",
+      "platform": "Plateforme",
+      "status": "Statut",
+      "title": "Détails",
+      "user": "Utilisateur"
+    },
+    "loadFailed": "Impossible de charger le ticket",
+    "unassign": "Retirer l'assignation",
+    "unassigned": "Personne"
   },
   "title": "Panneau staff",
   "user": {
@@ -514,7 +535,10 @@
       "userId": "ID utilisateur",
       "username": "Nom d'utilisateur",
       "verifyReminderSent": "Rappel de vérification envoyé",
-      "yes": "Oui"
+      "yes": "Oui",
+      "uploadedToday": "Envoyé aujourd'hui",
+      "uploadedTodayExempt": "{{used}} (sans limite)",
+      "uploadedTodayValue": "{{used}} sur {{limit}}"
     },
     "modals": {
       "delete": {
@@ -590,5 +614,44 @@
       "revoke": "Révoquer"
     }
   },
-  "working": "Traitement…"
+  "working": "Traitement…",
+  "statusAdmin": {
+    "openPage": "Ouvrir la page de statut",
+    "maintenance": {
+      "title": "Maintenance",
+      "description": "Met les alertes en pause sans affecter la disponibilité pendant ton déploiement.",
+      "minutes": "Minutes",
+      "reason": "Raison",
+      "reasonPlaceholder": "Déploiement du serveur",
+      "start": "Lancer la maintenance",
+      "end": "Terminer la maintenance",
+      "running": "En cours jusqu'à {{time}}",
+      "started": "Maintenance lancée",
+      "ended": "Maintenance terminée"
+    },
+    "incidents": {
+      "new": "Nouvel incident",
+      "newDescription": "S'affiche sur la page de statut jusqu'à sa résolution.",
+      "title": "Titre",
+      "impact": "Impact",
+      "status": "Statut",
+      "message": "Message",
+      "affected": "Services concernés",
+      "post": "Publier l'incident",
+      "posted": "Incident publié",
+      "ongoing": "Incidents en cours",
+      "recent": "Résolus ces {{days}} derniers jours",
+      "none": "Aucun incident en cours",
+      "postUpdate": "Publier une mise à jour",
+      "updated": "Mise à jour publiée",
+      "delete": "Supprimer",
+      "deleteTitle": "Supprimer l'incident",
+      "deleteConfirm": "Supprimer « {{title}} » ? Il disparaîtra de la page de statut.",
+      "deleted": "Incident supprimé"
+    },
+    "errors": {
+      "generic": "Impossible de joindre le moniteur de statut",
+      "load": "Impossible de charger les données de la page de statut"
+    }
+  }
 }

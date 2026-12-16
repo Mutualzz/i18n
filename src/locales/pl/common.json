@@ -83,6 +83,21 @@
   },
   "clear": "Wyczyść",
   "close": "Zamknij",
+  "colorPicker": {
+    "addColor": "Dodaj kolor",
+    "angle": "Kąt",
+    "changeFormat": "Zmień format",
+    "colorStop": "Punkt koloru",
+    "gradient": "Gradient",
+    "hue": "Odcień",
+    "pickFromScreen": "Pobierz z ekranu",
+    "position": "Pozycja",
+    "recent": "Ostatnie",
+    "removeColor": "Usuń kolor",
+    "saturation": "Nasycenie i jasność",
+    "solid": "Jednolity",
+    "theme": "Motyw"
+  },
   "connection": {
     "audioBlocked": "Twoja przeglądarka zablokowała odtwarzanie głosu",
     "enableAudio": "Kliknij, aby włączyć dźwięk",
@@ -224,13 +239,15 @@
       "effects": "Efekty",
       "tags": "Tagi formatowania"
     },
-    "underline": "Podkreślenie"
+    "underline": "Podkreślenie",
+    "formatting": "Formatowanie"
   },
   "media": {
     "download": "Pobierz",
     "pause": "Wstrzymaj",
     "play": "Odtwórz",
-    "volume": "Głośność"
+    "volume": "Głośność",
+    "downloadFailed": "Nie udało się pobrać pliku"
   },
   "minecraft": {
     "skinAlt": "Skórka Minecraft",
@@ -483,7 +500,20 @@
     "ticketClosed": "Ten bilet jest zamknięty",
     "ticketClosedHint": "Ten bilet jest zamknięty. Otwórz nowe zgłoszenie, jeśli nadal potrzebujesz pomocy.",
     "updatedAt": "zaktualizowano {{date}}",
-    "writeReply": "Napisz odpowiedź"
+    "writeReply": "Napisz odpowiedź",
+    "category": "Kategoria",
+    "openedAt": "Otwarto {{date}}",
+    "pageTitle": "Jak możemy pomóc?",
+    "selectTicket": "Wybierz zgłoszenie",
+    "status": {
+      "awaiting_reply": "Wsparcie odpowiedziało",
+      "closed": "Zamknięte",
+      "open": "Czeka na wsparcie",
+      "resolved": "Rozwiązane"
+    },
+    "ticketLoadFailed": "Nie udało się wczytać zgłoszenia",
+    "viewTicket": "Zobacz zgłoszenie",
+    "yourOpenTicket": "Twoje otwarte zgłoszenie"
   },
   "tray": {
     "quit": "Zakończ"
@@ -516,5 +546,62 @@
     "missed_other": "Ominęło Cię jeszcze {{count}} aktualizacji",
     "seeAll": "Zobacz wszystkie aktualizacje",
     "title": "Co nowego"
+  },
+  "statusPage": {
+    "affects": "Dotyczy: {{services}}",
+    "daysAgo": "{{days}} dni temu",
+    "groups": {
+      "core": "Podstawowe",
+      "media": "Multimedia",
+      "other": "Inne"
+    },
+    "impact": {
+      "minor": "Drobny",
+      "major": "Poważny"
+    },
+    "incidentStatus": {
+      "investigating": "Badamy",
+      "identified": "Zidentyfikowano",
+      "monitoring": "Monitorujemy",
+      "resolved": "Rozwiązano"
+    },
+    "latency": "{{latency}} ms",
+    "maintenanceUntil": "Do {{time}}",
+    "monitorStatus": {
+      "up": "Działa",
+      "down": "Awaria",
+      "maintenance": "Konserwacja",
+      "unknown": "Brak danych"
+    },
+    "monitors": {
+      "app": "Aplikacja",
+      "api": "API",
+      "gateway": "Brama",
+      "gatewayWebsocket": "Połączenie z bramą",
+      "processes": "Procesy serwera",
+      "cdn": "CDN",
+      "voice": "Głos",
+      "bridge": "Most Minecraft",
+      "updates": "Aktualizacje",
+      "git": "Git",
+      "certificates": "Certyfikaty"
+    },
+    "noData": "Brak danych",
+    "noPastIncidents": "Brak incydentów w ciągu ostatnich {{days}} dni",
+    "overall": {
+      "operational": "Wszystkie systemy działają",
+      "degraded": "Niektóre systemy mają problemy",
+      "outage": "Poważna awaria",
+      "maintenance": "Trwa konserwacja"
+    },
+    "pastIncidents": "Poprzednie incydenty",
+    "title": "Status Mutualzz",
+    "today": "Dziś",
+    "unreachable": "Nie można połączyć się z usługą statusu",
+    "unreachableBody": "Usługa statusu może nie działać. Ponawiamy próbę automatycznie.",
+    "upcoming": "Planowana konserwacja",
+    "updated": "Zaktualizowano {{time}}",
+    "uptime": "Dostępność: {{uptime}}",
+    "window": "Od {{start}} do {{end}}"
   }
 }

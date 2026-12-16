@@ -341,8 +341,6 @@
     "animatedStickers": "Animerade klistermärken",
     "delete": "Ta bort",
     "deleteNamed": "Ta bort :{{name}}:",
-    "emojiLimitDesktop": "Tyvärr är den nuvarande gränsen för emojis du kan ladda upp 100, eftersom appen är i beta och lagring är ett problem just nu",
-    "emojiLimitMobile": "Betagräns: {{limit}} emojis per konto",
     "emojis": "Emoji",
     "expressionName": "Uttrycksnamn",
     "expressionNamePlaceholder": "uttrycksnamn",
@@ -353,8 +351,6 @@
     "noStickers": "Inga klistermärken skapade ännu",
     "slotsAvailable_one": "{{count}} plats tillgänglig",
     "slotsAvailable_other": "{{count}} platser tillgängliga",
-    "stickerLimitDesktop": "Tyvärr är den nuvarande gränsen för klistermärken du kan ladda upp 100, eftersom appen är i beta och lagring är ett problem just nu",
-    "stickerLimitMobile": "Betagräns: {{limit}} klistermärken per konto",
     "stickerName": "Klistermärkesnamn",
     "stickerNamePlaceholder": "Mitt coola klistermärke",
     "stickers": "Klistermärken",
@@ -363,7 +359,47 @@
     "uploadEmojiTitle": "Ladda upp emoji",
     "uploading": "Laddar upp…",
     "uploadSticker": "Ladda upp klistermärke",
-    "uploadStickerTitle": "Ladda upp klistermärke"
+    "uploadStickerTitle": "Ladda upp klistermärke",
+    "edit": "Redigera",
+    "editSoundTitle": "Redigera ljud",
+    "editStickerTitle": "Redigera klistermärke",
+    "emojiFormats": "PNG, JPEG, GIF eller WebP, beskuren till en kvadrat.",
+    "loadingSounds": "Laddar ljud…",
+    "noMatch": "Inget matchar din sökning",
+    "noSounds": "Inga ljud skapade än",
+    "playPreview": "Spela",
+    "relatedEmoji": "Relaterad emoji",
+    "relatedEmojiHint": "Valfritt. Den emoji som passar bäst till klistermärket.",
+    "save": "Spara",
+    "saving": "Sparar…",
+    "searchPlaceholder": "Sök efter namn",
+    "soundEmoji": "Emoji",
+    "soundEmojiHint": "Valfritt. Visas bredvid ljudet på ljudtavlan.",
+    "soundFormats": "MP3 eller Ogg upp till 100 MB. Välj upp till 5,2 sekunder att behålla.",
+    "soundLength": "{{seconds}} s",
+    "soundName": "Ljudnamn",
+    "soundNamePlaceholder": "Tuta",
+    "soundTooLarge": "Filen är större än 100 MB. Välj en mindre.",
+    "soundUnreadable": "Ljudet kunde inte läsas. Välj en MP3- eller Ogg-fil.",
+    "soundVolume": "Volym",
+    "sounds": "Ljud",
+    "stickerDescription": "Beskrivning",
+    "stickerDescriptionHint": "Valfritt. Hjälper andra att hitta det och läses upp av skärmläsare.",
+    "stickerDescriptionPlaceholder": "En katt som vinkar hej",
+    "stickerFormats": "PNG, APNG, GIF eller WebP upp till 2 MB, visas i upp till 320 × 320. Animerade klistermärken kan vara upp till 5 sekunder långa.",
+    "stickerPreviewHint": "Klistermärken behåller sin form och visas i upp till 320 × 320.",
+    "stickerTooLarge": "Filen är större än 2 MB. Välj en mindre.",
+    "stopPreview": "Stoppa",
+    "trimEnd": "Slut",
+    "trimHint": "Ljud kan vara upp till {{seconds}} sekunder långa. Dra handtagen för att välja den del som ska behållas.",
+    "trimPosition": "Position",
+    "trimPositionHint": "Gå till den del av ljudet du vill ha och finjustera den nedan.",
+    "trimSelection": "Behåller {{start}} s till {{end}} s ({{length}} s).",
+    "trimStart": "Start",
+    "uploadSound": "Ladda upp ljud",
+    "uploadSoundTitle": "Ladda upp ljud",
+    "uploadedBy": "Uppladdat av {{name}}",
+    "usage": "{{used}} av {{limit}} använda."
   },
   "fonts": {
     "actionFailed": "Typsnittsåtgärden misslyckades",
@@ -785,7 +821,8 @@
     "voiceSpacePlaceholder": "Välj en Space",
     "yourAccount": "Ditt Minecraft-konto",
     "yourBridges": "Dina bridges",
-    "yourCode": "Kör detta i Minecraft"
+    "yourCode": "Kör detta i Minecraft",
+    "banInGameLater": "Ingen ansluten server har fjärrmoderering på, så just nu tas personen bara bort från bryggan på Mutualzz. Personen bannas i spelet när en server med fjärrmoderering ansluter."
   },
   "notifications": {
     "clearRecentActivity": "Rensa senaste aktivitet",
@@ -1144,7 +1181,16 @@
         "popout": "Popout"
       },
       "widgetCount_one": "{{count}} widget på din mobilprofil",
-      "widgetCount_other": "{{count}} widgetar på din mobilprofil"
+      "widgetCount_other": "{{count}} widgetar på din mobilprofil",
+      "arrangeHint": "Håll ned en widget och dra för att flytta den. Tryck på en widget för att redigera den.",
+      "finishArranging": "Klar med ordningen",
+      "widgetSize": "Widgetstorlek: {{size}}",
+      "widgetSizeHint": "Byter till nästa storlek",
+      "addWidget": "Lägg till widget",
+      "widgetsHint": "Tryck på en widget för att redigera den. Håll ned för att ordna om.",
+      "previewHint": "Se hela din profilsida och ditt profilblad med dina osparade ändringar",
+      "bannerPosition": "Bannerposition",
+      "bannerPositionHint": "Välj vilken del av bannern som visas högst upp i din profil"
     },
     "embed": {
       "kinds": {
@@ -1216,7 +1262,8 @@
         "music": "Profilmusik",
         "badges": "Märken",
         "layout": "Layout",
-        "typingEmojis": "Skrivindikator"
+        "typingEmojis": "Skrivindikator",
+        "widgets": "Mobilwidgets"
       }
     },
     "inspector": {
@@ -1234,7 +1281,10 @@
           "hint": "Dra för att ändra ordning. Dolda märken finns kvar på ditt konto men visas inte på din profil.",
           "reset": "Återställ till standard",
           "show": "Visa märke",
-          "title": "Märken"
+          "title": "Märken",
+          "hintMobile": "Använd pilarna för att ordna om. Dolda märken finns kvar på ditt konto men visas inte i din profil.",
+          "moveUp": "Flytta upp {{badge}}",
+          "moveDown": "Flytta ned {{badge}}"
         },
         "builtIn": "Inbyggda",
         "changeTheme": "Ändra",
@@ -1515,7 +1565,9 @@
         "multipleHint": "Rada upp eller fördela de markerade blocken. Shift-klicka för att lägga till eller ta bort block.",
         "page": "Sidinställningar",
         "pageHint": "Gäller hela din profil: typsnitt, biografi, banner, bakgrund, tema och musik",
-        "pageShort": "Sida"
+        "pageShort": "Sida",
+        "collapsePanel": "Fäll ihop panelen",
+        "expandPanel": "Visa blockinställningar"
       },
       "resetBackgroundColor": "Återställ bakgrundsfärg",
       "rolesHint": "Visar roller från ett delat utrymme. Tittare ser roller från utrymmen de delar med den här användaren.",
@@ -1561,7 +1613,8 @@
         "friends": "Vänner",
         "hint": "Vem som kan se det här blocket på din profil. Ögat i Lager växlar mellan Alla och Bara jag.",
         "nobody": "Bara jag",
-        "title": "Synligt för"
+        "title": "Synligt för",
+        "widgetHint": "Vem som kan se den här widgeten i din profil. Widgets för Bara jag syns fortfarande för dig i Redigera widgets."
       },
       "wavNotSupported": "WAV-filer stöds inte. Ladda upp en MP3.",
       "writeSomething": "Skriv något…",
@@ -1575,7 +1628,15 @@
         "showPanels": "Visa paneler",
         "zoomIn": "Zooma in",
         "zoomOut": "Zooma ut"
-      }
+      },
+      "crop": {
+        "hint": "Dra bilden för att välja vilken del som syns. Zooma in för att komma närmare.",
+        "title": "Beskär",
+        "zoom": "Zoom"
+      },
+      "spotifyLink": "Spotify-spårlänk",
+      "spotifyLinkInvalid": "Klistra in en Spotify-spårlänk, som open.spotify.com/track/…",
+      "spotifyLinked": "Spotify-spår länkat"
     },
     "methodAvatars": "Avatarer",
     "methodAvatarsDescription": "Välj en standardstil eller återställ en tidigare",
@@ -1610,7 +1671,12 @@
       "uploadedTrack": "Uppladdat spår",
       "waitingToType": "Väntar på att du ska sluta skriva…",
       "youtube": "YouTube",
-      "youtubePlayer": "YouTube-musikspelare"
+      "youtubePlayer": "YouTube-musikspelare",
+      "artists": "Artister",
+      "backToResults": "Tillbaka till resultaten",
+      "songs": "Låtar",
+      "songsBy": "Låtar av {{artist}}",
+      "spotifyPlayer": "Spotify-spelare"
     },
     "noPreviousAvatars": "Inga tidigare avatarer ännu",
     "nowPlaying": {
@@ -1674,7 +1740,8 @@
         "emptyLinks_other": "Lägg till minst en länk i {{count}} länkwidgetar innan du sparar",
         "emptyStickers_one": "Välj klistermärken för {{count}} klistermärkeswidget innan du sparar",
         "emptyStickers_other": "Välj klistermärken för {{count}} klistermärkeswidgetar innan du sparar"
-      }
+      },
+      "copyFromMain": "Kopiera widgets från huvudprofilen"
     }
   },
   "registeredGames": {
@@ -2122,7 +2189,8 @@
       "profile": "Profil",
       "dmList": "DM-lista",
       "hoverHint": "Hovra över en rad för att spela upp animerade bilder.",
-      "addEffectImage": "Lägg till ett lager för att se effekten på profilen."
+      "addEffectImage": "Lägg till ett lager för att se effekten på profilen.",
+      "pressHint": "Håll ned en rad för att spela animerade bilder."
     },
     "library": {
       "yours": "Din",
@@ -2273,7 +2341,8 @@
     "voiceActivity": "Röstaktivitet",
     "voiceActivityDescription": "Mikrofonen sänder bara medan du pratar. Justera känsligheten om röstigenkänningen känns för känslig eller för okänslig.",
     "voiceActivitySection": "Röstaktivitet",
-    "voiceActivityShort": "Röstaktivitet"
+    "voiceActivityShort": "Röstaktivitet",
+    "soundboardVolume": "Ljudtavlans volym"
   },
   "whatsNew": {
     "description": "Uppdateringar för din version av appen, nyaste först",
@@ -2318,5 +2387,19 @@
       "small": "Liten",
       "large": "Stor"
     }
+  },
+  "nav": {
+    "accessibilityAndLanguage": "Tillgänglighet och språk",
+    "account": "Konto",
+    "accounts": "Konton",
+    "activity": "Aktivitet",
+    "alerts": "Aviseringar",
+    "avatar": "Avatar",
+    "communication": "Kommunikation",
+    "general": "Allmänt",
+    "identity": "Identitet",
+    "integrations": "Integrationer",
+    "lookAndFeel": "Utseende",
+    "security": "Säkerhet"
   }
 }

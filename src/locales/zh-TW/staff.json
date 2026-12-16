@@ -63,7 +63,12 @@
       "softDeleted": "{{actor}} 軟刪除了 {{target}}",
       "tookDownContent": "{{actor}} 下架了被檢舉的{{type}}",
       "updatedProfile": "{{actor}} 更新了 {{target}} 的個人檔案",
-      "warned": "{{actor}} 警告了 {{target}}"
+      "warned": "{{actor}} 警告了 {{target}}",
+      "deletedIncident": "{{actor}} 刪除了一個事故",
+      "endedMaintenance": "{{actor}} 結束了維護",
+      "postedIncident": "{{actor}} 發布了一個事故",
+      "startedMaintenance": "{{actor}} 開始了維護",
+      "updatedIncident": "{{actor}} 更新了一個事故"
     },
     "grantedFlag": "授予了 {{flag}} 旗標",
     "grantedSpaceFlag": "為一個空間授予了 {{flag}} 標記",
@@ -252,13 +257,15 @@
     "safetyReview": "安全審核",
     "spaces": "空間",
     "support": "支援",
-    "users": "使用者"
+    "users": "使用者",
+    "status": "狀態"
   },
   "pages": {
     "activity": "員工活動",
     "changelogs": "變更日誌",
     "playground": "UI 遊樂場",
-    "reportDetails": "檢舉詳情"
+    "reportDetails": "檢舉詳情",
+    "status": "狀態頁面"
   },
   "report": {
     "actionedShort": "已處理",
@@ -463,7 +470,21 @@
       "closed": "已關閉",
       "open": "開放",
       "resolved": "已解決"
-    }
+    },
+    "anyCategory": "任何類別",
+    "assignToMe": "指派給我",
+    "details": {
+      "assignee": "負責人",
+      "category": "類別",
+      "opened": "建立時間",
+      "platform": "平台",
+      "status": "狀態",
+      "title": "詳細資料",
+      "user": "使用者"
+    },
+    "loadFailed": "無法載入工單",
+    "unassign": "取消指派",
+    "unassigned": "無人"
   },
   "title": "員工面板",
   "user": {
@@ -514,7 +535,10 @@
       "userId": "使用者 ID",
       "username": "使用者名稱",
       "verifyReminderSent": "驗證提醒已傳送",
-      "yes": "是"
+      "yes": "是",
+      "uploadedToday": "今日上傳",
+      "uploadedTodayExempt": "{{used}}（不限）",
+      "uploadedTodayValue": "{{used}}/{{limit}}"
     },
     "modals": {
       "delete": {
@@ -590,5 +614,44 @@
       "revoke": "撤銷"
     }
   },
-  "working": "處理中…"
+  "working": "處理中…",
+  "statusAdmin": {
+    "openPage": "開啟狀態頁面",
+    "maintenance": {
+      "title": "維護",
+      "description": "在部署期間暫停提醒，且不影響可用率。",
+      "minutes": "分鐘",
+      "reason": "原因",
+      "reasonPlaceholder": "伺服器部署",
+      "start": "開始維護",
+      "end": "結束維護",
+      "running": "進行至 {{time}}",
+      "started": "維護已開始",
+      "ended": "維護已結束"
+    },
+    "incidents": {
+      "new": "新事故",
+      "newDescription": "在解決前會顯示在狀態頁面上。",
+      "title": "標題",
+      "impact": "影響",
+      "status": "狀態",
+      "message": "訊息",
+      "affected": "受影響的服務",
+      "post": "發布事故",
+      "posted": "事故已發布",
+      "ongoing": "進行中的事故",
+      "recent": "過去 {{days}} 天已解決",
+      "none": "沒有進行中的事故",
+      "postUpdate": "發布更新",
+      "updated": "更新已發布",
+      "delete": "刪除",
+      "deleteTitle": "刪除事故",
+      "deleteConfirm": "刪除「{{title}}」？它將從狀態頁面上消失。",
+      "deleted": "事故已刪除"
+    },
+    "errors": {
+      "generic": "無法連線到狀態監控",
+      "load": "無法載入狀態頁面資料"
+    }
+  }
 }

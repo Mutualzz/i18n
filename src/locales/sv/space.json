@@ -163,6 +163,14 @@
         "ViewChannel": {
           "description": "Tillåt medlemmar att visa denna kanal",
           "label": "Visa kanal"
+        },
+        "UseSoundboard": {
+          "label": "Använd ljudtavla",
+          "description": "Låter medlemmar spela ljud från ljudtavlan i röstkanaler."
+        },
+        "UseExternalSounds": {
+          "label": "Använd externa ljud",
+          "description": "Låter medlemmar spela ljud från andra spaces och sina personliga ljud."
         }
       },
       "groups": {
@@ -271,14 +279,10 @@
     "title": "Utforska spaces"
   },
   "expressions": {
-    "emojiLimit": "Tyvärr är den nuvarande gränsen för emojis du kan ladda upp 100, eftersom appen är i beta och lagring är ett problem just nu",
-    "emojiLimitMobile": "Betagräns: {{limit}} emojis per utrymme",
     "emptyEmojis": "Inga utrymmesemojis ännu",
     "emptyStickers": "Inga utrymmesdekaler ännu",
     "pageDescription": "Ladda upp och hantera anpassade emojis och dekaler för detta utrymme",
-    "pageTitle": "Utrymmesuttryck",
-    "stickerLimit": "Tyvärr är den nuvarande gränsen för dekaler du kan ladda upp 100, eftersom appen är i beta och lagring är ett problem just nu",
-    "stickerLimitMobile": "Betagräns: {{limit}} dekaler per utrymme"
+    "pageTitle": "Utrymmesuttryck"
   },
   "invites": {
     "activeLinks": "Aktiva inbjudningslänkar",
@@ -386,7 +390,9 @@
       "general": "Allmänt",
       "integrations": "Integrationer",
       "moderation": "Moderering",
-      "people": "Personer"
+      "people": "Personer",
+      "content": "Innehåll",
+      "space": "Space"
     },
     "pages": {
       "bans": "Bannlysningar",
@@ -523,7 +529,9 @@
       "emptySearch": "Inga medlemmar matchar din sökning",
       "noEligible": "Inga medlemmar tillgängliga att lägga till i denna roll",
       "searchPlaceholder": "Sök medlemmar",
-      "selectedCount": "{{selected}}/{{max}} valda"
+      "selectedCount": "{{selected}}/{{max}} valda",
+      "removeFailed": "Det gick inte att ta bort rollen från medlemmen",
+      "removeFromRole": "Ta bort från roll"
     },
     "membersColumn": "Medlemmar",
     "permissions": {
@@ -663,6 +671,14 @@
         "ManageThreads": {
           "description": "Tillåt medlemmar att byta namn på, låsa, arkivera, fästa och ta bort trådar och forumämnen, och se alla privata trådar",
           "label": "Hantera trådar"
+        },
+        "UseSoundboard": {
+          "label": "Använd ljudtavla",
+          "description": "Låter medlemmar spela ljud från ljudtavlan i röstkanaler."
+        },
+        "UseExternalSounds": {
+          "label": "Använd externa ljud",
+          "description": "Låter medlemmar spela ljud från andra spaces och sina personliga ljud."
         }
       },
       "groups": {
@@ -683,7 +699,14 @@
       "members": "Medlemmar",
       "permissions": "Behörigheter"
     },
-    "unsavedChanges": "Du har osparade ändringar!"
+    "unsavedChanges": "Du har osparade ändringar!",
+    "preview": {
+      "chat": "Chatt",
+      "memberList": "Medlemslista",
+      "message": "Så här ser ditt namn ut med den här rollen",
+      "online": "Online",
+      "title": "Förhandsvisning"
+    }
   },
   "sheet": {
     "membersCount_one": "{{count}} medlem",
@@ -710,7 +733,8 @@
     "switchTo": "Växla till",
     "switchToDirectMessages": "Växla till direktmeddelanden",
     "switchToFeed": "Växla till flöde",
-    "switchToSpaces": "Växla till utrymmen"
+    "switchToSpaces": "Växla till utrymmen",
+    "noSpaces": "Du är inte med i något space än. Gå med i ett eller skapa ditt eget."
   },
   "spaceProfile": {
     "changeNickname": "Ändra smeknamn",

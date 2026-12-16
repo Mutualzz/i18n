@@ -63,7 +63,12 @@
       "softDeleted": "{{actor}} が {{target}} をソフト削除しました",
       "tookDownContent": "{{actor}} が通報された{{type}}を削除しました",
       "updatedProfile": "{{actor}} が {{target}} のプロフィールを更新しました",
-      "warned": "{{actor}} が {{target}} に警告しました"
+      "warned": "{{actor}} が {{target}} に警告しました",
+      "deletedIncident": "{{actor}} がインシデントを削除しました",
+      "endedMaintenance": "{{actor}} がメンテナンスを終了しました",
+      "postedIncident": "{{actor}} がインシデントを投稿しました",
+      "startedMaintenance": "{{actor}} がメンテナンスを開始しました",
+      "updatedIncident": "{{actor}} がインシデントを更新しました"
     },
     "grantedFlag": "{{flag}} フラグを付与しました",
     "grantedSpaceFlag": "スペースに {{flag}} フラグを付与しました",
@@ -252,13 +257,15 @@
     "safetyReview": "安全レビュー",
     "spaces": "スペース",
     "support": "サポート",
-    "users": "ユーザー"
+    "users": "ユーザー",
+    "status": "ステータス"
   },
   "pages": {
     "activity": "スタッフアクティビティ",
     "changelogs": "変更履歴",
     "playground": "UI プレイグラウンド",
-    "reportDetails": "通報の詳細"
+    "reportDetails": "通報の詳細",
+    "status": "ステータスページ"
   },
   "report": {
     "actionedShort": "対応済み",
@@ -463,7 +470,21 @@
       "closed": "クローズ",
       "open": "オープン",
       "resolved": "解決済み"
-    }
+    },
+    "anyCategory": "すべてのカテゴリ",
+    "assignToMe": "自分に割り当て",
+    "details": {
+      "assignee": "担当者",
+      "category": "カテゴリ",
+      "opened": "作成日",
+      "platform": "プラットフォーム",
+      "status": "ステータス",
+      "title": "詳細",
+      "user": "ユーザー"
+    },
+    "loadFailed": "チケットを読み込めませんでした",
+    "unassign": "割り当てを解除",
+    "unassigned": "なし"
   },
   "title": "スタッフパネル",
   "user": {
@@ -514,7 +535,10 @@
       "userId": "ユーザーID",
       "username": "ユーザー名",
       "verifyReminderSent": "確認リマインダーを送信しました",
-      "yes": "はい"
+      "yes": "はい",
+      "uploadedToday": "今日のアップロード",
+      "uploadedTodayExempt": "{{used}}（上限なし）",
+      "uploadedTodayValue": "{{limit}} 中 {{used}}"
     },
     "modals": {
       "delete": {
@@ -590,5 +614,44 @@
       "revoke": "取り消す"
     }
   },
-  "working": "処理中…"
+  "working": "処理中…",
+  "statusAdmin": {
+    "openPage": "ステータスページを開く",
+    "maintenance": {
+      "title": "メンテナンス",
+      "description": "デプロイ中はアラートを一時停止し、稼働率に影響しません。",
+      "minutes": "分",
+      "reason": "理由",
+      "reasonPlaceholder": "サーバーのデプロイ",
+      "start": "メンテナンスを開始",
+      "end": "メンテナンスを終了",
+      "running": "{{time}} まで実施中",
+      "started": "メンテナンスを開始しました",
+      "ended": "メンテナンスを終了しました"
+    },
+    "incidents": {
+      "new": "新しいインシデント",
+      "newDescription": "解決するまでステータスページに表示されます。",
+      "title": "タイトル",
+      "impact": "影響度",
+      "status": "ステータス",
+      "message": "メッセージ",
+      "affected": "影響を受けるサービス",
+      "post": "インシデントを投稿",
+      "posted": "インシデントを投稿しました",
+      "ongoing": "進行中のインシデント",
+      "recent": "過去 {{days}} 日間に解決",
+      "none": "進行中のインシデントはありません",
+      "postUpdate": "更新を投稿",
+      "updated": "更新を投稿しました",
+      "delete": "削除",
+      "deleteTitle": "インシデントを削除",
+      "deleteConfirm": "「{{title}}」を削除しますか？ステータスページから消えます。",
+      "deleted": "インシデントを削除しました"
+    },
+    "errors": {
+      "generic": "ステータスモニターに接続できません",
+      "load": "ステータスページのデータを読み込めませんでした"
+    }
+  }
 }
